@@ -1,0 +1,2054 @@
+[
+ {
+  "id": "a9_cycles_render",
+  "en": "Cycles render",
+  "zh": "Cycles渲染",
+  "aliases": [
+   "Blender Cycles",
+   "Cycles path tracer"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "Real-time & immersive",
+  "sub": "Rendering",
+  "era": "2011-present",
+  "origin": "Netherlands",
+  "def_zh": "Cycles 是 Blender 内置的无偏路径追踪器，以节点材质、真实景深和全局光照著称，渲染常见去噪后的柔和颗粒与电影感对比。",
+  "def_en": "Cycles is Blender's built-in unbiased path tracer, known for node materials, true depth of field and global illumination; its renders show denoised softness and filmic contrast.",
+  "cues": [
+   "path-traced GI",
+   "denoised softness",
+   "true depth of field",
+   "soft caustics",
+   "node-based shaders",
+   "filmic contrast"
+  ],
+  "refs": [
+   "Blender Foundation - Cycles (2011)",
+   "Blender Foundation - 'Cosmos Laundromat' (2015)"
+  ],
+  "prompt": "cycles render, path-traced GI, denoised softness, true depth of field, soft caustics, node-based shaders, filmic contrast",
+  "img_q": "Cycles render path-traced GI reference",
+  "wiki": "Cycles (software)",
+  "related": [
+   "a9_blender_render",
+   "a9_octane_render"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_eevee_render",
+  "en": "Eevee render",
+  "zh": "Eevee渲染",
+  "aliases": [
+   "Blender Eevee",
+   "EEVEE render"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "Real-time & immersive",
+  "sub": "Rendering",
+  "era": "2018-present",
+  "origin": "Netherlands",
+  "def_zh": "Eevee 是 Blender 的实时光栅渲染器，用屏幕空间反射、探针与泛光近似全局光，画面比 Cycles 更锐利、略平，适合快速迭代与风格化短片。",
+  "def_en": "Eevee is Blender's real-time raster renderer, approximating global light with screen-space reflections, probes and bloom; images are sharper and flatter than Cycles, suited to fast iteration and stylised shorts.",
+  "cues": [
+   "screen-space reflections",
+   "baked light probes",
+   "sharp raster edges",
+   "soft bloom",
+   "slightly flat GI",
+   "fast motion clarity"
+  ],
+  "refs": [
+   "Blender Foundation - Eevee (2018)",
+   "Blender Foundation - 'Sprite Fright' (2021)"
+  ],
+  "prompt": "eevee render, screen-space reflections, baked light probes, sharp raster edges, soft bloom, slightly flat GI, fast motion clarity",
+  "img_q": "Eevee render screen-space reflections reference",
+  "wiki": "Eevee (software)",
+  "related": [
+   "a9_game_engine_render",
+   "a9_blender_render"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_bloom",
+  "en": "Bloom",
+  "zh": "泛光",
+  "aliases": [
+   "glow",
+   "light bloom"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Real-time & immersive",
+  "sub": "Post-processing",
+  "era": "2000s-present",
+  "origin": "United States",
+  "def_zh": "泛光把画面中超过亮度阈值的区域向外扩散，模拟镜头与眼睛的眩光，使高光边缘产生柔和光晕，是电影与游戏后处理的标准项。",
+  "def_en": "Bloom spreads pixels above a brightness threshold outward to mimic lens and eye glare, giving highlights a soft halo; it is a standard film and game post-process.",
+  "cues": [
+   "glowing halos",
+   "light bleeding",
+   "anamorphic streaks",
+   "overexposed windows",
+   "soft highlight rolloff",
+   "dreamy diffusion"
+  ],
+  "refs": [
+   "J.J. Abrams - 'Star Trek' (2009)",
+   "Joseph Kosinski - 'Tron: Legacy' (2010)"
+  ],
+  "prompt": "bloom, glowing halos, light bleeding, anamorphic streaks, overexposed windows, soft highlight rolloff, dreamy diffusion, high detail, cinematic composition",
+  "img_q": "Bloom glowing halos reference",
+  "wiki": "Bloom (shader effect)",
+  "related": [
+   "a9_unreal_engine_look",
+   "a9_global_illumination"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_depth_of_field",
+  "en": "Depth of field",
+  "zh": "景深",
+  "aliases": [
+   "DOF",
+   "focus blur"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Real-time & immersive",
+  "sub": "Cinematography",
+  "era": "1900s-present",
+  "origin": "United States / global",
+  "def_zh": "景深控制画面中清晰成像的距离范围，大光圈或长焦产生浅景深与圆形散景，引导注意力并制造电影式的空间分层。",
+  "def_en": "Depth of field controls the distance range in sharp focus; wide apertures or long lenses produce shallow focus and circular bokeh, directing attention and layering cinematic space.",
+  "cues": [
+   "shallow focus plane",
+   "circular bokeh",
+   "foreground blur",
+   "subject isolation",
+   "focus falloff",
+   "creamy background"
+  ],
+  "refs": [
+   "Orson Welles - 'Citizen Kane' (1941)",
+   "Emmanuel Lubezki - 'Birdman' (2014)"
+  ],
+  "prompt": "depth of field, shallow focus plane, circular bokeh, foreground blur, subject isolation, focus falloff, creamy background",
+  "img_q": "Depth of field shallow focus plane reference",
+  "wiki": "Depth of field",
+  "related": [
+   "a9_cycles_render",
+   "a9_motion_blur"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_motion_blur",
+  "en": "Motion blur",
+  "zh": "运动模糊",
+  "aliases": [
+   "shutter blur",
+   "directional blur"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Real-time & immersive",
+  "sub": "Cinematography",
+  "era": "1900s-present",
+  "origin": "United States / global",
+  "def_zh": "运动模糊由快门开启期间物体或摄影机移动造成，把动作拉成方向性拖影，既表达速度也掩盖低帧率，是动作电影与游戏的常用语言。",
+  "def_en": "Motion blur results from subject or camera movement during the shutter interval, streaking action directionally; it conveys speed and masks low frame rates in action film and games.",
+  "cues": [
+   "directional streaking",
+   "shutter drag",
+   "smeared edges",
+   "speed lines",
+   "ghosted frames",
+   "kinetic energy"
+  ],
+  "refs": [
+   "The Wachowskis - 'The Matrix' (1999)",
+   "George Miller - 'Mad Max: Fury Road' (2015)"
+  ],
+  "prompt": "motion blur, directional streaking, shutter drag, smeared edges, speed lines, ghosted frames, kinetic energy, high detail, cinematic composition",
+  "img_q": "Motion blur directional streaking reference",
+  "wiki": "Motion blur",
+  "related": [
+   "a9_game_engine_render",
+   "a9_eevee_render"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_vr_art",
+  "en": "VR art",
+  "zh": "虚拟现实艺术",
+  "aliases": [
+   "virtual reality art",
+   "immersive VR"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Real-time & immersive",
+  "sub": "Immersive",
+  "era": "1990s-present",
+  "origin": "United States / Canada",
+  "def_zh": "VR 艺术是在头显的立体360度空间中创作与观看的作品，观众以身体和视线参与，画面强调房间尺度、深度线索与可走进的笔触。",
+  "def_en": "VR art is created and viewed inside a stereoscopic 360-degree headset space, with the body and gaze as interface; it emphasises room scale, depth cues and brushstrokes you can walk through.",
+  "cues": [
+   "immersive 360 space",
+   "floating brush ribbons",
+   "room-scale perspective",
+   "stereo depth",
+   "glowing particles",
+   "interactive viewpoint"
+  ],
+  "refs": [
+   "Char Davies - 'Osmose' (1995)",
+   "Google - Tilt Brush (2016)"
+  ],
+  "prompt": "vr art, immersive 360 space, floating brush ribbons, room-scale perspective, stereo depth, glowing particles, interactive viewpoint",
+  "img_q": "VR art immersive 360 space reference",
+  "wiki": "Virtual reality art",
+  "related": [
+   "a9_projection_mapping",
+   "a9_ar_filters"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_ar_filters",
+  "en": "AR filters",
+  "zh": "增强现实滤镜",
+  "aliases": [
+   "augmented reality filters",
+   "face filters"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Real-time & immersive",
+  "sub": "Immersive",
+  "era": "2015-present",
+  "origin": "United States",
+  "def_zh": "AR 滤镜用手机前置摄像头实时追踪人脸或环境，把虚拟面具、妆容与物体叠加到现实画面上，2015年后随 Snapchat 与 TikTok 成为大众视觉语言。",
+  "def_en": "AR filters track faces or environments through a phone camera and overlay virtual masks, makeup or objects onto reality; after 2015 they became a mass visual language via Snapchat and TikTok.",
+  "cues": [
+   "face-tracked overlay",
+   "markerless placement",
+   "cartoon mask",
+   "real-time distortion",
+   "phone-camera compositing",
+   "playful scale shift"
+  ],
+  "refs": [
+   "Snapchat - Lenses (2015)",
+   "Niantic - 'Pokemon Go' (2016)"
+  ],
+  "prompt": "ar filters, face-tracked overlay, markerless placement, cartoon mask, real-time distortion, phone-camera compositing, playful scale shift",
+  "img_q": "AR filters face-tracked overlay reference",
+  "wiki": "Augmented reality",
+  "related": [
+   "a9_real_time_cinematics",
+   "a9_game_engine_render"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_projection_mapping",
+  "en": "Projection mapping",
+  "zh": "投影映射",
+  "aliases": [
+   "video mapping",
+   "spatial augmented reality"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Real-time & immersive",
+  "sub": "Immersive",
+  "era": "2000s-present",
+  "origin": "Europe / Japan",
+  "def_zh": "投影映射把视频精确对齐到建筑、舞台或物体的三维表面，用多台投影与校正软件制造表面流动、解体与超现实的建筑变形。",
+  "def_en": "Projection mapping aligns video precisely onto the 3D surfaces of buildings, stages or objects, using multiple projectors and calibration to make architecture flow, dissolve or deform surreally.",
+  "cues": [
+   "architecture-aligned imagery",
+   "perspective-warped texture",
+   "visible projector beams",
+   "dark ambient surface",
+   "edge masking",
+   "large-scale illusion"
+  ],
+  "refs": [
+   "Klaus Obermaier - 'Apparition' (2004)",
+   "Joanie Lemercier - projection installations (2010s)"
+  ],
+  "prompt": "projection mapping, architecture-aligned imagery, perspective-warped texture, visible projector beams, dark ambient surface, edge masking, large-scale illusion",
+  "img_q": "Projection mapping architecture-aligned imagery reference",
+  "wiki": "Projection mapping",
+  "related": [
+   "a9_vr_art",
+   "a9_photoreal_cgi"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_hologram",
+  "en": "Hologram",
+  "zh": "全息影像",
+  "aliases": [
+   "holography",
+   "Pepper's ghost"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Real-time & immersive",
+  "sub": "Immersive",
+  "era": "1947-present",
+  "origin": "United Kingdom / Japan",
+  "def_zh": "全息影像原指用激光干涉记录的三维波前重建，能产生视差与衍射彩虹；大众文化中的舞台「全息」多为 Pepper's ghost 反射投影，并非真全息。",
+  "def_en": "Holograms properly record and reconstruct a three-dimensional wavefront with laser interference, producing parallax and diffraction rainbows; stage 'holograms' are usually Pepper's ghost reflections, not true holography.",
+  "cues": [
+   "translucent floating figure",
+   "rainbow diffraction",
+   "scanline flicker",
+   "Pepper's-ghost reflection",
+   "blue-green glow",
+   "ghostly transparency"
+  ],
+  "refs": [
+   "Dennis Gabor - holography (1947)",
+   "Tupac Shakur - Coachella Pepper's ghost (2012)"
+  ],
+  "prompt": "hologram, translucent floating figure, rainbow diffraction, scanline flicker, Pepper's-ghost reflection, blue-green glow, ghostly transparency, high detail, cinematic composition",
+  "img_q": "Hologram translucent floating figure reference",
+  "wiki": "Holography",
+  "related": [
+   "a9_vr_art",
+   "a9_frutiger_aero"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_led_art",
+  "en": "LED art",
+  "zh": "LED艺术",
+  "aliases": [
+   "light-emitting diode art",
+   "LED installation"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Real-time & immersive",
+  "sub": "Light art",
+  "era": "1990s-present",
+  "origin": "United States / Japan",
+  "def_zh": "LED 艺术用发光二极管阵列、屏幕或建筑立面构成图像，以像素网格、饱和原色与夜间城市尺度为特征，从 Jenny Holzer 的文字屏到 Leo Villareal 的桥体灯光。",
+  "def_en": "LED art builds images from diode arrays, screens or building facades, characterised by pixel grids, saturated primaries and night-city scale, from Jenny Holzer's text displays to Leo Villareal's bridge lighting.",
+  "cues": [
+   "pixel-grid light",
+   "scrolling text",
+   "saturated primaries",
+   "night-city scale",
+   "dot-matrix texture",
+   "programmed animation"
+  ],
+  "refs": [
+   "Jenny Holzer - 'For the City' (2005)",
+   "Leo Villareal - 'The Bay Lights' (2013)"
+  ],
+  "prompt": "led art, pixel-grid light, scrolling text, saturated primaries, night-city scale, dot-matrix texture, programmed animation, high detail, cinematic composition",
+  "img_q": "LED art pixel-grid light reference",
+  "wiki": "LED art",
+  "related": [
+   "a9_media_facade",
+   "a9_vr_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_diffusion_aesthetic",
+  "en": "Diffusion aesthetic",
+  "zh": "扩散模型美学",
+  "aliases": [
+   "AI look",
+   "diffusion look"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2022-present",
+  "origin": "Global",
+  "def_zh": "扩散模型美学指2022年后 Stable Diffusion、Midjourney 等文本生成图像的共同视觉签名：细节过密、皮肤蜡亮、构图对称、景深虚假，并偶发手指与文字错误。",
+  "def_en": "Diffusion aesthetic names the shared visual signature of text-to-image output after 2022: over-dense detail, waxy skin, symmetrical framing, fake shallow focus and occasional hand or text failures.",
+  "cues": [
+   "over-rendered detail",
+   "waxy skin",
+   "symmetrical composition",
+   "fake shallow bokeh",
+   "malformed hands",
+   "uniform soft lighting"
+  ],
+  "refs": [
+   "Robin Rombach et al. - Latent Diffusion Models (2022)",
+   "Midjourney - open beta (2022)"
+  ],
+  "prompt": "diffusion aesthetic, over-rendered detail, waxy skin, symmetrical composition, fake shallow bokeh, malformed hands, uniform soft lighting",
+  "img_q": "Diffusion aesthetic over-rendered detail reference",
+  "wiki": "Diffusion model",
+  "related": [
+   "a9_neural_style_transfer",
+   "a9_lora_style"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_gan_art",
+  "en": "GAN art",
+  "zh": "生成对抗网络艺术",
+  "aliases": [
+   "generative adversarial art",
+   "GAN imagery"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2014-2020",
+  "origin": "Canada / United States",
+  "def_zh": "GAN 艺术用生成器与判别器的对抗训练产出图像，2014年后进入艺术界，常见8×8样本网格、融化面孔与潜在空间插值带来的怪诞对称。",
+  "def_en": "GAN art uses adversarial training between generator and discriminator; entering art after 2014, it often shows 8x8 sample grids, melted faces and uncanny symmetry from latent interpolation.",
+  "cues": [
+   "8x8 sample grid",
+   "melted faces",
+   "repeated motifs",
+   "low-res texture",
+   "latent interpolation",
+   "uncanny symmetry"
+  ],
+  "refs": [
+   "Ian Goodfellow et al. - GANs (2014)",
+   "Mario Klingemann - 'The Butcher's Son' (2017)",
+   "Obvious - 'Portrait of Edmond de Belamy' (2018)"
+  ],
+  "prompt": "gan art, 8x8 sample grid, melted faces, repeated motifs, low-res texture, latent interpolation, uncanny symmetry",
+  "img_q": "GAN art 8x8 sample grid reference",
+  "wiki": "Generative adversarial network",
+  "related": [
+   "a9_latent_space",
+   "a9_controlnet"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_neural_style_transfer",
+  "en": "Neural style transfer",
+  "zh": "神经风格迁移",
+  "aliases": [
+   "style transfer",
+   "NST"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2015-present",
+  "origin": "Germany / United States",
+  "def_zh": "神经风格迁移由 Gatys 等人于2015年提出，用卷积网络分别提取内容与风格统计并合成，把照片变成梵高或浮世绘笔触，同时保留原构图。",
+  "def_en": "Neural style transfer, proposed by Gatys et al. in 2015, separates content and style statistics in a convolutional network and recombines them, turning photos into Van Gogh or ukiyo-e brushwork while keeping composition.",
+  "cues": [
+   "painterly texture overlay",
+   "preserved photo composition",
+   "style-specific swirls",
+   "uniform stroke scale",
+   "hallucinated detail",
+   "high-frequency pattern"
+  ],
+  "refs": [
+   "Leon Gatys et al. - 'A Neural Algorithm of Artistic Style' (2015)",
+   "Google - DeepDream (2015)"
+  ],
+  "prompt": "neural style transfer, painterly texture overlay, preserved photo composition, style-specific swirls, uniform stroke scale, hallucinated detail, high-frequency pattern",
+  "img_q": "Neural style transfer painterly texture overlay reference",
+  "wiki": "Neural style transfer",
+  "related": [
+   "a9_diffusion_aesthetic",
+   "a9_midjourney_look"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_latent_space",
+  "en": "Latent space",
+  "zh": "潜在空间",
+  "aliases": [
+   "latent manifold",
+   "feature space"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2010s-present",
+  "origin": "United States / Germany",
+  "def_zh": "潜在空间是生成模型压缩图像后的高维特征空间，艺术上通过两点插值、游走与向量运算产生连续变形，呈现幽灵般的双重曝光与非线性过渡。",
+  "def_en": "Latent space is the high-dimensional feature space where generative models compress images; artists interpolate, walk and vector-edit it to produce continuous morphs, ghosted double exposures and non-linear transitions.",
+  "cues": [
+   "morphing between forms",
+   "continuous interpolation",
+   "ghosted double exposure",
+   "abstract feature blobs",
+   "smooth non-linear transitions",
+   "grid of variants"
+  ],
+  "refs": [
+   "Jun-Yan Zhu et al. - CycleGAN (2017)",
+   "Refik Anadol - 'Machine Hallucinations' (2019)"
+  ],
+  "prompt": "latent space, morphing between forms, continuous interpolation, ghosted double exposure, abstract feature blobs, smooth non-linear transitions, grid of variants",
+  "img_q": "Latent space morphing between forms reference",
+  "wiki": "Latent space",
+  "related": [
+   "a9_gan_art",
+   "a9_controlnet"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_controlnet",
+  "en": "ControlNet",
+  "zh": "控制网络",
+  "aliases": [
+   "ControlNet conditioning",
+   "pose conditioning"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2023-present",
+  "origin": "United States / China",
+  "def_zh": "ControlNet 用姿态骨架、深度图、边缘图等条件输入约束扩散模型，使生成图像精确贴合草稿构图，是 AI 绘图进入可控工作流的关键技术。",
+  "def_en": "ControlNet conditions diffusion models on pose skeletons, depth maps or edge maps so generated images follow a drafted composition precisely, a key step making AI drawing controllable.",
+  "cues": [
+   "skeleton-pose alignment",
+   "depth-map conformity",
+   "edge-map tracing",
+   "repeated composition",
+   "conditional grid",
+   "clean line adherence"
+  ],
+  "refs": [
+   "Lvmin Zhang - ControlNet (2023)",
+   "Stability AI - ControlNet models (2023)"
+  ],
+  "prompt": "controlnet, skeleton-pose alignment, depth-map conformity, edge-map tracing, repeated composition, conditional grid, clean line adherence, high detail, cinematic composition",
+  "img_q": "ControlNet skeleton-pose alignment reference",
+  "wiki": "ControlNet",
+  "related": [
+   "a9_gan_art",
+   "a9_ai_anime"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_lora_style",
+  "en": "LoRA style",
+  "zh": "LoRA风格",
+  "aliases": [
+   "Low-Rank Adaptation",
+   "style LoRA"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2021-present",
+  "origin": "United States",
+  "def_zh": "LoRA 用低秩矩阵对扩散模型做轻量微调，少量图像即可锁定一种画风、角色或产品；视觉上表现为高度一致的笔触、配色与题材偏见。",
+  "def_en": "LoRA lightly fine-tunes a diffusion model with low-rank matrices, locking a style, character or product from few images; visually it yields highly consistent brushwork, palette and subject bias.",
+  "cues": [
+   "consistent brush signature",
+   "repeated palette",
+   "locked character face",
+   "style oversaturation",
+   "prompt bleed",
+   "uniform lighting"
+  ],
+  "refs": [
+   "Edward Hu et al. - LoRA (2021)",
+   "Civitai - style LoRAs (2023)"
+  ],
+  "prompt": "lora style, consistent brush signature, repeated palette, locked character face, style oversaturation, prompt bleed, uniform lighting",
+  "img_q": "LoRA style consistent brush signature reference",
+  "wiki": "Low-rank adaptation",
+  "related": [
+   "a9_diffusion_aesthetic",
+   "a9_neural_style_transfer"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_midjourney_look",
+  "en": "Midjourney look",
+  "zh": "Midjourney质感",
+  "aliases": [
+   "MJ style",
+   "Midjourney aesthetic"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2022-present",
+  "origin": "United States",
+  "def_zh": "Midjourney 的默认审美偏向电影感构图、戏剧体积光、繁复装饰与油画质感，画面常过度完美，带有梦幻而商业化的奇幻写实。",
+  "def_en": "Midjourney's default aesthetic leans toward cinematic framing, dramatic volumetric light, ornate detail and painterly gloss; images are often over-perfect, dreamy and commercially fantastical.",
+  "cues": [
+   "cinematic key light",
+   "ornate detail",
+   "volumetric haze",
+   "centered hero composition",
+   "painterly gloss",
+   "fantasy realism"
+  ],
+  "refs": [
+   "Midjourney - community showcase (2022-2023)",
+   "Jason Allen - 'Theatre d'Opera Spatial' (2022)"
+  ],
+  "prompt": "midjourney look, cinematic key light, ornate detail, volumetric haze, centered hero composition, painterly gloss, fantasy realism",
+  "img_q": "Midjourney look cinematic key light reference",
+  "wiki": "Midjourney",
+  "related": [
+   "a9_neural_style_transfer",
+   "a9_ai_concept_art"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_stable_diffusion_look",
+  "en": "Stable Diffusion look",
+  "zh": "Stable Diffusion质感",
+  "aliases": [
+   "SD look",
+   "open-model aesthetic"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2022-present",
+  "origin": "Germany / United States",
+  "def_zh": "Stable Diffusion 开源模型输出的常见质感：照片与插画混杂、锐化过度、CFG 造成的对比生硬，以及模型合并带来的风格漂移与提示词拼贴。",
+  "def_en": "The Stable Diffusion look is the common texture of open-model output: photo and illustration mixed, over-sharpened, harsh contrast from CFG, and style drift or prompt collage from merged checkpoints.",
+  "cues": [
+   "over-sharpened texture",
+   "mixed photo-illustration",
+   "high contrast",
+   "odd perspective",
+   "prompt collage",
+   "visible noise"
+  ],
+  "refs": [
+   "Stability AI - Stable Diffusion (2022)",
+   "Runway - Stable Diffusion (2022)"
+  ],
+  "prompt": "stable diffusion look, over-sharpened texture, mixed photo-illustration, high contrast, odd perspective, prompt collage, visible noise",
+  "img_q": "Stable Diffusion look over-sharpened texture reference",
+  "wiki": "Stable Diffusion",
+  "related": [
+   "a9_neural_style_transfer",
+   "a9_digital_collage"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_dalle_illustration",
+  "en": "DALL-E illustration",
+  "zh": "DALL-E插画",
+  "aliases": [
+   "DALL-E style",
+   "OpenAI illustration"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2022-2023",
+  "origin": "United States",
+  "def_zh": "DALL-E 2/3 的插画输出常呈圆润的三维玩具感、粉彩配色与字面化的超现实组合，把提示词里的每个名词都认真画出来，形成略带幽默的拼贴逻辑。",
+  "def_en": "DALL-E 2/3 illustrations often show rounded 3D toy forms, pastel colour and literal surreal combinations, dutifully drawing every noun in the prompt for a slightly comic collage logic.",
+  "cues": [
+   "rounded 3D forms",
+   "pastel palette",
+   "toy-like lighting",
+   "literal surreal juxtaposition",
+   "clean background",
+   "soft shadows"
+  ],
+  "refs": [
+   "OpenAI - DALL-E 2 (2022)",
+   "OpenAI - DALL-E 3 (2023)"
+  ],
+  "prompt": "dall-e illustration, rounded 3D forms, pastel palette, toy-like lighting, literal surreal juxtaposition, clean background, soft shadows",
+  "img_q": "DALL-E illustration rounded 3D forms reference",
+  "wiki": "DALL-E",
+  "related": [
+   "a9_lora_style",
+   "a9_isometric_illustration"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_ai_photography",
+  "en": "AI photography",
+  "zh": "AI摄影",
+  "aliases": [
+   "synthetic photography",
+   "AI-generated photo"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2019-present",
+  "origin": "Global",
+  "def_zh": "AI 摄影用扩散模型生成伪照片，模仿镜头焦段、胶片颗粒与棚拍光，但皮肤、牙齿、发丝与背景文字常泄露合成痕迹。",
+  "def_en": "AI photography generates pseudo-photographs with diffusion models, imitating lens focal lengths, film grain and studio light, while skin, teeth, hair and background text often betray synthesis.",
+  "cues": [
+   "shallow depth of field",
+   "plastic skin",
+   "mismatched catchlights",
+   "garbled background text",
+   "perfect symmetry",
+   "uncanny teeth"
+  ],
+  "refs": [
+   "Boris Eldagsen - 'Pseudomnesia: The Electrician' (2023)",
+   "This Person Does Not Exist (2019)"
+  ],
+  "prompt": "ai photography, shallow depth of field, plastic skin, mismatched catchlights, garbled background text, perfect symmetry, uncanny teeth",
+  "img_q": "AI photography shallow depth of field reference",
+  "wiki": "",
+  "related": [
+   "a9_diffusion_aesthetic",
+   "a9_gan_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_ai_anime",
+  "en": "AI anime",
+  "zh": "AI动漫",
+  "aliases": [
+   "AI anime style",
+   "diffusion anime"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2022-present",
+  "origin": "Japan / United States",
+  "def_zh": "AI 动漫指以动漫数据集微调的扩散模型输出：干净线稿、赛璐璐平涂、模板化五官与柔光眼瞳，常见于 NovelAI 与 Civitai 上的模型。",
+  "def_en": "AI anime is diffusion output fine-tuned on anime datasets: clean line art, cel-shaded flats, template faces and glossy eyes, common in NovelAI and Civitai models.",
+  "cues": [
+   "clean line art",
+   "cel-shaded flats",
+   "template faces",
+   "glossy eyes",
+   "soft bloom",
+   "generic school uniform"
+  ],
+  "refs": [
+   "NovelAI - anime image generation (2022)",
+   "Civitai - anime checkpoints (2023)"
+  ],
+  "prompt": "ai anime, clean line art, cel-shaded flats, template faces, glossy eyes, soft bloom, generic school uniform",
+  "img_q": "AI anime clean line art reference",
+  "wiki": "Anime",
+  "related": [
+   "a9_gan_art",
+   "a9_controlnet"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_ai_concept_art",
+  "en": "AI concept art",
+  "zh": "AI概念艺术",
+  "aliases": [
+   "generated concept art",
+   "AI environment design"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2022-present",
+  "origin": "Global",
+  "def_zh": "AI 概念艺术用生成模型批量产出影视游戏的前期视觉，强调戏剧光、巨物尺度与细节密度，但建筑结构和功能逻辑常经不起推敲。",
+  "def_en": "AI concept art uses generative models to mass-produce pre-production visuals for film and games, stressing dramatic light, giant scale and detail density while architectural and functional logic often collapses.",
+  "cues": [
+   "dramatic rim light",
+   "giant scale",
+   "dense greebles",
+   "atmospheric haze",
+   "centered silhouette",
+   "inconsistent architecture"
+  ],
+  "refs": [
+   "Midjourney - concept art prompts (2022)",
+   "Scenario - game asset generation (2022)"
+  ],
+  "prompt": "ai concept art, dramatic rim light, giant scale, dense greebles, atmospheric haze, centered silhouette, inconsistent architecture",
+  "img_q": "AI concept art dramatic rim light reference",
+  "wiki": "Concept art",
+  "related": [
+   "a9_midjourney_look",
+   "a9_ai_anime"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_ai_video",
+  "en": "AI video",
+  "zh": "AI视频",
+  "aliases": [
+   "text-to-video",
+   "generative video"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "AI-era",
+  "sub": "Generative imagery",
+  "era": "2023-present",
+  "origin": "United States / China",
+  "def_zh": "AI 视频由扩散或自回归视频模型生成，镜头短、运动不稳定，常见人脸漂移、背景融化与物理不一致，却擅长梦境般的连续变形。",
+  "def_en": "AI video is generated by diffusion or autoregressive video models; clips are short and unstable, with drifting faces, melting backgrounds and inconsistent physics, yet strong at dreamlike continuous morphing.",
+  "cues": [
+   "morphing faces",
+   "warping background",
+   "inconsistent physics",
+   "short loop",
+   "flickering detail",
+   "dreamlike camera"
+  ],
+  "refs": [
+   "Runway - Gen-2 (2023)",
+   "OpenAI - Sora (2024)"
+  ],
+  "prompt": "ai video, morphing faces, warping background, inconsistent physics, short loop, flickering detail, dreamlike camera, high detail, cinematic composition",
+  "img_q": "AI video morphing faces reference",
+  "wiki": "Text-to-video model",
+  "related": [
+   "a9_ai_photography",
+   "a9_ai_anime"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_ai_3d",
+  "en": "AI 3D",
+  "zh": "AI三维生成",
+  "aliases": [
+   "text-to-3D",
+   "image-to-3D"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "AI-era",
+  "sub": "Generative 3D",
+  "era": "2022-present",
+  "origin": "United States / United Kingdom",
+  "def_zh": "AI 三维生成从文本或单张图像推断网格、纹理或辐射场，输出常为粗糙网格、烘焙平面纹理与缺失背面，适合快速概念原型而非成品资产。",
+  "def_en": "AI 3D generation infers meshes, textures or radiance fields from text or a single image; outputs are often coarse meshes with baked flat textures and missing backs, useful for rapid prototypes rather than final assets.",
+  "cues": [
+   "blobby mesh",
+   "baked flat texture",
+   "missing backside",
+   "low-resolution normals",
+   "floaters",
+   "inconsistent topology"
+  ],
+  "refs": [
+   "Google - DreamFusion (2022)",
+   "OpenAI - Point-E (2022)"
+  ],
+  "prompt": "ai 3d, blobby mesh, baked flat texture, missing backside, low-resolution normals, floaters, inconsistent topology, high detail, cinematic composition",
+  "img_q": "AI 3D blobby mesh reference",
+  "wiki": "",
+  "related": [
+   "a9_low_poly_3d",
+   "a9_gan_art"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_gaussian_splatting",
+  "en": "Gaussian splatting",
+  "zh": "高斯泼溅",
+  "aliases": [
+   "3D Gaussian Splatting",
+   "3DGS"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "AI-era",
+  "sub": "Neural capture",
+  "era": "2023-present",
+  "origin": "Germany / France",
+  "def_zh": "高斯泼溅用数百万个带方向与不透明度的三维椭球重建真实场景，2023年提出，画面呈针状拉丝、柔光颗粒与视角依赖的闪烁。",
+  "def_en": "Gaussian splatting reconstructs real scenes from millions of oriented, semi-transparent 3D ellipsoids; proposed in 2023, it renders needle-like streaks, soft pointillist grain and view-dependent shimmer.",
+  "cues": [
+   "needle-like streaks",
+   "soft translucent blobs",
+   "view-dependent shimmer",
+   "pointillist surface",
+   "floating artifacts",
+   "photoreal capture"
+  ],
+  "refs": [
+   "Bernhard Kerbl et al. - 3D Gaussian Splatting (2023)",
+   "Luma AI - Gaussian splatting captures (2023)"
+  ],
+  "prompt": "gaussian splatting, needle-like streaks, soft translucent blobs, view-dependent shimmer, pointillist surface, floating artifacts, photoreal capture",
+  "img_q": "Gaussian splatting needle-like streaks reference",
+  "wiki": "3D Gaussian splatting",
+  "related": [
+   "a9_nerf",
+   "a9_latent_space"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_nerf",
+  "en": "NeRF",
+  "zh": "神经辐射场",
+  "aliases": [
+   "Neural Radiance Field",
+   "neural radiance fields"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "AI-era",
+  "sub": "Neural capture",
+  "era": "2020-present",
+  "origin": "United States",
+  "def_zh": "NeRF 用多层感知机把三维位置与视角映射到颜色和密度，从多张照片重建可自由漫游的场景，渲染带体积雾、浮渣与偏软的边缘。",
+  "def_en": "NeRF maps 3D positions and view directions to colour and density with a multilayer perceptron, reconstructing a navigable scene from photos; renders carry volumetric haze, floaters and soft edges.",
+  "cues": [
+   "volumetric haze",
+   "floaters",
+   "soft edges",
+   "view-consistent parallax",
+   "low-frequency detail",
+   "ghosting"
+  ],
+  "refs": [
+   "Ben Mildenhall et al. - NeRF (2020)",
+   "Matthew Tancik et al. - Nerfstudio (2023)"
+  ],
+  "prompt": "nerf, volumetric haze, floaters, soft edges, view-consistent parallax, low-frequency detail, ghosting, high detail, cinematic composition",
+  "img_q": "NeRF volumetric haze reference",
+  "wiki": "Neural radiance field",
+  "related": [
+   "a9_midjourney_look",
+   "a9_neural_style_transfer"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_photogrammetry",
+  "en": "Photogrammetry",
+  "zh": "摄影测量",
+  "aliases": [
+   "photo scanning",
+   "structure from motion"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "AI-era",
+  "sub": "3D capture",
+  "era": "1860s-present",
+  "origin": "France / global",
+  "def_zh": "摄影测量从多角度照片用特征匹配与光束法平差重建三维网格与纹理，数字时代用于遗产、游戏与地图，表面带拼缝、孔洞与烘焙进纹理的光照。",
+  "def_en": "Photogrammetry reconstructs 3D meshes and textures from overlapping photographs via feature matching and bundle adjustment; used for heritage, games and mapping, its surfaces show seams, holes and baked-in lighting.",
+  "cues": [
+   "photo-texture seams",
+   "holes at occluded areas",
+   "uneven sharpness",
+   "baked lighting",
+   "geometric simplification",
+   "earthy scan colour"
+  ],
+  "refs": [
+   "Autodesk - 123D Catch (2011)",
+   "Agisoft - Metashape (2010s)"
+  ],
+  "prompt": "photogrammetry, photo-texture seams, holes at occluded areas, uneven sharpness, baked lighting, geometric simplification, earthy scan colour",
+  "img_q": "Photogrammetry photo-texture seams reference",
+  "wiki": "Photogrammetry",
+  "related": [
+   "a9_neural_style_transfer",
+   "a9_stable_diffusion_look"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_point_cloud",
+  "en": "Point cloud",
+  "zh": "点云",
+  "aliases": [
+   "3D point cloud",
+   "laser scan points"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "AI-era",
+  "sub": "3D capture",
+  "era": "1980s-present",
+  "origin": "United States / Europe",
+  "def_zh": "点云是激光扫描或摄影测量得到的三维点集合，没有连续表面，呈现为稀疏的彩色颗粒、可穿透的体积与随距离衰减的密度。",
+  "def_en": "A point cloud is a set of 3D points from laser scanning or photogrammetry with no continuous surface, appearing as sparse coloured grains, penetrable volume and density that falls off with distance.",
+  "cues": [
+   "sparse coloured dots",
+   "no solid surface",
+   "ghostly volume",
+   "density falloff",
+   "scan-line banding",
+   "empty gaps"
+  ],
+  "refs": [
+   "Leica - terrestrial laser scanning (2000s)",
+   "CyArk - heritage point-cloud scans (2000s)"
+  ],
+  "prompt": "point cloud, sparse coloured dots, no solid surface, ghostly volume, density falloff, scan-line banding, empty gaps",
+  "img_q": "Point cloud sparse coloured dots reference",
+  "wiki": "Point cloud",
+  "related": [
+   "a9_photogrammetry",
+   "a9_controlnet"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_deepfake",
+  "en": "Deepfake",
+  "zh": "深度伪造",
+  "aliases": [
+   "face swap",
+   "synthetic face"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "AI-era",
+  "sub": "Synthetic media",
+  "era": "2017-present",
+  "origin": "United States / Global",
+  "def_zh": "深度伪造用自编码器或扩散模型把一个人的脸或声音替换到另一个人身上，早期视频常出现边缘融合、牙齿糊化与眨眼不自然。",
+  "def_en": "Deepfakes replace one person's face or voice with another using autoencoders or diffusion; early videos show blending seams, mush teeth and unnatural blinking.",
+  "cues": [
+   "face-swap seam",
+   "mismatched skin tone",
+   "unnatural blinking",
+   "teeth mush",
+   "head-pose lag",
+   "soft jaw edge"
+  ],
+  "refs": [
+   "deepfakes - Reddit community (2017)",
+   "Jordan Peele - Obama deepfake PSA (2018)"
+  ],
+  "prompt": "deepfake, face-swap seam, mismatched skin tone, unnatural blinking, teeth mush, head-pose lag, soft jaw edge",
+  "img_q": "Deepfake face-swap seam reference",
+  "wiki": "Deepfake",
+  "related": [
+   "a9_ai_photography",
+   "a9_controlnet"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_synthetic_media",
+  "en": "Synthetic media",
+  "zh": "合成媒体",
+  "aliases": [
+   "AI-generated media",
+   "manipulated media"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "AI-era",
+  "sub": "Synthetic media",
+  "era": "2010s-present",
+  "origin": "Global",
+  "def_zh": "合成媒体是 AI 生成或篡改的图像、视频与音频的总称，表面可高度逼真，却在时间一致性、反射逻辑、文字与来源凭证上留下破绽。",
+  "def_en": "Synthetic media is the umbrella term for AI-generated or altered images, video and audio; surfaces can be highly realistic while temporal consistency, reflection logic, text and provenance expose the fabrication.",
+  "cues": [
+   "hyperreal surface",
+   "temporal drift",
+   "inconsistent reflections",
+   "impossible text",
+   "uniform detail",
+   "provenance ambiguity"
+  ],
+  "refs": [
+   "Synthesia - AI presenter videos (2019)",
+   "OpenAI - Sora (2024)"
+  ],
+  "prompt": "synthetic media, hyperreal surface, temporal drift, inconsistent reflections, impossible text, uniform detail, provenance ambiguity, high detail, cinematic composition",
+  "img_q": "Synthetic media hyperreal surface reference",
+  "wiki": "Synthetic media",
+  "related": [
+   "a9_diffusion_aesthetic",
+   "a9_neural_style_transfer"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "ai-era"
+  ]
+ },
+ {
+  "id": "a9_video_installation",
+  "en": "Video installation",
+  "zh": "视频装置",
+  "aliases": [
+   "video art installation",
+   "multi-channel video"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Moving image",
+  "era": "1960s-present",
+  "origin": "United States / South Korea",
+  "def_zh": "视频装置把录像或数字影像放入雕塑化空间，以单屏、多屏、投影或监视器阵列组织观看动线，强调影像与房间、身体和时间的关系。",
+  "def_en": "Video installation places moving image into a sculptural space through single or multi-channel projection and monitor arrays, organising viewing paths and foregrounding the relation of image to room, body and time.",
+  "cues": [
+   "dark gallery room",
+   "monitor stack",
+   "looped projection",
+   "multi-channel synchrony",
+   "visible cables",
+   "architectural framing"
+  ],
+  "refs": [
+   "Nam June Paik - 'TV Garden' (1974)",
+   "Bill Viola - 'The Reflecting Pool' (1977-79)"
+  ],
+  "prompt": "video installation, dark gallery room, monitor stack, looped projection, multi-channel synchrony, visible cables, architectural framing",
+  "img_q": "Video installation dark gallery room reference",
+  "wiki": "Video installation",
+  "related": [
+   "a9_sound_art",
+   "a9_immersive_van_gogh"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_immersive_installation",
+  "en": "Immersive installation",
+  "zh": "沉浸式装置",
+  "aliases": [
+   "immersive environment",
+   "experience installation"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Spatial experience",
+  "era": "1960s-present",
+  "origin": "United States / Europe",
+  "def_zh": "沉浸式装置用光、声、雾、温度与空间包裹观众，弱化作品边界，让身体成为感知的一部分，区别于单纯把影像放大。",
+  "def_en": "Immersive installation envelops the viewer in light, sound, fog, temperature and architecture, dissolving the artwork's boundary so the body becomes part of perception rather than merely watching a enlarged image.",
+  "cues": [
+   "enveloping light",
+   "fog and haze",
+   "mirrored surfaces",
+   "spatial sound",
+   "no fixed viewpoint",
+   "sensory scale"
+  ],
+  "refs": [
+   "Olafur Eliasson - 'The Weather Project' (2003)",
+   "James Turrell - 'Roden Crater' (1970s-present)"
+  ],
+  "prompt": "immersive installation, enveloping light, fog and haze, mirrored surfaces, spatial sound, no fixed viewpoint, sensory scale",
+  "img_q": "Immersive installation enveloping light reference",
+  "wiki": "Installation art",
+  "related": [
+   "a9_interactive_installation",
+   "a9_immersive_van_gogh"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_light_art",
+  "en": "Light art",
+  "zh": "光艺术",
+  "aliases": [
+   "luminous art",
+   "neon light art"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Light",
+  "era": "1920s-present",
+  "origin": "Europe / United States",
+  "def_zh": "光艺术以人造或自然光本身为媒介，用霓虹管、荧光灯、LED 与投影塑造空间，颜色与亮度而非颜料成为主要造型手段。",
+  "def_en": "Light art uses artificial or natural light itself as medium, shaping space with neon tubes, fluorescent fixtures, LEDs and projection so colour and luminance rather than pigment carry the form.",
+  "cues": [
+   "neon tube lines",
+   "fluorescent colour fields",
+   "coloured shadows",
+   "glowing edges",
+   "darkened room",
+   "afterimage"
+  ],
+  "refs": [
+   "Dan Flavin - fluorescent light installations (1963)",
+   "James Turrell - 'Skyspaces' (1970s-present)"
+  ],
+  "prompt": "light art, neon tube lines, fluorescent colour fields, coloured shadows, glowing edges, darkened room, afterimage",
+  "img_q": "Light art neon tube lines reference",
+  "wiki": "Light art",
+  "related": [
+   "a9_laser_art",
+   "a9_sound_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_sound_art",
+  "en": "Sound art",
+  "zh": "声音艺术",
+  "aliases": [
+   "audio art",
+   "sonic art"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Sound",
+  "era": "1950s-present",
+  "origin": "United States / Europe",
+  "def_zh": "声音艺术以声音为创作媒介，用扬声器阵列、录音、反馈与空间声学塑造听觉经验，观众常通过行走改变混音与相位。",
+  "def_en": "Sound art takes sound as its medium, shaping auditory experience with speaker arrays, recordings, feedback and room acoustics; walking through the space changes mix and phase.",
+  "cues": [
+   "speaker arrays",
+   "visible cables",
+   "standing waves",
+   "hum and resonance",
+   "empty room",
+   "waveform imagery"
+  ],
+  "refs": [
+   "Alvin Lucier - 'I Am Sitting in a Room' (1969)",
+   "Janet Cardiff - 'The Forty Part Motet' (2001)"
+  ],
+  "prompt": "sound art, speaker arrays, visible cables, standing waves, hum and resonance, empty room, waveform imagery",
+  "img_q": "Sound art speaker arrays reference",
+  "wiki": "Sound art",
+  "related": [
+   "a9_video_installation",
+   "a9_light_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_interactive_installation",
+  "en": "Interactive installation",
+  "zh": "互动装置",
+  "aliases": [
+   "participatory installation",
+   "responsive environment"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Interaction",
+  "era": "1970s-present",
+  "origin": "United States / Canada",
+  "def_zh": "互动装置用传感器、摄像头与算法回应观众的动作、声音或数据，作品在参与中完成，视觉常表现为实时生成的光影、声音与投影反馈。",
+  "def_en": "Interactive installation responds to visitors' movement, voice or data through sensors, cameras and algorithms; the work completes through participation, often as real-time light, sound and projection feedback.",
+  "cues": [
+   "sensor-triggered light",
+   "motion tracking",
+   "projected response",
+   "participant silhouette",
+   "real-time feedback",
+   "open-ended state"
+  ],
+  "refs": [
+   "Myron Krueger - 'Videoplace' (1975)",
+   "Rafael Lozano-Hemmer - 'Body Movies' (2001)"
+  ],
+  "prompt": "interactive installation, sensor-triggered light, motion tracking, projected response, participant silhouette, real-time feedback, open-ended state, high detail, cinematic composition",
+  "img_q": "Interactive installation sensor-triggered light reference",
+  "wiki": "Interactive art",
+  "related": [
+   "a9_generative_installation",
+   "a9_random_international"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_media_facade",
+  "en": "Media facade",
+  "zh": "媒体立面",
+  "aliases": [
+   "digital facade",
+   "LED facade"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Installation",
+  "sub": "Architecture",
+  "era": "2000s-present",
+  "origin": "Europe / Asia",
+  "def_zh": "媒体立面把 LED、投影或动态照明嵌入建筑外表皮，使整栋楼成为低分辨率显示屏，图像随视角与城市尺度变化。",
+  "def_en": "A media facade embeds LEDs, projection or dynamic lighting into a building skin, turning the structure into a low-resolution display whose image changes with viewpoint and urban scale.",
+  "cues": [
+   "building-scale pixels",
+   "night-city glow",
+   "architectural grid",
+   "viewer-distance abstraction",
+   "programmed animation",
+   "street reflection"
+  ],
+  "refs": [
+   "UNStudio - Galleria Centercity, Cheonan (2010)",
+   "Sphere Entertainment - Las Vegas Sphere (2023)"
+  ],
+  "prompt": "media facade, building-scale pixels, night-city glow, architectural grid, viewer-distance abstraction, programmed animation, street reflection, high detail, cinematic composition",
+  "img_q": "Media facade building-scale pixels reference",
+  "wiki": "Media facade",
+  "related": [
+   "a9_led_art",
+   "a9_robotic_art"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_projection_dome",
+  "en": "Projection dome",
+  "zh": "穹顶投影",
+  "aliases": [
+   "fulldome",
+   "dome mapping"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Installation",
+  "sub": "Dome",
+  "era": "1970s-present",
+  "origin": "United States / Japan",
+  "def_zh": "穹顶投影把影像通过鱼眼镜头或拼接投影投到半球幕上，覆盖观众全部视野，图像需预畸变以消除边缘拉伸。",
+  "def_en": "Projection dome throws imagery onto a hemisphere via fisheye or blended projectors, filling the viewer's whole field of view; images are pre-distorted to counter edge stretching.",
+  "cues": [
+   "hemispherical screen",
+   "fisheye distortion",
+   "seam-blended projectors",
+   "all-sky composition",
+   "immersive horizon",
+   "curved perspective"
+  ],
+  "refs": [
+   "Evans & Sutherland - Digistar (1983)",
+   "Ars Electronica - Deep Space 8K (2010s)"
+  ],
+  "prompt": "projection dome, hemispherical screen, fisheye distortion, seam-blended projectors, all-sky composition, immersive horizon, curved perspective, high detail, cinematic composition",
+  "img_q": "Projection dome hemispherical screen reference",
+  "wiki": "Fulldome",
+  "related": [
+   "a9_planetarium",
+   "a9_immersive_van_gogh"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_planetarium",
+  "en": "Planetarium",
+  "zh": "天文馆",
+  "aliases": [
+   "sky theater",
+   "fulldome planetarium"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Installation",
+  "sub": "Science visualization",
+  "era": "1923-present",
+  "origin": "Germany / United States",
+  "def_zh": "天文馆用光学星象仪或数字穹顶还原星空与天文现象，视觉核心是精确的星位、银河带与可加速的时间，而非叙事电影。",
+  "def_en": "A planetarium uses an optical star projector or digital dome to reproduce the night sky and astronomical phenomena; its visual core is accurate star positions, the Milky Way and accelerated time rather than narrative cinema.",
+  "cues": [
+   "star field accuracy",
+   "Milky Way band",
+   "constellation lines",
+   "horizon silhouette",
+   "time-lapse sky",
+   "deep-blue darkness"
+  ],
+  "refs": [
+   "Carl Zeiss - Mark I projector (1923)",
+   "Evans & Sutherland - Digistar (1983)"
+  ],
+  "prompt": "planetarium, star field accuracy, Milky Way band, constellation lines, horizon silhouette, time-lapse sky, deep-blue darkness",
+  "img_q": "Planetarium star field accuracy reference",
+  "wiki": "Planetarium",
+  "related": [
+   "a9_interactive_installation",
+   "a9_projection_dome"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_immersive_van_gogh",
+  "en": "Immersive Van Gogh",
+  "zh": "沉浸式梵高",
+  "aliases": [
+   "Van Gogh immersive experience",
+   "immersive art exhibition"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Installation",
+  "sub": "Blockbuster exhibition",
+  "era": "2017-present",
+  "origin": "France / Canada",
+  "def_zh": "沉浸式梵高是把梵高画作放大、动画化并投射到展厅墙面与地面的商业展览格式，以流动笔触、环绕音乐与拍照点取代原作观看。",
+  "def_en": "Immersive Van Gogh is a commercial exhibition format that enlarges, animates and projects Van Gogh paintings across walls and floors, replacing original-object viewing with flowing brushwork, surround sound and photo spots.",
+  "cues": [
+   "wall-to-floor projection",
+   "animated brushstrokes",
+   "sunflower yellow and cobalt",
+   "mirrored selfie points",
+   "surround soundtrack",
+   "dark walkthrough room"
+  ],
+  "refs": [
+   "Annabelle Mauger and Julien Baron - 'Imagine Van Gogh' (2017)",
+   "Massimiliano Siccardi - 'Immersive Van Gogh' (2020)"
+  ],
+  "prompt": "immersive van gogh, wall-to-floor projection, animated brushstrokes, sunflower yellow and cobalt, mirrored selfie points, surround soundtrack, dark walkthrough room",
+  "img_q": "Immersive Van Gogh wall-to-floor projection reference",
+  "wiki": "Van Gogh immersive experience",
+  "related": [
+   "a9_video_installation",
+   "a9_immersive_installation"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_teamlab",
+  "en": "teamLab aesthetic",
+  "zh": "teamLab美学",
+  "aliases": [
+   "teamLab",
+   "digital art collective"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "Installation",
+  "sub": "Collective",
+  "era": "2001-present",
+  "origin": "Japan",
+  "def_zh": "teamLab 是日本数字艺术团体，其装置以无边界的镜面空间、实时粒子花朵、观众互动与东亚自然意象构成连续流动的沉浸场景。",
+  "def_en": "teamLab is a Japanese digital art collective whose installations build continuous immersive scenes from mirror-lined borderless space, real-time particle flowers, visitor interaction and East Asian nature motifs.",
+  "cues": [
+   "mirror-infinite space",
+   "drifting flower particles",
+   "calligraphic light strokes",
+   "interactive water ripples",
+   "saturated cyan and pink",
+   "no visible frame"
+  ],
+  "refs": [
+   "teamLab - 'Flowers and People' (2015)",
+   "teamLab - 'Borderless' Tokyo (2018)"
+  ],
+  "prompt": "teamlab aesthetic, mirror-infinite space, drifting flower particles, calligraphic light strokes, interactive water ripples, saturated cyan and pink, no visible frame",
+  "img_q": "teamLab aesthetic mirror-infinite space reference",
+  "wiki": "TeamLab",
+  "related": [
+   "a9_laser_art",
+   "a9_random_international"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_random_international",
+  "en": "Random International aesthetic",
+  "zh": "Random International美学",
+  "aliases": [
+   "Random International",
+   "Rain Room"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "Installation",
+  "sub": "Collective",
+  "era": "2005-present",
+  "origin": "United Kingdom",
+  "def_zh": "Random International 以传感器驱动的雨、光和人群互动装置闻名，作品把自然现象变成可被身体穿越的技术环境，冷白、极简、略带不安。",
+  "def_en": "Random International makes sensor-driven rain, light and crowd installations, turning natural phenomena into technical environments that can be walked through, cool-white, minimal and faintly unsettling.",
+  "cues": [
+   "artificial rain curtain",
+   "motion sensors",
+   "cool white light",
+   "minimal black space",
+   "visitor-triggered dry zone",
+   "reflective wet floor"
+  ],
+  "refs": [
+   "Random International - 'Rain Room' (2012)",
+   "Random International - 'Swarm Study' (2010s)"
+  ],
+  "prompt": "random international aesthetic, artificial rain curtain, motion sensors, cool white light, minimal black space, visitor-triggered dry zone, reflective wet floor",
+  "img_q": "Random International aesthetic artificial rain curtain reference",
+  "wiki": "Random International",
+  "related": [
+   "a9_teamlab",
+   "a9_interactive_installation"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_generative_installation",
+  "en": "Generative installation",
+  "zh": "生成式装置",
+  "aliases": [
+   "algorithmic installation",
+   "data-driven installation"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Generative",
+  "era": "2000s-present",
+  "origin": "United States / Germany",
+  "def_zh": "生成式装置用实时数据、算法或模型持续生成声光影像，作品没有固定终态，每次运行都因输入与时间不同而变化。",
+  "def_en": "Generative installation uses live data, algorithms or models to continuously generate sound and image; the work has no fixed final state and changes with input and time on every run.",
+  "cues": [
+   "real-time data feed",
+   "non-repeating pattern",
+   "algorithmic light",
+   "emergent structure",
+   "live sensor input",
+   "endless duration"
+  ],
+  "refs": [
+   "Refik Anadol - 'WDCH Dreams' (2018)",
+   "Sougwen Chung - 'Drawing Operations' (2015)"
+  ],
+  "prompt": "generative installation, real-time data feed, non-repeating pattern, algorithmic light, emergent structure, live sensor input, endless duration",
+  "img_q": "Generative installation real-time data feed reference",
+  "wiki": "Generative art",
+  "related": [
+   "a9_interactive_installation",
+   "a9_immersive_installation"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_robotic_art",
+  "en": "Robotic art",
+  "zh": "机器人艺术",
+  "aliases": [
+   "robot art",
+   "robotic installation"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Robotics",
+  "era": "1960s-present",
+  "origin": "United States / Canada",
+  "def_zh": "机器人艺术以机械臂、自动机或社交机器人为创作主体或媒介，让工业运动、故障与拟人行为在展览空间中表演。",
+  "def_en": "Robotic art uses mechanical arms, automata or social robots as author or medium, staging industrial motion, failure and anthropomorphic behaviour in the gallery.",
+  "cues": [
+   "exposed mechanical joints",
+   "programmed gesture",
+   "industrial arm scale",
+   "servo whine",
+   "repetitive motion",
+   "human-machine proximity"
+  ],
+  "refs": [
+   "Nam June Paik - 'Robot K-456' (1964)",
+   "Bill Vorn and Louis-Philippe Demers - 'Inferno' (1992)"
+  ],
+  "prompt": "robotic art, exposed mechanical joints, programmed gesture, industrial arm scale, servo whine, repetitive motion, human-machine proximity",
+  "img_q": "Robotic art exposed mechanical joints reference",
+  "wiki": "Robotic art",
+  "related": [
+   "a9_kinetic_art",
+   "a9_media_facade"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_kinetic_art",
+  "en": "Kinetic art",
+  "zh": "动态艺术",
+  "aliases": [
+   "kinetic sculpture",
+   "movement art"
+  ],
+  "domain": "digital",
+  "kind": "movement",
+  "category": "Installation",
+  "sub": "Motion",
+  "era": "1910s-present",
+  "origin": "Europe / United States",
+  "def_zh": "动态艺术把真实运动作为作品核心，用马达、风、水或观众推动雕塑，产生持续变化的光影、平衡与机械节奏。",
+  "def_en": "Kinetic art makes real motion central, using motors, wind, water or viewers to move sculpture and produce changing light, balance and mechanical rhythm.",
+  "cues": [
+   "motorised rotation",
+   "balanced mobiles",
+   "reflective moving surfaces",
+   "mechanical repetition",
+   "viewer-driven motion",
+   "shifting shadows"
+  ],
+  "refs": [
+   "Alexander Calder - 'Mobile' (1931)",
+   "Jean Tinguely - 'Homage to New York' (1960)",
+   "Theo Jansen - 'Strandbeest' (1990-present)"
+  ],
+  "prompt": "kinetic art, motorised rotation, balanced mobiles, reflective moving surfaces, mechanical repetition, viewer-driven motion, shifting shadows",
+  "img_q": "Kinetic art motorised rotation reference",
+  "wiki": "Kinetic art",
+  "related": [
+   "a9_robotic_art",
+   "a9_light_art"
+  ],
+  "tags": [
+   "movement",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_bio_art",
+  "en": "Bio art",
+  "zh": "生物艺术",
+  "aliases": [
+   "biological art",
+   "biotech art"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Biotechnology",
+  "era": "1990s-present",
+  "origin": "United States / Australia",
+  "def_zh": "生物艺术以活体组织、细菌、植物或生物技术为媒介，作品在实验室与展厅中生长、腐败或变异，挑战生命边界与伦理。",
+  "def_en": "Bio art uses living tissue, bacteria, plants or biotechnology as medium; works grow, decay or mutate between lab and gallery, challenging the boundaries and ethics of life.",
+  "cues": [
+   "living tissue texture",
+   "petri-dish grid",
+   "lab glassware",
+   "organic growth",
+   "sterile white light",
+   "unstable decay"
+  ],
+  "refs": [
+   "Eduardo Kac - 'GFP Bunny' (2000)",
+   "Oron Catts and Ionat Zurr - 'Victimless Leather' (2004)"
+  ],
+  "prompt": "bio art, living tissue texture, petri-dish grid, lab glassware, organic growth, sterile white light, unstable decay",
+  "img_q": "Bio art living tissue texture reference",
+  "wiki": "BioArt",
+  "related": [
+   "a9_led_art",
+   "a9_light_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_data_sculpture",
+  "en": "Data sculpture",
+  "zh": "数据雕塑",
+  "aliases": [
+   "data physicalization",
+   "information sculpture"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Data",
+  "era": "2000s-present",
+  "origin": "United States / Germany",
+  "def_zh": "数据雕塑把抽象数据集映射为可触摸的三维形体、光阵列或声音，让气候、金融与城市信息获得空间上的重量与比例。",
+  "def_en": "Data sculpture maps abstract datasets to tangible 3D forms, light arrays or sound, giving climate, finance and urban information spatial weight and proportion.",
+  "cues": [
+   "physical data mapping",
+   "repeated units",
+   "height or density encoding",
+   "materialised graph",
+   "LED data bars",
+   "scale distortion"
+  ],
+  "refs": [
+   "Nathalie Miebach - weather data sculptures (2010s)",
+   "Refik Anadol - 'WDCH Dreams' (2018)"
+  ],
+  "prompt": "data sculpture, physical data mapping, repeated units, height or density encoding, materialised graph, LED data bars, scale distortion",
+  "img_q": "Data sculpture physical data mapping reference",
+  "wiki": "Data physicalization",
+  "related": [
+   "a9_immersive_installation",
+   "a9_media_facade"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_laser_art",
+  "en": "Laser art",
+  "zh": "激光艺术",
+  "aliases": [
+   "laser installation",
+   "laser show"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Light",
+  "era": "1970s-present",
+  "origin": "United States / Europe",
+  "def_zh": "激光艺术用相干光束在烟雾或表面上绘制线条与平面，形成极高对比、精确几何与肉眼可见的光路，常与音乐和建筑空间同步。",
+  "def_en": "Laser art draws lines and planes with coherent beams through haze or onto surfaces, producing extreme contrast, precise geometry and visible light paths, often synced to music and architecture.",
+  "cues": [
+   "coherent beam lines",
+   "visible light paths in haze",
+   "precise geometry",
+   "saturated single wavelength",
+   "dark space",
+   "mirror scanning"
+  ],
+  "refs": [
+   "Laserium - planetarium laser shows (1973)",
+   "Robert Henke - laser installations (2010s)"
+  ],
+  "prompt": "laser art, coherent beam lines, visible light paths in haze, precise geometry, saturated single wavelength, dark space, mirror scanning",
+  "img_q": "Laser art coherent beam lines reference",
+  "wiki": "Laser art",
+  "related": [
+   "a9_teamlab",
+   "a9_light_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_closed_circuit_installation",
+  "en": "Closed-circuit installation",
+  "zh": "闭路电视装置",
+  "aliases": [
+   "CCTV installation",
+   "video feedback installation"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Video feedback",
+  "era": "1970s-present",
+  "origin": "United States / Europe",
+  "def_zh": "闭路电视装置把实时摄影机与监视器接成回路，观众进入画面后看到自己的延迟或重影，空间、身体与监控权力在反馈中被同时暴露。",
+  "def_en": "Closed-circuit installation wires live cameras to monitors in a loop, so viewers see their own delayed or doubled image; space, body and surveillance power are exposed together in the feedback.",
+  "cues": [
+   "live monitor image",
+   "delayed self-portrait",
+   "camera feedback loop",
+   "corridor framing",
+   "grey CRT glow",
+   "surveillance angle"
+  ],
+  "refs": [
+   "Dan Graham - 'Present Continuous Past(s)' (1974)",
+   "Bruce Nauman - 'Live-Taped Video Corridor' (1970)"
+  ],
+  "prompt": "closed circuit installation, live monitor feedback, delayed self image, corridor camera, surveillance loop, CRT glow",
+  "img_q": "closed circuit video installation",
+  "wiki": "Video art",
+  "related": [
+   "a9_video_installation",
+   "a9_interactive_installation"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_telematic_art",
+  "en": "Telematic art",
+  "zh": "远程通信艺术",
+  "aliases": [
+   "telepresence art",
+   "satellite art"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Installation",
+  "sub": "Telepresence",
+  "era": "1970s-present",
+  "origin": "United States / Canada",
+  "def_zh": "远程通信艺术用卫星、电话或网络把相隔两地的人与空间实时连接，作品发生在传输本身，画面常是低分辨率、带延迟的远程在场。",
+  "def_en": "Telematic art links distant people and places in real time through satellite, telephone or network, with the work occurring in transmission itself; images are low-resolution, delayed and remotely present.",
+  "cues": [
+   "life-size video link",
+   "remote participants",
+   "screen-sized window",
+   "signal latency",
+   "low-resolution transmission",
+   "two-room symmetry"
+  ],
+  "refs": [
+   "Kit Galloway and Sherrie Rabinowitz - 'Hole-in-Space' (1980)",
+   "Paul Sermon - 'Telematic Dreaming' (1992)"
+  ],
+  "prompt": "telematic art, life size video link, remote participants, screen window, signal latency, satellite connection, two room symmetry",
+  "img_q": "telematic video link installation",
+  "wiki": "Telematic art",
+  "related": [
+   "a9_video_installation",
+   "a9_light_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "installation"
+  ]
+ },
+ {
+  "id": "a9_drone_light_show",
+  "en": "Drone light show",
+  "zh": "无人机灯光秀",
+  "aliases": [
+   "drone display",
+   "swarm light show"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Installation",
+  "sub": "Swarm light",
+  "era": "2010s-present",
+  "origin": "Austria / United States",
+  "def_zh": "无人机灯光秀用数百至数千架搭载LED的无人机在夜空中编队，形成缓慢变形的立体图形，以天空为屏幕、以 swarm 为像素。",
+  "def_en": "Drone light shows fly hundreds to thousands of LED-equipped drones in formation, forming slowly morphing three-dimensional figures with the night sky as screen and the swarm as pixels.",
+  "cues": [
+   "points of light",
+   "night-sky canvas",
+   "synchronised swarm",
+   "geometric formation",
+   "RGB LED colour",
+   "long-exposure trails"
+  ],
+  "refs": [
+   "Intel - 'Drone 100' (2016)",
+   "Sky Elements - drone light shows (2020s)"
+  ],
+  "prompt": "drone light show, points of light, night sky, synchronized swarm, geometric formation, long exposure trails",
+  "img_q": "drone light show night sky",
+  "wiki": "Drone display",
+  "related": [
+   "a9_light_art",
+   "a9_digital_painting"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "installation"
+  ]
+ }
+]

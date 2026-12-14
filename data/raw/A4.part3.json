@@ -1,0 +1,2552 @@
+[
+ {
+  "id": "a4_super_8",
+  "en": "Super 8",
+  "zh": "超8毫米",
+  "aliases": [
+   "Super 8mm"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Film gauges",
+  "sub": "Home movie cartridge",
+  "era": "1965-1980s",
+  "origin": "United States",
+  "def_zh": "柯达1965年推出的卡式窄胶片，即插即拍，定义了家庭影像与实验电影日记的私人质感。",
+  "def_en": "Kodak cartridge format launched in 1965, drop-in simple, defining the private texture of home movies and experimental film diaries.",
+  "cues": [
+   "heavy visible grain",
+   "soft focus",
+   "warm faded colour",
+   "gate weave",
+   "light leaks",
+   "4:3 frame",
+   "silent-speed jitter"
+  ],
+  "refs": [
+   "Sam Raimi - Within the Woods (1978)",
+   "Derek Jarman - Super 8 diaries (1970s-1980s)",
+   "Harmony Korine - Trash Humpers (2009)"
+  ],
+  "prompt": "super 8, heavy grain, soft focus, faded warm colour, light leak, home movie, 1970s, home movie cartridge",
+  "img_q": "Super 8 film frame home movie",
+  "wiki": "Super 8 film",
+  "related": [
+   "film_16mm",
+   "vhs_aesthetic"
+  ],
+  "tags": [
+   "format",
+   "film",
+   "amateur"
+  ]
+ },
+ {
+  "id": "a4_film_35mm",
+  "en": "35mm Film",
+  "zh": "35毫米胶片",
+  "aliases": [
+   "Standard gauge",
+   "135 film"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Film gauges",
+  "sub": "Industry standard gauge",
+  "era": "1892-present",
+  "origin": "United States / Europe",
+  "def_zh": "1892年由爱迪生实验室确立的电影标准画幅，36×24毫米四齿孔，成为整个二十世纪剧情片的默认载体。",
+  "def_en": "Standard motion-picture gauge established by the Edison laboratory in 1892, 36 by 24 millimetres with four perforations, the default carrier of twentieth-century narrative cinema.",
+  "cues": [
+   "fine grain",
+   "wide exposure latitude",
+   "shallow depth with fast lenses",
+   "24fps motion blur",
+   "halation around highlights",
+   "1.85 or 2.39 crop",
+   "organic highlight rolloff"
+  ],
+  "refs": [
+   "Edwin S. Porter - The Great Train Robbery (1903)",
+   "John Ford - The Searchers (1956)",
+   "Christopher Nolan - Dunkirk (2017)"
+  ],
+  "prompt": "35mm film texture, fine grain, halation, 24fps motion blur, cinematic latitude, analog, wide exposure latitude",
+  "img_q": "35mm film strip cinematography",
+  "wiki": "35 mm movie film",
+  "related": [
+   "film_16mm",
+   "anamorphic_widescreen"
+  ],
+  "tags": [
+   "format",
+   "film",
+   "analog"
+  ]
+ },
+ {
+  "id": "a4_film_16mm",
+  "en": "16mm Film",
+  "zh": "16毫米胶片",
+  "aliases": [
+   "16mm"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Film gauges",
+  "sub": "Amateur and documentary gauge",
+  "era": "1923-present",
+  "origin": "United States",
+  "def_zh": "柯达1923年推出的窄胶片格式，成本低、机身轻，成为纪录片、独立电影与电视新闻的主力。",
+  "def_en": "Narrow-gauge format introduced by Kodak in 1923, cheap and lightweight, becoming the workhorse of documentary, independent film and television news.",
+  "cues": [
+   "coarse visible grain",
+   "deeper depth of field",
+   "handheld lightness",
+   "zoom lens softness",
+   "1.37 or 1.66 frame",
+   "higher contrast",
+   "scratch and dust"
+  ],
+  "refs": [
+   "D. A. Pennebaker - Dont Look Back (1967)",
+   "Charles Burnett - Killer of Sheep (1978)",
+   "Robert Rodriguez - El Mariachi (1992)"
+  ],
+  "prompt": "16mm film, coarse grain, handheld documentary, deep focus, high contrast, analog texture, amateur and documentary gauge",
+  "img_q": "16mm film camera documentary",
+  "wiki": "16 mm film",
+  "related": [
+   "film_35mm",
+   "super_8"
+  ],
+  "tags": [
+   "format",
+   "film",
+   "documentary"
+  ]
+ },
+ {
+  "id": "a4_film_70mm",
+  "en": "70mm Film",
+  "zh": "70毫米胶片",
+  "aliases": [
+   "65mm",
+   "large format"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Film gauges",
+  "sub": "Roadshow large format",
+  "era": "1955-present",
+  "origin": "United States",
+  "def_zh": "1955年Todd-AO推出的宽银幕大画幅系统，65毫米负片印成70毫米拷贝，以极高解析力呈现史诗景观。",
+  "def_en": "Large-format widescreen system introduced with Todd-AO in 1955, shooting 65mm negative and printing 70mm for extreme resolution and epic landscape.",
+  "cues": [
+   "extreme resolution",
+   "very fine grain",
+   "wide 2.20:1 frame",
+   "deep clean landscape",
+   "smooth tonal gradation",
+   "large negative detail",
+   "roadshow scale"
+  ],
+  "refs": [
+   "Fred Zinnemann - Oklahoma! (1955)",
+   "David Lean - Lawrence of Arabia (1962)",
+   "Paul Thomas Anderson - The Master (2012)"
+  ],
+  "prompt": "70mm large format, extreme resolution, fine grain, wide epic landscape, 2.20 aspect ratio, roadshow large format",
+  "img_q": "Lawrence of Arabia 1962 desert still",
+  "wiki": "70 mm film",
+  "related": [
+   "imax",
+   "anamorphic_widescreen"
+  ],
+  "tags": [
+   "format",
+   "film",
+   "large-format"
+  ]
+ },
+ {
+  "id": "a4_imax",
+  "en": "IMAX",
+  "zh": "IMAX",
+  "aliases": [
+   "15/70",
+   "large-format cinema"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Exhibition formats",
+  "sub": "Giant screen system",
+  "era": "1970-present",
+  "origin": "Canada",
+  "def_zh": "1970年大阪世博会亮相的巨幕系统，以15齿孔70毫米横向片与专用放映厅提供包裹式视野。",
+  "def_en": "Giant-screen system premiered at Expo 70 in Osaka, using 15-perforation 70mm film and dedicated auditoriums for an enveloping field of view.",
+  "cues": [
+   "1.43:1 giant frame",
+   "immersive peripheral vision",
+   "aerial sweeping shots",
+   "exceptional sharpness",
+   "dome or flat screen",
+   "documentary scale",
+   "deep blacks"
+  ],
+  "refs": [
+   "Graeme Ferguson - Tiger Child (1970)",
+   "Ron Fricke - Chronos (1985)",
+   "Christopher Nolan - Oppenheimer (2023)"
+  ],
+  "prompt": "imax 70mm, giant screen, immersive scale, aerial landscape, extreme sharpness, 1.43 aspect, giant screen system",
+  "img_q": "IMAX 70mm projector still",
+  "wiki": "IMAX",
+  "related": [
+   "film_70mm",
+   "vr_film"
+  ],
+  "tags": [
+   "format",
+   "exhibition",
+   "large-format"
+  ]
+ },
+ {
+  "id": "a4_anamorphic_widescreen",
+  "en": "Anamorphic Widescreen",
+  "zh": "变形宽银幕",
+  "aliases": [
+   "CinemaScope",
+   "Scope"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Aspect ratios",
+  "sub": "Squeezed widescreen",
+  "era": "1953-present",
+  "origin": "United States / France",
+  "def_zh": "1953年CinemaScope引入的宽银幕工艺，用变形镜头把宽画面挤压到35毫米胶片上，放映时再展开为2.39:1。",
+  "def_en": "Widescreen process introduced by CinemaScope in 1953, squeezing a wide image onto 35mm through anamorphic lenses and unsqueezing it to 2.39:1 in projection.",
+  "cues": [
+   "2.39:1 frame",
+   "oval bokeh",
+   "horizontal blue flare",
+   "shallow depth of field",
+   "wide lateral staging",
+   "falloff at edges",
+   "cinematic scale"
+  ],
+  "refs": [
+   "Jean Negulesco - The Robe (1953)",
+   "David Lean - Lawrence of Arabia (1962)",
+   "Ridley Scott - Blade Runner (1982)"
+  ],
+  "prompt": "anamorphic widescreen, 2.39 aspect ratio, oval bokeh, horizontal flare, wide lateral composition, 2.39:1 frame, squeezed widescreen",
+  "img_q": "The Robe 1953 CinemaScope still",
+  "wiki": "Anamorphic format",
+  "related": [
+   "film_35mm",
+   "techniscope"
+  ],
+  "tags": [
+   "format",
+   "aspect-ratio",
+   "widescreen"
+  ]
+ },
+ {
+  "id": "a4_academy_ratio",
+  "en": "Academy Ratio",
+  "zh": "学院比例",
+  "aliases": [
+   "1.37:1",
+   "Academy aperture"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Aspect ratios",
+  "sub": "Near-square frame",
+  "era": "1932-1953",
+  "origin": "United States",
+  "def_zh": "1932年电影艺术与科学学院标准化的1.37:1画幅，接近方形，主导经典好莱坞与早期电视时代。",
+  "def_en": "1.37:1 frame standardised by the Academy in 1932, nearly square and dominant through classical Hollywood and the early television era.",
+  "cues": [
+   "1.37:1 near-square frame",
+   "intimate close-up",
+   "vertical composition",
+   "deep staging",
+   "headroom",
+   "boxy interior",
+   "classic black-and-white"
+  ],
+  "refs": [
+   "John Ford - The Grapes of Wrath (1940)",
+   "Michael Curtiz - Casablanca (1942)",
+   "Ingmar Bergman - Persona (1966)"
+  ],
+  "prompt": "academy ratio 1.37, near square frame, classic black and white, intimate close up, deep staging",
+  "img_q": "Casablanca 1942 frame",
+  "wiki": "Academy ratio",
+  "related": [
+   "anamorphic_widescreen",
+   "techniscope"
+  ],
+  "tags": [
+   "format",
+   "aspect-ratio",
+   "classic"
+  ]
+ },
+ {
+  "id": "a4_techniscope",
+  "en": "Techniscope",
+  "zh": "特艺斯科普",
+  "aliases": [
+   "2-perf Techniscope"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Aspect ratios",
+  "sub": "Two-perf economy",
+  "era": "1960-1980s",
+  "origin": "Italy",
+  "def_zh": "1960年意大利Technicolor推出的2齿孔35毫米宽银幕工艺，用一半胶片获得2.39:1，成本低但颗粒更粗。",
+  "def_en": "Italian Technicolor process from 1960 using two perforations per frame on 35mm to achieve 2.39:1 cheaply, at the cost of coarser grain.",
+  "cues": [
+   "2.39:1 frame",
+   "coarser grain",
+   "spherical lens look",
+   "deep focus",
+   "economical wide shot",
+   "slightly soft edges",
+   "spaghetti western landscape"
+  ],
+  "refs": [
+   "Sergio Leone - A Fistful of Dollars (1964)",
+   "Sergio Corbucci - Django (1966)",
+   "George Lucas - THX 1138 (1971)"
+  ],
+  "prompt": "techniscope, 2 perf 35mm, 2.39 widescreen, coarser grain, spherical lens, western landscape, two-perf economy, 1960-1980s",
+  "img_q": "A Fistful of Dollars 1964 still",
+  "wiki": "Techniscope",
+  "related": [
+   "anamorphic_widescreen",
+   "spaghetti_western"
+  ],
+  "tags": [
+   "format",
+   "aspect-ratio",
+   "italian"
+  ]
+ },
+ {
+  "id": "a4_3d_film",
+  "en": "3D Film",
+  "zh": "3D电影",
+  "aliases": [
+   "Stereoscopic film",
+   "stereo 3D"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Exhibition formats",
+  "sub": "Stereoscopic depth",
+  "era": "1952-present",
+  "origin": "United States",
+  "def_zh": "以双机或双镜头模拟双眼视差、需戴眼镜分离左右像的立体电影，两次高潮分别在1950年代与2009年后。",
+  "def_en": "Stereoscopic cinema simulating binocular disparity through twin cameras or lenses and glasses that separate left and right images, peaking in the 1950s and after 2009.",
+  "cues": [
+   "stereoscopic depth",
+   "pop-out foreground",
+   "parallax layers",
+   "floating dust motes",
+   "window violation",
+   "converged subject",
+   "depth staging"
+  ],
+  "refs": [
+   "André de Toth - House of Wax (1953)",
+   "James Cameron - Avatar (2009)",
+   "Alfonso Cuarón - Gravity (2013)"
+  ],
+  "prompt": "stereoscopic 3d film, depth parallax, pop out foreground, floating particles, immersive depth, stereoscopic depth, stereoscopic depth",
+  "img_q": "House of Wax 1953 3d still",
+  "wiki": "3D film",
+  "related": [
+   "imax",
+   "vr_film"
+  ],
+  "tags": [
+   "format",
+   "stereoscopic",
+   "exhibition"
+  ]
+ },
+ {
+  "id": "a4_high_frame_rate",
+  "en": "High Frame Rate",
+  "zh": "高帧率",
+  "aliases": [
+   "HFR"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Motion formats",
+  "sub": "Hyper-smooth motion",
+  "era": "2012-present",
+  "origin": "Global",
+  "def_zh": "以48或120帧每秒取代24帧的拍摄与放映格式，消除运动模糊与频闪，带来过分清晰的临场感。",
+  "def_en": "Capture and projection at 48 or 120 frames per second instead of 24, removing motion blur and strobing for an overly vivid sense of presence.",
+  "cues": [
+   "48 or 120 fps",
+   "no motion blur",
+   "hyper-smooth pan",
+   "soap-opera texture",
+   "crisp action",
+   "reduced flicker",
+   "unnatural clarity"
+  ],
+  "refs": [
+   "Peter Jackson - The Hobbit: An Unexpected Journey (2012)",
+   "Ang Lee - Billy Lynns Long Halftime Walk (2016)",
+   "Ang Lee - Gemini Man (2019)"
+  ],
+  "prompt": "high frame rate 120fps, hyper smooth motion, no motion blur, crisp action, video clarity, 48 or 120 fps",
+  "img_q": "Gemini Man 2019 high frame rate",
+  "wiki": "High frame rate",
+  "related": [
+   "3d_film",
+   "virtual_production"
+  ],
+  "tags": [
+   "format",
+   "motion",
+   "digital"
+  ]
+ },
+ {
+  "id": "a4_vr_film",
+  "en": "VR Film",
+  "zh": "VR电影",
+  "aliases": [
+   "360 cinema",
+   "immersive cinema"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Immersive formats",
+  "sub": "Presence without frame",
+  "era": "2014-present",
+  "origin": "United States / Canada",
+  "def_zh": "为头显拍摄的360度立体影像，观众自行选择视线方向，以空间临场感取代画框构图。",
+  "def_en": "360-degree stereoscopic footage made for head-mounted displays, where viewers choose their own gaze and spatial presence replaces framed composition.",
+  "cues": [
+   "360-degree field",
+   "equirectangular image",
+   "first-person presence",
+   "no frame edge",
+   "spatial audio",
+   "parallax head movement",
+   "documentary immediacy"
+  ],
+  "refs": [
+   "Chris Milk - Clouds Over Sidra (2015)",
+   "Alejandro G. Iñárritu - Carne y Arena (2017)",
+   "Felix and Paul Studios - Traveling While Black (2019)"
+  ],
+  "prompt": "vr film, 360 degree view, equirectangular, immersive presence, spatial audio, first person, presence without frame",
+  "img_q": "Carne y Arena 2017 installation",
+  "wiki": "Virtual reality film",
+  "related": [
+   "imax",
+   "virtual_production"
+  ],
+  "tags": [
+   "format",
+   "immersive",
+   "digital"
+  ]
+ },
+ {
+  "id": "a4_virtual_production",
+  "en": "Virtual Production",
+  "zh": "虚拟制片",
+  "aliases": [
+   "in-camera VFX",
+   "ICVFX"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Production technology",
+  "sub": "Real-time background",
+  "era": "2019-present",
+  "origin": "United States",
+  "def_zh": "把实时游戏引擎渲染的背景投到拍摄现场，让摄影机运动与虚拟环境同步，在机内完成合成。",
+  "def_en": "Shooting against real-time game-engine environments synchronised with camera movement, completing composites in camera rather than in post.",
+  "cues": [
+   "real-time render",
+   "camera-tracked background",
+   "parallax correct",
+   "in-camera composite",
+   "game-engine lighting",
+   "no green spill",
+   "previsualised set"
+  ],
+  "refs": [
+   "Jon Favreau - The Mandalorian (2019)",
+   "Jon Favreau - The Lion King (2019)",
+   "Matt Reeves - The Batman (2022)"
+  ],
+  "prompt": "virtual production, real time engine background, in camera vfx, led wall, parallax, camera-tracked background, real-time background",
+  "img_q": "The Mandalorian 2019 volume stage",
+  "wiki": "Virtual production",
+  "related": [
+   "led_volume",
+   "green_screen"
+  ],
+  "tags": [
+   "format",
+   "production",
+   "digital"
+  ]
+ },
+ {
+  "id": "a4_led_volume",
+  "en": "LED Volume",
+  "zh": "LED环形棚",
+  "aliases": [
+   "Volume stage",
+   "StageCraft"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Production technology",
+  "sub": "Wrapped screen stage",
+  "era": "2019-present",
+  "origin": "United States",
+  "def_zh": "由环绕式LED墙组成的拍摄棚，墙面同时提供背景影像与真实光照，取代绿幕并保留反射与接触光。",
+  "def_en": "Soundstage enclosed by wraparound LED walls that supply both background imagery and real illumination, replacing green screen while keeping reflections and contact light.",
+  "cues": [
+   "wraparound LED wall",
+   "interactive lighting",
+   "correct reflections",
+   "deep parallax",
+   "no green spill",
+   "practical horizon",
+   "stage-scale environment"
+  ],
+  "refs": [
+   "Jon Favreau - The Mandalorian (2019)",
+   "Matt Reeves - The Batman (2022)",
+   "Taika Waititi - Thor: Love and Thunder (2022)"
+  ],
+  "prompt": "led volume stage, wraparound screen, interactive lighting, virtual background, no green spill, wraparound led wall",
+  "img_q": "LED volume film set",
+  "wiki": "LED stage",
+  "related": [
+   "virtual_production",
+   "green_screen"
+  ],
+  "tags": [
+   "format",
+   "production",
+   "digital"
+  ]
+ },
+ {
+  "id": "a4_green_screen",
+  "en": "Green Screen",
+  "zh": "绿幕",
+  "aliases": [
+   "Chroma key",
+   "blue screen"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Production technology",
+  "sub": "Colour separation",
+  "era": "1930s-present",
+  "origin": "United States / United Kingdom",
+  "def_zh": "在纯色幕布前拍摄再抠像合成的技术，早期用蓝幕，数字时代多用绿幕，把演员放进任意背景。",
+  "def_en": "Shooting against a flat colour backdrop and keying it out, blue in the analogue era and mostly green digitally, to place performers in any background.",
+  "cues": [
+   "flat chroma backdrop",
+   "spill suppression",
+   "matte line edge",
+   "missing contact shadow",
+   "uniform lighting on screen",
+   "absent environment",
+   "composite seams"
+  ],
+  "refs": [
+   "Alexander Korda - The Thief of Bagdad (1940)",
+   "George Lucas - Star Wars (1977)",
+   "Robert Rodriguez and Frank Miller - Sin City (2005)"
+  ],
+  "prompt": "green screen, chroma key, flat backdrop, composite, matte line, studio lighting, spill suppression, colour separation",
+  "img_q": "Green screen film set",
+  "wiki": "Chroma key",
+  "related": [
+   "virtual_production",
+   "matte_painting"
+  ],
+  "tags": [
+   "format",
+   "production",
+   "composite"
+  ]
+ },
+ {
+  "id": "a4_motion_capture",
+  "en": "Motion Capture",
+  "zh": "动作捕捉",
+  "aliases": [
+   "Mocap",
+   "performance capture"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Production technology",
+  "sub": "Recorded performance",
+  "era": "1990s-present",
+  "origin": "United States",
+  "def_zh": "用标记点或惯性传感器记录演员身体与面部运动，再驱动数字角色的技术，保留表演细节但重塑外形。",
+  "def_en": "Recording an actor body and face movement with markers or inertial sensors to drive a digital character, preserving performance while replacing appearance.",
+  "cues": [
+   "reflective marker suit",
+   "facial rig dots",
+   "volumetric body data",
+   "digital double",
+   "uncanny skin",
+   "performance-driven creature",
+   "capture volume grid"
+  ],
+  "refs": [
+   "Peter Jackson - The Lord of the Rings: The Two Towers (2002)",
+   "Robert Zemeckis - The Polar Express (2004)",
+   "James Cameron - Avatar (2009)"
+  ],
+  "prompt": "motion capture, marker suit, performance capture, digital character, capture volume, cgi, facial rig dots, recorded performance",
+  "img_q": "Gollum performance capture still",
+  "wiki": "Motion capture",
+  "related": [
+   "cgi",
+   "rotoscope"
+  ],
+  "tags": [
+   "format",
+   "production",
+   "digital"
+  ]
+ },
+ {
+  "id": "a4_rotoscope",
+  "en": "Rotoscope",
+  "zh": "转描",
+  "aliases": [
+   "Rotoscoping"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Animation and compositing",
+  "sub": "Traced live action",
+  "era": "1915-present",
+  "origin": "United States",
+  "def_zh": "把实拍影像逐帧描摹成动画的技术，保留真人动作的细微抖动，又赋予画面绘画性的轮廓。",
+  "def_en": "Tracing live-action footage frame by frame into animation, keeping the micro-jitter of real movement while giving the image a drawn contour.",
+  "cues": [
+   "traced live-action motion",
+   "wobbly contour line",
+   "painterly fill",
+   "shimmering edge",
+   "photographic gesture",
+   "flat shading",
+   "uncanny realism"
+  ],
+  "refs": [
+   "Max Fleischer - Out of the Inkwell (1918)",
+   "Richard Linklater - Waking Life (2001)",
+   "Richard Linklater - A Scanner Darkly (2006)"
+  ],
+  "prompt": "rotoscope animation, traced live action, wobbly outline, painterly fill, shimmering edges, wobbly contour line, traced live action",
+  "img_q": "Waking Life 2001 rotoscope still",
+  "wiki": "Rotoscoping",
+  "related": [
+   "motion_capture",
+   "matte_painting"
+  ],
+  "tags": [
+   "format",
+   "animation",
+   "composite"
+  ]
+ },
+ {
+  "id": "a4_matte_painting",
+  "en": "Matte Painting",
+  "zh": "绘景",
+  "aliases": [
+   "Glass shot",
+   "digital matte"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Visual effects",
+  "sub": "Painted extension",
+  "era": "1900s-present",
+  "origin": "United States",
+  "def_zh": "在玻璃或画布上绘制的场景延伸，与实拍画面拼接成完整环境，数字时代转为照片级CG绘景。",
+  "def_en": "Painted scenic extension on glass or canvas combined with live action into a complete environment, continued digitally as photoreal CG mattes.",
+  "cues": [
+   "painted skyline extension",
+   "seamless horizon",
+   "static camera",
+   "layered depth",
+   "hand-painted cloud",
+   "glass pane reflection",
+   "composite edge"
+  ],
+  "refs": [
+   "Merian C. Cooper and Ernest B. Schoedsack - King Kong (1933)",
+   "George Lucas - Star Wars (1977)",
+   "Peter Jackson - The Lord of the Rings: The Fellowship of the Ring (2001)"
+  ],
+  "prompt": "matte painting, painted skyline, scenic extension, composite horizon, classic vfx, epic landscape, painted extension, 1900s-present",
+  "img_q": "Star Wars 1977 matte painting",
+  "wiki": "Matte painting",
+  "related": [
+   "green_screen",
+   "miniature_effect"
+  ],
+  "tags": [
+   "format",
+   "vfx",
+   "painting"
+  ]
+ },
+ {
+  "id": "a4_miniature_effect",
+  "en": "Miniature Effect",
+  "zh": "微缩模型特效",
+  "aliases": [
+   "Miniature",
+   "model shot"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Visual effects",
+  "sub": "Scale model photography",
+  "era": "1900s-present",
+  "origin": "Global",
+  "def_zh": "用缩小比例的实体模型配合高速摄影与运动控制拍摄，制造真实光影与质感的宏大场景。",
+  "def_en": "Photographing scale models with high-speed cameras and motion control to produce large-scale spectacle with physically real light and texture.",
+  "cues": [
+   "scale model city",
+   "high-speed photography",
+   "forced scale lighting",
+   "motion-control repeat pass",
+   "practical smoke",
+   "tiny vehicles",
+   "depth of field cheat"
+  ],
+  "refs": [
+   "Ishirō Honda - Godzilla (1954)",
+   "Stanley Kubrick - 2001: A Space Odyssey (1968)",
+   "Peter Jackson - The Lord of the Rings: The Return of the King (2003)"
+  ],
+  "prompt": "miniature effect, scale model city, high speed photography, practical smoke, motion control, vfx, scale model photography",
+  "img_q": "Godzilla 1954 miniature city",
+  "wiki": "Miniature effect",
+  "related": [
+   "matte_painting",
+   "forced_perspective"
+  ],
+  "tags": [
+   "format",
+   "vfx",
+   "model"
+  ]
+ },
+ {
+  "id": "a4_forced_perspective",
+  "en": "Forced Perspective",
+  "zh": "强制透视",
+  "aliases": [
+   "Forced perspective"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Visual effects",
+  "sub": "Scale illusion",
+  "era": "1900s-present",
+  "origin": "Global",
+  "def_zh": "利用近大远小的透视规律摆放不同距离的布景与演员，在不合成的情况下制造尺寸差异错觉。",
+  "def_en": "Placing sets and performers at different distances so near-far scaling creates an illusion of size difference without compositing.",
+  "cues": [
+   "near-far scale trick",
+   "aligned eyeline",
+   "deep set",
+   "wide-angle distortion",
+   "practical foreground",
+   "single take illusion",
+   "hidden distance"
+  ],
+  "refs": [
+   "Jean Cocteau - Beauty and the Beast (1946)",
+   "Peter Jackson - The Lord of the Rings: The Fellowship of the Ring (2001)",
+   "Christopher Nolan - Inception (2010)"
+  ],
+  "prompt": "forced perspective, scale illusion, near far alignment, deep set, practical effect, aligned eyeline, scale illusion",
+  "img_q": "Lord of the Rings forced perspective hobbit",
+  "wiki": "Forced perspective",
+  "related": [
+   "miniature_effect",
+   "matte_painting"
+  ],
+  "tags": [
+   "format",
+   "vfx",
+   "in-camera"
+  ]
+ },
+ {
+  "id": "a4_rear_projection",
+  "en": "Rear Projection",
+  "zh": "背景放映",
+  "aliases": [
+   "Process shot",
+   "back projection"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Visual effects",
+  "sub": "Projected background",
+  "era": "1930s-1960s",
+  "origin": "United States",
+  "def_zh": "把预先拍摄的背景投到演员身后的半透明幕上再同期拍摄，常用于车内与窗外场景，边缘发亮是其标志。",
+  "def_en": "Projecting pre-shot background footage onto a translucent screen behind actors and photographing both together, common for driving scenes and marked by glowing edges.",
+  "cues": [
+   "driving process shot",
+   "soft projected background",
+   "halation at edges",
+   "static parallax",
+   "studio car rig",
+   "mismatched grain",
+   "flat rear light"
+  ],
+  "refs": [
+   "Alfred Hitchcock - To Catch a Thief (1955)",
+   "Alfred Hitchcock - North by Northwest (1959)",
+   "Federico Fellini - La Dolce Vita (1960)"
+  ],
+  "prompt": "rear projection, process shot, driving scene, projected background, halation edge, studio car rig, mismatched grain",
+  "img_q": "North by Northwest 1959 process shot",
+  "wiki": "Rear projection",
+  "related": [
+   "green_screen",
+   "virtual_production"
+  ],
+  "tags": [
+   "format",
+   "vfx",
+   "classic"
+  ]
+ },
+ {
+  "id": "a4_split_screen",
+  "en": "Split Screen",
+  "zh": "分屏",
+  "aliases": [
+   "Multi-panel",
+   "diptych"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Editing and presentation",
+  "sub": "Simultaneous panels",
+  "era": "1920s-present",
+  "origin": "United States",
+  "def_zh": "把两个或多个画面并置在同一帧内，让同时发生的事件互相比较或对位，常见于电话通话与群像段落。",
+  "def_en": "Placing two or more images side by side within one frame so simultaneous events can be compared or counterpointed, frequent in phone calls and ensemble passages.",
+  "cues": [
+   "multiple panels",
+   "simultaneous action",
+   "telephone diptych",
+   "hard vertical division",
+   "parallel comparison",
+   "graphic grid",
+   "duplicate framing"
+  ],
+  "refs": [
+   "John Frankenheimer - Grand Prix (1966)",
+   "Brian De Palma - Sisters (1972)",
+   "Steven Soderbergh - Traffic (2000)"
+  ],
+  "prompt": "split screen, multiple panels, simultaneous action, telephone diptych, parallel editing, graphic grid, hard vertical division",
+  "img_q": "Grand Prix 1966 split screen",
+  "wiki": "Split screen",
+  "related": [
+   "multicam",
+   "desktop_film"
+  ],
+  "tags": [
+   "format",
+   "editing",
+   "presentation"
+  ]
+ },
+ {
+  "id": "a4_multicam",
+  "en": "Multicam",
+  "zh": "多机位拍摄",
+  "aliases": [
+   "Multiple-camera setup"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Production technology",
+  "sub": "Continuous coverage",
+  "era": "1950s-present",
+  "origin": "United States",
+  "def_zh": "用多台摄影机同时拍摄同一场景，便于连续表演与快速剪辑，是电视情景喜剧的标准工艺。",
+  "def_en": "Shooting a scene with several cameras running simultaneously for continuous performance and fast cutting, the standard craft of television sitcoms.",
+  "cues": [
+   "three-camera coverage",
+   "flat sitcom lighting",
+   "proscenium staging",
+   "live audience",
+   "continuous take coverage",
+   "master plus singles",
+   "theatrical blocking"
+  ],
+  "refs": [
+   "I Love Lucy (1951)",
+   "The Dick Van Dyke Show (1961)",
+   "Saturday Night Live (1975)"
+  ],
+  "prompt": "multicam sitcom, three camera setup, flat lighting, proscenium stage, live audience, theatrical blocking, continuous take coverage",
+  "img_q": "I Love Lucy 1951 studio filming",
+  "wiki": "Multiple-camera setup",
+  "related": [
+   "single_cam",
+   "split_screen"
+  ],
+  "tags": [
+   "format",
+   "television",
+   "production"
+  ]
+ },
+ {
+  "id": "a4_single_cam",
+  "en": "Single-Camera",
+  "zh": "单机拍摄",
+  "aliases": [
+   "Single-camera setup"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Production technology",
+  "sub": "Filmic television",
+  "era": "2000s-present",
+  "origin": "United States",
+  "def_zh": "只用一台摄影机逐镜头拍摄的电视工艺，允许浅景深、实景与电影化调度，成为当代喜剧的主流形式。",
+  "def_en": "Television craft shooting one camera at a time, permitting shallow depth, locations and cinematic staging, now the dominant form of contemporary comedy.",
+  "cues": [
+   "shallow depth of field",
+   "location shooting",
+   "handheld mockumentary",
+   "no laugh track",
+   "cinematic lighting",
+   "single-camera coverage",
+   "filmic grade"
+  ],
+  "refs": [
+   "Arrested Development (2003)",
+   "The Office (2005)",
+   "Fleabag (2016)"
+  ],
+  "prompt": "single camera comedy, cinematic television, shallow depth, location shoot, no laugh track, filmic television, 2000s-present",
+  "img_q": "The Office 2005 mockumentary still",
+  "wiki": "Single-camera setup",
+  "related": [
+   "multicam",
+   "mockumentary"
+  ],
+  "tags": [
+   "format",
+   "television",
+   "production"
+  ]
+ },
+ {
+  "id": "a4_vertical_video",
+  "en": "Vertical Video",
+  "zh": "竖屏视频",
+  "aliases": [
+   "9:16 video"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Screen formats",
+  "sub": "Phone-native portrait",
+  "era": "2010s-present",
+  "origin": "Global",
+  "def_zh": "为手机竖持观看而制作的9:16画幅影像，以近距离人脸、手持自拍与上下留白字幕适应掌心屏幕。",
+  "def_en": "9:16 imagery made for phones held upright, adapting to the palm-sized screen through close faces, selfie handheld framing and top-and-bottom captions.",
+  "cues": [
+   "9:16 tall frame",
+   "close selfie framing",
+   "handheld phone shake",
+   "top and bottom captions",
+   "vertical headroom",
+   "fast scroll pacing",
+   "ring-light face"
+  ],
+  "refs": [
+   "Instagram Stories (2016)",
+   "Quibi - Most Dangerous Game (2020)",
+   "TikTok - vertical format (2018)"
+  ],
+  "prompt": "vertical video 9:16, phone selfie framing, tall frame, captions, handheld, social media, phone-native portrait, 2010s-present",
+  "img_q": "vertical smartphone video frame",
+  "wiki": "Vertical video",
+  "related": [
+   "tiktok_aesthetic",
+   "screenlife"
+  ],
+  "tags": [
+   "format",
+   "mobile",
+   "social"
+  ]
+ },
+ {
+  "id": "a4_tiktok_aesthetic",
+  "en": "TikTok Aesthetic",
+  "zh": "抖音/TikTok 美学",
+  "aliases": [
+   "TikTok style",
+   "short-form vertical"
+  ],
+  "domain": "video",
+  "kind": "style",
+  "category": "Internet video styles",
+  "sub": "Algorithmic short form",
+  "era": "2018-present",
+  "origin": "China / United States",
+  "def_zh": "短视频平台的影像语法：九比十六竖屏、跳切、贴纸字幕、跟拍音乐与夸张转场，一切为前三秒留存率服务。",
+  "def_en": "Short-video platform grammar of vertical framing, jump cuts, sticker captions, sound-driven pacing and exaggerated transitions, all serving three-second retention.",
+  "cues": [
+   "9:16 frame",
+   "jump-cut pacing",
+   "on-screen caption stickers",
+   "trending audio sync",
+   "fast push-in",
+   "ring-light glow",
+   "abrupt loop ending"
+  ],
+  "refs": [
+   "TikTok - Renegade dance trend (2020)",
+   "TikTok - Wes Anderson trend (2021)",
+   "TikTok - photo mode trend (2023)"
+  ],
+  "prompt": "tiktok aesthetic, vertical short video, jump cut, caption sticker, ring light, fast zoom, trend, 9:16 frame",
+  "img_q": "TikTok vertical video screenshot",
+  "wiki": "TikTok",
+  "related": [
+   "vertical_video",
+   "music_video_auteur"
+  ],
+  "tags": [
+   "aesthetic",
+   "social",
+   "short-form"
+  ]
+ },
+ {
+  "id": "a4_desktop_film",
+  "en": "Desktop Film",
+  "zh": "桌面电影",
+  "aliases": [
+   "Computer screen film"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Screen-based storytelling",
+  "sub": "Desktop as stage",
+  "era": "2018-present",
+  "origin": "United States / Russia",
+  "def_zh": "整部影片发生在电脑桌面界面内的叙事形式，用窗口、光标与聊天记录推进情节。",
+  "def_en": "Narrative form unfolding entirely inside a computer desktop interface, advancing plot through windows, cursor movement and chat logs.",
+  "cues": [
+   "desktop UI framing",
+   "cursor movement",
+   "pop-up windows",
+   "webcam inset",
+   "screen recording texture",
+   "notification overlays",
+   "no external shot"
+  ],
+  "refs": [
+   "Aneesh Chaganty - Searching (2018)",
+   "Timur Bekmambetov - Profile (2018)",
+   "Aneesh Chaganty - Run (2020)"
+  ],
+  "prompt": "desktop film, computer screen interface, cursor, popup window, webcam inset, screen recording, desktop ui framing",
+  "img_q": "Searching 2018 desktop film still",
+  "wiki": "Computer screen film",
+  "related": [
+   "screenlife",
+   "found_footage"
+  ],
+  "tags": [
+   "format",
+   "screen",
+   "digital"
+  ]
+ },
+ {
+  "id": "a4_screenlife",
+  "en": "Screenlife",
+  "zh": "屏幕生活",
+  "aliases": [
+   "Screen life"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Screen-based storytelling",
+  "sub": "Screens as world",
+  "era": "2014-present",
+  "origin": "Russia / United States",
+  "def_zh": "由提穆尔·贝克曼贝托夫推广的电影形式，全部情节发生在手机、平板与电脑屏幕内，用多设备画面拼出空间。",
+  "def_en": "Film format promoted by Timur Bekmambetov in which all action occurs on phone, tablet and computer screens, assembling space from multiple device feeds.",
+  "cues": [
+   "full-screen UI",
+   "video call grid",
+   "phone screen recording",
+   "multi-device mosaic",
+   "typing indicator",
+   "battery and signal icons",
+   "no physical camera"
+  ],
+  "refs": [
+   "Timur Bekmambetov - Unfriended (2014)",
+   "Rob Savage - Host (2020)",
+   "Nick Johnson and Will Merrick - Missing (2023)"
+  ],
+  "prompt": "screenlife film, video call grid, phone screen, typing indicator, multi device, computer interface, full-screen ui",
+  "img_q": "Host 2020 video call film still",
+  "wiki": "Screenlife",
+  "related": [
+   "desktop_film",
+   "found_footage"
+  ],
+  "tags": [
+   "format",
+   "screen",
+   "digital"
+  ]
+ },
+ {
+  "id": "a4_machinima",
+  "en": "Machinima",
+  "zh": "游戏引擎电影",
+  "aliases": [
+   "Machine cinema"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Game-based filmmaking",
+  "sub": "Engine as camera",
+  "era": "1996-present",
+  "origin": "United States",
+  "def_zh": "用电子游戏引擎实时渲染并录制叙事影片的实践，借游戏角色、场景与镜头工具完成低成本动画。",
+  "def_en": "Practice of recording narrative films rendered in real time inside video-game engines, using game characters, maps and camera tools for low-cost animation.",
+  "cues": [
+   "game-engine render",
+   "avatar actors",
+   "low-poly environment",
+   "fixed camera rig",
+   "HUD residue",
+   "repeated assets",
+   "uncanny idle animation"
+  ],
+  "refs": [
+   "Rooster Teeth - Red vs. Blue (2003)",
+   "Alex Chan - The French Democracy (2005)"
+  ],
+  "prompt": "machinima, game engine footage, avatar characters, low poly environment, third person camera, avatar actors, engine as camera",
+  "img_q": "Red vs Blue 2003 machinima still",
+  "wiki": "Machinima",
+  "related": [
+   "virtual_production",
+   "screenlife"
+  ],
+  "tags": [
+   "format",
+   "game",
+   "digital"
+  ]
+ },
+ {
+  "id": "a4_cinemagraph",
+  "en": "Cinemagraph",
+  "zh": "动态静图",
+  "aliases": [
+   "Living photograph"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Hybrid still and motion",
+  "sub": "Isolated loop",
+  "era": "2011-present",
+  "origin": "United States",
+  "def_zh": "大部分画面静止、仅一小块区域循环微动的照片式影像，用动静对比制造催眠般的凝视。",
+  "def_en": "Photographic image that stays still except for a small looping area of motion, using the contrast of stillness and movement to induce hypnotic attention.",
+  "cues": [
+   "frozen frame",
+   "isolated motion loop",
+   "seamless cycle",
+   "high-resolution still",
+   "subtle hair or smoke movement",
+   "static camera",
+   "luxury sheen"
+  ],
+  "refs": [
+   "Jamie Beck and Kevin Burg - Cinemagraphs (2011)",
+   "Flixel - Cinemagraph Pro (2013)"
+  ],
+  "prompt": "cinemagraph, frozen still with isolated motion, seamless loop, subtle movement, luxury photography, frozen frame, isolated loop",
+  "img_q": "cinemagraph looping fashion photo",
+  "wiki": "Cinemagraph",
+  "related": [
+   "gif",
+   "ambient_video"
+  ],
+  "tags": [
+   "format",
+   "hybrid",
+   "loop"
+  ]
+ },
+ {
+  "id": "a4_gif",
+  "en": "GIF",
+  "zh": "GIF动图",
+  "aliases": [
+   "Animated GIF",
+   "GIF89a"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Hybrid still and motion",
+  "sub": "Compressed loop",
+  "era": "1987-present",
+  "origin": "United States",
+  "def_zh": "1987年问世的图像格式，其89a版本支持多帧循环与透明，成为网络文化中短小、无声、无限重复的影像单位。",
+  "def_en": "Image format launched in 1987 whose 89a revision enabled looping frames and transparency, becoming the web short silent infinitely repeated moving image.",
+  "cues": [
+   "short loop",
+   "256-colour palette",
+   "dithering pattern",
+   "hard pixel edges",
+   "silent repetition",
+   "seamless cycle",
+   "low-resolution charm"
+  ],
+  "refs": [
+   "CompuServe - GIF89a specification (1989)",
+   "Tumblr - animated GIF culture (2010s)",
+   "Rhizome - Net Art Anthology (2016)"
+  ],
+  "prompt": "animated gif, looping, 256 colour, dithering, pixel edges, low resolution, web culture, short loop, compressed loop",
+  "img_q": "animated GIF pixel art loop",
+  "wiki": "GIF",
+  "related": [
+   "cinemagraph",
+   "vhs_aesthetic"
+  ],
+  "tags": [
+   "format",
+   "web",
+   "loop"
+  ]
+ },
+ {
+  "id": "a4_vistavision",
+  "en": "VistaVision",
+  "zh": "维斯塔维申",
+  "aliases": [
+   "8-perf 35mm"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Film gauges",
+  "sub": "Horizontal 35mm",
+  "era": "1954-1960s",
+  "origin": "United States",
+  "def_zh": "派拉蒙1954年推出的横向八齿孔35毫米格式，画面面积约为标准35毫米两倍，以清晰度对抗宽银幕潮流。",
+  "def_en": "Paramount format launched in 1954 running 35mm horizontally with eight perforations, roughly double the standard frame area and sold on sharpness against widescreen rivals.",
+  "cues": [
+   "1.85:1 frame",
+   "very high resolution",
+   "fine grain",
+   "deep focus",
+   "rich saturated colour",
+   "stable registration",
+   "large negative detail"
+  ],
+  "refs": [
+   "Alfred Hitchcock - To Catch a Thief (1955)",
+   "Stanley Donen - Funny Face (1957)",
+   "Alfred Hitchcock - Vertigo (1958)"
+  ],
+  "prompt": "vistavision, horizontal 35mm, high resolution, fine grain, 1.85 widescreen, saturated colour, large negative detail, stable registration",
+  "img_q": "VistaVision film frame",
+  "wiki": "VistaVision",
+  "related": [
+   "film_35mm",
+   "three_strip_technicolor"
+  ],
+  "tags": [
+   "format",
+   "film",
+   "large-format"
+  ]
+ },
+ {
+  "id": "a4_cinerama",
+  "en": "Cinerama",
+  "zh": "西尼拉玛",
+  "aliases": [
+   "Cinerama"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Exhibition formats",
+  "sub": "Three-panel panorama",
+  "era": "1952-1962",
+  "origin": "United States",
+  "def_zh": "把三台同步放映机投到弧形巨幕的宽银幕系统，用三块画面拼成超宽视野，接缝清晰可见。",
+  "def_en": "System projecting three synchronised images onto a deeply curved screen, stitching a super-wide field of view with visible panel seams.",
+  "cues": [
+   "three-panel seam",
+   "curved screen",
+   "ultra-wide panorama",
+   "peripheral immersion",
+   "travelogue vista",
+   "slight colour mismatch between panels",
+   "audience spectacle"
+  ],
+  "refs": [
+   "Merian C. Cooper - This Is Cinerama (1952)",
+   "Henry Hathaway, John Ford and George Marshall - How the West Was Won (1962)",
+   "Cinerama - Cinerama Holiday (1955)"
+  ],
+  "prompt": "cinerama, three panel projection, curved screen, ultra wide panorama, seam, travelogue, peripheral immersion, slight colour mismatch",
+  "img_q": "This Is Cinerama 1952 poster",
+  "wiki": "Cinerama",
+  "related": [
+   "imax",
+   "anamorphic_widescreen"
+  ],
+  "tags": [
+   "format",
+   "exhibition",
+   "widescreen"
+  ]
+ },
+ {
+  "id": "a4_three_strip_technicolor",
+  "en": "Three-Strip Technicolor",
+  "zh": "三色特艺七彩",
+  "aliases": [
+   "Technicolor IB",
+   "three-strip"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Colour processes",
+  "sub": "Beam-splitter colour",
+  "era": "1932-1955",
+  "origin": "United States",
+  "def_zh": "用分光棱镜同时拍摄红绿蓝三条黑白底片、再染印合成的彩色工艺，以高饱和与深邃黑色成为经典好莱坞色彩标志。",
+  "def_en": "Process exposing three black-and-white negatives through a beam splitter and dye-transfer printing them, whose saturation and deep blacks defined classical Hollywood colour.",
+  "cues": [
+   "saturated primary colour",
+   "deep black shadow",
+   "ruby red and emerald",
+   "painterly skin",
+   "crisp dye-transfer edge",
+   "glossy highlight",
+   "artificial studio colour"
+  ],
+  "refs": [
+   "Rouben Mamoulian - Becky Sharp (1935)",
+   "Victor Fleming - The Wizard of Oz (1939)",
+   "Michael Powell and Emeric Pressburger - The Red Shoes (1948)"
+  ],
+  "prompt": "three strip technicolor, saturated primaries, ruby red, emerald green, deep black, 1930s colour, saturated primary colour",
+  "img_q": "The Wizard of Oz 1939 technicolor still",
+  "wiki": "Technicolor",
+  "related": [
+   "eastmancolor",
+   "technicolor_musical"
+  ],
+  "tags": [
+   "format",
+   "colour",
+   "classic"
+  ]
+ },
+ {
+  "id": "a4_eastmancolor",
+  "en": "Eastmancolor",
+  "zh": "伊士曼彩色",
+  "aliases": [
+   "Eastman Color",
+   "single-strip colour"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Colour processes",
+  "sub": "Single-strip colour",
+  "era": "1950-present",
+  "origin": "United States",
+  "def_zh": "1950年推出的单条多层彩色负片，成本远低于三色特艺，迅速普及并带来更自然但易褪色的色彩。",
+  "def_en": "Single-strip multilayer colour negative introduced in 1950, far cheaper than three-strip Technicolor, spreading quickly with a more natural but fade-prone palette.",
+  "cues": [
+   "single-strip colour",
+   "warmer skin tone",
+   "less saturated primaries",
+   "magenta fade over time",
+   "visible grain in shadow",
+   "naturalistic colour",
+   "soft contrast"
+  ],
+  "refs": [
+   "Dennis Hopper - Easy Rider (1969)",
+   "George Lucas - American Graffiti (1973)",
+   "Martin Scorsese - Taxi Driver (1976)"
+  ],
+  "prompt": "eastmancolor, single strip colour, warm skin tone, natural palette, 1970s film, slight fade, single-strip colour",
+  "img_q": "Easy Rider 1969 film still",
+  "wiki": "Eastmancolor",
+  "related": [
+   "three_strip_technicolor",
+   "film_grain"
+  ],
+  "tags": [
+   "format",
+   "colour",
+   "film"
+  ]
+ },
+ {
+  "id": "a4_super_35",
+  "en": "Super 35",
+  "zh": "超35",
+  "aliases": [
+   "Super 1.85"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Film gauges",
+  "sub": "Spherical scope",
+  "era": "1980s-present",
+  "origin": "United States",
+  "def_zh": "用标准35毫米胶片但以球面镜头拍摄、后期再裁切为宽银幕的工艺，允许变焦与浅景深，代价是颗粒变大。",
+  "def_en": "Shooting standard 35mm with spherical lenses and cropping to widescreen in post, allowing zooms and shallow depth at the cost of larger grain.",
+  "cues": [
+   "2.39:1 crop",
+   "spherical lens look",
+   "zoom flexibility",
+   "visible grain",
+   "deep focus possible",
+   "no anamorphic flare",
+   "practical widescreen"
+  ],
+  "refs": [
+   "James Cameron - Terminator 2: Judgment Day (1991)",
+   "James Cameron - Titanic (1997)",
+   "Michael Bay - Armageddon (1998)"
+  ],
+  "prompt": "super 35, spherical lens widescreen, 2.39 crop, zoom lens, grain, practical action, no anamorphic flare",
+  "img_q": "Terminator 2 1991 still",
+  "wiki": "Super 35",
+  "related": [
+   "anamorphic_widescreen",
+   "film_35mm"
+  ],
+  "tags": [
+   "format",
+   "film",
+   "widescreen"
+  ]
+ },
+ {
+  "id": "a4_bullet_time",
+  "en": "Bullet Time",
+  "zh": "子弹时间",
+  "aliases": [
+   "Time-slice",
+   "frozen moment"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Visual effects",
+  "sub": "Frozen orbit",
+  "era": "1999-present",
+  "origin": "United States",
+  "def_zh": "用环绕排列的相机阵列或CG插帧在瞬间凝固动作、让视点绕主体旋转的特效，制造时间停滞感。",
+  "def_en": "Effect freezing an instant through a ring of still cameras or CG interpolation while the viewpoint orbits the subject, producing suspended time.",
+  "cues": [
+   "frozen instant",
+   "orbiting viewpoint",
+   "camera array ring",
+   "slow-motion resume",
+   "CG interpolation",
+   "rain or debris suspended",
+   "hyper-clear detail"
+  ],
+  "refs": [
+   "The Wachowskis - The Matrix (1999)",
+   "The Wachowskis - The Matrix Reloaded (2003)",
+   "Zack Snyder - Watchmen (2009)"
+  ],
+  "prompt": "bullet time, frozen moment, orbiting camera, suspended debris, slow motion, vfx, frozen instant, orbiting viewpoint",
+  "img_q": "The Matrix 1999 bullet time still",
+  "wiki": "Bullet time",
+  "related": [
+   "high_frame_rate",
+   "motion_capture"
+  ],
+  "tags": [
+   "technique",
+   "vfx",
+   "time"
+  ]
+ },
+ {
+  "id": "a4_structural_film",
+  "en": "Structural Film",
+  "zh": "结构电影",
+  "aliases": [
+   "Structuralist film"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Experimental film",
+  "sub": "Rule over illusion",
+  "era": "1966-1980s",
+  "origin": "United States / Canada / United Kingdom",
+  "def_zh": "1960年代先锋电影倾向，以固定机位、时长、光学规则等可辨识结构取代叙事与幻觉，让观众意识到观影过程本身。",
+  "def_en": "1960s avant-garde tendency replacing narrative illusion with identifiable structures such as fixed framing, duration or optical rules, making viewers aware of the viewing process.",
+  "cues": [
+   "fixed camera position",
+   "extreme duration",
+   "rule-based structure",
+   "minimal event",
+   "visible film mechanism",
+   "repetition with variation",
+   "flat monochrome"
+  ],
+  "refs": [
+   "Michael Snow - Wavelength (1967)",
+   "Hollis Frampton - Zorns Lemma (1970)",
+   "Michael Snow - La Région Centrale (1971)"
+  ],
+  "prompt": "structural film, fixed camera, long duration, rule based, minimal event, experimental, extreme duration, rule over illusion",
+  "img_q": "Wavelength 1967 Michael Snow still",
+  "wiki": "Structural film",
+  "related": [
+   "flicker_film",
+   "slow_cinema"
+  ],
+  "tags": [
+   "genre",
+   "avant-garde",
+   "duration"
+  ]
+ },
+ {
+  "id": "a4_flicker_film",
+  "en": "Flicker Film",
+  "zh": "闪烁电影",
+  "aliases": [
+   "Flicker"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Experimental film",
+  "sub": "Strobe without image",
+  "era": "1960s-1970s",
+  "origin": "United States / Austria",
+  "def_zh": "以每秒多次的黑白画格交替制造频闪的先锋电影，画面内容被纯光节奏取代，观众在视网膜上看到色彩残像。",
+  "def_en": "Avant-garde films alternating black and clear frames many times per second, replacing depicted content with pure rhythms of light that produce retinal colour afterimages.",
+  "cues": [
+   "strobing black and white",
+   "alternating clear frames",
+   "afterimage colour",
+   "no depicted subject",
+   "rhythmic frequency",
+   "retinal fatigue",
+   "projector as instrument"
+  ],
+  "refs": [
+   "Peter Kubelka - Arnulf Rainer (1960)",
+   "Tony Conrad - The Flicker (1966)",
+   "Paul Sharits - T,O,U,C,H,I,N,G (1968)"
+  ],
+  "prompt": "flicker film, strobing black and white frames, afterimage, abstract light rhythm, experimental, alternating clear frames",
+  "img_q": "The Flicker 1966 Tony Conrad",
+  "wiki": "Flicker film",
+  "related": [
+   "structural_film",
+   "abstract_film"
+  ],
+  "tags": [
+   "genre",
+   "avant-garde",
+   "light"
+  ]
+ },
+ {
+  "id": "a4_expanded_cinema",
+  "en": "Expanded Cinema",
+  "zh": "扩展电影",
+  "aliases": [
+   "Expanded cinema"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Experimental film",
+  "sub": "Projection as environment",
+  "era": "1960s-1970s",
+  "origin": "United States / Europe",
+  "def_zh": "把电影从银幕解放为现场事件的实践，用多屏、表演、雾气与建筑空间让观众身处于影像之中。",
+  "def_en": "Practice liberating film from the single screen into a live event, using multiple projections, performance, haze and architecture so viewers inhabit the image.",
+  "cues": [
+   "multiple projections",
+   "live performance",
+   "haze and light beams",
+   "architectural screen",
+   "audience immersion",
+   "overlapping images",
+   "improvised projection"
+  ],
+  "refs": [
+   "Stan VanDerBeek - Movie-Drome (1963)",
+   "Carolee Schneemann - Snows (1967)",
+   "Aldo Tambellini - Black Gate Cologne (1968)"
+  ],
+  "prompt": "expanded cinema, multiple projection, live performance, haze beams, immersive installation, multiple projections, projection as environment",
+  "img_q": "Movie Drome 1963 Stan VanDerBeek",
+  "wiki": "Expanded cinema",
+  "related": [
+   "video_art",
+   "projection_mapping"
+  ],
+  "tags": [
+   "genre",
+   "avant-garde",
+   "installation"
+  ]
+ },
+ {
+  "id": "a4_video_art",
+  "en": "Video Art",
+  "zh": "录像艺术",
+  "aliases": [
+   "Video art"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Experimental film",
+  "sub": "Electronic image as medium",
+  "era": "1965-present",
+  "origin": "United States / Germany / Korea",
+  "def_zh": "以录像带、监视器与后来的数字影像为媒介的艺术实践，脱离影院，进入画廊、装置与身体经验。",
+  "def_en": "Art practice using videotape, monitors and later digital imagery as medium, leaving the cinema for galleries, installations and embodied experience.",
+  "cues": [
+   "CRT monitor sculpture",
+   "video feedback",
+   "slow-motion body",
+   "gallery-scale projection",
+   "looped imagery",
+   "electronic colour",
+   "surveillance of self"
+  ],
+  "refs": [
+   "Nam June Paik - TV Buddha (1974)",
+   "Bill Viola - The Reflecting Pool (1979)",
+   "Pipilotti Rist - Ever Is Over All (1997)"
+  ],
+  "prompt": "video art, crt monitor, video feedback, gallery installation, slow motion body, electronic colour, electronic image as medium",
+  "img_q": "Nam June Paik TV Buddha 1974",
+  "wiki": "Video art",
+  "related": [
+   "single_channel_video",
+   "expanded_cinema"
+  ],
+  "tags": [
+   "genre",
+   "art",
+   "electronic"
+  ]
+ },
+ {
+  "id": "a4_single_channel_video",
+  "en": "Single-Channel Video",
+  "zh": "单频录像",
+  "aliases": [
+   "Single-channel"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Experimental film",
+  "sub": "One screen, one body",
+  "era": "1970s-present",
+  "origin": "United States / Europe",
+  "def_zh": "以单块屏幕播放、时长完整、供固定观看的录像作品，区别于多屏装置，强调表演与镜头的直接关系。",
+  "def_en": "Video work shown on a single screen for a fixed duration, distinct from multi-screen installation, emphasising direct relation between performance and camera.",
+  "cues": [
+   "single monitor",
+   "fixed camera",
+   "direct address",
+   "durational performance",
+   "seamless loop",
+   "minimal set",
+   "body-scale framing"
+  ],
+  "refs": [
+   "Vito Acconci - Centers (1971)",
+   "Joan Jonas - Vertical Roll (1972)",
+   "Bill Viola - The Greeting (1995)"
+  ],
+  "prompt": "single channel video, one monitor, direct address, durational performance, fixed camera, loop, single monitor, one screen, one body",
+  "img_q": "Joan Jonas Vertical Roll 1972",
+  "wiki": "Video art",
+  "related": [
+   "video_art",
+   "structural_film"
+  ],
+  "tags": [
+   "genre",
+   "art",
+   "performance"
+  ]
+ },
+ {
+  "id": "a4_projection_mapping",
+  "en": "Projection Mapping",
+  "zh": "投影映射",
+  "aliases": [
+   "Video mapping",
+   "spatial augmented reality"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Projection and installation",
+  "sub": "Architecture as screen",
+  "era": "1990s-present",
+  "origin": "Europe / Japan",
+  "def_zh": "用多台投影仪把影像精准对齐到建筑或物体的三维表面，让静态结构获得动态皮肤。",
+  "def_en": "Aligning projected imagery precisely onto the three-dimensional surfaces of buildings or objects with multiple projectors, giving static structure a moving skin.",
+  "cues": [
+   "architecture as canvas",
+   "warped perspective correction",
+   "night exterior",
+   "generative texture",
+   "large-scale facade",
+   "brightness falloff",
+   "seam blending"
+  ],
+  "refs": [
+   "Krzysztof Wodiczko - The Homeless Projection (1986)",
+   "Refik Anadol - WDCH Dreams (2018)",
+   "Moment Factory - Notre-Dame Basilica projection (2017)"
+  ],
+  "prompt": "projection mapping, building facade projection, night, generative texture, architectural scale, architecture as canvas, warped perspective correction",
+  "img_q": "projection mapping on cathedral facade",
+  "wiki": "Projection mapping",
+  "related": [
+   "expanded_cinema",
+   "vj"
+  ],
+  "tags": [
+   "technique",
+   "installation",
+   "projection"
+  ]
+ },
+ {
+  "id": "a4_vj",
+  "en": "VJ Culture",
+  "zh": "VJ影像",
+  "aliases": [
+   "Video jockey",
+   "live visuals"
+  ],
+  "domain": "video",
+  "kind": "style",
+  "category": "Live visual performance",
+  "sub": "Real-time mix",
+  "era": "1980s-present",
+  "origin": "United States / United Kingdom",
+  "def_zh": "在俱乐部与演唱会现场实时混合影像的表演实践，用反馈、采样与节拍同步把屏幕变成乐器。",
+  "def_en": "Live performance practice mixing video in real time at clubs and concerts, turning screens into instruments through feedback, sampling and beat sync.",
+  "cues": [
+   "real-time mixing",
+   "liquid light projection",
+   "video feedback",
+   "beat-synced cut",
+   "psychedelic overlay",
+   "low-resolution source",
+   "improvised compositing"
+  ],
+  "refs": [
+   "Joshua Light Show - Fillmore East (1967)",
+   "Emergency Broadcast Network - We Will Rock You (1992)",
+   "United Visual Artists - Momentum (2013)"
+  ],
+  "prompt": "vj visuals, live video mixing, liquid light, feedback, beat sync, psychedelic overlay, real-time mixing, real-time mix",
+  "img_q": "Joshua Light Show Fillmore East",
+  "wiki": "Video jockey",
+  "related": [
+   "glitch_video",
+   "projection_mapping"
+  ],
+  "tags": [
+   "style",
+   "live",
+   "club"
+  ]
+ },
+ {
+  "id": "a4_glitch_video",
+  "en": "Glitch Video",
+  "zh": "故障影像",
+  "aliases": [
+   "Glitch art video"
+  ],
+  "domain": "video",
+  "kind": "style",
+  "category": "Experimental film",
+  "sub": "Error as aesthetic",
+  "era": "1990s-present",
+  "origin": "Global",
+  "def_zh": "故意暴露或制造数字信号错误的影像风格，用压缩块、扫描撕裂与色偏表现系统的脆弱。",
+  "def_en": "Visual style deliberately exposing or generating digital signal errors, using compression blocks, scan tearing and colour shifts to show systemic fragility.",
+  "cues": [
+   "compression macroblock",
+   "scanline tear",
+   "RGB channel shift",
+   "frozen frame",
+   "pixel sorting",
+   "broken codec smear",
+   "chromatic noise"
+  ],
+  "refs": [
+   "Rosa Menkman - The Collapse of PAL (2010)",
+   "Cory Arcangel - Super Mario Clouds (2002)",
+   "JODI - Untitled Game (1996)"
+  ],
+  "prompt": "glitch video, databending, compression artifact, scanline tear, rgb shift, pixel sort, compression macroblock, error as aesthetic",
+  "img_q": "glitch art video frame",
+  "wiki": "Glitch art",
+  "related": [
+   "datamosh",
+   "vhs_aesthetic"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "error"
+  ]
+ },
+ {
+  "id": "a4_datamosh",
+  "en": "Datamosh",
+  "zh": "数据摩什",
+  "aliases": [
+   "Data moshing",
+   "bloom"
+  ],
+  "domain": "video",
+  "kind": "style",
+  "category": "Experimental film",
+  "sub": "Broken codec motion",
+  "era": "2005-present",
+  "origin": "United States",
+  "def_zh": "删除视频压缩关键帧、让运动矢量继续作用于错误画面的技术，产生像素拖尾与形体融化的独特运动。",
+  "def_en": "Technique of deleting compression keyframes so motion vectors keep acting on the wrong image, producing pixel drag and melting forms.",
+  "cues": [
+   "keyframe removal",
+   "pixel smear",
+   "melting motion",
+   "colour bleed",
+   "ghosted subject",
+   "compression grid",
+   "looping corruption"
+  ],
+  "refs": [
+   "Takeshi Murata - Monster Movie (2005)",
+   "Nabil Elderkin - Kanye West Welcome to Heartbreak (2009)",
+   "Takeshi Murata - Untitled (Pink Dot) (2007)"
+  ],
+  "prompt": "datamosh, keyframe removal, pixel smear, melting motion, compression artifact, color bleed, colour bleed, ghosted subject",
+  "img_q": "Monster Movie 2005 Takeshi Murata",
+  "wiki": "Data moshing",
+  "related": [
+   "glitch_video",
+   "vhs_aesthetic"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "codec"
+  ]
+ },
+ {
+  "id": "a4_vhs_aesthetic",
+  "en": "VHS Aesthetic",
+  "zh": "VHS美学",
+  "aliases": [
+   "VHS look",
+   "analogue video"
+  ],
+  "domain": "video",
+  "kind": "aesthetic",
+  "category": "Analogue video styles",
+  "sub": "Tape texture",
+  "era": "1980s-present",
+  "origin": "Japan / United States",
+  "def_zh": "模拟家用录像带的视觉特征：低分辨率、色彩溢出、跟踪条纹与日期时间戳，被当代作品用于召唤过去。",
+  "def_en": "Visual signature of consumer videotape, including low resolution, colour bleed, tracking bands and date stamps, revived by contemporary work to summon the past.",
+  "cues": [
+   "low horizontal resolution",
+   "chroma bleed",
+   "tracking noise band",
+   "timecode overlay",
+   "warm magenta cast",
+   "tape dropouts",
+   "soft scanlines"
+  ],
+  "refs": [
+   "Harmony Korine - Trash Humpers (2009)",
+   "Adam Wingard - V/H/S (2012)",
+   "Sogo Ishii - Crazy Thunder Road (1980)"
+  ],
+  "prompt": "vhs aesthetic, tape texture, tracking noise, chroma bleed, timecode overlay, 1980s video, low horizontal resolution",
+  "img_q": "VHS tape still frame",
+  "wiki": "VHS",
+  "related": [
+   "camcorder_aesthetic",
+   "glitch_video"
+  ],
+  "tags": [
+   "aesthetic",
+   "analogue",
+   "retro"
+  ]
+ },
+ {
+  "id": "a4_camcorder_aesthetic",
+  "en": "Camcorder Aesthetic",
+  "zh": "掌中摄像机美学",
+  "aliases": [
+   "Home video look",
+   "DV aesthetic"
+  ],
+  "domain": "video",
+  "kind": "aesthetic",
+  "category": "Analogue video styles",
+  "sub": "Domestic camera eye",
+  "era": "1980s-2000s",
+  "origin": "Japan / United States",
+  "def_zh": "家用摄像机拍出的影像质感：自动曝光、突然变焦、日期水印与家庭空间的近距离在场感。",
+  "def_en": "Texture of consumer camcorder footage: auto exposure, sudden zooms, date stamps and intimate presence inside domestic space.",
+  "cues": [
+   "auto exposure pumping",
+   "sudden zoom",
+   "date stamp",
+   "handheld family framing",
+   "on-camera light",
+   "hiss and wind noise",
+   "4:3 frame"
+  ],
+  "refs": [
+   "The Blair Witch Project (1999)",
+   "Jackass (2000)",
+   "Cloverfield (2008)"
+  ],
+  "prompt": "camcorder aesthetic, home video, auto exposure, date stamp, sudden zoom, 4:3, handheld family framing, domestic camera eye",
+  "img_q": "home video camcorder still",
+  "wiki": "Camcorder",
+  "related": [
+   "vhs_aesthetic",
+   "found_footage"
+  ],
+  "tags": [
+   "aesthetic",
+   "video",
+   "domestic"
+  ]
+ },
+ {
+  "id": "a4_surveillance_aesthetic",
+  "en": "Surveillance Aesthetic",
+  "zh": "监控美学",
+  "aliases": [
+   "CCTV aesthetic"
+  ],
+  "domain": "video",
+  "kind": "aesthetic",
+  "category": "Analogue video styles",
+  "sub": "Watched from above",
+  "era": "1990s-present",
+  "origin": "Global",
+  "def_zh": "以监控摄像机的固定高角、广角畸变、时间戳与低照度噪点为视觉语言的风格，暗示无处不在的观看。",
+  "def_en": "Style built on fixed high-angle CCTV views, wide-angle distortion, timestamps and low-light noise, implying ubiquitous observation.",
+  "cues": [
+   "high-angle wide view",
+   "fixed camera",
+   "timestamp and camera ID",
+   "monochrome low light",
+   "fisheye corner",
+   "empty corridor",
+   "grainy compression"
+  ],
+  "refs": [
+   "Michael Haneke - Caché (2005)",
+   "Omer Fast - The Casting (2007)",
+   "Harun Farocki - Eye/Machine (2001)"
+  ],
+  "prompt": "surveillance aesthetic, cctv high angle, timestamp, monochrome, fixed camera, low light, empty corridor, compression noise",
+  "img_q": "CCTV surveillance camera view",
+  "wiki": "Surveillance",
+  "related": [
+   "found_footage",
+   "screenlife"
+  ],
+  "tags": [
+   "aesthetic",
+   "surveillance",
+   "video"
+  ]
+ },
+ {
+  "id": "a4_asmr_video",
+  "en": "ASMR Video",
+  "zh": "ASMR视频",
+  "aliases": [
+   "Autonomous sensory meridian response video"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Internet video genres",
+  "sub": "Intimate sound and touch",
+  "era": "2010-present",
+  "origin": "United States / Global",
+  "def_zh": "以轻声耳语、近距离物体摩擦与缓慢手势诱发颅内酥麻感的网络视频类型，视觉上强调极近距离与柔和光。",
+  "def_en": "Internet video genre using whispers, close object sounds and slow gestures to trigger tingling relaxation, visually marked by extreme proximity and soft light.",
+  "cues": [
+   "extreme close-up hands",
+   "soft ring light",
+   "whispered direct address",
+   "binaural microphone",
+   "repetitive tapping",
+   "pastel background",
+   "slow deliberate gesture"
+  ],
+  "refs": [
+   "Maria - GentleWhispering (2010)",
+   "Bob Ross - The Joy of Painting (1983)",
+   "Whisperlodge - immersive ASMR performances (2016)"
+  ],
+  "prompt": "asmr video, close up hands, whisper, soft light, binaural microphone, repetitive tapping, intimate sound and touch",
+  "img_q": "ASMR video whispering microphone",
+  "wiki": "ASMR",
+  "related": [
+   "ambient_video",
+   "vertical_video"
+  ],
+  "tags": [
+   "genre",
+   "internet",
+   "sound"
+  ]
+ },
+ {
+  "id": "a4_ambient_video",
+  "en": "Ambient Video",
+  "zh": "氛围影像",
+  "aliases": [
+   "Ambient television",
+   "slow television"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Internet video genres",
+  "sub": "Atmosphere over event",
+  "era": "1980s-present",
+  "origin": "United States / Norway",
+  "def_zh": "以环境、光线与声音的缓慢变化取代叙事的影像，供空间播放或陪伴观看，可长时间无视而不中断。",
+  "def_en": "Imagery substituting slow changes of environment, light and sound for narrative, made for spatial playback or companionship and safely ignorable for long stretches.",
+  "cues": [
+   "slow environmental change",
+   "static wide shot",
+   "no dialogue",
+   "loopable structure",
+   "natural soundscape",
+   "calm colour palette",
+   "durational landscape"
+  ],
+  "refs": [
+   "Brian Eno - Thursday Afternoon (1985)",
+   "NRK - Bergensbanen (2009)",
+   "Andy Warhol - Empire (1964)"
+  ],
+  "prompt": "ambient video, slow landscape, static wide shot, loopable, calm palette, durational, slow environmental change, no dialogue",
+  "img_q": "Bergensbanen slow tv train",
+  "wiki": "Ambient video",
+  "related": [
+   "slow_television",
+   "asmr_video"
+  ],
+  "tags": [
+   "genre",
+   "video",
+   "atmosphere"
+  ]
+ },
+ {
+  "id": "a4_music_video_auteur",
+  "en": "Music Video Auteur",
+  "zh": "音乐录影带作者",
+  "aliases": [
+   "Auteur music video"
+  ],
+  "domain": "video",
+  "kind": "style",
+  "category": "Music video",
+  "sub": "Director signature",
+  "era": "1990s-present",
+  "origin": "United States / France / United Kingdom",
+  "def_zh": "以导演强烈个人视觉风格为核心的MV创作模式，用单一概念装置、精密美术与摄影机技巧把歌曲转成短片。",
+  "def_en": "Music-video mode centred on a director distinctive visual signature, turning a song into a short film through one conceptual device, precise art direction and camera craft.",
+  "cues": [
+   "single conceptual device",
+   "bold art direction",
+   "director signature",
+   "rhythmic editing",
+   "fashion styling",
+   "practical effect",
+   "memorable image"
+  ],
+  "refs": [
+   "Michel Gondry - Around the World (1997)",
+   "Chris Cunningham - Windowlicker (1999)",
+   "Spike Jonze - Weapon of Choice (2001)"
+  ],
+  "prompt": "music video auteur, bold art direction, conceptual device, rhythmic editing, fashion styling, director signature, 1990s-present",
+  "img_q": "Windowlicker 1999 Chris Cunningham",
+  "wiki": "Music video",
+  "related": [
+   "visual_album",
+   "vj"
+  ],
+  "tags": [
+   "style",
+   "music",
+   "short-form"
+  ]
+ },
+ {
+  "id": "a4_visual_album",
+  "en": "Visual Album",
+  "zh": "视觉专辑",
+  "aliases": [
+   "Visual album"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Music video",
+  "sub": "Album as film",
+  "era": "2013-present",
+  "origin": "United States",
+  "def_zh": "把整张音乐专辑拍成一部连贯影片的形式，各首歌对应独立段落却共享视觉主题与叙事线索。",
+  "def_en": "Format turning a whole music album into a continuous film, each song a segment sharing visual themes and a narrative thread.",
+  "cues": [
+   "album-length runtime",
+   "interlocking segments",
+   "fashion tableau",
+   "colour arc across tracks",
+   "poetic voice-over",
+   "location shifts",
+   "cinematic widescreen"
+  ],
+  "refs": [
+   "Beyoncé - Beyoncé (2013)",
+   "Beyoncé - Lemonade (2016)",
+   "Solange Knowles - When I Get Home (2019)"
+  ],
+  "prompt": "visual album, album length film, interlocking music videos, fashion tableau, colour arc, poetic voiceover, album as film",
+  "img_q": "Lemonade 2016 visual album still",
+  "wiki": "Visual album",
+  "related": [
+   "music_video_auteur",
+   "ambient_video"
+  ],
+  "tags": [
+   "genre",
+   "music",
+   "film"
+  ]
+ },
+ {
+  "id": "a4_abstract_film",
+  "en": "Abstract Film",
+  "zh": "抽象电影",
+  "aliases": [
+   "Absolute film",
+   "visual music"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Experimental film",
+  "sub": "Non-representational motion",
+  "era": "1910s-present",
+  "origin": "Europe / United States",
+  "def_zh": "不使用可辨认对象的电影，以几何形状、色彩与节奏构成纯视觉音乐，是最早的先锋电影形式之一。",
+  "def_en": "Cinema without recognisable objects, composing pure visual music from geometric shapes, colour and rhythm, among the earliest avant-garde film forms.",
+  "cues": [
+   "non-representational shapes",
+   "geometric rhythm",
+   "pure colour field",
+   "no actors",
+   "hand-drawn frames",
+   "musical structure",
+   "flicker and pulse"
+  ],
+  "refs": [
+   "Hans Richter - Rhythmus 21 (1921)",
+   "Viking Eggeling - Symphonie Diagonale (1924)",
+   "Oskar Fischinger - Komposition in Blau (1935)"
+  ],
+  "prompt": "abstract film, geometric shapes, colour rhythm, non representational, visual music, avant garde, geometric rhythm, non-representational motion",
+  "img_q": "Rhythmus 21 1921 Hans Richter",
+  "wiki": "Abstract animation",
+  "related": [
+   "flicker_film",
+   "hand_painted_film"
+  ],
+  "tags": [
+   "genre",
+   "avant-garde",
+   "abstract"
+  ]
+ },
+ {
+  "id": "a4_hand_painted_film",
+  "en": "Hand-Painted Film",
+  "zh": "手绘胶片",
+  "aliases": [
+   "Direct animation",
+   "camera-less animation"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Experimental film",
+  "sub": "Celluloid as canvas",
+  "era": "1930s-present",
+  "origin": "United Kingdom / Canada / United States",
+  "def_zh": "直接在胶片表面绘画、刮擦或粘贴，不经摄影机拍摄的动画方法，每一格都是手工痕迹。",
+  "def_en": "Animation made by painting, scratching or attaching material directly onto film stock without a camera, so every frame carries a manual trace.",
+  "cues": [
+   "paint on celluloid",
+   "scratches and splices",
+   "frame-by-frame variation",
+   "vivid opaque colour",
+   "visible brush texture",
+   "flicker between frames",
+   "abstract or insect forms"
+  ],
+  "refs": [
+   "Len Lye - A Colour Box (1935)",
+   "Norman McLaren - Begone Dull Care (1949)",
+   "Stan Brakhage - Mothlight (1963)"
+  ],
+  "prompt": "hand painted film, direct animation, paint on celluloid, scratches, frame by frame, abstract colour, celluloid as canvas",
+  "img_q": "Begone Dull Care 1949 McLaren",
+  "wiki": "Direct animation",
+  "related": [
+   "abstract_film",
+   "structural_film"
+  ],
+  "tags": [
+   "technique",
+   "animation",
+   "analog"
+  ]
+ },
+ {
+  "id": "a4_detournement",
+  "en": "Détournement",
+  "zh": "挪用颠覆",
+  "aliases": [
+   "Detournement"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Experimental film",
+  "sub": "Appropriation as critique",
+  "era": "1950s-present",
+  "origin": "France",
+  "def_zh": "情境主义国际的手法，把既有影像、漫画或广告重新配文与剪辑，使其原意反转成意识形态批判。",
+  "def_en": "Situationist International practice of re-captioning and re-editing existing footage, comics or ads so their meaning inverts into ideological critique.",
+  "cues": [
+   "appropriated footage",
+   "re-captioning",
+   "ideological inversion",
+   "collage editing",
+   "found images",
+   "jarring juxtaposition",
+   "slogan overlay"
+  ],
+  "refs": [
+   "Guy Debord - Howls for Sade (1952)",
+   "René Viénet - Can Dialectics Break Bricks? (1973)",
+   "Situationist International - détourned comics (1950s)"
+  ],
+  "prompt": "detournement, appropriated footage, recaptioning, collage, ideological critique, found footage, re-captioning, ideological inversion, found images, appropriation as critique",
+  "img_q": "Can Dialectics Break Bricks 1973",
+  "wiki": "Détournement",
+  "related": [
+   "found_footage",
+   "video_essay"
+  ],
+  "tags": [
+   "technique",
+   "appropriation",
+   "political"
+  ]
+ },
+ {
+  "id": "a4_video_synthesizer",
+  "en": "Video Synthesizer",
+  "zh": "视频合成器",
+  "aliases": [
+   "Paik-Abe synthesizer",
+   "analog video synthesis"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Experimental film",
+  "sub": "Generated electronic image",
+  "era": "1969-present",
+  "origin": "United States / Japan",
+  "def_zh": "1960年代末出现的模拟视频生成设备，不经摄影机直接合成电子图案，是录像艺术与VJ视觉的技术源头。",
+  "def_en": "Analogue devices appearing in the late 1960s that generate electronic patterns without a camera, the technical root of video art and VJ visuals.",
+  "cues": [
+   "generated raster pattern",
+   "waveform distortion",
+   "colour feedback",
+   "scan processing",
+   "electronic abstraction",
+   "CRT glow",
+   "kaleidoscopic geometry"
+  ],
+  "refs": [
+   "Nam June Paik and Shuya Abe - Paik-Abe Video Synthesizer (1969)",
+   "Stephen Beck - Direct Video Synthesizer (1970)",
+   "Dan Sandin - Image Processor (1973)"
+  ],
+  "prompt": "video synthesizer, analog electronic pattern, waveform, feedback, crt glow, abstract, generated raster pattern, generated electronic image",
+  "img_q": "Paik Abe Video Synthesizer 1969",
+  "wiki": "Video synthesizer",
+  "related": [
+   "video_art",
+   "vj"
+  ],
+  "tags": [
+   "technique",
+   "analog",
+   "electronic"
+  ]
+ },
+ {
+  "id": "a4_slow_television",
+  "en": "Slow Television",
+  "zh": "慢电视",
+  "aliases": [
+   "Slow TV",
+   "Minutt for minutt"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Broadcast formats",
+  "sub": "Real-time endurance",
+  "era": "2009-present",
+  "origin": "Norway",
+  "def_zh": "挪威广播公司开创的直播形式，以数小时甚至数天不剪辑地记录火车旅程、邮轮航行或篝火，观众长时间围观无事发生。",
+  "def_en": "Broadcast format pioneered by Norwegian NRK, airing unedited hours-long train journeys, cruises or fires in real time, watched for the absence of event.",
+  "cues": [
+   "real-time duration",
+   "fixed camera",
+   "unedited journey",
+   "landscape passage",
+   "ambient sound",
+   "no commentary",
+   "endurance viewing"
+  ],
+  "refs": [
+   "NRK - Bergensbanen minutt for minutt (2009)",
+   "NRK - Hurtigruten minutt for minutt (2011)",
+   "NRK - National Firewood Night (2013)"
+  ],
+  "prompt": "slow television, real time train journey, fixed camera, unedited landscape, ambient sound, unedited journey, real-time endurance",
+  "img_q": "Bergensbanen slow tv 2009",
+  "wiki": "Slow television",
+  "related": [
+   "ambient_video",
+   "slow_cinema"
+  ],
+  "tags": [
+   "format",
+   "broadcast",
+   "duration"
+  ]
+ },
+ {
+  "id": "a4_video_essay",
+  "en": "Video Essay",
+  "zh": "视频论文",
+  "aliases": [
+   "Videographic essay"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Internet video genres",
+  "sub": "Analysis in motion",
+  "era": "2000s-present",
+  "origin": "United States / United Kingdom",
+  "def_zh": "用剪辑、画外音与并置片段进行电影或文化分析的影像写作，论证本身以蒙太奇完成。",
+  "def_en": "Filmic writing that analyses cinema or culture through editing, voice-over and juxtaposed clips, making its argument by montage.",
+  "cues": [
+   "clip collage",
+   "analytical voice-over",
+   "side-by-side comparison",
+   "on-screen annotation",
+   "freeze frame",
+   "direct address",
+   "chaptered structure"
+  ],
+  "refs": [
+   "Tony Zhou - Every Frame a Painting (2014)",
+   "kogonada - Video essays for Sight and Sound (2012)",
+   "Kevin B. Lee - Transformers: The Premake (2014)"
+  ],
+  "prompt": "video essay, clip collage, analytical voiceover, side by side comparison, on screen text, analytical voice-over",
+  "img_q": "Every Frame a Painting 2014 still",
+  "wiki": "Video essay",
+  "related": [
+   "detournement",
+   "educational_film"
+  ],
+  "tags": [
+   "genre",
+   "internet",
+   "analysis"
+  ]
+ },
+ {
+  "id": "a4_title_sequence",
+  "en": "Title Sequence",
+  "zh": "片头字幕设计",
+  "aliases": [
+   "Main title",
+   "opening credits"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Graphic design for film",
+  "sub": "Graphic overture",
+  "era": "1950s-present",
+  "origin": "United States",
+  "def_zh": "电影开场的字幕段落，被索尔·巴斯等人提升为独立的图形设计作品，用动画、剪影与字体预示影片主题。",
+  "def_en": "Opening credit passage elevated by designers such as Saul Bass into an independent graphic work, using animation, silhouette and type to foreshadow the film.",
+  "cues": [
+   "kinetic typography",
+   "silhouette animation",
+   "graphic shapes",
+   "music-synced movement",
+   "bold sans-serif type",
+   "cut-paper texture",
+   "single-colour background"
+  ],
+  "refs": [
+   "Saul Bass - The Man with the Golden Arm (1955)",
+   "Maurice Binder - Dr. No (1962)",
+   "Kyle Cooper - Se7en (1995)"
+  ],
+  "prompt": "title sequence, kinetic typography, silhouette animation, graphic shapes, bold type, opening credits, music-synced movement, graphic overture",
+  "img_q": "Saul Bass Man with the Golden Arm titles",
+  "wiki": "Title sequence",
+  "related": [
+   "film_trailer",
+   "abstract_film"
+  ],
+  "tags": [
+   "format",
+   "design",
+   "credits"
+  ]
+ },
+ {
+  "id": "a4_film_trailer",
+  "en": "Film Trailer",
+  "zh": "电影预告片",
+  "aliases": [
+   "Preview",
+   "trailer"
+  ],
+  "domain": "video",
+  "kind": "format",
+  "category": "Marketing formats",
+  "sub": "Compressed persuasion",
+  "era": "1910s-present",
+  "origin": "United States",
+  "def_zh": "以精选镜头、字幕卡与音乐构建两分钟说服力的营销短片，形成独立于正片的节奏语法。",
+  "def_en": "Marketing short built from selected shots, title cards and music into two minutes of persuasion, developing a rhythm grammar independent of the feature.",
+  "cues": [
+   "three-act rise",
+   "title card intertitles",
+   "rapid montage",
+   "bass hit punctuation",
+   "voice-over narration",
+   "spoiler-free highlights",
+   "end title sting"
+  ],
+  "refs": [
+   "The Shining - trailer (1980)",
+   "Alien - trailer (1979)",
+   "Mad Max: Fury Road - trailer (2015)"
+  ],
+  "prompt": "film trailer, rapid montage, title cards, bass hit, voiceover, marketing, three-act rise, title card intertitles",
+  "img_q": "Alien 1979 trailer title card",
+  "wiki": "Film trailer",
+  "related": [
+   "title_sequence",
+   "music_video_auteur"
+  ],
+  "tags": [
+   "format",
+   "marketing",
+   "editing"
+  ]
+ }
+]

@@ -1,0 +1,2951 @@
+[
+  {
+    "id": "a13_golden_hour",
+    "en": "Golden hour",
+    "zh": "黄金时刻",
+    "aliases": [
+      "magic hour",
+      "golden light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Natural light",
+    "era": "term codified in early 20th-century photography",
+    "origin": "Global photography and cinema",
+    "def_zh": "日出后或日落前约一小时的低角度阳光，因穿过更厚大气层而偏暖偏柔，影子被拉长；是外景摄影和电影最常用的美化时段。",
+    "def_en": "The hour after sunrise or before sunset when low-angle sunlight is warmed and softened by the atmosphere, casting long shadows; the standard beauty window in photography and cinema.",
+    "cues": [
+      "low raking sun",
+      "amber-gold cast",
+      "long shadows",
+      "soft haze",
+      "glowing rim",
+      "warm skin tones"
+    ],
+    "refs": [
+      "Terrence Malick - Days of Heaven (1978)",
+      "David Lean - Lawrence of Arabia (1962)",
+      "Claude Monet - Impression, Sunrise (1872)"
+    ],
+    "prompt": "low golden sunlight, warm amber cast, long raking shadows, soft atmospheric haze, backlit glow, cinematic landscape",
+    "img_q": "golden hour landscape photograph",
+    "wiki": "Golden hour (photography)",
+    "related": [
+      "backlight",
+      "rim_light",
+      "warm_palette"
+    ],
+    "tags": [
+      "lighting",
+      "natural",
+      "outdoor"
+    ]
+  },
+  {
+    "id": "a13_blue_hour",
+    "en": "Blue hour",
+    "zh": "蓝调时刻",
+    "aliases": [
+      "blue hour twilight",
+      "l'heure bleue"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Natural light",
+    "era": "term from early 20th-century photography",
+    "origin": "Global",
+    "def_zh": "日落后或日出前的短暂暮光，天空呈深钴蓝，环境光极弱，与暖色窗光或路灯形成冷暖对比；常用于静谧、忧郁的夜景。",
+    "def_en": "The short twilight after sunset or before sunrise when the sky turns deep cobalt and ambient light is very low, contrasting with warm windows or streetlamps; used for quiet, melancholic night scenes.",
+    "cues": [
+      "deep cobalt sky",
+      "cyan shadows",
+      "warm window accents",
+      "low contrast",
+      "smooth gradient",
+      "quiet stillness"
+    ],
+    "refs": [
+      "Gregory Crewdson - Beneath the Roses (2003-2008)",
+      "Rene Magritte - The Empire of Light (1953-1954)"
+    ],
+    "prompt": "deep blue twilight sky, cyan ambient shadows, warm lit windows, low contrast, quiet cinematic city",
+    "img_q": "blue hour city twilight",
+    "wiki": "Blue hour",
+    "related": [
+      "golden_hour",
+      "moonlight",
+      "cool_palette"
+    ],
+    "tags": [
+      "lighting",
+      "natural",
+      "twilight"
+    ]
+  },
+  {
+    "id": "a13_overcast_light",
+    "en": "Overcast light",
+    "zh": "阴天光",
+    "aliases": [
+      "cloud light",
+      "diffuse daylight"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Natural light",
+    "era": "long used in Northern European painting",
+    "origin": "Global",
+    "def_zh": "厚云层把太阳变成巨大的柔光箱，阴影几乎消失，色彩低饱和、层次平缓；适合人像与纪实，也常制造压抑气氛。",
+    "def_en": "Thick cloud turns the sun into an enormous softbox, almost eliminating shadows and flattening contrast and colour; used for portraits, documentary and a sense of gloom.",
+    "cues": [
+      "shadowless modelling",
+      "low saturation",
+      "flat grey sky",
+      "even soft light",
+      "muted greens",
+      "gentle tonal range"
+    ],
+    "refs": [
+      "Pieter Bruegel the Elder - Hunters in the Snow (1565)",
+      "Lars von Trier - Melancholia (2011)",
+      "Andrei Tarkovsky - Stalker (1979)"
+    ],
+    "prompt": "overcast diffused daylight, soft shadowless modelling, muted grey-green palette, flat sky, quiet melancholy, low saturation",
+    "img_q": "overcast landscape painting",
+    "wiki": "",
+    "related": [
+      "softbox_light",
+      "muted_palette",
+      "blue_hour"
+    ],
+    "tags": [
+      "lighting",
+      "natural",
+      "diffuse"
+    ]
+  },
+  {
+    "id": "a13_hard_noon_sun",
+    "en": "Hard noon sun",
+    "zh": "正午硬光",
+    "aliases": [
+      "top light",
+      "midday sun"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Natural light",
+    "era": "timeless; theorised in 20th-century photography",
+    "origin": "Global",
+    "def_zh": "太阳接近头顶，光线强烈而方向垂直，阴影短促浓黑、对比高；会强调皮肤瑕疵与建筑几何，营造炎热、粗粝或西部感。",
+    "def_en": "Near-vertical midday sun produces intense light, short black shadows and high contrast, emphasising skin texture and architectural geometry; it reads as heat, harshness or the American West.",
+    "cues": [
+      "top-down light",
+      "short black shadows",
+      "bleached highlights",
+      "high contrast",
+      "hard edges",
+      "dust and heat haze"
+    ],
+    "refs": [
+      "Sergio Leone - The Good, the Bad and the Ugly (1966)",
+      "David Hockney - A Bigger Splash (1967)"
+    ],
+    "prompt": "hard midday sunlight, short black shadows, bleached highlights, high contrast, dusty heat haze, western landscape",
+    "img_q": "noon sun harsh shadows",
+    "wiki": "",
+    "related": [
+      "golden_hour",
+      "low_key",
+      "saturated"
+    ],
+    "tags": [
+      "lighting",
+      "natural",
+      "harsh"
+    ]
+  },
+  {
+    "id": "a13_chiaroscuro",
+    "en": "Chiaroscuro",
+    "zh": "明暗对照法",
+    "aliases": [
+      "chiaro-scuro",
+      "Italian chiaroscuro"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Painterly light",
+    "era": "Italian Renaissance, 15th-16th c.",
+    "origin": "Italy / Europe",
+    "def_zh": "源自意大利文艺复兴的用光与明暗处理法，以大面积暗部衬托受光主体，靠强烈明暗塑形并引导视线；既用于绘画也用于电影布光。",
+    "def_en": "An Italian Renaissance modelling method that sets luminous subjects against deep shadow, using strong light-dark contrast to sculpt form and steer the eye; it migrated from painting to cinema lighting.",
+    "cues": [
+      "single hard source",
+      "deep black shadow",
+      "sculpted volume",
+      "dramatic falloff",
+      "warm flesh against dark",
+      "directed gaze"
+    ],
+    "refs": [
+      "Caravaggio - The Calling of Saint Matthew (1600)",
+      "Rembrandt - The Night Watch (1642)",
+      "Orson Welles - Citizen Kane (1941)"
+    ],
+    "prompt": "chiaroscuro lighting, single hard source, deep black shadows, sculpted volume, dramatic falloff, Baroque painting, warm flesh against dark",
+    "img_q": "Caravaggio chiaroscuro painting",
+    "wiki": "Chiaroscuro",
+    "related": [
+      "low_key",
+      "rembrandt_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "baroque",
+      "contrast"
+    ]
+  },
+  {
+    "id": "a13_rembrandt_lighting",
+    "en": "Rembrandt lighting",
+    "zh": "伦勃朗光",
+    "aliases": [
+      "triangle light",
+      "Rembrandt light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "named after 17th-century Dutch painting; codified in 20th-century studio practice",
+    "origin": "Netherlands / global",
+    "def_zh": "人像布光的一种，主光从斜上方约45度照来，在背光侧脸颊形成倒三角亮斑；源自伦勃朗肖像，显得沉静而有戏剧性。",
+    "def_en": "A portrait pattern with the key about 45 degrees high and to one side, leaving a small inverted triangle of light on the shadowed cheek; named after Rembrandt and prized for quiet drama.",
+    "cues": [
+      "45-degree key",
+      "inverted triangle cheek light",
+      "deep shadow side",
+      "single catchlight",
+      "sculpted nose",
+      "dark background"
+    ],
+    "refs": [
+      "Rembrandt - Self-Portrait with Two Circles (c.1665)",
+      "Yousuf Karsh - Winston Churchill (1941)"
+    ],
+    "prompt": "Rembrandt lighting portrait, 45-degree key light, triangle on cheek, deep shadow, dark background, painterly, inverted triangle cheek light",
+    "img_q": "Rembrandt lighting portrait",
+    "wiki": "Rembrandt lighting",
+    "related": [
+      "chiaroscuro",
+      "short_lighting",
+      "loop_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "portrait",
+      "studio"
+    ]
+  },
+  {
+    "id": "a13_rim_light",
+    "en": "Rim light",
+    "zh": "轮廓光",
+    "aliases": [
+      "edge light",
+      "kicker"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "20th-century studio and cinema practice",
+    "origin": "Global",
+    "def_zh": "光源置于主体后方偏侧，只勾出边缘亮线，把主体从暗背景中分离；常用于人像、产品与电影夜景。",
+    "def_en": "A source placed behind and to one side of the subject draws a bright contour along its edge, separating it from a dark background; common in portraits, product shots and night cinematography.",
+    "cues": [
+      "bright edge contour",
+      "dark background",
+      "separation",
+      "thin highlight",
+      "silhouette with detail",
+      "glossy hair sheen"
+    ],
+    "refs": [
+      "Roger Deakins - Blade Runner 2049 (2017)",
+      "Fritz Lang - Metropolis (1927)",
+      "Andrei Tarkovsky - Solaris (1972)"
+    ],
+    "prompt": "rim light portrait, bright edge contour, dark background, hair sheen, cinematic separation, low-key, thin highlight",
+    "img_q": "rim light portrait silhouette",
+    "wiki": "Rim light",
+    "related": [
+      "backlight",
+      "low_key",
+      "silhouette_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "portrait",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "a13_backlight",
+    "en": "Backlight",
+    "zh": "逆光",
+    "aliases": [
+      "contre-jour",
+      "back lighting"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Natural light",
+    "era": "painterly tradition; photographic term 20th c.",
+    "origin": "Global",
+    "def_zh": "光源位于主体背后直射镜头方向，造成剪影、光晕或半透明材质透光；能制造神圣、怀旧或神秘气氛。",
+    "def_en": "A source behind the subject facing the camera yields silhouettes, halation or translucent glow through hair, leaves and fabric; it produces sacred, nostalgic or mysterious atmosphere.",
+    "cues": [
+      "halo around edges",
+      "translucent hair",
+      "veiling glare",
+      "silhouette",
+      "glowing leaves",
+      "lens haze"
+    ],
+    "refs": [
+      "Terrence Malick - The Tree of Life (2011)",
+      "Akira Kurosawa - Rashomon (1950)",
+      "Vilhelm Hammershoi - Interior with Young Woman from Behind (1904)"
+    ],
+    "prompt": "strong backlight, glowing hair halo, translucent leaves, veiling glare, silhouette, warm nostalgic haze, halo around edges",
+    "img_q": "backlit portrait sun halo",
+    "wiki": "Backlight",
+    "related": [
+      "rim_light",
+      "silhouette_lighting",
+      "lens_flare"
+    ],
+    "tags": [
+      "lighting",
+      "natural",
+      "atmosphere"
+    ]
+  },
+  {
+    "id": "a13_neon_lighting",
+    "en": "Neon lighting",
+    "zh": "霓虹灯照明",
+    "aliases": [
+      "neon light",
+      "gas-tube light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Practical light",
+    "era": "neon tube demonstrated 1910s; urban signage boom mid-20th c.",
+    "origin": "Europe / Asia / global cities",
+    "def_zh": "利用氖等气体放电发光的管状光源，色彩饱和、边缘带辉光，湿地面反射后形成密集色块；是赛博朋克与亚洲都市夜景的核心语汇。",
+    "def_en": "Gas-discharge tubes emit saturated coloured light with a soft halo, and wet streets multiply them into dense reflections; the core vocabulary of cyberpunk and Asian urban night imagery.",
+    "cues": [
+      "saturated tube colour",
+      "soft glow halo",
+      "wet asphalt reflection",
+      "magenta-cyan-green",
+      "layered signage",
+      "night noir"
+    ],
+    "refs": [
+      "Wong Kar-wai - Chungking Express (1994)",
+      "Martin Scorsese - Taxi Driver (1976)"
+    ],
+    "prompt": "neon tube signage, saturated magenta cyan glow, wet street reflections, layered city night, cinematic, saturated tube colour",
+    "img_q": "neon signs night street",
+    "wiki": "Neon lighting",
+    "related": [
+      "neon_palette",
+      "practical_lights",
+      "cyberpunk"
+    ],
+    "tags": [
+      "lighting",
+      "urban",
+      "night"
+    ]
+  },
+  {
+    "id": "a13_volumetric_light",
+    "en": "Volumetric light",
+    "zh": "体积光",
+    "aliases": [
+      "visible light beam",
+      "atmospheric light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Atmospheric light",
+    "era": "cinematic term, 20th c.; used in CG from 1990s",
+    "origin": "Global",
+    "def_zh": "光线穿过烟雾、尘埃或水汽时显现为可见光柱，让空气本身成为画面主体；常用于森林、教堂与科幻场景。",
+    "def_en": "Light becomes a visible solid when it scatters through smoke, dust, fog or water vapour, making the air itself the subject; common in forests, cathedrals and science fiction.",
+    "cues": [
+      "visible light shaft",
+      "fog and dust",
+      "god-ray cone",
+      "depth layering",
+      "soft bloom",
+      "dark surround"
+    ],
+    "refs": [
+      "Andrei Tarkovsky - Stalker (1979)",
+      "Denis Villeneuve - Blade Runner 2049 (2017)"
+    ],
+    "prompt": "volumetric light shafts, fog, dust motes, visible beams, dark cathedral interior, cinematic depth, visible light shaft",
+    "img_q": "volumetric light fog beams",
+    "wiki": "Volumetric lighting",
+    "related": [
+      "god_rays",
+      "softbox_light"
+    ],
+    "tags": [
+      "lighting",
+      "atmosphere",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "a13_god_rays",
+    "en": "God rays",
+    "zh": "耶稣光",
+    "aliases": [
+      "crepuscular rays",
+      "sunbeams",
+      "Jacob's ladder"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Atmospheric light",
+    "era": "natural phenomenon; named in 19th-century meteorology",
+    "origin": "Global",
+    "def_zh": "云隙或遮挡物缝隙中射出的自然光束，即气象学上的曙暮光条；在大气透视中形成放射状明暗带，带崇高感。",
+    "def_en": "Natural beams streaming through gaps in cloud or landscape, known in meteorology as crepuscular rays; radiating bands of light and shadow create a sublime, hieratic effect.",
+    "cues": [
+      "radiating beams",
+      "cloud gaps",
+      "dusty air",
+      "bright against dark",
+      "sun disc hidden",
+      "cathedral drama"
+    ],
+    "refs": [
+      "J. M. W. Turner - The Angel Standing in the Sun (1846)",
+      "Emmanuel Lubezki - The Revenant (2015)"
+    ],
+    "prompt": "crepuscular god rays, radiating sunbeams, cloud gaps, dusty atmosphere, sublime landscape, high contrast, radiating beams",
+    "img_q": "god rays sunbeams forest",
+    "wiki": "Crepuscular rays",
+    "related": [
+      "volumetric_light",
+      "backlight",
+      "golden_hour"
+    ],
+    "tags": [
+      "lighting",
+      "natural",
+      "sublime"
+    ]
+  },
+  {
+    "id": "a13_softbox_light",
+    "en": "Softbox light",
+    "zh": "柔光箱光",
+    "aliases": [
+      "soft box",
+      "diffused studio light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "photographic studio equipment, mid-20th c.",
+    "origin": "Global",
+    "def_zh": "摄影棚内的大型漫反射光源，发光面越大光线越柔，阴影边缘过渡平缓，眼中出现方形或八角形高光；是商业人像的标准布光。",
+    "def_en": "A large diffused studio source: the bigger the panel, the softer the shadow transition, leaving a square or octagonal catchlight; the default for commercial portraiture.",
+    "cues": [
+      "large even source",
+      "gentle shadow edge",
+      "rectangular catchlight",
+      "wraparound light",
+      "clean skin",
+      "seamless backdrop"
+    ],
+    "refs": [
+      "Irving Penn - Portrait of Pablo Picasso (1957)",
+      "Annie Leibovitz - John Lennon and Yoko Ono (1980)"
+    ],
+    "prompt": "large softbox portrait, even wraparound light, gentle shadow edges, clean seamless backdrop, commercial beauty, large even source",
+    "img_q": "softbox studio portrait",
+    "wiki": "Softbox",
+    "related": [
+      "clamshell_lighting",
+      "butterfly_lighting",
+      "high_key"
+    ],
+    "tags": [
+      "lighting",
+      "studio",
+      "portrait"
+    ]
+  },
+  {
+    "id": "a13_ring_light",
+    "en": "Ring light",
+    "zh": "环形灯",
+    "aliases": [
+      "ring flash",
+      "ringlight"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "ring flash patented 1950s; creator-culture boom 2010s",
+    "origin": "Global",
+    "def_zh": "环绕镜头的光源与光轴同轴，产生扁平无阴影的正面光，并在瞳孔中留下完整圆环；常见于美妆、微距与访谈特写。",
+    "def_en": "A circular source coaxial with the lens gives flat, nearly shadowless frontal light and a perfect ring catchlight in the eyes; standard in beauty, macro and talking-head video.",
+    "cues": [
+      "coaxial frontal light",
+      "ring catchlight",
+      "flat skin",
+      "shadow halo",
+      "sharp detail",
+      "vlogger look"
+    ],
+    "refs": [
+      "Martin Schoeller - Close Up portraits (1999-)",
+      "Erwin Olaf - Rain (2004)"
+    ],
+    "prompt": "ring light portrait, circular catchlight, flat frontal illumination, sharp skin detail, clean background, coaxial frontal light",
+    "img_q": "ring light beauty portrait",
+    "wiki": "Ring light",
+    "related": [
+      "butterfly_lighting",
+      "high_key",
+      "macro"
+    ],
+    "tags": [
+      "lighting",
+      "studio",
+      "beauty"
+    ]
+  },
+  {
+    "id": "a13_practical_lights",
+    "en": "Practical lights",
+    "zh": "实用光源",
+    "aliases": [
+      "practicals",
+      "in-frame lighting"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Practical light",
+    "era": "film-set term, studio era onward",
+    "origin": "Global",
+    "def_zh": "画面内可见的现实光源，如台灯、霓虹招牌、电视或车灯，既照明又交代空间；让夜景有真实动机与色彩层次。",
+    "def_en": "Visible in-frame sources such as lamps, neon signs, televisions or car lights that motivate the lighting and describe the space; they give night scenes believable colour and depth.",
+    "cues": [
+      "visible lamp",
+      "motivated pool of light",
+      "mixed colour temperature",
+      "lamp glow",
+      "background bokeh",
+      "lived-in space"
+    ],
+    "refs": [
+      "Wong Kar-wai - In the Mood for Love (2000)",
+      "David Fincher - Fight Club (1999)"
+    ],
+    "prompt": "practical lamps in frame, warm pools of light, mixed colour temperature, lived-in interior, cinematic night",
+    "img_q": "practical lights film interior",
+    "wiki": "",
+    "related": [
+      "tungsten_light",
+      "neon_lighting",
+      "bokeh"
+    ],
+    "tags": [
+      "lighting",
+      "cinematic",
+      "interior"
+    ]
+  },
+  {
+    "id": "a13_tungsten_light",
+    "en": "Tungsten light",
+    "zh": "钨丝灯光",
+    "aliases": [
+      "tungsten halogen",
+      "3200K light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Practical light",
+    "era": "incandescent lamp 1900s; film standard mid-20th c.",
+    "origin": "Global",
+    "def_zh": "色温约3200K的传统白炽光源，呈温暖琥珀色，随距离快速衰减；在电影中制造家庭、办公室或旧时代的暖调池光。",
+    "def_en": "Traditional incandescent light at roughly 3200K, warm amber and falling off quickly with distance; in film it builds pools of domestic, office or period warmth.",
+    "cues": [
+      "3200K amber",
+      "warm pool",
+      "rapid falloff",
+      "glowing filament",
+      "domestic intimacy",
+      "orange against blue night"
+    ],
+    "refs": [
+      "Gordon Willis - The Godfather (1972)",
+      "Edward Hopper - Office at Night (1940)"
+    ],
+    "prompt": "warm tungsten interior, amber lamp pools, 3200K glow, deep falloff, domestic night, cinematic, 3200K amber",
+    "img_q": "tungsten lamp warm interior",
+    "wiki": "",
+    "related": [
+      "practical_lights",
+      "candlelight",
+      "warm_palette"
+    ],
+    "tags": [
+      "lighting",
+      "interior",
+      "warm"
+    ]
+  },
+  {
+    "id": "a13_fluorescent_light",
+    "en": "Fluorescent light",
+    "zh": "荧光灯照明",
+    "aliases": [
+      "fluorescent tube",
+      "cool white light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Practical light",
+    "era": "commercialised 1930s; institutional standard postwar",
+    "origin": "Global",
+    "def_zh": "充气管放电产生的冷白或偏绿色光，带有频闪与均匀顶部照明感；常用于医院、办公室、便利店等制度性空间。",
+    "def_en": "Gas-discharge tubes give a cool white or greenish cast with flicker and flat overhead coverage; the look of hospitals, offices and convenience stores, signalling institutional space.",
+    "cues": [
+      "green-cyan cast",
+      "flat overhead light",
+      "flicker",
+      "institutional ceiling",
+      "cold skin",
+      "sterile atmosphere"
+    ],
+    "refs": [
+      "Gaspar Noe - Enter the Void (2009)",
+      "David Fincher - Mindhunter (2017-2019)"
+    ],
+    "prompt": "fluorescent institutional lighting, green cyan cast, flat overhead tubes, flicker, sterile office, cinematic, green-cyan cast",
+    "img_q": "fluorescent office lighting",
+    "wiki": "Fluorescent lamp",
+    "related": [
+      "tungsten_light",
+      "cool_palette",
+      "low_key"
+    ],
+    "tags": [
+      "lighting",
+      "interior",
+      "institutional"
+    ]
+  },
+  {
+    "id": "a13_candlelight",
+    "en": "Candlelight",
+    "zh": "烛光",
+    "aliases": [
+      "candle light",
+      "bougie"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Practical light",
+    "era": "timeless; a staple of Baroque painting",
+    "origin": "Global",
+    "def_zh": "单支或少量蜡烛的低照度暖光，色温极低、火苗摇曳，光照随距离迅速衰减；制造亲密、宗教或古典氛围。",
+    "def_en": "The low, warm, flickering light of one or a few candles falls off rapidly with distance; it builds intimacy, devotion and a pre-electric, Old Master atmosphere.",
+    "cues": [
+      "tiny warm source",
+      "dancing flame",
+      "deep falloff",
+      "amber skin",
+      "black surround",
+      "soft unstable shadows"
+    ],
+    "refs": [
+      "Georges de La Tour - Magdalene with the Smoking Flame (c.1640)",
+      "Stanley Kubrick - Barry Lyndon (1975)"
+    ],
+    "prompt": "candlelit interior, single warm flame, deep falloff, amber skin, black background, Baroque stillness, tiny warm source",
+    "img_q": "candlelight Baroque painting",
+    "wiki": "",
+    "related": [
+      "tungsten_light",
+      "firelight",
+      "chiaroscuro"
+    ],
+    "tags": [
+      "lighting",
+      "warm",
+      "classical"
+    ]
+  },
+  {
+    "id": "a13_firelight",
+    "en": "Firelight",
+    "zh": "火光",
+    "aliases": [
+      "fire light",
+      "bonfire light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Practical light",
+    "era": "timeless",
+    "origin": "Global",
+    "def_zh": "木柴、篝火或火炬的橙红光源，亮度不稳定并投下跳动阴影；常用于原始、生存与仪式场景。",
+    "def_en": "Orange-red light from burning wood or torches is unstable in intensity and throws moving shadows; it evokes survival, ritual and pre-modern night.",
+    "cues": [
+      "orange-red source",
+      "flickering shadows",
+      "smoke haze",
+      "warm faces",
+      "black night",
+      "sparks"
+    ],
+    "refs": [
+      "Robert Eggers - The Witch (2015)",
+      "Mel Gibson - Apocalypto (2006)"
+    ],
+    "prompt": "firelight at night, orange red glow, flickering shadows, smoke, sparks, primal atmosphere, orange-red source, smoke haze",
+    "img_q": "bonfire firelight night",
+    "wiki": "",
+    "related": [
+      "candlelight",
+      "tungsten_light",
+      "low_key"
+    ],
+    "tags": [
+      "lighting",
+      "warm",
+      "primal"
+    ]
+  },
+  {
+    "id": "a13_moonlight",
+    "en": "Moonlight",
+    "zh": "月光",
+    "aliases": [
+      "moon light",
+      "lunar light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Natural light",
+    "era": "timeless; codified in Romantic painting",
+    "origin": "Global",
+    "def_zh": "夜晚反射的冷色弱光，呈蓝银色调，照度低、阴影柔而长；在绘画与电影中常被夸张以营造静谧或恐怖。",
+    "def_en": "Reflected sunlight appears as weak blue-silver light with soft long shadows; painters and filmmakers exaggerate it to create stillness, romance or dread.",
+    "cues": [
+      "blue-silver cast",
+      "low intensity",
+      "soft long shadows",
+      "nocturnal quiet",
+      "cool skin",
+      "silver highlights"
+    ],
+    "refs": [
+      "Vincent van Gogh - The Starry Night (1889)",
+      "F. W. Murnau - Nosferatu (1922)",
+      "J. M. W. Turner - Fishermen at Sea (1796)"
+    ],
+    "prompt": "moonlit night, blue silver light, soft long shadows, cool skin tones, nocturnal stillness, painterly, blue-silver cast",
+    "img_q": "moonlight night landscape",
+    "wiki": "Moonlight",
+    "related": [
+      "blue_hour",
+      "cool_palette",
+      "backlight"
+    ],
+    "tags": [
+      "lighting",
+      "natural",
+      "night"
+    ]
+  },
+  {
+    "id": "a13_bioluminescence",
+    "en": "Bioluminescence",
+    "zh": "生物荧光",
+    "aliases": [
+      "living light",
+      "bio-light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Natural light",
+    "era": "scientific term 19th c.; popularised in nature film",
+    "origin": "Global",
+    "def_zh": "由生物体发出的冷光，多为蓝绿或青紫色，常见于深海、萤火虫与真菌；在奇幻影像中制造超现实的发光生态。",
+    "def_en": "Cold light emitted by living organisms, usually blue-green or violet, seen in deep-sea life, fireflies and fungi; in fantasy imagery it creates self-luminous ecosystems.",
+    "cues": [
+      "cyan-green glow",
+      "dark water",
+      "floating light points",
+      "organic bloom",
+      "otherworldly blue",
+      "high contrast black"
+    ],
+    "refs": [
+      "Ang Lee - Life of Pi (2012)",
+      "James Cameron - Avatar (2009)"
+    ],
+    "prompt": "bioluminescent ocean, cyan green glow, floating light particles, dark water, fantasy ecosystem, cyan-green glow, floating light points",
+    "img_q": "bioluminescent plankton night",
+    "wiki": "Bioluminescence",
+    "related": [
+      "neon_lighting",
+      "moonlight",
+      "cool_palette"
+    ],
+    "tags": [
+      "lighting",
+      "nature",
+      "fantasy"
+    ]
+  },
+  {
+    "id": "a13_silhouette_lighting",
+    "en": "Silhouette lighting",
+    "zh": "剪影布光",
+    "aliases": [
+      "contre-jour silhouette",
+      "shadow figure"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Painterly light",
+    "era": "popularised in 18th-19th c. portraiture",
+    "origin": "Europe / global",
+    "def_zh": "主体几乎不受光，只以深色轮廓衬在明亮背景前，细节被抹去而姿态被强调；适合表现孤独、纪念性与图形力量。",
+    "def_en": "The subject is left almost unlit and read only as a dark contour against a bright field; detail disappears and posture becomes graphic, conveying solitude, memory or power.",
+    "cues": [
+      "solid black figure",
+      "bright background",
+      "clear contour",
+      "no interior detail",
+      "graphic shape",
+      "separation by light"
+    ],
+    "refs": [
+      "Sergio Leone - Once Upon a Time in the West (1968)",
+      "Lotte Reiniger - The Adventures of Prince Achmed (1926)",
+      "Kara Walker - silhouette installations (1994-)"
+    ],
+    "prompt": "black silhouette against bright sky, clear contour, graphic composition, no detail, dramatic backlight, solid black figure",
+    "img_q": "silhouette against sunset",
+    "wiki": "Silhouette",
+    "related": [
+      "backlight",
+      "rim_light",
+      "negative_space"
+    ],
+    "tags": [
+      "lighting",
+      "graphic",
+      "backlight"
+    ]
+  },
+  {
+    "id": "a13_low_key",
+    "en": "Low-key lighting",
+    "zh": "低调照明",
+    "aliases": [
+      "low key",
+      "dark key"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Low-key light",
+    "era": "film noir studio practice, 1940s",
+    "origin": "Hollywood / global",
+    "def_zh": "画面以大面积暗部为主，仅保留少量高光塑造主体，明暗比高、细节隐藏；常用于黑色电影、恐怖与严肃肖像。",
+    "def_en": "The frame is dominated by deep shadow with only small highlights modelling the subject; the high ratio hides detail and suits noir, horror and serious portraiture.",
+    "cues": [
+      "mostly black frame",
+      "small hard highlight",
+      "high contrast ratio",
+      "hidden detail",
+      "moody shadows",
+      "pool of light"
+    ],
+    "refs": [
+      "Orson Welles - Touch of Evil (1958)",
+      "David Fincher - Se7en (1995)",
+      "Caravaggio - Judith Beheading Holofernes (c.1599)"
+    ],
+    "prompt": "low-key lighting, mostly black frame, single hard highlight, deep shadows, noir mood, high contrast, small hard highlight",
+    "img_q": "low key noir portrait",
+    "wiki": "Low-key lighting",
+    "related": [
+      "chiaroscuro",
+      "film_noir",
+      "high_key"
+    ],
+    "tags": [
+      "lighting",
+      "noir",
+      "contrast"
+    ]
+  },
+  {
+    "id": "a13_high_key",
+    "en": "High-key lighting",
+    "zh": "高调照明",
+    "aliases": [
+      "high key",
+      "bright key"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "Hollywood studio era, 1930s-50s",
+    "origin": "Hollywood / global",
+    "def_zh": "整体明亮、阴影浅淡、对比低，背景多为白色或浅灰，细节清晰；用于喜剧、时尚、广告与纯净产品图。",
+    "def_en": "Overall bright, low-contrast illumination with pale backgrounds and minimal shadow; it keeps detail open and signals comedy, fashion, advertising or cleanliness.",
+    "cues": [
+      "white background",
+      "even fill",
+      "faint shadows",
+      "low contrast",
+      "clean detail",
+      "optimistic mood"
+    ],
+    "refs": [
+      "George Cukor - The Philadelphia Story (1940)",
+      "Stanley Donen - Singin' in the Rain (1952)"
+    ],
+    "prompt": "high-key studio lighting, white background, even fill, faint shadows, clean bright portrait, optimistic, low contrast",
+    "img_q": "high key white portrait",
+    "wiki": "High-key lighting",
+    "related": [
+      "softbox_light",
+      "low_key",
+      "minimal_composition"
+    ],
+    "tags": [
+      "lighting",
+      "studio",
+      "bright"
+    ]
+  },
+  {
+    "id": "a13_split_lighting",
+    "en": "Split lighting",
+    "zh": "分割光",
+    "aliases": [
+      "half-face lighting",
+      "side lighting"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "portrait studio convention, 20th c.",
+    "origin": "Global",
+    "def_zh": "主光从正侧方90度打来，脸一半受光一半沉入阴影，形成垂直分界；强烈暗示人格分裂、道德暧昧或冷峻。",
+    "def_en": "A key at 90 degrees lights exactly half the face while the other half falls into shadow, creating a vertical divide that suggests duality, ambiguity or coldness.",
+    "cues": [
+      "90-degree side key",
+      "half-lit face",
+      "vertical shadow line",
+      "single catchlight",
+      "dramatic cheekbone",
+      "dark half"
+    ],
+    "refs": [
+      "Ingmar Bergman - Persona (1966)",
+      "Nicolas Winding Refn - Drive (2011)"
+    ],
+    "prompt": "split lighting portrait, half face lit half shadow, vertical divide, dramatic cheekbone, dark background, 90-degree side key",
+    "img_q": "split lighting half face",
+    "wiki": "",
+    "related": [
+      "rembrandt_lighting",
+      "short_lighting",
+      "low_key"
+    ],
+    "tags": [
+      "lighting",
+      "portrait",
+      "drama"
+    ]
+  },
+  {
+    "id": "a13_butterfly_lighting",
+    "en": "Butterfly lighting",
+    "zh": "蝴蝶光",
+    "aliases": [
+      "Paramount lighting",
+      "glamour lighting"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "Hollywood glamour era, 1930s",
+    "origin": "Hollywood / global",
+    "def_zh": "光源位于镜头正上方，鼻下形成对称蝴蝶形小阴影，颧骨下也有淡影；是经典好莱坞魅力肖像的正面光。",
+    "def_en": "The key sits directly above the lens, casting a symmetrical butterfly shadow under the nose and faint shadows beneath the cheekbones; the classic Hollywood glamour front light.",
+    "cues": [
+      "front overhead key",
+      "butterfly nose shadow",
+      "symmetrical face",
+      "glossy lips",
+      "highlight on forehead",
+      "sculpted cheekbones"
+    ],
+    "refs": [
+      "George Hurrell - Joan Crawford portrait (1930s)",
+      "Irving Penn - Vogue covers (1950s)"
+    ],
+    "prompt": "butterfly lighting glamour portrait, overhead key, nose shadow, symmetrical face, glossy Hollywood, front overhead key",
+    "img_q": "Hollywood glamour butterfly lighting",
+    "wiki": "Butterfly lighting",
+    "related": [
+      "clamshell_lighting",
+      "high_key",
+      "softbox_light"
+    ],
+    "tags": [
+      "lighting",
+      "portrait",
+      "glamour"
+    ]
+  },
+  {
+    "id": "a13_loop_lighting",
+    "en": "Loop lighting",
+    "zh": "环形布光",
+    "aliases": [
+      "loop light",
+      "45-degree portrait light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "mid-20th-century portrait studio",
+    "origin": "Global",
+    "def_zh": "主光在约45度斜上方，鼻侧投下一个小而弯的环形阴影，既有立体感又不夸张；是最通用的肖像布光。",
+    "def_en": "The key sits about 45 degrees to one side and slightly above, producing a small curved loop shadow beside the nose; it models the face naturally and is the most versatile portrait pattern.",
+    "cues": [
+      "45-degree key",
+      "small loop nose shadow",
+      "natural modelling",
+      "one cheek slightly shaded",
+      "soft catchlight",
+      "flattering skin"
+    ],
+    "refs": [
+      "Yousuf Karsh - Ernest Hemingway (1957)",
+      "Steve McCurry - Afghan Girl (1984)"
+    ],
+    "prompt": "loop lighting portrait, 45-degree key, small nose shadow, natural modelling, soft catchlight, editorial, small loop nose shadow",
+    "img_q": "loop lighting natural portrait",
+    "wiki": "",
+    "related": [
+      "rembrandt_lighting",
+      "broad_lighting",
+      "short_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "portrait",
+      "studio"
+    ]
+  },
+  {
+    "id": "a13_broad_lighting",
+    "en": "Broad lighting",
+    "zh": "宽面光",
+    "aliases": [
+      "broad light",
+      "wide-side lighting"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "portrait studio convention, 20th c.",
+    "origin": "Global",
+    "def_zh": "受光的一侧朝向镜头，使脸显得更宽更饱满，阴影少；常用于亲和、圆润的人像。",
+    "def_en": "The lit side of the face is turned toward the camera, widening and filling the face while minimising shadow; it reads as open, approachable and rounded.",
+    "cues": [
+      "lit side to camera",
+      "wide face",
+      "minimal shadow",
+      "soft cheek",
+      "friendly expression",
+      "even modelling"
+    ],
+    "refs": [
+      "Yousuf Karsh - Winston Churchill (1941)",
+      "Cecil Beaton - Marilyn Monroe (1956)"
+    ],
+    "prompt": "broad lighting portrait, lit side toward camera, wide face, soft shadow, friendly editorial, lit side to camera",
+    "img_q": "broad lighting portrait",
+    "wiki": "",
+    "related": [
+      "short_lighting",
+      "loop_lighting",
+      "high_key"
+    ],
+    "tags": [
+      "lighting",
+      "portrait",
+      "studio"
+    ]
+  },
+  {
+    "id": "a13_short_lighting",
+    "en": "Short lighting",
+    "zh": "窄面光",
+    "aliases": [
+      "short light",
+      "narrow lighting"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "portrait studio convention, 20th c.",
+    "origin": "Global",
+    "def_zh": "受光面背向镜头，只照亮远离镜头的一侧脸颊，使脸显瘦、阴影面积大；适合戏剧性或忧郁肖像。",
+    "def_en": "The lit side is turned away from camera so only the far cheek is illuminated, narrowing the face and increasing shadow; it suits dramatic, introspective portraits.",
+    "cues": [
+      "far cheek lit",
+      "narrow face",
+      "large shadow side",
+      "defined jawline",
+      "moody modelling",
+      "single catchlight"
+    ],
+    "refs": [
+      "Rembrandt - Self-Portrait (1659)",
+      "Ingmar Bergman - Winter Light (1963)"
+    ],
+    "prompt": "short lighting portrait, far cheek lit, narrow face, large shadow, introspective mood, large shadow side",
+    "img_q": "short lighting dramatic portrait",
+    "wiki": "",
+    "related": [
+      "broad_lighting",
+      "rembrandt_lighting",
+      "low_key"
+    ],
+    "tags": [
+      "lighting",
+      "portrait",
+      "drama"
+    ]
+  },
+  {
+    "id": "a13_clamshell_lighting",
+    "en": "Clamshell lighting",
+    "zh": "蚌壳光",
+    "aliases": [
+      "clam shell",
+      "beauty lighting"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Studio light",
+    "era": "beauty photography, mid-20th c.",
+    "origin": "Global",
+    "def_zh": "上下两片大型柔光呈蚌壳状夹住主体，几乎消除阴影，皮肤通透、眼神光成双；是美妆与静物摄影的经典布光。",
+    "def_en": "Large sources above and below the subject form a clamshell, nearly eliminating shadow and giving translucent skin and double catchlights; a beauty and still-life standard.",
+    "cues": [
+      "top and bottom fill",
+      "almost no shadow",
+      "double catchlight",
+      "glowing skin",
+      "even highlights",
+      "clean beauty"
+    ],
+    "refs": [
+      "Irving Penn - beauty photographs (1950s)",
+      "Richard Avedon - Audrey Hepburn (1955)"
+    ],
+    "prompt": "clamshell beauty lighting, top and bottom softboxes, even skin, double catchlight, clean makeup, top and bottom fill",
+    "img_q": "clamshell beauty lighting",
+    "wiki": "",
+    "related": [
+      "butterfly_lighting",
+      "softbox_light",
+      "high_key"
+    ],
+    "tags": [
+      "lighting",
+      "beauty",
+      "studio"
+    ]
+  },
+  {
+    "id": "a13_uplighting",
+    "en": "Uplighting",
+    "zh": "上射光",
+    "aliases": [
+      "up light",
+      "wall wash"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Theatrical light",
+    "era": "stage and architectural lighting, 20th c.",
+    "origin": "Global",
+    "def_zh": "灯具置于地面或低处向上投射，洗亮墙面、树冠或舞台背景，形成由下而上的亮度渐变；在建筑与现场演出中制造体积与仪式感。",
+    "def_en": "Fixtures placed low throw light upward across walls, trees or stage backs, creating a bottom-up brightness gradient; it adds volume and ceremony in architecture and live performance.",
+    "cues": [
+      "bottom-up gradient",
+      "glowing wall",
+      "vertical beams",
+      "dramatic pillars",
+      "silhouetted objects",
+      "coloured wash"
+    ],
+    "refs": [
+      "Roger Corman - The Pit and the Pendulum (1961)",
+      "Tim Burton - Batman Returns (1992)"
+    ],
+    "prompt": "uplighting architecture, bottom-up glow, vertical light beams, dramatic columns, coloured wash, night, bottom-up gradient, glowing wall",
+    "img_q": "uplighting building facade",
+    "wiki": "",
+    "related": [
+      "underlighting",
+      "gel_lighting",
+      "volumetric_light"
+    ],
+    "tags": [
+      "lighting",
+      "architecture",
+      "theatre"
+    ]
+  },
+  {
+    "id": "a13_underlighting",
+    "en": "Underlighting",
+    "zh": "底光",
+    "aliases": [
+      "under light",
+      "footlight"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Theatrical light",
+    "era": "theatre footlights; horror cinema 1920s-30s",
+    "origin": "Global",
+    "def_zh": "光源从人物下方往上照，颠倒正常阴影方向，使眼窝、鼻孔与下颌出现怪异阴影；舞台与恐怖片中制造不安。",
+    "def_en": "A source below the face reverses normal shadow direction, blacking out eye sockets and casting the jaw upward; stage and horror cinema use it to produce unease.",
+    "cues": [
+      "light from below",
+      "reversed shadows",
+      "glowing chin",
+      "dark eye sockets",
+      "monstrous face",
+      "theatrical unease"
+    ],
+    "refs": [
+      "F. W. Murnau - Nosferatu (1922)",
+      "James Whale - Frankenstein (1931)"
+    ],
+    "prompt": "underlighting horror portrait, light from below, reversed shadows, dark eye sockets, glowing chin, eerie, monstrous face",
+    "img_q": "underlighting horror face",
+    "wiki": "",
+    "related": [
+      "uplighting",
+      "low_key",
+      "chiaroscuro"
+    ],
+    "tags": [
+      "lighting",
+      "horror",
+      "theatre"
+    ]
+  },
+  {
+    "id": "a13_gel_lighting",
+    "en": "Gel lighting",
+    "zh": "色纸光",
+    "aliases": [
+      "colour gel",
+      "colored lighting"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Colour light",
+    "era": "stage lighting gels 19th c.; cinema 1950s onward",
+    "origin": "Global",
+    "def_zh": "在灯具前加彩色滤色片，直接改变光束颜色，可制造高饱和单色或互补色分区；是表现主义与夜店场景的主力。",
+    "def_en": "Coloured filters placed over lamps change the beam itself, producing saturated monochrome or complementary colour zones; the main tool of expressionist and club lighting.",
+    "cues": [
+      "saturated colour wash",
+      "complementary zones",
+      "coloured shadows",
+      "strong magenta or cyan",
+      "coloured skin",
+      "graphic light pools"
+    ],
+    "refs": [
+      "Dario Argento - Suspiria (1977)",
+      "Wong Kar-wai - Fallen Angels (1995)",
+      "Nicolas Winding Refn - Only God Forgives (2013)"
+    ],
+    "prompt": "gel lighting, saturated magenta and cyan wash, complementary colour zones, coloured shadows, expressionist, saturated colour wash",
+    "img_q": "coloured gel lighting portrait",
+    "wiki": "Color gel",
+    "related": [
+      "neon_lighting",
+      "kaleidoscopic_light",
+      "saturated"
+    ],
+    "tags": [
+      "lighting",
+      "colour",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "a13_kaleidoscopic_light",
+    "en": "Kaleidoscopic light",
+    "zh": "万花筒光",
+    "aliases": [
+      "kaleido light",
+      "mirrored light"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Colour light",
+    "era": "psychedelic light shows 1960s; digital era 2000s",
+    "origin": "Global",
+    "def_zh": "通过镜面、棱镜或旋转装置把光线打碎成对称彩色图案，画面不断变化；用于迷幻、MV与沉浸式装置。",
+    "def_en": "Mirrors, prisms or rotating devices fracture light into symmetrical coloured patterns that keep shifting; used in psychedelia, music video and immersive installation.",
+    "cues": [
+      "mirrored symmetry",
+      "fractured colour",
+      "rotating pattern",
+      "saturated shards",
+      "immersive field",
+      "disorientation"
+    ],
+    "refs": [
+      "Gaspar Noe - Enter the Void (2009)",
+      "Stanley Kubrick - 2001: A Space Odyssey (1968)"
+    ],
+    "prompt": "kaleidoscopic light patterns, mirrored symmetry, saturated colour shards, psychedelic, immersive, fractured colour, rotating pattern, saturated shards",
+    "img_q": "kaleidoscope light pattern",
+    "wiki": "Kaleidoscope",
+    "related": [
+      "gel_lighting",
+      "strobe_light",
+      "1960s_psychedelia"
+    ],
+    "tags": [
+      "lighting",
+      "psychedelic",
+      "colour"
+    ]
+  },
+  {
+    "id": "a13_strobe_light",
+    "en": "Strobe light",
+    "zh": "频闪灯光",
+    "aliases": [
+      "strobe",
+      "stroboscopic flash"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Theatrical light",
+    "era": "stroboscope 19th c.; club and concert use 20th c.",
+    "origin": "Global",
+    "def_zh": "高强度瞬间重复闪光，冻结或分解动作，并在视网膜上留下残影；适合舞池、舞台与运动瞬间。",
+    "def_en": "Intense repeated flashes freeze or break movement into discrete poses and leave retinal afterimages; the language of dance floors, stages and athletic instants.",
+    "cues": [
+      "frozen poses",
+      "black gaps between flashes",
+      "afterimage",
+      "high contrast",
+      "club darkness",
+      "kinetic repetition"
+    ],
+    "refs": [
+      "Gaspar Noe - Climax (2018)",
+      "Harmony Korine - Spring Breakers (2012)"
+    ],
+    "prompt": "strobe light club, frozen dance poses, black gaps, afterimage, high contrast, kinetic, frozen poses, black gaps between flashes",
+    "img_q": "strobe light dance club",
+    "wiki": "Strobe light",
+    "related": [
+      "kaleidoscopic_light",
+      "low_key",
+      "motion_blur"
+    ],
+    "tags": [
+      "lighting",
+      "motion",
+      "nightlife"
+    ]
+  },
+  {
+    "id": "a13_light_painting",
+    "en": "Light painting",
+    "zh": "光绘",
+    "aliases": [
+      "light drawing",
+      "light painting photography"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lighting modifiers",
+    "sub": "Long exposure",
+    "era": "developed by Man Ray and Gjon Mili, 1930s-40s",
+    "origin": "Europe / United States",
+    "def_zh": "在长曝光中移动光源或相机，用光的轨迹在空间里作画；结果无法肉眼直接看到，只能在照片中呈现。",
+    "def_en": "A long exposure records a moving light source or camera as trails of light drawn in space; the image exists only in the photograph, not to the naked eye.",
+    "cues": [
+      "luminous trails",
+      "black background",
+      "hand-drawn light lines",
+      "long exposure",
+      "glowing loops",
+      "ghosted figures"
+    ],
+    "refs": [
+      "Pablo Picasso and Gjon Mili - Light Drawing (1949)",
+      "Gjon Mili - Stroboscopic light drawings (1949)",
+      "Eric Staller - Light Drawings (1976-)"
+    ],
+    "prompt": "light painting, luminous trails, long exposure, black background, glowing loops, drawn with light, hand-drawn light lines",
+    "img_q": "light painting long exposure",
+    "wiki": "Light painting",
+    "related": [
+      "long_exposure",
+      "neon_lighting",
+      "motion_blur"
+    ],
+    "tags": [
+      "lighting",
+      "photography",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a13_35mm_format",
+    "en": "35mm format",
+    "zh": "35毫米画幅",
+    "aliases": [
+      "135 format",
+      "full frame"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Lens & camera modifiers",
+    "sub": "Focal length / format",
+    "era": "introduced by Kodak 1934",
+    "origin": "Germany / global",
+    "def_zh": "36×24毫米的胶片画幅，视角接近人眼双眼视野，体积小、机动性强；是纪实摄影与独立电影最普遍的格式。",
+    "def_en": "The 36x24 mm frame, close to the field of human vision and small enough for handheld work; the default format of documentary photography and independent cinema.",
+    "cues": [
+      "3:2 frame",
+      "moderate perspective",
+      "handheld grain",
+      "environmental context",
+      "natural vignette",
+      "documentary immediacy"
+    ],
+    "refs": [
+      "Henri Cartier-Bresson - Behind the Gare Saint-Lazare (1932)",
+      "Robert Frank - The Americans (1958)"
+    ],
+    "prompt": "35mm documentary photograph, 3:2 frame, natural perspective, grainy black and white, street reportage, moderate perspective",
+    "img_q": "35mm street photography",
+    "wiki": "135 film",
+    "related": [
+      "50mm_lens",
+      "35mm_film",
+      "wide_angle"
+    ],
+    "tags": [
+      "lens",
+      "format",
+      "documentary"
+    ]
+  },
+  {
+    "id": "a13_50mm_lens",
+    "en": "50mm lens",
+    "zh": "50毫米镜头",
+    "aliases": [
+      "normal lens",
+      "standard lens",
+      "nifty fifty"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Focal length",
+    "era": "standardised with 35mm photography, 20th c.",
+    "origin": "Global",
+    "def_zh": "视角约46度、透视接近人眼的所谓标准镜头，不夸张不压缩；适合街头、环境人像与自然主义叙事。",
+    "def_en": "A roughly 46-degree field that matches human perspective without wide exaggeration or telephoto compression; suited to street, environmental portrait and naturalistic storytelling.",
+    "cues": [
+      "natural perspective",
+      "46-degree field",
+      "moderate compression",
+      "honest proportions",
+      "handheld scale",
+      "environment included"
+    ],
+    "refs": [
+      "Henri Cartier-Bresson - Rue Mouffetard (1954)",
+      "Robert Doisneau - The Kiss (1950)"
+    ],
+    "prompt": "50mm natural perspective, street photography, honest proportions, environmental portrait, available light, 46-degree field, moderate compression",
+    "img_q": "50mm street photograph",
+    "wiki": "Normal lens",
+    "related": [
+      "35mm_format",
+      "85mm_lens",
+      "wide_angle"
+    ],
+    "tags": [
+      "lens",
+      "focal-length",
+      "natural"
+    ]
+  },
+  {
+    "id": "a13_85mm_lens",
+    "en": "85mm lens",
+    "zh": "85毫米镜头",
+    "aliases": [
+      "portrait lens",
+      "short telephoto"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Focal length",
+    "era": "portrait photography standard, mid-20th c.",
+    "origin": "Global",
+    "def_zh": "轻量中长焦，视角约28度，能在不压迫被摄者的情况下压缩背景、柔化透视；是人像摄影的经典焦距。",
+    "def_en": "A short telephoto around 28 degrees that compresses background and flatters facial perspective while keeping comfortable working distance; the classic portrait focal length.",
+    "cues": [
+      "28-degree field",
+      "compressed background",
+      "flattering face",
+      "shallow depth",
+      "comfortable distance",
+      "creamy bokeh"
+    ],
+    "refs": [
+      "Steve McCurry - Afghan Girl (1984)",
+      "Irving Penn - portraits (1950s-1970s)"
+    ],
+    "prompt": "85mm portrait, compressed background, shallow depth of field, flattering perspective, creamy bokeh, natural light, 28-degree field",
+    "img_q": "85mm portrait photograph",
+    "wiki": "",
+    "related": [
+      "bokeh",
+      "shallow_depth_of_field",
+      "135mm_lens"
+    ],
+    "tags": [
+      "lens",
+      "portrait",
+      "focal-length"
+    ]
+  },
+  {
+    "id": "a13_135mm_lens",
+    "en": "135mm lens",
+    "zh": "135毫米镜头",
+    "aliases": [
+      "long portrait lens",
+      "medium telephoto"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Focal length",
+    "era": "telephoto photography, 20th c.",
+    "origin": "Global",
+    "def_zh": "长焦端的人像与特写焦距，强烈压缩空间、虚化背景，把主体从环境中剥离；适合情感特写与偷窥感。",
+    "def_en": "A medium telephoto that strongly compresses space and dissolves background into blur, isolating the subject; used for emotional close-ups and a voyeuristic distance.",
+    "cues": [
+      "strong compression",
+      "isolated subject",
+      "heavy background blur",
+      "narrow field",
+      "flattened planes",
+      "distant intimacy"
+    ],
+    "refs": [
+      "Sergio Leone - The Good, the Bad and the Ugly (1966)",
+      "Akira Kurosawa - Ran (1985)"
+    ],
+    "prompt": "135mm telephoto portrait, compressed space, isolated subject, creamy background, cinematic close-up, strong compression, heavy background blur",
+    "img_q": "135mm telephoto portrait",
+    "wiki": "",
+    "related": [
+      "85mm_lens",
+      "telephoto",
+      "bokeh"
+    ],
+    "tags": [
+      "lens",
+      "focal-length",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "a13_wide_angle",
+    "en": "Wide-angle",
+    "zh": "广角",
+    "aliases": [
+      "wide lens",
+      "short lens"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Focal length",
+    "era": "photographic optics, 20th c.",
+    "origin": "Global",
+    "def_zh": "约24–35毫米的短焦距，视野宽、近大远小明显，能同时容纳主体与环境；常用于建筑、街拍与空间叙事。",
+    "def_en": "A short focal length around 24-35 mm with a broad field and exaggerated near-far scale, fitting subject and environment together; used for architecture, street and spatial storytelling.",
+    "cues": [
+      "broad field",
+      "exaggerated foreground",
+      "deep space",
+      "converging lines",
+      "environmental context",
+      "expansive interior"
+    ],
+    "refs": [
+      "Orson Welles - Citizen Kane (1941)",
+      "Terrence Malick - The Tree of Life (2011)"
+    ],
+    "prompt": "wide-angle interior, exaggerated foreground, deep space, converging lines, environmental portrait, cinematic, broad field, environmental context",
+    "img_q": "wide angle architectural interior",
+    "wiki": "Wide-angle lens",
+    "related": [
+      "ultra_wide",
+      "deep_focus",
+      "35mm_format"
+    ],
+    "tags": [
+      "lens",
+      "focal-length",
+      "space"
+    ]
+  },
+  {
+    "id": "a13_ultra_wide",
+    "en": "Ultra-wide",
+    "zh": "超广角",
+    "aliases": [
+      "ultra wide angle",
+      "UWA"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Focal length",
+    "era": "optical design, mid-20th c.",
+    "origin": "Global",
+    "def_zh": "焦距短于18毫米，边缘透视被剧烈拉伸，前景物体显得巨大，地平线易弯曲；制造沉浸、眩晕或压迫。",
+    "def_en": "A focal length shorter than about 18 mm stretches edge perspective, enlarges foreground objects and bends horizons; it produces immersion, vertigo or pressure.",
+    "cues": [
+      "extreme foreground",
+      "stretched edges",
+      "curved horizon",
+      "vast field",
+      "distorted scale",
+      "immersive space"
+    ],
+    "refs": [
+      "Godfrey Reggio - Koyaanisqatsi (1982)",
+      "Gaspar Noe - Enter the Void (2009)"
+    ],
+    "prompt": "ultra wide angle, extreme foreground, stretched edges, curved horizon, immersive distorted space, cinematic, vast field",
+    "img_q": "ultra wide angle architecture",
+    "wiki": "Ultra wide angle lens",
+    "related": [
+      "wide_angle",
+      "fisheye",
+      "dutch_angle"
+    ],
+    "tags": [
+      "lens",
+      "focal-length",
+      "distortion"
+    ]
+  },
+  {
+    "id": "a13_fisheye",
+    "en": "Fisheye",
+    "zh": "鱼眼镜头",
+    "aliases": [
+      "fish eye",
+      "fisheye lens"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "fisheye lens patented 1906; popularised 1960s",
+    "origin": "Global",
+    "def_zh": "视角可达180度的极端广角，直线被弯成弧线，画面呈圆形或桶形；用于滑板、音乐视频与夸张主观视角。",
+    "def_en": "An extreme wide lens reaching 180 degrees that bends every straight line into an arc, producing a circular or full-frame barrel image; used in skate, music video and exaggerated POV.",
+    "cues": [
+      "180-degree field",
+      "curved straight lines",
+      "barrel distortion",
+      "circular vignette",
+      "huge centre foreground",
+      "playful disorientation"
+    ],
+    "refs": [
+      "Hype Williams - music videos (1990s)",
+      "Terry Gilliam - Fear and Loathing in Las Vegas (1998)"
+    ],
+    "prompt": "fisheye lens, curved lines, 180-degree field, barrel distortion, exaggerated centre, skate video, curved straight lines",
+    "img_q": "fisheye skate photo",
+    "wiki": "Fisheye lens",
+    "related": [
+      "ultra_wide",
+      "dutch_angle",
+      "action_camera"
+    ],
+    "tags": [
+      "lens",
+      "distortion",
+      "music-video"
+    ]
+  },
+  {
+    "id": "a13_telephoto",
+    "en": "Telephoto",
+    "zh": "长焦",
+    "aliases": [
+      "tele lens",
+      "long lens"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Focal length",
+    "era": "telephoto design, 19th-20th c.",
+    "origin": "Global",
+    "def_zh": "远摄镜头压缩前后景距离，把远处物体拉近并虚化背景，视角窄；适合野生动物、体育与孤独的人物。",
+    "def_en": "A long lens narrows the field, pulls distant subjects close and compresses foreground and background into stacked planes; used for wildlife, sport and isolated figures.",
+    "cues": [
+      "narrow field",
+      "stacked planes",
+      "compressed distance",
+      "background blur",
+      "distant subject",
+      "heat shimmer"
+    ],
+    "refs": [
+      "Akira Kurosawa - Seven Samurai (1954)",
+      "Sergio Leone - Once Upon a Time in the West (1968)"
+    ],
+    "prompt": "telephoto compression, stacked planes, distant subject, narrow field, heat shimmer, cinematic landscape, compressed distance, background blur",
+    "img_q": "telephoto compressed landscape",
+    "wiki": "Telephoto lens",
+    "related": [
+      "135mm_lens",
+      "shallow_depth_of_field",
+      "bokeh"
+    ],
+    "tags": [
+      "lens",
+      "focal-length",
+      "compression"
+    ]
+  },
+  {
+    "id": "a13_macro",
+    "en": "Macro",
+    "zh": "微距",
+    "aliases": [
+      "macro photography",
+      "close-up lens"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "scientific and nature photography, early 20th c.",
+    "origin": "Global",
+    "def_zh": "以1:1或更高放大倍率记录微小主体，景深极浅，纹理、绒毛与水滴被放大；用于自然、珠宝与皮肤细节。",
+    "def_en": "A lens reproducing subjects at 1:1 or greater magnification with razor-thin depth of field, exposing texture, hairs and droplets; used in nature, jewellery and skin detail.",
+    "cues": [
+      "1:1 magnification",
+      "razor-thin focus",
+      "extreme texture",
+      "water droplets",
+      "insect anatomy",
+      "soft background"
+    ],
+    "refs": [
+      "Karl Blossfeldt - Urformen der Kunst (1928)",
+      "Robert Mapplethorpe - flower photographs (1980s)"
+    ],
+    "prompt": "macro photography, insect detail, water droplets, extreme texture, shallow focus, natural light, 1:1 magnification, razor-thin focus",
+    "img_q": "macro insect close-up",
+    "wiki": "Macro photography",
+    "related": [
+      "shallow_depth_of_field",
+      "photomicrography",
+      "bokeh"
+    ],
+    "tags": [
+      "lens",
+      "detail",
+      "nature"
+    ]
+  },
+  {
+    "id": "a13_tilt_shift",
+    "en": "Tilt-shift",
+    "zh": "移轴",
+    "aliases": [
+      "tilt shift",
+      "miniature faking"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "view camera movements 19th c.; miniature effect popularised 2000s",
+    "origin": "Global",
+    "def_zh": "镜头可平移或倾斜以校正透视，或反向倾斜焦平面制造微缩模型效果；常见于建筑摄影与城市俯瞰。",
+    "def_en": "A lens that shifts to correct converging verticals or tilts the focus plane to make real scenes look like miniatures; common in architecture and aerial city views.",
+    "cues": [
+      "selective focus band",
+      "miniature scale",
+      "tilted focus plane",
+      "corrected verticals",
+      "toy-like city",
+      "sharp strip across frame"
+    ],
+    "refs": [
+      "Olivo Barbieri - site specific (2003-)",
+      "Vincent Laforet - tilt-shift aerial series (2000s)"
+    ],
+    "prompt": "tilt-shift aerial city, miniature effect, selective focus band, toy-like buildings, sharp strip, miniature scale, tilted focus plane",
+    "img_q": "tilt shift miniature city",
+    "wiki": "Tilt-shift photography",
+    "related": [
+      "shallow_depth_of_field",
+      "drone_aerial",
+      "isometric_render"
+    ],
+    "tags": [
+      "lens",
+      "architecture",
+      "miniature"
+    ]
+  },
+  {
+    "id": "a13_anamorphic",
+    "en": "Anamorphic",
+    "zh": "变形宽银幕",
+    "aliases": [
+      "anamorphic widescreen",
+      "scope"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "CinemaScope, 1953",
+    "origin": "Hollywood / global",
+    "def_zh": "通过变形镜头把宽画面挤压到胶片上，产生2.39:1画幅、椭圆散景与水平拉丝光晕；是电影感的重要符号。",
+    "def_en": "Anamorphic optics squeeze a wide image onto the negative, yielding a 2.39:1 frame, oval bokeh and horizontal streak flares; a key signifier of cinematic scale.",
+    "cues": [
+      "2.39:1 frame",
+      "oval bokeh",
+      "horizontal blue flare",
+      "wide establishing scale",
+      "close-up intimacy",
+      "subtle edge distortion"
+    ],
+    "refs": [
+      "Ridley Scott - Blade Runner (1982)",
+      "Ridley Scott - Alien (1979)"
+    ],
+    "prompt": "anamorphic widescreen, 2.39:1 frame, oval bokeh, horizontal lens flare, cinematic close-up, sci-fi, horizontal blue flare",
+    "img_q": "anamorphic lens flare film still",
+    "wiki": "Anamorphic format",
+    "related": [
+      "lens_flare",
+      "bokeh",
+      "70mm_film"
+    ],
+    "tags": [
+      "lens",
+      "cinema",
+      "widescreen"
+    ]
+  },
+  {
+    "id": "a13_lens_flare",
+    "en": "Lens flare",
+    "zh": "镜头光晕",
+    "aliases": [
+      "flare",
+      "lens glare"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "photographic optics; stylised from 1960s onward",
+    "origin": "Global",
+    "def_zh": "强光在镜片间反射形成的鬼影、光斑或条状耀斑，会降低局部对比；可制造真实、怀旧或科幻感。",
+    "def_en": "Internal reflections of a bright source produce ghosts, veiling glare or streaks that lower local contrast; used for realism, nostalgia or science-fiction spectacle.",
+    "cues": [
+      "ghost images",
+      "veiling glare",
+      "streak flare",
+      "rainbow artefacts",
+      "washed contrast",
+      "sun in frame"
+    ],
+    "refs": [
+      "J. J. Abrams - Star Trek (2009)",
+      "Steven Spielberg - Close Encounters of the Third Kind (1977)"
+    ],
+    "prompt": "lens flare, ghost images, horizontal streaks, veiling glare, sun in frame, cinematic backlight, streak flare",
+    "img_q": "lens flare sunlight",
+    "wiki": "Lens flare",
+    "related": [
+      "anamorphic",
+      "backlight",
+      "chromatic_aberration"
+    ],
+    "tags": [
+      "lens",
+      "optics",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "a13_bokeh",
+    "en": "Bokeh",
+    "zh": "散景",
+    "aliases": [
+      "boke",
+      "blur circles"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "Japanese term popularised in 1990s photography",
+    "origin": "Japan / global",
+    "def_zh": "焦点之外的光点因镜头光圈形状而变成柔和圆盘或光斑，其质感取决于光圈叶片与像差；用于分离主体与营造梦幻。",
+    "def_en": "Out-of-focus points of light become soft discs whose shape and texture depend on aperture blades and aberrations; bokeh separates subjects and creates dreaminess.",
+    "cues": [
+      "round blur discs",
+      "creamy falloff",
+      "specular highlights",
+      "isolated subject",
+      "night light balls",
+      "soap-bubble optics"
+    ],
+    "refs": [
+      "Wong Kar-wai - Chungking Express (1994)",
+      "Stanley Kubrick - Barry Lyndon (1975)",
+      "Saul Leiter - Early Color (1950s-1960s)"
+    ],
+    "prompt": "creamy bokeh, round blur discs, night city lights, shallow focus, dreamy atmosphere, 85mm, creamy falloff",
+    "img_q": "bokeh night lights",
+    "wiki": "Bokeh",
+    "related": [
+      "shallow_depth_of_field",
+      "lens_flare",
+      "macro"
+    ],
+    "tags": [
+      "lens",
+      "blur",
+      "aesthetic"
+    ]
+  },
+  {
+    "id": "a13_shallow_depth_of_field",
+    "en": "Shallow depth of field",
+    "zh": "浅景深",
+    "aliases": [
+      "shallow DOF",
+      "thin focus"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "cinema and photography, 20th c.",
+    "origin": "Global",
+    "def_zh": "只有极窄的一段距离清晰，前后迅速虚化，引导视线并压缩空间；人像与电影特写的常用手段。",
+    "def_en": "Only a thin slice of distance stays sharp while foreground and background dissolve, directing attention and compressing space; standard for portraits and cinematic close-ups.",
+    "cues": [
+      "thin focus plane",
+      "blurred foreground",
+      "creamy background",
+      "isolated eyes",
+      "soft falloff",
+      "intimate scale"
+    ],
+    "refs": [
+      "Wong Kar-wai - In the Mood for Love (2000)",
+      "Sofia Coppola - Lost in Translation (2003)"
+    ],
+    "prompt": "shallow depth of field, thin focus plane, blurred background, sharp eyes, intimate portrait, cinematic, blurred foreground",
+    "img_q": "shallow depth of field portrait",
+    "wiki": "Depth of field",
+    "related": [
+      "bokeh",
+      "85mm_lens",
+      "deep_focus"
+    ],
+    "tags": [
+      "lens",
+      "focus",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "a13_deep_focus",
+    "en": "Deep focus",
+    "zh": "深焦",
+    "aliases": [
+      "deep focus cinematography",
+      "pan focus"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "developed in 1930s-40s Hollywood and French cinema",
+    "origin": "Hollywood / France",
+    "def_zh": "从前景到远景都保持清晰，让多个平面同时叙事，强调空间关系与社会环境；是雷诺阿、威尔斯式的场面调度。",
+    "def_en": "Foreground, middle ground and background stay sharp simultaneously so several planes can act at once; it emphasises spatial and social relationships in Renoir and Welles.",
+    "cues": [
+      "everything sharp",
+      "layered planes",
+      "wide lens",
+      "small aperture",
+      "deep space",
+      "multiple actions"
+    ],
+    "refs": [
+      "Orson Welles - Citizen Kane (1941)",
+      "Jean Renoir - The Rules of the Game (1939)"
+    ],
+    "prompt": "deep focus cinematography, everything sharp, layered planes, wide lens, small aperture, staged action, deep space",
+    "img_q": "deep focus film still",
+    "wiki": "Deep focus",
+    "related": [
+      "wide_angle",
+      "deep_staging",
+      "shallow_depth_of_field"
+    ],
+    "tags": [
+      "lens",
+      "focus",
+      "cinema"
+    ]
+  },
+  {
+    "id": "a13_motion_blur",
+    "en": "Motion blur",
+    "zh": "运动模糊",
+    "aliases": [
+      "movement blur",
+      "shutter drag"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Exposure",
+    "era": "photographic shutter, 19th-20th c.",
+    "origin": "Global",
+    "def_zh": "快门开启期间主体或相机移动，形成方向性拖影，保留速度感；可表现奔跑、车流或时间流逝。",
+    "def_en": "Movement during the open shutter leaves directional streaks that retain speed; it conveys running, traffic, dance or the passage of time.",
+    "cues": [
+      "directional streaks",
+      "ghosted limbs",
+      "speed lines",
+      "soft edges",
+      "kinetic energy",
+      "smear"
+    ],
+    "refs": [
+      "Jacques Henri Lartigue - Grand Prix (1912)",
+      "Akira Kurosawa - Seven Samurai (1954)"
+    ],
+    "prompt": "motion blur, directional streaks, running figure, speed lines, kinetic energy, long shutter, ghosted limbs, soft edges",
+    "img_q": "motion blur running figure",
+    "wiki": "Motion blur",
+    "related": [
+      "long_exposure",
+      "strobe_light"
+    ],
+    "tags": [
+      "lens",
+      "movement",
+      "time"
+    ]
+  },
+  {
+    "id": "a13_long_exposure",
+    "en": "Long exposure",
+    "zh": "长曝光",
+    "aliases": [
+      "slow shutter",
+      "time exposure"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Exposure",
+    "era": "photographic practice, 19th c. onward",
+    "origin": "Global",
+    "def_zh": "以数秒至数小时曝光累积光线，把海浪、云、车流变成丝绸或光轨，把移动人物抹去；制造静谧与时间感。",
+    "def_en": "Seconds to hours of accumulated light turn waves, clouds and traffic into silk or trails and erase moving figures; it produces stillness and visible time.",
+    "cues": [
+      "silky water",
+      "streaked clouds",
+      "light trails",
+      "empty scene",
+      "smooth gradients",
+      "star trails"
+    ],
+    "refs": [
+      "Hiroshi Sugimoto - Seascapes (1980-)",
+      "Michael Kenna - seascapes (1980s-)"
+    ],
+    "prompt": "long exposure seascape, silky water, streaked clouds, smooth horizon, minimal, black and white, light trails",
+    "img_q": "long exposure seascape",
+    "wiki": "Long-exposure photography",
+    "related": [
+      "light_painting",
+      "motion_blur",
+      "astrophotography"
+    ],
+    "tags": [
+      "lens",
+      "time",
+      "minimal"
+    ]
+  },
+  {
+    "id": "a13_double_exposure",
+    "en": "Double exposure",
+    "zh": "双重曝光",
+    "aliases": [
+      "multiple exposure",
+      "superimposition"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Exposure",
+    "era": "early photography, 1860s onward; avant-garde 1920s",
+    "origin": "Global",
+    "def_zh": "在同一画面上叠加两次或多次曝光，让形象半透明地共存；用于梦境、记忆与心理肖像。",
+    "def_en": "Two or more exposures are layered on one frame so images coexist translucently; used for dreams, memory and psychological portraiture.",
+    "cues": [
+      "translucent overlap",
+      "ghosted figure",
+      "double outline",
+      "dream logic",
+      "low contrast blend",
+      "symbolic juxtaposition"
+    ],
+    "refs": [
+      "Maya Deren - Meshes of the Afternoon (1943)",
+      "Jerry Uelsmann - Untitled (1960s-1970s)"
+    ],
+    "prompt": "double exposure portrait, translucent overlap, ghosted figure, dream logic, symbolic landscape, experimental, double outline, low contrast blend",
+    "img_q": "double exposure portrait",
+    "wiki": "Multiple exposure",
+    "related": [
+      "long_exposure",
+      "surrealism",
+      "collage"
+    ],
+    "tags": [
+      "technique",
+      "exposure",
+      "surreal"
+    ]
+  },
+  {
+    "id": "a13_pinhole",
+    "en": "Pinhole",
+    "zh": "针孔摄影",
+    "aliases": [
+      "pinhole camera",
+      "camera obscura image"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "camera obscura known since antiquity; photographic 1850s",
+    "origin": "Global",
+    "def_zh": "没有镜头的极小孔成像，景深极大但边缘失光、画面柔软，曝光时间长；带来朴素、时间性与手工感。",
+    "def_en": "A tiny aperture without a lens yields enormous depth of field, soft edges and vignetting with very long exposures; the result feels handmade, humble and time-bound.",
+    "cues": [
+      "infinite depth",
+      "soft focus",
+      "heavy vignette",
+      "long exposure",
+      "dreamy blur",
+      "monochrome tonality"
+    ],
+    "refs": [
+      "Abelardo Morell - Camera Obscura (1990s)",
+      "Ruth Thorne-Thomsen - pinhole photographs (1970s-)"
+    ],
+    "prompt": "pinhole photograph, soft focus, heavy vignette, long exposure, dreamy landscape, handmade, infinite depth, dreamy blur",
+    "img_q": "pinhole camera photograph",
+    "wiki": "Pinhole camera",
+    "related": [
+      "long_exposure",
+      "toy_camera",
+      "softbox_light"
+    ],
+    "tags": [
+      "technique",
+      "optics",
+      "lo-fi"
+    ]
+  },
+  {
+    "id": "a13_toy_camera",
+    "en": "Toy camera",
+    "zh": "玩具相机",
+    "aliases": [
+      "Lomography",
+      "plastic camera"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "Lomography movement, 1990s",
+    "origin": "Austria / global",
+    "def_zh": "塑料镜头的廉价相机，边缘模糊、暗角重、色彩偏移、漏光；其缺陷被Lomography转化为风格。",
+    "def_en": "Cheap plastic-lens cameras produce soft corners, heavy vignetting, colour shifts and light leaks; Lomography turned these defects into a deliberate style.",
+    "cues": [
+      "plastic blur",
+      "strong vignette",
+      "colour shift",
+      "light leaks",
+      "saturated contrast",
+      "imperfect framing"
+    ],
+    "refs": [
+      "Lomographic Society - LC-A (1984)",
+      "David Burnett - Holga photographs (2000s)"
+    ],
+    "prompt": "toy camera photo, plastic lens blur, heavy vignette, light leaks, saturated colour shift, lo-fi, plastic blur",
+    "img_q": "toy camera lomography photo",
+    "wiki": "Lomography",
+    "related": [
+      "pinhole",
+      "cross_processing",
+      "film_grain"
+    ],
+    "tags": [
+      "technique",
+      "lo-fi",
+      "analog"
+    ]
+  },
+  {
+    "id": "a13_drone_aerial",
+    "en": "Drone aerial",
+    "zh": "无人机航拍",
+    "aliases": [
+      "UAV photography",
+      "aerial drone shot"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Camera type",
+    "era": "consumer drones 2010s",
+    "origin": "Global",
+    "def_zh": "小型多旋翼携带相机升至空中，提供垂直俯视或高位斜视，画面几何化、尺度感强；用于风景、城市与战场。",
+    "def_en": "A small multirotor lifts a camera for top-down or high oblique views, turning the world into geometry and emphasising scale; used for landscape, city and battlefield imagery.",
+    "cues": [
+      "top-down view",
+      "geometric patterns",
+      "high oblique",
+      "tiny figures",
+      "smooth horizon",
+      "vast scale"
+    ],
+    "refs": [
+      "Yann Arthus-Bertrand - Earth from Above (1999)",
+      "Edward Burtynsky - aerial mine photographs (2000s)"
+    ],
+    "prompt": "aerial drone view, top-down geometry, tiny figures, vast landscape, high altitude, crisp detail, top-down view",
+    "img_q": "aerial drone landscape",
+    "wiki": "Aerial photography",
+    "related": [
+      "satellite_imagery",
+      "birds_eye_view",
+      "tilt_shift"
+    ],
+    "tags": [
+      "camera",
+      "aerial",
+      "scale"
+    ]
+  },
+  {
+    "id": "a13_action_camera",
+    "en": "Action camera",
+    "zh": "运动相机",
+    "aliases": [
+      "GoPro shot",
+      "POV action cam"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Camera type",
+    "era": "GoPro launched 2004",
+    "origin": "United States / global",
+    "def_zh": "超广角、小传感器、坚固防抖的随身相机，贴近主体拍摄，边缘畸变明显；制造第一人称速度与沉浸。",
+    "def_en": "A rugged, ultra-wide, small-sensor camera mounted close to the action, with strong edge distortion; it produces first-person speed and immersion.",
+    "cues": [
+      "ultra-wide POV",
+      "edge distortion",
+      "horizon tilt",
+      "water droplets",
+      "fast motion",
+      "deep focus"
+    ],
+    "refs": [
+      "GoPro - Hero camera (2004-)",
+      "Felix Baumgartner - Red Bull Stratos (2012)"
+    ],
+    "prompt": "action camera POV, ultra wide, edge distortion, fast motion, water spray, immersive, ultra-wide POV, horizon tilt",
+    "img_q": "GoPro action POV",
+    "wiki": "Action camera",
+    "related": [
+      "fisheye",
+      "pov_shot",
+      "motion_blur"
+    ],
+    "tags": [
+      "camera",
+      "pov",
+      "sport"
+    ]
+  },
+  {
+    "id": "a13_dashcam",
+    "en": "Dashcam",
+    "zh": "行车记录仪",
+    "aliases": [
+      "dash camera",
+      "car cam"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Camera type",
+    "era": "consumer dashcams 2000s; viral 2010s",
+    "origin": "Russia / global",
+    "def_zh": "固定在挡风玻璃上的广角低清摄像头，视角固定、带时间戳与压缩噪点；常用于事故影像与伪纪录片恐怖。",
+    "def_en": "A wide, low-resolution camera fixed to a windscreen with a locked viewpoint, timestamp and compression noise; used for accident footage and found-footage horror.",
+    "cues": [
+      "fixed windscreen view",
+      "wide lens",
+      "timestamp overlay",
+      "low resolution",
+      "night noise",
+      "road perspective"
+    ],
+    "refs": [
+      "Rob Savage - Dashcam (2021)",
+      "Russian dashcam videos (2010s)"
+    ],
+    "prompt": "dashcam footage, windscreen view, timestamp, low resolution, night road, compressed video, fixed windscreen view, wide lens",
+    "img_q": "dashcam road footage",
+    "wiki": "Dashcam",
+    "related": [
+      "cctv",
+      "webcam"
+    ],
+    "tags": [
+      "camera",
+      "footage",
+      "vernacular"
+    ]
+  },
+  {
+    "id": "a13_cctv",
+    "en": "CCTV",
+    "zh": "监控摄像头影像",
+    "aliases": [
+      "security camera",
+      "surveillance footage"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Camera type",
+    "era": "surveillance systems, mid-20th c. onward",
+    "origin": "Global",
+    "def_zh": "固定高位的安防摄像机，广角、低帧率、黑白或偏绿，带时间码与噪点；制造被监视与冷感。",
+    "def_en": "A fixed high-angle security camera with wide lens, low frame rate, monochrome or green cast, timecode and noise; it signals surveillance and cold detachment.",
+    "cues": [
+      "high angle",
+      "wide distortion",
+      "timecode",
+      "grainy monochrome",
+      "low frame rate",
+      "cold distance"
+    ],
+    "refs": [
+      "Michael Haneke - Benny's Video (1992)",
+      "Big Brother - reality television (1999-)"
+    ],
+    "prompt": "CCTV surveillance footage, high angle, timecode, grainy monochrome, cold distance, security camera, wide distortion, low frame rate",
+    "img_q": "CCTV surveillance view",
+    "wiki": "Closed-circuit television",
+    "related": [
+      "dashcam",
+      "webcam",
+      "night_vision"
+    ],
+    "tags": [
+      "camera",
+      "surveillance",
+      "footage"
+    ]
+  },
+  {
+    "id": "a13_webcam",
+    "en": "Webcam",
+    "zh": "网络摄像头",
+    "aliases": [
+      "web camera",
+      "laptop cam"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Camera type",
+    "era": "commercial webcams 1990s; streaming 2000s",
+    "origin": "Global",
+    "def_zh": "笔记本或外置摄像头的正面低清画面，压缩块、延迟与广角畸变明显；是视频会议、直播与桌面恐怖片的视觉。",
+    "def_en": "A low-resolution frontal feed from a laptop or external camera, marked by compression blocks, delay and wide-angle distortion; the look of video calls, streaming and desktop horror.",
+    "cues": [
+      "frontal eye-level view",
+      "low resolution",
+      "compression blocks",
+      "flat room light",
+      "short delay",
+      "domestic background"
+    ],
+    "refs": [
+      "Unfriended (2014)",
+      "Host (2020)"
+    ],
+    "prompt": "webcam footage, frontal view, low resolution, compression artifacts, domestic room, screen life, frontal eye-level view",
+    "img_q": "webcam video call",
+    "wiki": "Webcam",
+    "related": [
+      "cctv",
+      "dashcam",
+      "vhs"
+    ],
+    "tags": [
+      "camera",
+      "internet",
+      "footage"
+    ]
+  },
+  {
+    "id": "a13_night_vision",
+    "en": "Night vision",
+    "zh": "夜视",
+    "aliases": [
+      "night vision goggles",
+      "image intensifier"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Imaging",
+    "era": "military development 1940s-60s",
+    "origin": "Global",
+    "def_zh": "图像增强器把微弱星光放大约数万倍，画面呈绿色、带噪点与光晕，中心清晰边缘模糊；用于军事与恐怖主观镜头。",
+    "def_en": "An image intensifier amplifies starlight tens of thousands of times, producing a green, grainy image with bloom and soft edges; used for military and horror subjective views.",
+    "cues": [
+      "green monochrome",
+      "grainy image",
+      "blooming highlights",
+      "circular vignette",
+      "low light",
+      "goggle frame"
+    ],
+    "refs": [
+      "Jonathan Demme - The Silence of the Lambs (1991)",
+      "Kathryn Bigelow - Zero Dark Thirty (2012)"
+    ],
+    "prompt": "night vision green, grainy low light, blooming highlights, circular vignette, military POV, green monochrome, grainy image",
+    "img_q": "night vision green footage",
+    "wiki": "Night vision",
+    "related": [
+      "thermal_imaging",
+      "infrared_photography",
+      "cctv"
+    ],
+    "tags": [
+      "imaging",
+      "military",
+      "night"
+    ]
+  },
+  {
+    "id": "a13_thermal_imaging",
+    "en": "Thermal imaging",
+    "zh": "热成像",
+    "aliases": [
+      "thermography",
+      "infrared thermal"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Imaging",
+    "era": "thermography 19th c.; military thermal 1950s-60s",
+    "origin": "Global",
+    "def_zh": "探测红外热辐射并映射为伪彩色，温度越高越亮，细节少而团块化；用于夜战、搜救与掠食者主观视角。",
+    "def_en": "Infrared heat radiation is mapped to false colour, with hotter areas brighter and detail reduced to soft blobs; used for night combat, rescue and predator POV.",
+    "cues": [
+      "false-colour heat",
+      "soft blobs",
+      "hot white figures",
+      "cold blue background",
+      "low detail",
+      "predator vision"
+    ],
+    "refs": [
+      "John McTiernan - Predator (1987)",
+      "FLIR thermal cameras (1960s-)"
+    ],
+    "prompt": "thermal imaging, false colour heat, glowing white figures, cold background, low detail, predator POV, false-colour heat",
+    "img_q": "thermal camera heat image",
+    "wiki": "Thermography",
+    "related": [
+      "night_vision",
+      "infrared_photography",
+      "x_ray_imaging"
+    ],
+    "tags": [
+      "imaging",
+      "heat",
+      "military"
+    ]
+  },
+  {
+    "id": "a13_infrared_photography",
+    "en": "Infrared photography",
+    "zh": "红外摄影",
+    "aliases": [
+      "IR photography",
+      "Aerochrome"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Imaging",
+    "era": "infrared plates 1910s; Kodak Aerochrome 1940s",
+    "origin": "Global",
+    "def_zh": "记录近红外波段，健康植被变白、天空变深、皮肤透亮，色彩关系被彻底改写；可制造异世界与伪科学感。",
+    "def_en": "Near-infrared light turns healthy foliage white, skies dark and skin translucent, rewriting normal colour relationships; it creates otherworldly or pseudoscientific imagery.",
+    "cues": [
+      "white foliage",
+      "dark sky",
+      "translucent skin",
+      "false pink",
+      "high contrast",
+      "dreamlike landscape"
+    ],
+    "refs": [
+      "Richard Mosse - Infra (2011)",
+      "Kodak - Aerochrome film (1940s-2009)"
+    ],
+    "prompt": "infrared photography, white foliage, dark sky, false pink, dreamlike landscape, surreal, translucent skin, high contrast",
+    "img_q": "infrared landscape photography",
+    "wiki": "Infrared photography",
+    "related": [
+      "ultraviolet_photography",
+      "thermal_imaging",
+      "surrealism"
+    ],
+    "tags": [
+      "imaging",
+      "science",
+      "surreal"
+    ]
+  },
+  {
+    "id": "a13_ultraviolet_photography",
+    "en": "Ultraviolet photography",
+    "zh": "紫外摄影",
+    "aliases": [
+      "UV photography",
+      "fluorescence photography"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Imaging",
+    "era": "scientific photography, early 20th c.",
+    "origin": "Global",
+    "def_zh": "记录紫外线激发或反射，捕捉肉眼不可见的荧光、晒斑与花瓣纹路；画面常呈深紫与发光斑块。",
+    "def_en": "Ultraviolet reflectance or fluorescence reveals invisible patterns, sun damage and petal markings; images often glow violet against deep darkness.",
+    "cues": [
+      "violet glow",
+      "fluorescent patterns",
+      "dark background",
+      "invisible detail",
+      "scientific surrealism",
+      "high contrast"
+    ],
+    "refs": [
+      "Bjorn Rorslett - UV nature photography (2000s)",
+      "David Prutchi - Exploring Ultraviolet Photography (2014)"
+    ],
+    "prompt": "ultraviolet photography, violet glow, fluorescent patterns, dark background, invisible detail, scientific, scientific surrealism, high contrast",
+    "img_q": "ultraviolet flower photography",
+    "wiki": "Ultraviolet photography",
+    "related": [
+      "infrared_photography",
+      "x_ray_imaging",
+      "photomicrography"
+    ],
+    "tags": [
+      "imaging",
+      "science",
+      "invisible"
+    ]
+  },
+  {
+    "id": "a13_x_ray_imaging",
+    "en": "X-ray imaging",
+    "zh": "X射线成像",
+    "aliases": [
+      "radiography",
+      "X-ray"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Imaging",
+    "era": "Wilhelm Rontgen, 1895",
+    "origin": "Germany / global",
+    "def_zh": "高能射线穿透软组织，留下骨骼与金属的灰白影像，背景全黑；兼具医学、工业与死亡暗示。",
+    "def_en": "High-energy radiation passes through soft tissue, leaving bones and metal as pale structures on black; it carries medical, industrial and mortal associations.",
+    "cues": [
+      "black background",
+      "bone white",
+      "translucent flesh",
+      "overlapping layers",
+      "clinical detail",
+      "ghostly interior"
+    ],
+    "refs": [
+      "Wilhelm Rontgen - X-ray of Anna Bertha's hand (1895)",
+      "Nick Veasey - X-Ray series (2000s)"
+    ],
+    "prompt": "x-ray image, bone white, black background, translucent flesh, clinical detail, ghostly, overlapping layers, ghostly interior",
+    "img_q": "x-ray skeleton image",
+    "wiki": "X-ray",
+    "related": [
+      "ultraviolet_photography",
+      "thermal_imaging",
+      "blueprint"
+    ],
+    "tags": [
+      "imaging",
+      "medical",
+      "interior"
+    ]
+  },
+  {
+    "id": "a13_satellite_imagery",
+    "en": "Satellite imagery",
+    "zh": "卫星影像",
+    "aliases": [
+      "orbital imagery",
+      "space view"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Imaging",
+    "era": "Landsat 1972; Google Earth 2001",
+    "origin": "Global",
+    "def_zh": "从轨道平台俯拍地表，多光谱合成出大面积色块与几何农田，尺度宏大；用于地图、环境与军事监视。",
+    "def_en": "Orbital sensors photograph the surface and combine multispectral bands into vast colour fields and geometric farmland; used for mapping, environment and military surveillance.",
+    "cues": [
+      "orthographic top-down",
+      "geometric fields",
+      "multispectral colour",
+      "vast scale",
+      "no horizon",
+      "abstract terrain"
+    ],
+    "refs": [
+      "NASA - Blue Marble (1972)",
+      "Google Earth (2001-)"
+    ],
+    "prompt": "satellite view, top-down terrain, geometric farmland, multispectral colour, vast scale, abstract, orthographic top-down, geometric fields",
+    "img_q": "satellite view earth",
+    "wiki": "Satellite imagery",
+    "related": [
+      "drone_aerial",
+      "birds_eye_view",
+      "infrared_photography"
+    ],
+    "tags": [
+      "imaging",
+      "aerial",
+      "scale"
+    ]
+  },
+  {
+    "id": "a13_photomicrography",
+    "en": "Photomicrography",
+    "zh": "显微摄影",
+    "aliases": [
+      "micrograph",
+      "microscope photography"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Imaging",
+    "era": "photographic microscopy, 19th c.",
+    "origin": "Global",
+    "def_zh": "通过显微镜记录细胞、晶体与微生物，尺度极小、结构抽象，常配伪色；把科学图像变成抽象图案。",
+    "def_en": "A camera through a microscope records cells, crystals and microbes at tiny scale, often in false colour; scientific imaging becomes abstract pattern.",
+    "cues": [
+      "extreme magnification",
+      "cellular pattern",
+      "false colour",
+      "shallow focus",
+      "abstract structure",
+      "glowing edges"
+    ],
+    "refs": [
+      "Roman Vishniac - photomicrographs (1950s)",
+      "Nikon Small World competition (1974-)"
+    ],
+    "prompt": "photomicrography, cellular pattern, false colour, extreme magnification, abstract structure, science, shallow focus, glowing edges, high detail",
+    "img_q": "microscope cell photograph",
+    "wiki": "Micrograph",
+    "related": [
+      "macro",
+      "ultraviolet_photography",
+      "x_ray_imaging"
+    ],
+    "tags": [
+      "imaging",
+      "science",
+      "abstract"
+    ]
+  },
+  {
+    "id": "a13_astrophotography",
+    "en": "Astrophotography",
+    "zh": "天文摄影",
+    "aliases": [
+      "deep-sky photography",
+      "astro imaging"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Imaging",
+    "era": "photographic astronomy, 1880s onward",
+    "origin": "Global",
+    "def_zh": "用长曝光、跟踪与叠加记录星云、银河与行星，背景漆黑、光点密集；唤起宇宙尺度与崇高感。",
+    "def_en": "Long exposures, tracking and stacking record nebulae, the Milky Way and planets against black space; the result evokes cosmic scale and the sublime.",
+    "cues": [
+      "black space",
+      "dense star field",
+      "nebula colour",
+      "long exposure",
+      "faint detail",
+      "cosmic scale"
+    ],
+    "refs": [
+      "NASA - Hubble Deep Field (1995)",
+      "E. E. Barnard - Milky Way photographs (1900s)"
+    ],
+    "prompt": "astrophotography, deep sky, dense stars, nebula, black space, long exposure, dense star field, nebula colour",
+    "img_q": "deep sky nebula photograph",
+    "wiki": "Astrophotography",
+    "related": [
+      "long_exposure",
+      "telescope",
+      "satellite_imagery"
+    ],
+    "tags": [
+      "imaging",
+      "space",
+      "sublime"
+    ]
+  },
+  {
+    "id": "a13_endoscopy",
+    "en": "Endoscopy",
+    "zh": "内窥镜影像",
+    "aliases": [
+      "endoscopic view",
+      "probe lens"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Imaging",
+    "era": "medical endoscopy, 19th-20th c.",
+    "origin": "Global",
+    "def_zh": "极小的探头镜头进入人体或机械内部，以广角近距照明拍摄管道内壁，画面圆形、湿润、方向感丧失；用于医学与科幻内部旅程。",
+    "def_en": "A tiny probe lens enters bodies or machines, lighting tubular walls at close range; the circular, wet, disorienting view serves medicine and science-fiction interior journeys.",
+    "cues": [
+      "circular frame",
+      "wet tissue",
+      "probe light falloff",
+      "tubular tunnel",
+      "close focus",
+      "disorientation"
+    ],
+    "refs": [
+      "Richard Fleischer - Fantastic Voyage (1966)",
+      "Olympus - endoscopic camera (1950s-)"
+    ],
+    "prompt": "endoscopic view, circular frame, wet tunnel, probe light, medical interior, disorienting, wet tissue, probe light falloff",
+    "img_q": "endoscopy medical view",
+    "wiki": "Endoscopy",
+    "related": [
+      "photomicrography",
+      "fisheye",
+      "x_ray_imaging"
+    ],
+    "tags": [
+      "imaging",
+      "medical",
+      "interior"
+    ]
+  },
+  {
+    "id": "a13_telescope",
+    "en": "Telescope",
+    "zh": "望远镜成像",
+    "aliases": [
+      "astronomical telescope",
+      "telephoto telescope"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Lens & camera modifiers",
+    "sub": "Optics",
+    "era": "optical astronomy, 17th c. onward",
+    "origin": "Netherlands / global",
+    "def_zh": "用长焦距望远镜放大极远物体，视角极窄、放大率极高，并受大气扰动影响而轻微抖动；常用于月球、行星、深空与远距离地面细节。",
+    "def_en": "A long-focal-length telescope magnifies extremely distant subjects at a very narrow field while atmospheric turbulence makes the image shimmer; used for the Moon, planets, deep sky and distant terrestrial detail.",
+    "cues": [
+      "extreme magnification",
+      "narrow field",
+      "atmospheric shimmer",
+      "compressed layers",
+      "circular vignette",
+      "celestial detail"
+    ],
+    "refs": [
+      "Galileo Galilei - Sidereus Nuncius (1610)",
+      "NASA/ESA - Pillars of Creation (1995)"
+    ],
+    "prompt": "telescope view, extreme magnification, narrow field, atmospheric shimmer, compressed layers, circular vignette, celestial detail, black sky",
+    "img_q": "telescope moon photograph",
+    "wiki": "Telescope",
+    "related": [
+      "astrophotography",
+      "telephoto",
+      "satellite_imagery"
+    ],
+    "tags": [
+      "lens",
+      "optics",
+      "astronomy"
+    ]
+  }
+]

@@ -1,0 +1,723 @@
+[
+  {
+    "a": "Chrome Y2K",
+    "b": "Y2K chrome",
+    "jac": 1,
+    "aZh": "千禧铬字",
+    "bZh": "千禧铬"
+  },
+  {
+    "a": "Aboriginal Australian Dot Painting",
+    "b": "Aboriginal Dot Painting",
+    "jac": 0.75,
+    "aZh": "澳洲原住民点画",
+    "bZh": "澳洲原住民点画"
+  },
+  {
+    "a": "Aboriginal X-Ray Style",
+    "b": "X-Ray Style",
+    "jac": 0.75,
+    "aZh": "澳洲原住民X光画法",
+    "bZh": "X光风格"
+  },
+  {
+    "a": "Action Camera POV",
+    "b": "Action camera",
+    "jac": 0.67,
+    "aZh": "运动相机第一视角",
+    "bZh": "运动相机"
+  },
+  {
+    "a": "AI-generated Photography",
+    "b": "AI photography",
+    "jac": 0.67,
+    "aZh": "AI生成摄影",
+    "bZh": "AI摄影"
+  },
+  {
+    "a": "Art Nouveau",
+    "b": "Art Nouveau Poster",
+    "jac": 0.67,
+    "aZh": "新艺术运动",
+    "bZh": "新艺术海报"
+  },
+  {
+    "a": "Art Nouveau",
+    "b": "Art nouveau game art",
+    "jac": 0.67,
+    "aZh": "新艺术运动",
+    "bZh": "新艺术游戏美术"
+  },
+  {
+    "a": "Art Nouveau",
+    "b": "Art Nouveau Type",
+    "jac": 0.67,
+    "aZh": "新艺术运动",
+    "bZh": "新艺术字体"
+  },
+  {
+    "a": "Art Nouveau",
+    "b": "Art Nouveau Architecture",
+    "jac": 0.67,
+    "aZh": "新艺术运动",
+    "bZh": "新艺术建筑"
+  },
+  {
+    "a": "Art Nouveau",
+    "b": "Art Nouveau Ceramic",
+    "jac": 0.67,
+    "aZh": "新艺术运动",
+    "bZh": "新艺术陶瓷"
+  },
+  {
+    "a": "Book Cover Illustration",
+    "b": "Book Cover",
+    "jac": 0.67,
+    "aZh": "书籍封面插画",
+    "bZh": "书籍封面"
+  },
+  {
+    "a": "Concept Art",
+    "b": "AI concept art",
+    "jac": 0.67,
+    "aZh": "概念设计",
+    "bZh": "AI概念艺术"
+  },
+  {
+    "a": "Cuban Poster",
+    "b": "Cuban Film Poster",
+    "jac": 0.67,
+    "aZh": "古巴海报",
+    "bZh": "古巴电影海报"
+  },
+  {
+    "a": "Fashion Editorial",
+    "b": "High-fashion Editorial",
+    "jac": 0.67,
+    "aZh": "时尚大片",
+    "bZh": "高级时装大片"
+  },
+  {
+    "a": "Film Poster",
+    "b": "Minimalist Film Poster",
+    "jac": 0.67,
+    "aZh": "电影海报",
+    "bZh": "极简电影海报"
+  },
+  {
+    "a": "Film Poster",
+    "b": "Cuban Film Poster",
+    "jac": 0.67,
+    "aZh": "电影海报",
+    "bZh": "古巴电影海报"
+  },
+  {
+    "a": "Gothic Art",
+    "b": "Gothic game art",
+    "jac": 0.67,
+    "aZh": "哥特式艺术",
+    "bZh": "哥特游戏美术"
+  },
+  {
+    "a": "Ink Wash Painting",
+    "b": "Ink wash",
+    "jac": 0.67,
+    "aZh": "水墨画",
+    "bZh": "水墨"
+  },
+  {
+    "a": "Letterpress Gig Poster",
+    "b": "Gig Poster",
+    "jac": 0.67,
+    "aZh": "活版演出海报",
+    "bZh": "演出海报"
+  },
+  {
+    "a": "Lifestyle Brand Photography",
+    "b": "Lifestyle Photography",
+    "jac": 0.67,
+    "aZh": "生活方式品牌摄影",
+    "bZh": "生活方式摄影"
+  },
+  {
+    "a": "Perpendicular Gothic",
+    "b": "English Perpendicular Gothic",
+    "jac": 0.67,
+    "aZh": "垂直哥特式",
+    "bZh": "英国垂直哥特"
+  },
+  {
+    "a": "Pin-up Illustration",
+    "b": "Pin-up",
+    "jac": 0.67,
+    "aZh": "海报女郎插画",
+    "bZh": "海报女郎"
+  },
+  {
+    "a": "Polish Poster School",
+    "b": "Polish Poster",
+    "jac": 0.67,
+    "aZh": "波兰海报学派",
+    "bZh": "波兰海报"
+  },
+  {
+    "a": "Post-mortem Photography",
+    "b": "Post-Photography",
+    "jac": 0.67,
+    "aZh": "遗容摄影",
+    "bZh": "后摄影"
+  },
+  {
+    "a": "Propaganda Poster",
+    "b": "Chinese Propaganda Poster",
+    "jac": 0.67,
+    "aZh": "宣传海报",
+    "bZh": "中国宣传画"
+  },
+  {
+    "a": "Propaganda Poster",
+    "b": "Soviet Propaganda Poster",
+    "jac": 0.67,
+    "aZh": "宣传海报",
+    "bZh": "苏联宣传海报"
+  },
+  {
+    "a": "Propaganda Poster",
+    "b": "Vietnamese Propaganda Poster",
+    "jac": 0.67,
+    "aZh": "宣传海报",
+    "bZh": "越南宣传画"
+  },
+  {
+    "a": "Sepik Art",
+    "b": "Sepik River Art",
+    "jac": 0.67,
+    "aZh": "塞皮克艺术",
+    "bZh": "塞皮克河艺术"
+  },
+  {
+    "a": "Socialist Realism",
+    "b": "Socialist Realism Photography",
+    "jac": 0.67,
+    "aZh": "社会主义现实主义",
+    "bZh": "社会主义现实主义摄影"
+  },
+  {
+    "a": "Tapa Cloth",
+    "b": "Tapa Cloth (Ngatu)",
+    "jac": 0.67,
+    "aZh": "树皮布",
+    "bZh": "塔帕布（恩加图）"
+  },
+  {
+    "a": "Educational Film",
+    "b": "Animated Educational Film",
+    "jac": 0.67,
+    "aZh": "教育电影",
+    "bZh": "教育动画片"
+  },
+  {
+    "a": "Video Art",
+    "b": "Video Art Animation",
+    "jac": 0.67,
+    "aZh": "录像艺术",
+    "bZh": "录像艺术动画"
+  },
+  {
+    "a": "2.5D Animation",
+    "b": "2.5D",
+    "jac": 0.67,
+    "aZh": "2.5D动画",
+    "bZh": "2.5D"
+  },
+  {
+    "a": "Animated Series",
+    "b": "Animated Web Series",
+    "jac": 0.67,
+    "aZh": "动画剧集",
+    "bZh": "网络动画剧集"
+  },
+  {
+    "a": "Mixed-Media Animation",
+    "b": "Mixed media",
+    "jac": 0.67,
+    "aZh": "混合媒介动画",
+    "bZh": "综合材料"
+  },
+  {
+    "a": "Stop Motion",
+    "b": "Stop-motion VFX",
+    "jac": 0.67,
+    "aZh": "定格动画",
+    "bZh": "定格特效"
+  },
+  {
+    "a": "Anime game art",
+    "b": "Art game",
+    "jac": 0.67,
+    "aZh": "日式动画游戏美术",
+    "bZh": "艺术游戏"
+  },
+  {
+    "a": "Art deco game art",
+    "b": "Art game",
+    "jac": 0.67,
+    "aZh": "装饰艺术游戏美术",
+    "bZh": "艺术游戏"
+  },
+  {
+    "a": "Art deco game art",
+    "b": "Art Deco",
+    "jac": 0.67,
+    "aZh": "装饰艺术游戏美术",
+    "bZh": "装饰艺术风格"
+  },
+  {
+    "a": "Art game",
+    "b": "Art nouveau game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "新艺术游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Atompunk game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "原子朋克游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Biopunk game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "生物朋克游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Brutalist game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "粗野主义游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Cozy game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "温馨治愈游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Cute game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "可爱游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Cyberpunk game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "赛博朋克游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Dieselpunk game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "柴油朋克游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Duotone game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "双色调游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Edgy game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "叛逆锐利游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Glitch game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "故障游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Gothic game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "哥特游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Kawaii game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "卡哇伊游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Minimalist game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "极简主义游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Monochrome game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "单色游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Noir game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "黑色电影游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Nostalgic game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "怀旧游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Painterly game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "绘画式游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Psychedelic game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "迷幻游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Sepia game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "棕褐调游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Solarpunk game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "太阳朋克游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Steampunk game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "蒸汽朋克游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Surreal game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "超现实游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Vector game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "矢量游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Watercolour game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "水彩游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Weirdcore game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "怪诞核游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Whimsical game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "奇趣游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Wholesome game art",
+    "jac": 0.67,
+    "aZh": "艺术游戏",
+    "bZh": "健康向游戏美术"
+  },
+  {
+    "a": "Forced perspective (game)",
+    "b": "Forced perspective",
+    "jac": 0.67,
+    "aZh": "强制透视（游戏）",
+    "bZh": "强制透视"
+  },
+  {
+    "a": "Glitch game art",
+    "b": "Glitch art",
+    "jac": 0.67,
+    "aZh": "故障游戏美术",
+    "bZh": "故障艺术"
+  },
+  {
+    "a": "Low-poly art",
+    "b": "Low-poly",
+    "jac": 0.67,
+    "aZh": "低多边形艺术",
+    "bZh": "低多边形"
+  },
+  {
+    "a": "Miniature tilt-shift",
+    "b": "Tilt-shift",
+    "jac": 0.67,
+    "aZh": "微缩移轴",
+    "bZh": "移轴摄影"
+  },
+  {
+    "a": "N64 low-poly",
+    "b": "Low-poly",
+    "jac": 0.67,
+    "aZh": "N64低多边形",
+    "bZh": "低多边形"
+  },
+  {
+    "a": "Over-the-shoulder camera",
+    "b": "Over-the-shoulder",
+    "jac": 0.67,
+    "aZh": "越肩视角",
+    "bZh": "过肩镜头"
+  },
+  {
+    "a": "PS1 low-poly",
+    "b": "Low-poly",
+    "jac": 0.67,
+    "aZh": "PS1低多边形",
+    "bZh": "低多边形"
+  },
+  {
+    "a": "Vector game art",
+    "b": "Vector art",
+    "jac": 0.67,
+    "aZh": "矢量游戏美术",
+    "bZh": "矢量图形"
+  },
+  {
+    "a": "Display Type",
+    "b": "Victorian Display Type",
+    "jac": 0.67,
+    "aZh": "展示字体",
+    "bZh": "维多利亚展示字体"
+  },
+  {
+    "a": "International Typographic Style",
+    "b": "International Style",
+    "jac": 0.67,
+    "aZh": "瑞士国际主义风格",
+    "bZh": "国际风格"
+  },
+  {
+    "a": "Art Deco",
+    "b": "Art Deco Interior",
+    "jac": 0.67,
+    "aZh": "装饰艺术风格",
+    "bZh": "装饰艺术室内"
+  },
+  {
+    "a": "Byzantine Architecture",
+    "b": "Neo-Byzantine Architecture",
+    "jac": 0.67,
+    "aZh": "拜占庭建筑",
+    "bZh": "新拜占庭建筑"
+  },
+  {
+    "a": "Gothic Architecture",
+    "b": "Gothic Revival Architecture",
+    "jac": 0.67,
+    "aZh": "哥特式建筑",
+    "bZh": "哥特复兴建筑"
+  },
+  {
+    "a": "Gothic Architecture",
+    "b": "Italian Gothic Architecture",
+    "jac": 0.67,
+    "aZh": "哥特式建筑",
+    "bZh": "意大利哥特建筑"
+  },
+  {
+    "a": "High-poly modelling",
+    "b": "High-poly",
+    "jac": 0.67,
+    "aZh": "高模",
+    "bZh": "高多边形"
+  },
+  {
+    "a": "Low-poly 3D",
+    "b": "Low-poly",
+    "jac": 0.67,
+    "aZh": "低多边形三维",
+    "bZh": "低多边形"
+  },
+  {
+    "a": "Cosmetics Flat Lay",
+    "b": "Flat lay",
+    "jac": 0.67,
+    "aZh": "美妆平铺",
+    "bZh": "平铺俯拍"
+  },
+  {
+    "a": "Close-up",
+    "b": "Extreme close-up",
+    "jac": 0.67,
+    "aZh": "特写",
+    "bZh": "大特写"
+  },
+  {
+    "a": "Bronze Age Comic Book",
+    "b": "Golden Age Comic Book",
+    "jac": 0.6,
+    "aZh": "青铜时代美漫",
+    "bZh": "黄金时代美漫"
+  },
+  {
+    "a": "Bronze Age Comic Book",
+    "b": "Silver Age Comic Book",
+    "jac": 0.6,
+    "aZh": "青铜时代美漫",
+    "bZh": "白银时代美漫"
+  },
+  {
+    "a": "Gee's Bend Quilts",
+    "b": "Gee's Bend Quilt",
+    "jac": 0.6,
+    "aZh": "吉斯本德拼布",
+    "bZh": "吉斯本德拼布被"
+  },
+  {
+    "a": "Golden Age Comic Book",
+    "b": "Silver Age Comic Book",
+    "jac": 0.6,
+    "aZh": "黄金时代美漫",
+    "bZh": "白银时代美漫"
+  },
+  {
+    "a": "Bird's-eye view",
+    "b": "Worm's-eye view",
+    "jac": 0.6,
+    "aZh": "鸟瞰视角",
+    "bZh": "虫眼视角"
+  },
+  {
+    "a": "Arnhem Land Bark Painting",
+    "b": "Bark Painting",
+    "jac": 0.5,
+    "aZh": "阿纳姆地树皮画",
+    "bZh": "树皮画"
+  },
+  {
+    "a": "North Korean Propaganda Poster",
+    "b": "Propaganda Poster",
+    "jac": 0.5,
+    "aZh": "朝鲜宣传画",
+    "bZh": "宣传海报"
+  },
+  {
+    "a": "Social Media Flat Lay",
+    "b": "Flat lay",
+    "jac": 0.5,
+    "aZh": "社交媒体平铺",
+    "bZh": "平铺俯拍"
+  },
+  {
+    "a": "Ukiyo-e",
+    "b": "Ukiyo-e game art",
+    "jac": 0.5,
+    "aZh": "浮世绘",
+    "bZh": "浮世绘游戏美术"
+  },
+  {
+    "a": "Czech Puppet Animation School",
+    "b": "Puppet Animation",
+    "jac": 0.5,
+    "aZh": "捷克木偶动画学派",
+    "bZh": "木偶动画"
+  },
+  {
+    "a": "Art game",
+    "b": "Dark fantasy game art",
+    "jac": 0.5,
+    "aZh": "艺术游戏",
+    "bZh": "黑暗奇幻游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Ink wash game art",
+    "jac": 0.5,
+    "aZh": "艺术游戏",
+    "bZh": "水墨游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Japanese retro game art",
+    "jac": 0.5,
+    "aZh": "艺术游戏",
+    "bZh": "日式复古游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Liminal space game art",
+    "jac": 0.5,
+    "aZh": "艺术游戏",
+    "bZh": "阈限空间游戏美术"
+  },
+  {
+    "a": "Art game",
+    "b": "Ukiyo-e game art",
+    "jac": 0.5,
+    "aZh": "艺术游戏",
+    "bZh": "浮世绘游戏美术"
+  },
+  {
+    "a": "High-res pixel art",
+    "b": "Pixel art",
+    "jac": 0.5,
+    "aZh": "高清像素艺术",
+    "bZh": "像素艺术"
+  },
+  {
+    "a": "Ink wash game art",
+    "b": "Ink wash",
+    "jac": 0.5,
+    "aZh": "水墨游戏美术",
+    "bZh": "水墨"
+  },
+  {
+    "a": "Liminal space game art",
+    "b": "Liminal Space",
+    "jac": 0.5,
+    "aZh": "阈限空间游戏美术",
+    "bZh": "阈限空间"
+  }
+]

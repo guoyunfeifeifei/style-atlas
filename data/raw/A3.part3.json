@@ -1,0 +1,2221 @@
+[
+  {
+    "id": "a3_lomography",
+    "en": "Lomography",
+    "zh": "Lomo摄影",
+    "aliases": [
+      "Lomo",
+      "lomographic"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "1991-",
+    "origin": "Austria / Global",
+    "def_zh": "1991年维也纳 Lomographic Society 推广的廉价苏联 Lomo LC-A 相机美学：广角、强暗角、饱和偏色与随手拍，把技术缺陷变成反 perfection 的宣言。",
+    "def_en": "The look promoted from 1991 by the Vienna Lomographic Society around the cheap Soviet Lomo LC-A: wide angle, heavy vignetting, saturated colour shifts and casual shooting, turning defects into an anti-perfectionist creed.",
+    "cues": [
+      "heavy vignetting",
+      "saturated colour shift",
+      "wide 32mm view",
+      "soft corners",
+      "double-exposed frames",
+      "candid low angle"
+    ],
+    "refs": [
+      "Lomographic Society - Lomo LC-A (1991)",
+      "Unidentified photographer - Lomo wall installation (1990s)"
+    ],
+    "prompt": "lomography, Lomo LC-A, heavy vignetting, saturated colour, soft corners, snapshot, wide 32mm view, double-exposed frames",
+    "img_q": "Lomography Lomo LC-A photograph",
+    "wiki": "Lomography",
+    "related": [
+      "toy_camera",
+      "cross_processing",
+      "film_grain"
+    ],
+    "tags": [
+      "lo-fi",
+      "analogue",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a3_fisheye",
+    "en": "Fisheye",
+    "zh": "鱼眼镜头",
+    "aliases": [
+      "fisheye lens",
+      "circular fisheye"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "1920s-",
+    "origin": "Global",
+    "def_zh": "视角接近或超过180度的超广角镜头，画面呈强烈桶形畸变：直线弯成弧线，中心膨胀、边缘压缩，可作圆形或对角线画幅。",
+    "def_en": "An ultra-wide lens with a field approaching or exceeding 180 degrees, producing strong barrel distortion: straight lines bow, the centre bulges and edges compress, in circular or diagonal format.",
+    "cues": [
+      "180 degree field",
+      "barrel distortion",
+      "curved straight lines",
+      "circular image border",
+      "bulging centre",
+      "edge compression"
+    ],
+    "refs": [
+      "Nikon - Fisheye-Nikkor 8mm lens (1970s)",
+      "Unidentified photographer - fisheye skate photograph (1990s)"
+    ],
+    "prompt": "fisheye lens, 180 degree view, barrel distortion, curved lines, circular frame, extreme wide angle, circular image border",
+    "img_q": "fisheye lens photograph",
+    "wiki": "Fisheye lens",
+    "related": [
+      "anamorphic",
+      "action_camera_pov"
+    ],
+    "tags": [
+      "optical",
+      "distortion",
+      "technical"
+    ]
+  },
+  {
+    "id": "a3_anamorphic",
+    "en": "Anamorphic",
+    "zh": "变形宽银幕",
+    "aliases": [
+      "anamorphic format",
+      "cinemascope"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "1950s-",
+    "origin": "Global",
+    "def_zh": "用变形镜头把宽画面挤压到标准画幅、再在放映或后期还原的光学格式；特征为2.39:1画幅、椭圆散景、横向蓝色眩光与浅景深。",
+    "def_en": "An optical format that squeezes a wide image onto a standard frame and stretches it back on projection or in post; marked by 2.39:1 framing, oval bokeh, horizontal blue flares and shallow depth.",
+    "cues": [
+      "2.39:1 widescreen frame",
+      "oval bokeh",
+      "horizontal blue lens flare",
+      "shallow depth of field",
+      "stretched horizontal perspective",
+      "cinematic face close-up"
+    ],
+    "refs": [
+      "Roger Deakins - Blade Runner 2049 (2017)",
+      "J.J. Abrams - Star Trek (2009)"
+    ],
+    "prompt": "anamorphic, widescreen 2.39, oval bokeh, blue lens flare, shallow depth, cinematic, stretched horizontal perspective, cinematic face close-up",
+    "img_q": "anamorphic widescreen film still",
+    "wiki": "Anamorphic format",
+    "related": [
+      "bokeh",
+      "fisheye",
+      "teal_and_orange_grade"
+    ],
+    "tags": [
+      "cinematic",
+      "optical",
+      "film"
+    ]
+  },
+  {
+    "id": "a3_lensbaby",
+    "en": "Lensbaby",
+    "zh": "Lensbaby镜头",
+    "aliases": [
+      "Lensbaby lens",
+      "selective focus lens"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "2004-",
+    "origin": "United States",
+    "def_zh": "2004年推出的可弯曲镜头系统：镜头筒可倾斜，使清晰区只落在画面一小块，其余呈放射状模糊，模拟移轴与老镜头的甜焦。",
+    "def_en": "A bending lens system launched in 2004: the barrel tilts so only a small patch stays sharp while the rest blurs radially, imitating tilt-shift and the sweet spot of antique lenses.",
+    "cues": [
+      "small sharp sweet spot",
+      "radial blur",
+      "tilted focal plane",
+      "dreamy glow",
+      "vignetting",
+      "selective focus portrait"
+    ],
+    "refs": [
+      "Lensbaby - Composer Pro lens (2004-)",
+      "Unidentified photographer - Lensbaby wedding portrait (2010s)"
+    ],
+    "prompt": "Lensbaby, selective focus, radial blur, sweet spot, dreamy portrait, tilt, tilted focal plane, vignetting, fine detail, tonal range, direct observation",
+    "img_q": "Lensbaby selective focus photograph",
+    "wiki": "Lensbaby",
+    "related": [
+      "tilt_shift",
+      "soft_focus",
+      "bokeh"
+    ],
+    "tags": [
+      "optical",
+      "dreamy",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a3_focus_stacking",
+    "en": "Focus Stacking",
+    "zh": "焦点堆叠",
+    "aliases": [
+      "focus stacking",
+      "deep focus composite"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Post-production",
+    "era": "1990s-",
+    "origin": "Global",
+    "def_zh": "沿同一光轴拍摄多张不同焦点的照片，再软件合成一张全清晰影像；突破微距极浅景深，常用于昆虫、产品和显微摄影。",
+    "def_en": "Shooting several frames at different focus distances along one axis and compositing them into a single fully sharp image; it defeats the shallow depth of macro work, common in insects, products and microscopy.",
+    "cues": [
+      "edge-to-edge sharpness",
+      "impossible macro depth",
+      "no focus falloff",
+      "crisp compound eye",
+      "layered product detail",
+      "clean background separation"
+    ],
+    "refs": [
+      "Alex Wild - macro insect focus stacks (2000s)",
+      "Unidentified photographer - focus-stacked product image (2010s)"
+    ],
+    "prompt": "focus stacking, extreme macro, edge-to-edge sharpness, insect detail, product, composite, impossible macro depth, no focus falloff",
+    "img_q": "focus stacked macro insect",
+    "wiki": "Focus stacking",
+    "related": [
+      "macro_photography",
+      "hdr",
+      "scientific_photography"
+    ],
+    "tags": [
+      "digital",
+      "technical",
+      "detail"
+    ]
+  },
+  {
+    "id": "a3_flash_photography",
+    "en": "Flash Photography",
+    "zh": "闪光摄影",
+    "aliases": [
+      "strobe photography",
+      "electronic flash"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Lighting",
+    "era": "1880s-",
+    "origin": "Global",
+    "def_zh": "用闪光粉、闪光灯泡或电子闪光灯在瞬间提供人造光；可凝固动作、压暗环境光并在主体后投下硬边阴影，塑造直白甚至粗鲁的现场感。",
+    "def_en": "Artificial instantaneous light from flash powder, bulbs or electronic strobes; it freezes motion, overwhelms ambient light and casts hard-edged shadows, giving a blunt, confrontational presence.",
+    "cues": [
+      "hard-edged shadow behind subject",
+      "bright frontal illumination",
+      "dark ambient background",
+      "specular skin highlight",
+      "red-eye",
+      "frozen gesture"
+    ],
+    "refs": [
+      "Weegee - flash-lit crime scenes (1940s)",
+      "Martin Parr - The Last Resort (1986)"
+    ],
+    "prompt": "flash photography, hard shadow, dark background, frozen gesture, candid, bright frontal illumination, specular skin highlight",
+    "img_q": "direct flash photograph night",
+    "wiki": "Flash (photography)",
+    "related": [
+      "ring_flash",
+      "slow_sync",
+      "snapshot_aesthetic"
+    ],
+    "tags": [
+      "lighting",
+      "technical",
+      "candid"
+    ]
+  },
+  {
+    "id": "a3_ring_flash",
+    "en": "Ring Flash",
+    "zh": "环形闪光灯",
+    "aliases": [
+      "ring light",
+      "ringflash"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Lighting",
+    "era": "1950s-",
+    "origin": "Global",
+    "def_zh": "环绕镜头一周的环形光源，从正面无影照亮主体，在瞳孔留下环形catchlight，并在背景形成均匀的圆形暗影或零阴影。",
+    "def_en": "A circular light surrounding the lens that illuminates the subject frontally and shadowlessly, leaving a ring catchlight in the pupils and an even circular falloff or no shadow on the background.",
+    "cues": [
+      "ring-shaped catchlight",
+      "shadowless frontal light",
+      "even skin",
+      "flat background",
+      "circular falloff",
+      "clinical fashion look"
+    ],
+    "refs": [
+      "Martin Parr - The Last Resort (1986)",
+      "Terry Richardson - portraits (1990s)"
+    ],
+    "prompt": "ring flash, shadowless frontal light, even skin, fashion portrait, flat background, circular falloff, ring-shaped catchlight",
+    "img_q": "ring flash portrait",
+    "wiki": "Ring flash",
+    "related": [
+      "flash_photography",
+      "beauty_photography",
+      "high_key_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "studio",
+      "fashion"
+    ]
+  },
+  {
+    "id": "a3_slow_sync",
+    "en": "Slow Sync",
+    "zh": "慢速同步闪光",
+    "aliases": [
+      "slow shutter sync",
+      "dragging the shutter"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Lighting",
+    "era": "1970s-",
+    "origin": "Global",
+    "def_zh": "闪光与较长快门同时使用：闪光凝固主体，持续环境光在快门开启期间留下拖影，形成主体清晰、背景流动的混合曝光。",
+    "def_en": "Combining flash with a long shutter: the flash freezes the subject while ambient light keeps recording during the open shutter, producing a sharp subject against streaked, moving background light.",
+    "cues": [
+      "sharp flash-lit subject",
+      "ambient light trails",
+      "mixed colour temperature",
+      "ghosted background movement",
+      "bright foreground against dark",
+      "party motion"
+    ],
+    "refs": [
+      "Unidentified photographer - slow-sync wedding dance floor (2000s)",
+      "Joe McNally - flash photography (2000s)"
+    ],
+    "prompt": "slow sync flash, sharp subject, ambient light trails, motion blur background, mixed colour, ghosted background movement",
+    "img_q": "slow sync flash photograph",
+    "wiki": "Slow sync",
+    "related": [
+      "rear_curtain_sync",
+      "flash_photography",
+      "long_exposure"
+    ],
+    "tags": [
+      "lighting",
+      "motion",
+      "night"
+    ]
+  },
+  {
+    "id": "a3_rear_curtain_sync",
+    "en": "Rear-curtain Sync",
+    "zh": "后帘同步",
+    "aliases": [
+      "second curtain sync"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Lighting",
+    "era": "1980s-",
+    "origin": "Global",
+    "def_zh": "闪光在快门后帘关闭前瞬间触发，使运动拖影先于闪光出现，主体落在轨迹末端而非起点，方向感更自然。",
+    "def_en": "Firing the flash just before the second curtain closes, so the motion trail precedes the frozen flash image and the subject sits at the end of its path rather than the start, reading more naturally.",
+    "cues": [
+      "motion trail behind subject",
+      "sharp subject at trail end",
+      "directional blur",
+      "dark ambient",
+      "flash-frozen face",
+      "sense of forward movement"
+    ],
+    "refs": [
+      "Unidentified photographer - rear-curtain sync night portrait (2000s)",
+      "Joe McNally - rear-curtain flash experiments (2000s)"
+    ],
+    "prompt": "rear curtain sync, motion trail behind, sharp subject, directional blur, night flash, dark ambient, flash-frozen face",
+    "img_q": "rear curtain sync motion photograph",
+    "wiki": "",
+    "related": [
+      "slow_sync",
+      "flash_photography",
+      "long_exposure"
+    ],
+    "tags": [
+      "lighting",
+      "motion",
+      "technical"
+    ]
+  },
+  {
+    "id": "a3_bokeh",
+    "en": "Bokeh",
+    "zh": "散景",
+    "aliases": [
+      "bokeh effect",
+      "out-of-focus rendering"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "1990s-",
+    "origin": "Japan / Global",
+    "def_zh": "由日语「ボケ」借入的术语，指镜头对焦外区域的成像质感：大光圈与长焦使背景化为柔滑色块，高光形成圆形或多边形光斑。",
+    "def_en": "A term borrowed from Japanese describing how a lens renders out-of-focus areas: wide apertures and long lenses dissolve the background into soft colour fields, with highlights becoming round or polygonal discs.",
+    "cues": [
+      "creamy background blur",
+      "round highlight discs",
+      "shallow depth of field",
+      "smooth tonal transition",
+      "subject separation",
+      "onion-ring bokeh"
+    ],
+    "refs": [
+      "Steve McCurry - Afghan Girl (1984)",
+      "Unidentified photographer - 85mm f/1.4 portrait (1990s)"
+    ],
+    "prompt": "bokeh, shallow depth of field, creamy background, round highlight discs, subject separation, smooth tonal transition",
+    "img_q": "bokeh background portrait",
+    "wiki": "Bokeh",
+    "related": [
+      "anamorphic",
+      "macro_photography",
+      "portrait_photography"
+    ],
+    "tags": [
+      "optical",
+      "aesthetic",
+      "technical"
+    ]
+  },
+  {
+    "id": "a3_film_grain",
+    "en": "Film Grain",
+    "zh": "胶片颗粒",
+    "aliases": [
+      "grain",
+      "silver halide grain"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Darkroom",
+    "era": "1880s-",
+    "origin": "Global",
+    "def_zh": "胶片乳剂中卤化银颗粒随机聚集成团所形成的可见纹理，随感光度、显影与放大倍率增强；数字时代被模拟为质感与怀旧符号。",
+    "def_en": "The visible texture formed by random clumps of silver halide in a film emulsion, increasing with ISO, development and enlargement; in the digital era it is simulated as a sign of texture and nostalgia.",
+    "cues": [
+      "random clumped texture",
+      "stronger in shadows",
+      "coarser at high ISO",
+      "softened micro-detail",
+      "organic tonal noise",
+      "monochrome speckle"
+    ],
+    "refs": [
+      "Daido Moriyama - Stray Dog, Misawa (1971)",
+      "Anders Petersen - Café Lehmitz (1978)"
+    ],
+    "prompt": "film grain, visible texture, high ISO, black and white, organic noise, analogue, random clumped texture",
+    "img_q": "grainy black and white photograph",
+    "wiki": "Film grain",
+    "related": [
+      "push_pull_processing",
+      "halation",
+      "lomography"
+    ],
+    "tags": [
+      "analogue",
+      "texture",
+      "technical"
+    ]
+  },
+  {
+    "id": "a3_halation",
+    "en": "Halation",
+    "zh": "光晕",
+    "aliases": [
+      "red halation",
+      "film bloom"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Darkroom",
+    "era": "1930s-",
+    "origin": "Global",
+    "def_zh": "强光在片基与乳剂间散射后从背面反射，于高光边缘形成红橙色柔光晕；彩色负片夜景与逆光人像中最明显，数字时代被大量插件模拟。",
+    "def_en": "Strong light scatters through the base and reflects back, creating a red-orange glow around highlights; most visible in colour-negative night scenes and backlit portraits, now widely simulated in software.",
+    "cues": [
+      "red-orange glow at highlights",
+      "soft bloom around windows",
+      "warm edge fringing",
+      "low-contrast highlight roll-off",
+      "dreamy night lamps",
+      "analogue imperfection"
+    ],
+    "refs": [
+      "Todd Hido - House Hunting (2001)",
+      "Unidentified photographer - backlit night portrait on colour negative (2000s)"
+    ],
+    "prompt": "halation, red orange glow, highlight bloom, night window, backlit portrait, film, soft bloom around windows",
+    "img_q": "halation glow night photograph",
+    "wiki": "Halation",
+    "related": [
+      "night_vision",
+      "soft_focus"
+    ],
+    "tags": [
+      "analogue",
+      "texture",
+      "night"
+    ]
+  },
+  {
+    "id": "a3_cyanotype_toning",
+    "en": "Cyanotype Toning",
+    "zh": "蓝晒调色",
+    "aliases": [
+      "toned cyanotype",
+      "cyanotype toning"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Darkroom",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "对完成的蓝晒影像进行化学或植物染色，把普鲁士蓝转为紫、褐、黑或绿；单宁酸、茶与铁盐是最常见方法，改变蓝色基调而保留铁盐纹理。",
+    "def_en": "Chemically or botanically altering a finished cyanotype so its Prussian blue shifts to violet, brown, black or green; tannic acid, tea and iron salts are common, changing the hue while keeping the iron texture.",
+    "cues": [
+      "purple-brown instead of blue",
+      "tea-stained warm tone",
+      "retained matte paper",
+      "soft botanical silhouette",
+      "mottled chemical edges",
+      "antique archival feel"
+    ],
+    "refs": [
+      "John Dugdale - cyanotype still lifes (1990s-2000s)",
+      "Unidentified photographer - toned cyanotype (2000s)"
+    ],
+    "prompt": "toned cyanotype, purple brown, tea stained, matte paper, botanical silhouette, antique, mottled chemical edges, antique archival feel",
+    "img_q": "toned cyanotype photograph",
+    "wiki": "Cyanotype",
+    "related": [
+      "cyanotype",
+      "split_toning"
+    ],
+    "tags": [
+      "alternative-process",
+      "toning",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a3_solarisation",
+    "en": "Solarisation",
+    "zh": "中途曝光",
+    "aliases": [
+      "Sabattier effect",
+      "solarization"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Darkroom",
+    "era": "1860s-1930s",
+    "origin": "France",
+    "def_zh": "底片或相纸在显影中途再次短暂曝光，造成影调局部反转；明暗交界处出现「麦基线」，形成描边般的黑白轮廓与金属光泽。",
+    "def_en": "Briefly re-exposing a negative or print during development partially reverses tone; a Mackie line appears at the boundary of light and dark, drawing an outlined, metallic contour.",
+    "cues": [
+      "tone reversal at edges",
+      "Mackie line outline",
+      "metallic grey skin",
+      "black highlights and white shadows",
+      "glowing contour",
+      "high contrast"
+    ],
+    "refs": [
+      "Man Ray - Solarized portrait of Lee Miller (1929)",
+      "Lee Miller - solarized nudes (1930s)"
+    ],
+    "prompt": "solarisation, Sabattier effect, tone reversal, Mackie line, metallic contour, surreal, metallic grey skin, black highlights and white shadows",
+    "img_q": "solarised portrait photograph",
+    "wiki": "Solarization (photography)",
+    "related": [
+      "surrealist_photography",
+      "photogram",
+      "split_toning"
+    ],
+    "tags": [
+      "darkroom",
+      "experimental",
+      "surreal"
+    ]
+  },
+  {
+    "id": "a3_split_toning",
+    "en": "Split Toning",
+    "zh": "分离色调",
+    "aliases": [
+      "split tone",
+      "duotone toning"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Post-production",
+    "era": "1990s-",
+    "origin": "Global",
+    "def_zh": "给黑白或低饱和影像的阴影与高光分别赋予不同色相，如冷蓝阴影配暖橙高光；用于制造电影感、怀旧或统一的品牌色调。",
+    "def_en": "Assigning different hues to shadows and highlights in a black-and-white or low-saturation image, such as cool blue shadows with warm orange highlights, for cinematic, nostalgic or branded consistency.",
+    "cues": [
+      "blue shadows and orange highlights",
+      "duotone separation",
+      "muted midtones",
+      "cinematic warmth",
+      "uniform colour wash",
+      "low saturation"
+    ],
+    "refs": [
+      "Paolo Roversi - Polaroid portraits (1990s)",
+      "Unidentified photographer - split-toned editorial (2000s)"
+    ],
+    "prompt": "split toning, blue shadows, orange highlights, duotone, cinematic, muted, uniform colour wash, low saturation, fine detail, tonal range, direct observation",
+    "img_q": "split toned portrait photograph",
+    "wiki": "Photographic toning",
+    "related": [
+      "teal_and_orange_grade",
+      "cross_processing",
+      "bleach_bypass"
+    ],
+    "tags": [
+      "post-production",
+      "colour",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "a3_soft_focus",
+    "en": "Soft Focus",
+    "zh": "柔焦",
+    "aliases": [
+      "diffusion focus",
+      "soft-focus"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "1860s-",
+    "origin": "Global",
+    "def_zh": "通过未校正镜头、柔焦滤镜或网纱扩散高光，使边缘发光、细节柔化而整体仍可辨识；画意摄影与浪漫人像的核心手法。",
+    "def_en": "Diffusing highlights with uncorrected lenses, soft-focus filters or mesh so edges glow and detail softens while the subject remains legible; central to Pictorialism and romantic portraiture.",
+    "cues": [
+      "glowing highlight bloom",
+      "softened skin detail",
+      "low micro-contrast",
+      "halo around backlight",
+      "dreamy atmosphere",
+      "vignetted corners"
+    ],
+    "refs": [
+      "Clarence H. White - The Kiss (1904)",
+      "David Hamilton - soft-focus photographs (1970s)"
+    ],
+    "prompt": "soft focus, glowing highlights, diffused skin, dreamy, low contrast, romantic, glowing highlight bloom, softened skin detail",
+    "img_q": "soft focus portrait photograph",
+    "wiki": "Soft focus",
+    "related": [
+      "pictorialism",
+      "halation",
+      "lensbaby"
+    ],
+    "tags": [
+      "optical",
+      "pictorialist",
+      "romantic"
+    ]
+  },
+  {
+    "id": "a3_stroboscopic_flash",
+    "en": "Stroboscopic Flash",
+    "zh": "频闪闪光",
+    "aliases": [
+      "strobe sequence",
+      "stroboscopic light"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Lighting",
+    "era": "1930s-",
+    "origin": "United States",
+    "def_zh": "在一次长曝光中让闪光灯高频重复，把同一运动主体记录为等距排列的多个清晰定格，轨迹之间留有暗隙。",
+    "def_en": "Repeating a flash rapidly during one long exposure so a single moving subject appears as a row of evenly spaced frozen positions, with dark gaps between the beats.",
+    "cues": [
+      "repeated figure in one frame",
+      "evenly spaced frozen poses",
+      "dark gaps between positions",
+      "single exposure",
+      "motion trajectory",
+      "sharp limbs"
+    ],
+    "refs": [
+      "Harold Edgerton - Stroboscopic golf swing (1930s)",
+      "Harold Edgerton - Bullet through apple (1964)"
+    ],
+    "prompt": "stroboscopic flash, repeated figure, motion sequence, single exposure, frozen poses, dark gaps between positions, sharp limbs",
+    "img_q": "stroboscopic motion photograph",
+    "wiki": "",
+    "related": [
+      "multiple_exposure",
+      "high_speed_photography",
+      "flash_photography"
+    ],
+    "tags": [
+      "lighting",
+      "motion",
+      "science"
+    ]
+  },
+  {
+    "id": "a3_photogram",
+    "en": "Photogram",
+    "zh": "物影照片",
+    "aliases": [
+      "rayograph",
+      "photogenic drawing"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Darkroom",
+    "era": "1830s-",
+    "origin": "Global",
+    "def_zh": "不用相机，把物件直接放在感光纸上曝光，物件遮挡处留白、周围变黑，得到与原物等大、负像般的影子图像。",
+    "def_en": "A cameraless image made by placing objects directly on light-sensitive paper; where the object blocks light the paper stays pale, around it darkens, yielding a life-size, negative-like shadow image.",
+    "cues": [
+      "life-size object silhouette",
+      "white shadow on black ground",
+      "translucent gradients",
+      "sharp contact edges",
+      "no perspective",
+      "cameraless abstraction"
+    ],
+    "refs": [
+      "Man Ray - Rayographs (1922)",
+      "László Moholy-Nagy - Photograms (1922)",
+      "Christian Schad - Schadographs (1919)"
+    ],
+    "prompt": "photogram, cameraless, object silhouette, white shadow on black, contact print, abstract, translucent gradients, sharp contact edges",
+    "img_q": "photogram object silhouette",
+    "wiki": "Photogram",
+    "related": [
+      "cyanotype",
+      "solarisation",
+      "bauhaus_photography"
+    ],
+    "tags": [
+      "darkroom",
+      "abstract",
+      "historical"
+    ]
+  },
+  {
+    "id": "a3_camera_phone_photography",
+    "en": "Camera Phone Photography",
+    "zh": "手机摄影",
+    "aliases": [
+      "smartphone photography",
+      "iPhoneography"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Camera culture",
+    "era": "2000s-",
+    "origin": "Global",
+    "def_zh": "以智能手机内置相机拍摄的影像实践，2007年后随高像素传感器与计算摄影普及；以广角、深景深、竖幅、即时分享和自动HDR为特征。",
+    "def_en": "Image-making with a smartphone's built-in camera, widespread after 2007 with high-resolution sensors and computational imaging; marked by wide angles, deep focus, vertical framing, instant sharing and automatic HDR.",
+    "cues": [
+      "wide 26mm view",
+      "deep focus",
+      "vertical 9:16 frame",
+      "computational HDR",
+      "clean saturated colour",
+      "handheld slight tilt"
+    ],
+    "refs": [
+      "Michael Christopher Brown - Libyan Sugar (2011)",
+      "Apple - iPhone camera (2007-)"
+    ],
+    "prompt": "camera phone photography, wide angle, deep focus, vertical frame, computational HDR, everyday, wide 26mm view",
+    "img_q": "smartphone photograph everyday scene",
+    "wiki": "Mobile photography",
+    "related": [
+      "selfie",
+      "computational_portrait_mode",
+      "social_media_flat_lay"
+    ],
+    "tags": [
+      "digital",
+      "everyday",
+      "21st-century"
+    ]
+  },
+  {
+    "id": "a3_selfie",
+    "en": "Selfie",
+    "zh": "自拍",
+    "aliases": [
+      "self-portrait photograph",
+      "front camera selfie"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Camera culture",
+    "era": "2000s-",
+    "origin": "Global",
+    "def_zh": "把相机对准自己、通常以手臂长度或前置镜头拍摄的自画像格式；镜像构图、脸部优先测光与近距离广角畸变是其视觉签名。",
+    "def_en": "A self-portrait made by pointing the camera at oneself, usually at arm's length or with a front-facing lens; its visual signature is mirrored framing, face-priority metering and close wide-angle distortion.",
+    "cues": [
+      "arm's-length framing",
+      "mirrored image",
+      "front camera wide distortion",
+      "face-priority exposure",
+      "bathroom or bedroom background",
+      "direct eye contact"
+    ],
+    "refs": [
+      "Kim Kardashian - Selfish (2015)",
+      "Amalia Ulman - Excellences & Perfections (2014)"
+    ],
+    "prompt": "selfie, arm's length, front camera, mirrored, direct gaze, phone, face-priority exposure, bathroom or bedroom background",
+    "img_q": "selfie smartphone portrait",
+    "wiki": "Selfie",
+    "related": [
+      "camera_phone_photography",
+      "influencer_aesthetic",
+      "bereal"
+    ],
+    "tags": [
+      "digital",
+      "identity",
+      "21st-century"
+    ]
+  },
+  {
+    "id": "a3_social_media_flat_lay",
+    "en": "Social Media Flat Lay",
+    "zh": "社交媒体平铺",
+    "aliases": [
+      "flat lay",
+      "knolling"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Camera culture",
+    "era": "2010s-",
+    "origin": "Global",
+    "def_zh": "从正上方俯拍、把物件整齐排列在桌面或布面上的构图格式，2010年代随Instagram兴起；强调网格秩序、负空间与品牌道具。",
+    "def_en": "An overhead composition in which objects are arranged neatly on a table or cloth, rising with Instagram in the 2010s; it stresses grid order, negative space and branded props.",
+    "cues": [
+      "direct overhead view",
+      "grid arrangement",
+      "negative space",
+      "coordinated palette",
+      "stylised props",
+      "soft even daylight"
+    ],
+    "refs": [
+      "Kinfolk - flat lay styling (2010s)",
+      "Unidentified photographer - Instagram flat lay (2010s)"
+    ],
+    "prompt": "flat lay, overhead arrangement, grid, negative space, styled props, minimal, direct overhead view, coordinated palette",
+    "img_q": "flat lay overhead styled objects",
+    "wiki": "Flat lay",
+    "related": [
+      "product_photography",
+      "food_photography",
+      "influencer_aesthetic"
+    ],
+    "tags": [
+      "social-media",
+      "styling",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a3_influencer_aesthetic",
+    "en": "Influencer Aesthetic",
+    "zh": "网红美学",
+    "aliases": [
+      "Instagram influencer look",
+      "aspirational feed"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Camera culture",
+    "era": "2010s-",
+    "origin": "Global",
+    "def_zh": "社交媒体意见领袖形成的统一视觉风格：暖金色调、无瑕皮肤、品牌植入、旅行或家居的完美生活场景，以及为竖屏优化的构图。",
+    "def_en": "The cohesive visual style of social-media influencers: warm golden grading, flawless skin, brand placement, perfectly staged travel or home life, and composition optimised for vertical screens.",
+    "cues": [
+      "warm golden grade",
+      "flawless skin",
+      "brand product placement",
+      "aspirational location",
+      "vertical crop",
+      "soft bokeh background"
+    ],
+    "refs": [
+      "Chiara Ferragni - Instagram feed (2010s)",
+      "Unidentified creator - sponsored beauty post (2010s)"
+    ],
+    "prompt": "influencer aesthetic, warm golden grade, flawless skin, product placement, aspirational, vertical, soft bokeh background, fine detail, tonal range, direct observation",
+    "img_q": "influencer lifestyle photograph",
+    "wiki": "Influencer marketing",
+    "related": [
+      "vsco",
+      "ugc_creator_content",
+      "quiet_luxury"
+    ],
+    "tags": [
+      "social-media",
+      "commercial",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a3_vsco",
+    "en": "VSCO",
+    "zh": "VSCO滤镜美学",
+    "aliases": [
+      "VSCO Cam",
+      "VSCO preset"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2012-",
+    "origin": "United States",
+    "def_zh": "2012年推出的手机修图应用及其预设风格：低饱和、褪色黑场、偏青或偏黄的胶片模拟、细颗粒，造就2010年代中期「VSCO girl」式的统一审美。",
+    "def_en": "A 2012 photo-editing app and its presets: desaturated colour, lifted faded blacks, cyan or yellow film casts and fine grain, producing the uniform mid-2010s 'VSCO girl' look.",
+    "cues": [
+      "lifted faded blacks",
+      "desaturated colour",
+      "cyan or yellow cast",
+      "fine simulated grain",
+      "matte highlights",
+      "square crop"
+    ],
+    "refs": [
+      "VSCO - preset filters (2012-)",
+      "Unidentified photographer - VSCO girl aesthetic (2019)"
+    ],
+    "prompt": "VSCO, faded blacks, desaturated, film preset, matte, square crop, cyan or yellow cast, fine simulated grain",
+    "img_q": "VSCO filtered photograph",
+    "wiki": "VSCO",
+    "related": [
+      "film_grain",
+      "lomography"
+    ],
+    "tags": [
+      "digital",
+      "filter",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a3_hdr_real_estate",
+    "en": "HDR Real Estate",
+    "zh": "房产HDR风格",
+    "aliases": [
+      "real estate HDR look",
+      "twilight listing photo"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2000s-",
+    "origin": "United States",
+    "def_zh": "房产挂牌摄影的典型后期外观：多帧合成让窗外与室内同时可见，画面极亮、色彩偏暖，广角把房间拉大，常配黄昏外景与发光窗格。",
+    "def_en": "The signature look of property listing photography: exposure blending makes windows and interior equally visible, the frame is very bright and warm, a wide lens enlarges rooms, often with twilight exteriors and glowing windows.",
+    "cues": [
+      "over-bright interior",
+      "window view intact",
+      "warm amber lamps",
+      "ultra-wide room",
+      "twilight blue exterior",
+      "clean decluttered surfaces"
+    ],
+    "refs": [
+      "Mike Kelley - architectural photography (2010s)",
+      "Unidentified photographer - MLS twilight listing (2010s)"
+    ],
+    "prompt": "HDR real estate, bright interior, window detail, warm lamps, ultra wide, twilight exterior, window view intact",
+    "img_q": "HDR real estate interior twilight",
+    "wiki": "",
+    "related": [
+      "hdr",
+      "real_estate_photography",
+      "interior_photography"
+    ],
+    "tags": [
+      "property",
+      "digital",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a3_ai_generated_photography",
+    "en": "AI-generated Photography",
+    "zh": "AI生成摄影",
+    "aliases": [
+      "synthetic photography",
+      "text-to-image photograph"
+    ],
+    "domain": "image",
+    "kind": "render",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "2022-",
+    "origin": "Global",
+    "def_zh": "用扩散模型等生成式AI依据文本提示合成的「照片」，并非现实曝光所得；常见过度平滑的皮肤、无意义的文字、重复纹理与不合物理的光影。",
+    "def_en": "A 'photograph' synthesised by a generative model such as a diffusion network from a text prompt, not an exposure of reality; typical tells are over-smooth skin, nonsense text, repeated texture and impossible light.",
+    "cues": [
+      "too-perfect skin",
+      "nonsensical background text",
+      "repeated patterns",
+      "plastic specular highlights",
+      "impossible depth cues",
+      "hyper-detailed clutter"
+    ],
+    "refs": [
+      "Jason Allen - Théâtre D'opéra Spatial (2022)",
+      "Boris Eldagsen - Pseudomnesia: The Electrician (2023)"
+    ],
+    "prompt": "AI generated photograph, synthetic, over-smooth skin, impossible detail, text artifacts, hyperreal, too-perfect skin, nonsensical background text",
+    "img_q": "AI generated photographic portrait",
+    "wiki": "Artificial intelligence art",
+    "related": [
+      "post_photography",
+      "virtual_photography",
+      "computational_portrait_mode"
+    ],
+    "tags": [
+      "AI",
+      "synthetic",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a3_virtual_photography",
+    "en": "Virtual Photography",
+    "zh": "虚拟摄影",
+    "aliases": [
+      "in-game photography",
+      "photomode"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "2000s-",
+    "origin": "Global",
+    "def_zh": "在电子游戏引擎中利用拍照模式取景、调焦、布光并输出的影像实践；画面有CG级的干净材质、电影构图，但没有真实镜头的光学缺陷。",
+    "def_en": "Image-making inside a video-game engine using photo mode to frame, focus, light and export; the result has clean CG materials and cinematic composition but lacks real lens defects.",
+    "cues": [
+      "CG-clean surfaces",
+      "cinematic composition",
+      "no lens dust or grain",
+      "perfect volumetric light",
+      "game asset repetition",
+      "ultra-wide or telephoto game camera"
+    ],
+    "refs": [
+      "Duncan Harris - Dead End Thrills (2007-)",
+      "Petri Levälahti - Battlefield photomode (2010s)"
+    ],
+    "prompt": "virtual photography, in-game photo mode, cinematic composition, CG clean surfaces, volumetric light, no lens dust or grain",
+    "img_q": "virtual photography game screenshot",
+    "wiki": "Virtual photography",
+    "related": [
+      "screenshot",
+      "ai_generated_photography",
+      "post_photography"
+    ],
+    "tags": [
+      "game",
+      "digital",
+      "21st-century"
+    ]
+  },
+  {
+    "id": "a3_screenshot",
+    "en": "Screenshot",
+    "zh": "屏幕截图",
+    "aliases": [
+      "screen capture",
+      "screengrab"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "1980s-",
+    "origin": "Global",
+    "def_zh": "直接复制屏幕像素得到的图像，包含界面边框、光标、通知与压缩痕迹；它把操作系统与软件界面本身变成影像的框架和证据。",
+    "def_en": "An image made by copying screen pixels, including interface chrome, cursor, notifications and compression artefacts; the operating system and software become the frame and the evidence.",
+    "cues": [
+      "UI chrome and menu bar",
+      "visible cursor",
+      "flat pixel grid",
+      "compression banding",
+      "notification overlay",
+      "desktop wallpaper fragment"
+    ],
+    "refs": [
+      "Jon Rafman - Google Street View screenshots (2008-)",
+      "Unidentified - desktop screenshot (1995)"
+    ],
+    "prompt": "screenshot, user interface, cursor, notification, pixel grid, desktop, UI chrome and menu bar, compression banding",
+    "img_q": "computer screenshot image",
+    "wiki": "Screenshot",
+    "related": [
+      "google_street_view",
+      "virtual_photography",
+      "cctv_aesthetic"
+    ],
+    "tags": [
+      "digital",
+      "interface",
+      "21st-century"
+    ]
+  },
+  {
+    "id": "a3_cctv_aesthetic",
+    "en": "CCTV Aesthetic",
+    "zh": "监控摄像头美学",
+    "aliases": [
+      "surveillance footage",
+      "security camera look"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "1970s-",
+    "origin": "Global",
+    "def_zh": "闭路电视监控画面的视觉特征：高角度俯视、广角畸变、低分辨率、时间戳与绿色或黑白夜视，常被艺术与恐怖片借用来制造被观看感。",
+    "def_en": "The look of closed-circuit television: high-angle views, wide-angle distortion, low resolution, timestamp overlays and green or monochrome night modes, borrowed by art and horror to produce the sense of being watched.",
+    "cues": [
+      "high corner viewpoint",
+      "wide-angle distortion",
+      "timestamp overlay",
+      "low-resolution blockiness",
+      "greenish or grey night mode",
+      "empty corridor"
+    ],
+    "refs": [
+      "Michael Klier - Der Riese (1983)",
+      "Harun Farocki - Eye/Machine (2001)"
+    ],
+    "prompt": "CCTV, surveillance camera, high angle, timestamp, low resolution, night vision, high corner viewpoint, wide-angle distortion",
+    "img_q": "CCTV surveillance camera view",
+    "wiki": "Closed-circuit television",
+    "related": [
+      "dashcam",
+      "night_vision",
+      "screenshot"
+    ],
+    "tags": [
+      "surveillance",
+      "digital",
+      "21st-century"
+    ]
+  },
+  {
+    "id": "a3_dashcam",
+    "en": "Dashcam",
+    "zh": "行车记录仪影像",
+    "aliases": [
+      "dash camera",
+      "dash cam footage"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "2000s-",
+    "origin": "Global",
+    "def_zh": "固定在车内挡风玻璃上的广角摄像机所记录的画面：带雨刷与仪表台反光、时间戳、夜间噪点，视角固定且带有事故证据性。",
+    "def_en": "Footage from a wide-angle camera mounted on a windscreen: wiper and dashboard reflections, timestamp, night noise, a fixed viewpoint and the evidentiary charge of accident footage.",
+    "cues": [
+      "fixed windscreen viewpoint",
+      "dashboard reflection",
+      "timestamp",
+      "wide-angle road perspective",
+      "night sensor noise",
+      "rain droplets on glass"
+    ],
+    "refs": [
+      "Unidentified - dashcam video frame (2010s)",
+      "YouTube - dashcam compilation (2010s)"
+    ],
+    "prompt": "dashcam, windscreen view, timestamp, road, dashboard reflection, night noise, fixed windscreen viewpoint, wide-angle road perspective",
+    "img_q": "dashcam road footage frame",
+    "wiki": "Dashcam",
+    "related": [
+      "cctv_aesthetic",
+      "action_camera_pov",
+      "night_vision"
+    ],
+    "tags": [
+      "surveillance",
+      "digital",
+      "everyday"
+    ]
+  },
+  {
+    "id": "a3_webcam",
+    "en": "Webcam",
+    "zh": "网络摄像头",
+    "aliases": [
+      "webcam selfie",
+      "web camera look"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "1990s-",
+    "origin": "Global",
+    "def_zh": "桌面或笔记本内置摄像头拍摄的低带宽影像：近距离广角、顶部或仰视角度、压缩块状、室内混合光，带有居家与远程在场的私密感。",
+    "def_en": "Low-bandwidth imagery from a desktop or laptop camera: close wide angle, top-down or upward angle, block compression and mixed domestic light, carrying a private sense of being remote yet present.",
+    "cues": [
+      "close wide-angle face",
+      "desk or ceiling angle",
+      "compression blocking",
+      "mixed room light",
+      "cluttered background",
+      "slight motion smearing"
+    ],
+    "refs": [
+      "Jennifer Ringley - JenniCam (1996-2004)",
+      "Unidentified - webcam self-portrait (2000s)"
+    ],
+    "prompt": "webcam, low resolution, close face, room background, compression, video call, desk or ceiling angle, mixed room light",
+    "img_q": "webcam video call frame",
+    "wiki": "Webcam",
+    "related": [
+      "virtual_background",
+      "cctv_aesthetic"
+    ],
+    "tags": [
+      "digital",
+      "domestic",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a3_night_vision",
+    "en": "Night Vision",
+    "zh": "夜视影像",
+    "aliases": [
+      "night vision goggles",
+      "IR night mode"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "1940s-",
+    "origin": "Germany / United States",
+    "def_zh": "通过图像增强管或近红外照明在低光下成像，呈单色绿或灰白、强噪点、中心亮边缘暗，动物眼睛因反光层而发亮。",
+    "def_en": "Imaging in low light through image-intensifier tubes or near-infrared illumination, appearing monochrome green or grey-white with heavy noise, a bright centre and dark edges; animal eyes shine from the tapetum.",
+    "cues": [
+      "monochrome green glow",
+      "heavy sensor noise",
+      "circular vignette",
+      "glowing animal eyes",
+      "flat infrared contrast",
+      "grainy low light"
+    ],
+    "refs": [
+      "Unidentified - night vision wildlife footage (2000s)",
+      "National Geographic - night vision wildlife (2010s)"
+    ],
+    "prompt": "night vision, green monochrome, heavy grain, vignette, glowing eyes, infrared, heavy sensor noise, flat infrared contrast",
+    "img_q": "night vision green footage",
+    "wiki": "Night vision",
+    "related": [
+      "thermal_imaging",
+      "infrared_photography",
+      "cctv_aesthetic"
+    ],
+    "tags": [
+      "military",
+      "digital",
+      "night"
+    ]
+  },
+  {
+    "id": "a3_thermal_imaging",
+    "en": "Thermal Imaging",
+    "zh": "热成像",
+    "aliases": [
+      "thermography",
+      "thermal camera"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "1960s-",
+    "origin": "United States / Sweden",
+    "def_zh": "用微测辐射热计记录物体表面温度并映射为伪彩色，人体呈橙红、环境呈蓝紫；没有表面细节，只有热量轮廓与光晕。",
+    "def_en": "Mapping surface temperature with a microbolometer into false colour, bodies glowing orange-red against blue-violet surroundings; there is no surface detail, only heat contours and halos.",
+    "cues": [
+      "false-colour heat map",
+      "orange body against blue",
+      "soft blobby edges",
+      "no surface texture",
+      "hot breath plume",
+      "gradient thermal halo"
+    ],
+    "refs": [
+      "Unidentified - thermal imaging frame (2010s)",
+      "FLIR - thermal camera imagery (2010s)"
+    ],
+    "prompt": "thermal imaging, false colour heat map, orange body, blue background, blobby edges, no surface texture",
+    "img_q": "thermal camera heat image",
+    "wiki": "Thermography",
+    "related": [
+      "night_vision",
+      "infrared_photography",
+      "satellite_imagery"
+    ],
+    "tags": [
+      "science",
+      "digital",
+      "surveillance"
+    ]
+  },
+  {
+    "id": "a3_satellite_imagery",
+    "en": "Satellite Imagery",
+    "zh": "卫星影像",
+    "aliases": [
+      "satellite photography",
+      "Earth observation imagery"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "1960s-",
+    "origin": "United States / Global",
+    "def_zh": "由轨道卫星传感器拍摄的地表影像，多为正射俯视与多光谱合成；无透视、无天空，呈现超大尺度的几何农田、城市纹理与云层。",
+    "def_en": "Surface imagery from orbital sensors, usually orthographic top-down and multispectral; without perspective or sky, it shows immense geometric fields, urban fabric and cloud cover.",
+    "cues": [
+      "orthographic top-down",
+      "no horizon or sky",
+      "geometric fields",
+      "multispectral false colour",
+      "cloud shadows",
+      "continental scale"
+    ],
+    "refs": [
+      "NASA - Blue Marble (1972)",
+      "Google Earth - satellite imagery (2005-)"
+    ],
+    "prompt": "satellite imagery, top-down earth, geometric fields, multispectral, continental scale, no horizon or sky, multispectral false colour",
+    "img_q": "satellite image earth from space",
+    "wiki": "Satellite imagery",
+    "related": [
+      "aerial_photography",
+      "google_street_view",
+      "drone_photography"
+    ],
+    "tags": [
+      "space",
+      "mapping",
+      "digital"
+    ]
+  },
+  {
+    "id": "a3_google_street_view",
+    "en": "Google Street View",
+    "zh": "谷歌街景",
+    "aliases": [
+      "Street View",
+      "Street View aesthetic"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "2007-",
+    "origin": "United States",
+    "def_zh": "2007年起由街景车拍摄、拼接成的可导航全景影像：等距柱状投影、车顶相机、拼接缝、偶发的人脸模糊与怪异瞬间。",
+    "def_en": "Navigable panoramic imagery captured by camera cars from 2007: equirectangular projection, roof-mounted cameras, stitching seams and occasional face-blurring or strange frozen moments.",
+    "cues": [
+      "equirectangular panorama",
+      "camera-car viewpoint",
+      "stitching seams",
+      "blurred faces",
+      "low vantage above road",
+      "frozen odd moment"
+    ],
+    "refs": [
+      "Jon Rafman - 9 Eyes of Google Street View (2008-)",
+      "Google - Street View (2007-)"
+    ],
+    "prompt": "Google Street View, camera car, stitching seam, blurred face, equirectangular panorama, low vantage above road",
+    "img_q": "Google Street View image",
+    "wiki": "Google Street View",
+    "related": [
+      "satellite_imagery",
+      "panorama",
+      "screenshot"
+    ],
+    "tags": [
+      "mapping",
+      "digital",
+      "21st-century"
+    ]
+  },
+  {
+    "id": "a3_photogrammetry",
+    "en": "Photogrammetry",
+    "zh": "摄影测量建模",
+    "aliases": [
+      "3D scanning",
+      "structure from motion"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "1850s-",
+    "origin": "Global",
+    "def_zh": "从多角度照片反推物体或场景的三维几何与纹理，19世纪用于地形测绘，当代用于文化遗产与游戏资产；模型表面常有纹理接缝与空洞。",
+    "def_en": "Reconstructing 3D geometry and texture from many photographs, used for topographic survey in the 19th century and now for heritage and game assets; models often show texture seams and holes.",
+    "cues": [
+      "photogrammetric mesh",
+      "texture seams",
+      "missing geometry holes",
+      "flat baked lighting",
+      "point-cloud speckle",
+      "orthographic texture atlas"
+    ],
+    "refs": [
+      "CyArk - digital heritage scans (2000s)",
+      "The British Museum - photogrammetry models (2010s)"
+    ],
+    "prompt": "photogrammetry, 3D scan, texture seams, point cloud, heritage model, mesh, missing geometry holes, flat baked lighting",
+    "img_q": "photogrammetry 3D scan model",
+    "wiki": "Photogrammetry",
+    "related": [
+      "satellite_imagery",
+      "virtual_photography"
+    ],
+    "tags": [
+      "3D",
+      "technical",
+      "digital"
+    ]
+  },
+  {
+    "id": "a3_y2k_digicam",
+    "en": "Y2K Digicam",
+    "zh": "千禧数码相机美学",
+    "aliases": [
+      "CCD aesthetic",
+      "digicam look"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "1998-2010s",
+    "origin": "Japan / Global",
+    "def_zh": "2000年代消费级数码紧凑相机的成像特征：低像素CCD、直闪过曝、偏青或偏品红的白平衡、日期戳与明显压缩噪点，近年被复古潮流重新追捧。",
+    "def_en": "The look of 2000s consumer compact digital cameras: low-resolution CCD, harsh direct flash, cyan or magenta white balance, date stamp and visible compression noise, revived by retro trends.",
+    "cues": [
+      "low-resolution CCD",
+      "harsh direct flash",
+      "cyan or magenta cast",
+      "date stamp",
+      "compression artefacts",
+      "slightly soft corners"
+    ],
+    "refs": [
+      "Sony - Cyber-shot DSC series (2000s)",
+      "Unidentified photographer - early digital compact flash photo (2000s)"
+    ],
+    "prompt": "Y2K digicam, CCD, direct flash, date stamp, low resolution, early digital, cyan or magenta cast",
+    "img_q": "Y2K digital camera flash photo",
+    "wiki": "Digital camera",
+    "related": [
+      "camera_phone_photography",
+      "flash_photography",
+      "lomography"
+    ],
+    "tags": [
+      "retro",
+      "digital",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a3_teal_and_orange_grade",
+    "en": "Teal and Orange Grade",
+    "zh": "青橙色调",
+    "aliases": [
+      "orange and teal",
+      "blockbuster grade"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2000s-",
+    "origin": "United States",
+    "def_zh": "商业电影与广告的调色公式：把肤色推向橙黄、阴影与背景压向青蓝，利用互补色让主体从画面中跳出，常伴随高对比与压暗的边缘。",
+    "def_en": "A commercial cinema and advertising grade that pushes skin toward orange and shadows or backgrounds toward cyan-blue, using complementary contrast to pop the subject, often with high contrast and darkened edges.",
+    "cues": [
+      "orange skin tones",
+      "teal shadows",
+      "complementary contrast",
+      "dark vignette",
+      "clean highlight roll-off",
+      "cool background haze"
+    ],
+    "refs": [
+      "Transformers (2007)",
+      "Mad Max: Fury Road (2015)"
+    ],
+    "prompt": "teal and orange grade, cyan shadows, complementary contrast, cinematic, dark vignette, clean highlight roll-off, orange skin tones",
+    "img_q": "teal orange cinematic grade",
+    "wiki": "Color grading",
+    "related": [
+      "split_toning",
+      "bleach_bypass",
+      "anamorphic"
+    ],
+    "tags": [
+      "cinematic",
+      "digital",
+      "colour"
+    ]
+  },
+  {
+    "id": "a3_ugc_creator_content",
+    "en": "UGC Creator Content",
+    "zh": "用户生成内容风格",
+    "aliases": [
+      "user-generated content",
+      "creator content"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2010s-",
+    "origin": "Global",
+    "def_zh": "品牌借用普通创作者拍摄的观感：手机竖屏、自然窗光、手持自拍、直接对镜头说话、产品在生活场景中被使用，刻意保留不完美。",
+    "def_en": "The look of imagery shot by ordinary creators for brands: vertical phone framing, natural window light, handheld selfie, direct address to camera and products used in daily life, deliberately imperfect.",
+    "cues": [
+      "vertical handheld frame",
+      "natural window light",
+      "direct-to-camera address",
+      "product in hand",
+      "domestic background",
+      "slight autofocus hunting"
+    ],
+    "refs": [
+      "Glossier - user-generated campaign (2010s)",
+      "Unidentified creator - TikTok video still (2020s)"
+    ],
+    "prompt": "UGC creator content, vertical phone video, natural light, direct address, product in hand, vertical handheld frame",
+    "img_q": "user generated content creator video",
+    "wiki": "User-generated content",
+    "related": [
+      "influencer_aesthetic",
+      "camera_phone_photography",
+      "lifestyle_brand_photography"
+    ],
+    "tags": [
+      "social-media",
+      "commercial",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a3_livestream_thumbnail",
+    "en": "Livestream Thumbnail",
+    "zh": "直播封面",
+    "aliases": [
+      "YouTube thumbnail",
+      "stream overlay"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2010s-",
+    "origin": "Global",
+    "def_zh": "视频平台为吸引点击而设计的封面图：夸张面部表情、粗描边大字、箭头与红圈、极高饱和度和强对比，信息在极小尺寸下仍可读。",
+    "def_en": "A click-driven cover image for video platforms: exaggerated facial expression, heavy outlined text, arrows and red circles, extreme saturation and contrast so the message reads at thumbnail size.",
+    "cues": [
+      "exaggerated open-mouth expression",
+      "bold outlined text",
+      "red arrow or circle",
+      "extreme saturation",
+      "face pushed to one side",
+      "high-contrast rim light"
+    ],
+    "refs": [
+      "MrBeast - YouTube thumbnails (2010s-)",
+      "Twitch - stream thumbnail layouts (2010s)"
+    ],
+    "prompt": "livestream thumbnail, bold text, red arrow, exaggerated face, saturated, clickbait, exaggerated open-mouth expression, extreme saturation",
+    "img_q": "YouTube thumbnail style graphic",
+    "wiki": "Thumbnail",
+    "related": [
+      "influencer_aesthetic",
+      "image_macro_meme",
+      "ugc_creator_content"
+    ],
+    "tags": [
+      "social-media",
+      "graphic",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a3_action_camera_pov",
+    "en": "Action Camera POV",
+    "zh": "运动相机第一视角",
+    "aliases": [
+      "GoPro POV",
+      "helmet cam"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2004-",
+    "origin": "United States",
+    "def_zh": "固定在头盔、胸口或自拍杆上的超广角运动相机画面：强烈桶形畸变、极深景深、剧烈晃动与高帧率，制造身临其境的速度感。",
+    "def_en": "Ultra-wide footage from a camera mounted on a helmet, chest or pole: strong barrel distortion, extreme deep focus, violent shake and high frame rate, producing an embodied sense of speed.",
+    "cues": [
+      "ultra-wide barrel distortion",
+      "helmet or chest mount",
+      "extreme deep focus",
+      "violent camera shake",
+      "high frame rate",
+      "sky and horizon tilt"
+    ],
+    "refs": [
+      "GoPro - action camera footage (2004-)",
+      "Red Bull - action sports POV (2010s)"
+    ],
+    "prompt": "action camera POV, ultra wide, barrel distortion, helmet mount, motion, extreme sport, extreme deep focus",
+    "img_q": "action camera POV footage",
+    "wiki": "Action camera",
+    "related": [
+      "fisheye",
+      "drone_photography",
+      "dashcam"
+    ],
+    "tags": [
+      "action",
+      "digital",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a3_cinemagraph",
+    "en": "Cinemagraph",
+    "zh": "微动摄影",
+    "aliases": [
+      "cinemagraph",
+      "living photo"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2011-",
+    "origin": "United States",
+    "def_zh": "大部分画面静止、仅一小块区域循环微动的GIF或短视频，2011年由Beck与Burg推广；静态照片的构图加上局部循环运动，制造催眠感。",
+    "def_en": "A GIF or short video in which most of the frame is still while one small area loops, popularised by Beck and Burg in 2011; a still photograph's composition plus a local loop creates a hypnotic effect.",
+    "cues": [
+      "mostly frozen frame",
+      "single looping motion",
+      "seamless loop",
+      "cinematic colour",
+      "isolated moving detail",
+      "subtle hair or steam"
+    ],
+    "refs": [
+      "Jamie Beck and Kevin Burg - Cinemagraphs (2011-)",
+      "Flixel - Cinemagraph Pro (2013-)"
+    ],
+    "prompt": "cinemagraph, frozen frame, looping motion, subtle movement, cinematic, still image, seamless loop, isolated moving detail",
+    "img_q": "cinemagraph looping animation",
+    "wiki": "Cinemagraph",
+    "related": [
+      "staged_photography",
+      "virtual_photography"
+    ],
+    "tags": [
+      "motion",
+      "digital",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a3_kirlian_photography",
+    "en": "Kirlian Photography",
+    "zh": "基里安摄影",
+    "aliases": [
+      "electrophotography",
+      "corona discharge imaging"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "1939-",
+    "origin": "Soviet Union / Global",
+    "def_zh": "1939年由谢苗·基里安夫妇发展的放电成像：把物体置于高压电场中的感光板上，记录电晕放电，形成蓝紫发光边缘与「能量场」般的纹理。",
+    "def_en": "Corona-discharge imaging developed by Semyon and Valentina Kirlian in 1939: an object on a photographic plate in a high-voltage field records a glowing blue-violet halo, read as an 'energy field'.",
+    "cues": [
+      "blue-violet corona",
+      "glowing outline around object",
+      "black background",
+      "feathery electric fringe",
+      "leaf or hand silhouette",
+      "high-voltage texture"
+    ],
+    "refs": [
+      "Semyon Kirlian - Kirlian photographs (1939)",
+      "Unidentified photographer - Kirlian leaf corona (1970s)"
+    ],
+    "prompt": "Kirlian photography, corona discharge, blue violet glow, hand aura, black background, glowing outline around object",
+    "img_q": "Kirlian photograph leaf corona",
+    "wiki": "Kirlian photography",
+    "related": [
+      "photogram",
+      "ultraviolet_photography",
+      "thermal_imaging"
+    ],
+    "tags": [
+      "paranormal",
+      "technical",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_photobooth",
+    "en": "Photobooth",
+    "zh": "自助照相亭",
+    "aliases": [
+      "photo booth",
+      "photomaton"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Camera culture",
+    "era": "1925-",
+    "origin": "United States",
+    "def_zh": "1925年出现的投币自助照相亭产出的一条约四张连续小照：正面直闪、固定背景帘、强对比黑白或早期彩色，带有即时、私密与重复的节奏。",
+    "def_en": "The strip of about four sequential frames produced by a coin-operated booth from 1925: frontal direct flash, a fixed curtain backdrop, hard black-and-white or early colour, with an immediate, private, repeated rhythm.",
+    "cues": [
+      "vertical strip of four frames",
+      "frontal direct flash",
+      "curtain or plain backdrop",
+      "high-contrast black and white",
+      "repeated pose variations",
+      "white paper border"
+    ],
+    "refs": [
+      "Andy Warhol - Photobooth portraits (1960s-70s)",
+      "Unidentified photographer - photobooth strip (1970s)"
+    ],
+    "prompt": "photobooth strip, four frames, direct flash, curtain backdrop, black and white, repeated pose variations, white paper border",
+    "img_q": "photo booth strip portrait",
+    "wiki": "Photo booth",
+    "related": [
+      "selfie",
+      "snapshot_aesthetic",
+      "vernacular_photography"
+    ],
+    "tags": [
+      "analogue",
+      "portrait",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_image_macro_meme",
+    "en": "Image Macro Meme",
+    "zh": "网络梗图",
+    "aliases": [
+      "meme",
+      "lolcat"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2000s-",
+    "origin": "Global",
+    "def_zh": "在低分辨率图片上叠加粗体大字的网络图像格式，文字通常位于上下两端；构图粗糙、重复传播导致的压缩痕迹本身成为风格。",
+    "def_en": "An internet image format that overlays bold text, usually top and bottom, on a low-resolution picture; the crude layout and compression damage from repeated sharing become the style.",
+    "cues": [
+      "bold top and bottom text",
+      "low-resolution image",
+      "white Impact-style letters",
+      "black outline",
+      "repeated compression",
+      "absurd caption"
+    ],
+    "refs": [
+      "I Can Has Cheezburger - Lolcat macro (2007)",
+      "Success Kid - meme photograph (2007)"
+    ],
+    "prompt": "image macro meme, bold caption, low resolution, internet, Impact font, bold top and bottom text",
+    "img_q": "internet meme image macro",
+    "wiki": "Image macro",
+    "related": [
+      "screenshot",
+      "livestream_thumbnail",
+      "ugc_creator_content"
+    ],
+    "tags": [
+      "internet",
+      "digital",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a3_virtual_influencer",
+    "en": "Virtual Influencer",
+    "zh": "虚拟网红",
+    "aliases": [
+      "CGI influencer",
+      "digital human"
+    ],
+    "domain": "image",
+    "kind": "render",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "2016-",
+    "origin": "Global",
+    "def_zh": "由3D建模与CG渲染创造、在社交平台以真人方式运营的虚拟人格；皮肤无瑕、比例理想、场景精致，但光影与发丝常露出渲染痕迹。",
+    "def_en": "A fabricated persona rendered in 3D and operated on social platforms like a real person; skin is flawless, proportions ideal and settings styled, though lighting and hair often betray the render.",
+    "cues": [
+      "flawless CG skin",
+      "idealised proportions",
+      "hyper-styled fashion",
+      "slightly plastic specular",
+      "uncanny eye reflection",
+      "perfect studio background"
+    ],
+    "refs": [
+      "Lil Miquela - Instagram (2016-)",
+      "Shudu Gram - digital model (2017-)"
+    ],
+    "prompt": "virtual influencer, CGI human, flawless skin, rendered portrait, digital avatar, idealised proportions, hyper-styled fashion, slightly plastic specular",
+    "img_q": "virtual influencer CGI portrait",
+    "wiki": "Virtual influencer",
+    "related": [
+      "ai_generated_photography",
+      "influencer_aesthetic",
+      "virtual_photography"
+    ],
+    "tags": [
+      "CGI",
+      "social-media",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a3_e_commerce_packshot",
+    "en": "E-commerce Packshot",
+    "zh": "电商白底图",
+    "aliases": [
+      "white background product shot",
+      "Amazon packshot"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2000s-",
+    "origin": "Global",
+    "def_zh": "电商平台要求的商品主图格式：纯白背景、无可见阴影或仅极淡接触影、商品居中占画面大部分、色彩准确且边缘锐利。",
+    "def_en": "The product-image format required by e-commerce platforms: pure white background, no visible shadow or only a faint contact shadow, the item centred and filling most of the frame, accurate colour and crisp edges.",
+    "cues": [
+      "pure white background",
+      "centred product",
+      "faint contact shadow",
+      "even shadowless light",
+      "accurate colour",
+      "sharp cut-out edge"
+    ],
+    "refs": [
+      "Amazon - product listing image (2000s)",
+      "Unidentified photographer - white background packshot (2010s)"
+    ],
+    "prompt": "e-commerce packshot, white background, centred product, shadowless, sharp, catalogue, faint contact shadow, even shadowless light",
+    "img_q": "e-commerce product white background",
+    "wiki": "Product photography",
+    "related": [
+      "product_photography",
+      "high_key_lighting",
+      "stock_photography"
+    ],
+    "tags": [
+      "commercial",
+      "digital",
+      "catalogue"
+    ]
+  },
+  {
+    "id": "a3_lifestyle_brand_photography",
+    "en": "Lifestyle Brand Photography",
+    "zh": "生活方式品牌摄影",
+    "aliases": [
+      "lifestyle photography",
+      "brand lifestyle imagery"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2000s-",
+    "origin": "Global",
+    "def_zh": "品牌用看似抓拍的生活场景展示产品的摄影：自然窗光、居家或户外真实环境、模特不直视镜头，营造「刚好路过」的可信感。",
+    "def_en": "Brand imagery that shows products inside apparently candid life scenes: natural window light, real domestic or outdoor settings and models not looking at the camera, creating a 'just happened' credibility.",
+    "cues": [
+      "candid product use",
+      "natural window light",
+      "aspirational home interior",
+      "model not looking at camera",
+      "warm neutral palette",
+      "shallow depth of field"
+    ],
+    "refs": [
+      "Glossier - brand photography (2014-)",
+      "Unidentified photographer - lifestyle brand campaign (2010s)"
+    ],
+    "prompt": "lifestyle brand photography, candid product use, natural light, aspirational home, warm neutral, model not looking at camera",
+    "img_q": "lifestyle brand product photograph",
+    "wiki": "",
+    "related": [
+      "ugc_creator_content",
+      "environmental_portrait",
+      "quiet_luxury"
+    ],
+    "tags": [
+      "commercial",
+      "brand",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a3_bereal",
+    "en": "BeReal",
+    "zh": "BeReal双摄",
+    "aliases": [
+      "BeReal format",
+      "dual camera post"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Camera culture",
+    "era": "2020-",
+    "origin": "France",
+    "def_zh": "2020年法国应用BeReal的每日双摄格式：前后镜头同时拍摄，拼成一张大自拍加一张小后景，附精确时间戳，不设滤镜，强调未经修饰的当下。",
+    "def_en": "The daily dual-camera format of the French app BeReal from 2020: front and rear lenses fire together, producing one large selfie plus a small rear view with an exact timestamp and no filters, insisting on the unpolished present.",
+    "cues": [
+      "front and rear camera diptych",
+      "small inset rear view",
+      "visible timestamp",
+      "no filter",
+      "ordinary domestic scene",
+      "slightly awkward expression"
+    ],
+    "refs": [
+      "BeReal - dual camera post (2020-)",
+      "Unidentified creator - daily BeReal post (2022)"
+    ],
+    "prompt": "BeReal, dual camera, front and rear, timestamp, unfiltered, candid, small inset rear view, no filter",
+    "img_q": "BeReal dual camera post",
+    "wiki": "BeReal",
+    "related": [
+      "selfie",
+      "ugc_creator_content",
+      "snapshot_aesthetic"
+    ],
+    "tags": [
+      "social-media",
+      "authenticity",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a3_virtual_background",
+    "en": "Virtual Background",
+    "zh": "虚拟背景",
+    "aliases": [
+      "Zoom background",
+      "blurred background"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2020-",
+    "origin": "Global",
+    "def_zh": "视频会议中替换或虚化背后空间的合成背景：人物边缘有剪切毛边，背景失焦或为静态图片，光线方向与虚拟场景不匹配。",
+    "def_en": "A substituted or blurred backdrop in video calls: cut-out fringing around hair and shoulders, a defocused or static background image, and lighting direction that does not match the virtual scene.",
+    "cues": [
+      "cut-out edge fringing",
+      "uniformly blurred backdrop",
+      "static office image",
+      "mismatched light direction",
+      "flat depth",
+      "webcam compression"
+    ],
+    "refs": [
+      "Zoom - virtual background (2020)",
+      "Unidentified - blurred home office backdrop (2020s)"
+    ],
+    "prompt": "virtual background, video call, blurred backdrop, cut-out edge, webcam, static office image, mismatched light direction",
+    "img_q": "virtual background video call",
+    "wiki": "",
+    "related": [
+      "webcam",
+      "computational_portrait_mode",
+      "screenshot"
+    ],
+    "tags": [
+      "remote-work",
+      "digital",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a3_cottagecore",
+    "en": "Cottagecore",
+    "zh": "田园牧歌美学",
+    "aliases": [
+      "cottagecore aesthetic"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2018-",
+    "origin": "Global",
+    "def_zh": "2018年前后在社交平台兴起的怀旧田园审美：野花、手工面包、棉麻长裙、森林与金色黄昏，用胶片色与柔焦把乡村生活浪漫化。",
+    "def_en": "A nostalgic pastoral aesthetic that spread on social platforms around 2018: wildflowers, handmade bread, linen dresses, woodland and golden dusk, romanticising rural life through film colour and soft focus.",
+    "cues": [
+      "wildflower meadow",
+      "golden hour haze",
+      "linen and gingham",
+      "homemade bread and jam",
+      "soft film grain",
+      "forest cottage"
+    ],
+    "refs": [
+      "Taylor Swift - folklore album artwork (2020)",
+      "Unidentified creator - cottagecore Instagram (2020)"
+    ],
+    "prompt": "cottagecore, pastoral, wildflowers, golden hour, linen dress, film grain, wildflower meadow, homemade bread and jam",
+    "img_q": "cottagecore pastoral photograph",
+    "wiki": "Cottagecore",
+    "related": [
+      "quiet_luxury",
+      "film_grain",
+      "influencer_aesthetic"
+    ],
+    "tags": [
+      "nostalgia",
+      "pastoral",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a3_computational_portrait_mode",
+    "en": "Computational Portrait Mode",
+    "zh": "计算人像模式",
+    "aliases": [
+      "portrait mode",
+      "fake bokeh"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Contemporary & digital image culture",
+    "sub": "Imaging systems",
+    "era": "2016-",
+    "origin": "Global",
+    "def_zh": "手机用双摄深度图或AI分割模拟大光圈虚化：主体清晰、背景渐进模糊，但发丝边缘常出现剪切错误，焦外光斑形状也由算法决定。",
+    "def_en": "Phones simulate wide-aperture blur using a dual-camera depth map or AI segmentation: the subject stays sharp and the background blurs progressively, but hair edges often mis-cut and bokeh shape is algorithmic.",
+    "cues": [
+      "synthetic background blur",
+      "hair edge cut-out errors",
+      "gradual depth falloff",
+      "algorithmic bokeh discs",
+      "sharp face",
+      "inconsistent blur near ears"
+    ],
+    "refs": [
+      "Apple - Portrait Mode (2016-)",
+      "Google - Pixel Portrait Mode (2017-)"
+    ],
+    "prompt": "computational portrait mode, synthetic bokeh, edge artifacts, shallow depth, synthetic background blur, hair edge cut-out errors",
+    "img_q": "smartphone portrait mode photograph",
+    "wiki": "Computational photography",
+    "related": [
+      "bokeh",
+      "camera_phone_photography",
+      "virtual_background"
+    ],
+    "tags": [
+      "computational",
+      "digital",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a3_quiet_luxury",
+    "en": "Quiet Luxury",
+    "zh": "静奢风",
+    "aliases": [
+      "quiet luxury aesthetic",
+      "stealth wealth"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2020s",
+    "origin": "United States / Italy",
+    "def_zh": "2020年代流行的品牌视觉：无标识的羊绒、米灰与驼色、极简室内、柔和自然光与克制的构图，用材质和留白而非logo表达昂贵。",
+    "def_en": "A 2020s brand look: unlabelled cashmere, beige, grey and camel, minimal interiors, soft natural light and restrained composition, signalling expense through material and negative space rather than logos.",
+    "cues": [
+      "beige and camel palette",
+      "unlabelled clothing",
+      "minimal interior",
+      "soft diffused daylight",
+      "generous negative space",
+      "subtle cashmere texture"
+    ],
+    "refs": [
+      "The Row - campaign imagery (2010s-)",
+      "Loro Piana - campaign photography (2020s)"
+    ],
+    "prompt": "quiet luxury, beige palette, minimal interior, soft daylight, cashmere, no logos, unlabelled clothing, generous negative space",
+    "img_q": "quiet luxury minimal fashion photograph",
+    "wiki": "Quiet luxury",
+    "related": [
+      "influencer_aesthetic",
+      "lifestyle_brand_photography",
+      "cottagecore"
+    ],
+    "tags": [
+      "fashion",
+      "minimal",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a3_ar_face_filter",
+    "en": "AR Face Filter",
+    "zh": "AR人脸滤镜",
+    "aliases": [
+      "face filter",
+      "Snapchat Lens",
+      "beauty filter"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Contemporary & digital image culture",
+    "sub": "Digital aesthetics",
+    "era": "2015-",
+    "origin": "United States",
+    "def_zh": "2015年后随Snapchat与Instagram普及的实时人脸追踪滤镜：在脸上叠加动物耳、妆容或变形效果，并以磨皮与放大双眼重塑自拍。",
+    "def_en": "Real-time face-tracked overlays popularised by Snapchat and Instagram after 2015, adding animal ears, make-up or distortion while smoothing skin and enlarging eyes in the selfie.",
+    "cues": [
+      "face-tracked overlay",
+      "animal ears and muzzle",
+      "smoothed plastic skin",
+      "enlarged eyes",
+      "synthetic sparkles",
+      "tracking edges that slip"
+    ],
+    "refs": [
+      "Snapchat - Lenses (2015-)",
+      "Instagram - face filters (2016-)"
+    ],
+    "prompt": "AR face filter, face tracking overlay, animal ears, smoothed skin, enlarged eyes, synthetic sparkle, selfie",
+    "img_q": "augmented reality face filter",
+    "wiki": "Face filter",
+    "related": [
+      "selfie",
+      "computational_portrait_mode",
+      "virtual_influencer"
+    ],
+    "tags": [
+      "AR",
+      "social-media",
+      "2010s"
+    ]
+  }
+]

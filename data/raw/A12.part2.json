@@ -1,0 +1,1864 @@
+[
+  {
+    "id": "a12_terra_sigillata",
+    "en": "Terra Sigillata",
+    "zh": "罗马红陶",
+    "aliases": [
+      "Samian ware",
+      "Terra sigillata"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Roman red-gloss ware",
+    "era": "1st century BCE-3rd century CE",
+    "origin": "Italy / Gaul / North Africa",
+    "def_zh": "罗马帝国的红色光泽陶器，以细泥浆涂层烧结成珊瑚红表面，模制浮雕装饰神话场景与花环，底足常带工匠印记。",
+    "def_en": "Roman red-gloss tableware whose fine slip fires to a coral-red sheen, decorated with moulded relief scenes and wreaths and stamped with the potter's name.",
+    "cues": [
+      "coral-red slip gloss",
+      "moulded relief figures",
+      "smooth wheel-thrown profile",
+      "barbotine appliqué",
+      "potter's stamp cartouche",
+      "crisp rim ridges"
+    ],
+    "refs": [
+      "South Gaulish terra sigillata bowl, La Graufesenque (1st century CE, British Museum)",
+      "Dragendorff 37 relief bowl, Gaul (2nd century CE)"
+    ],
+    "prompt": "terra sigillata Roman pottery, coral red gloss, moulded relief figures, potter stamp, smooth wheel-thrown bowl, ancient tableware",
+    "img_q": "Terra sigillata Roman pottery",
+    "wiki": "Terra sigillata",
+    "related": [
+      "a12_black_figure_pottery",
+      "a12_red_figure_pottery"
+    ],
+    "tags": [
+      "ceramic",
+      "rome",
+      "relief",
+      "antiquity"
+    ]
+  },
+  {
+    "id": "a12_black_figure_pottery",
+    "en": "Black-figure Pottery",
+    "zh": "黑绘陶",
+    "aliases": [
+      "Black-figure",
+      "Attic black-figure"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Ceramics and glass",
+    "sub": "Greek vase painting",
+    "era": "c.700-480 BCE",
+    "origin": "Athens, Greece",
+    "def_zh": "古希腊陶瓶画法：在橙色陶胎上以黑釉涂出人物剪影，再用尖器刮出内部线条，并加红白点缀，多排布于横向饰带。",
+    "def_en": "Greek vase painting in which figures are painted as black silhouettes on orange clay, internal detail incised through the glaze, with added red and white accents in horizontal friezes.",
+    "cues": [
+      "black silhouette figures",
+      "incised interior detail",
+      "added red and white accents",
+      "frieze bands on terracotta",
+      "Attic gloss finish",
+      "meander and palmette borders"
+    ],
+    "refs": [
+      "Exekias - Achilles and Ajax playing a game, amphora (c.540 BCE, Vatican Museums)",
+      "Ergotimos and Kleitias - François Vase (c.570 BCE, National Archaeological Museum, Florence)"
+    ],
+    "prompt": "black-figure Greek vase, black silhouette figures, incised detail, added red white, terracotta ground, meander border, archaic pottery",
+    "img_q": "Black-figure Greek amphora",
+    "wiki": "Black-figure pottery",
+    "related": [
+      "a12_red_figure_pottery",
+      "a12_terra_sigillata"
+    ],
+    "tags": [
+      "ceramic",
+      "greece",
+      "antiquity",
+      "vase-painting"
+    ]
+  },
+  {
+    "id": "a12_red_figure_pottery",
+    "en": "Red-figure Pottery",
+    "zh": "红绘陶",
+    "aliases": [
+      "Red-figure",
+      "Attic red-figure"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Ceramics and glass",
+    "sub": "Greek vase painting",
+    "era": "c.530-320 BCE",
+    "origin": "Athens, Greece",
+    "def_zh": "古希腊陶瓶画法：把背景涂黑，人物保留陶土本色，再用稀释釉线在红面上画出衣褶、肌肉与表情，线条比黑绘自由。",
+    "def_en": "Greek vase painting that reverses black-figure: the ground is painted black, figures stay in reserve, and dilute glaze lines draw anatomy and drapery directly on the red clay.",
+    "cues": [
+      "figures reserved in red clay",
+      "black painted background",
+      "dilute glaze inner drawing",
+      "flowing contour lines",
+      "meander border",
+      "naturalistic drapery folds"
+    ],
+    "refs": [
+      "Euphronios - Herakles and Antaios krater (c.515 BCE, Louvre)",
+      "Berlin Painter - amphora (c.490 BCE, Antikensammlung Berlin)"
+    ],
+    "prompt": "red-figure Greek vase, reserved red figures, black background, dilute glaze linework, naturalistic drapery, meander border, classical pottery",
+    "img_q": "Red-figure Greek krater",
+    "wiki": "Red-figure pottery",
+    "related": [
+      "a12_black_figure_pottery",
+      "a12_terra_sigillata"
+    ],
+    "tags": [
+      "ceramic",
+      "greece",
+      "antiquity",
+      "vase-painting"
+    ]
+  },
+  {
+    "id": "a12_lustreware",
+    "en": "Lustreware",
+    "zh": "光泽陶",
+    "aliases": [
+      "Lusterware",
+      "Hispano-Moresque lustre"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Metallic-glaze pottery",
+    "era": "9th century-present",
+    "origin": "Iraq / Egypt / Spain / Italy",
+    "def_zh": "以金属氧化物在已烧釉面上二次低温还原烧成的陶器，表面泛出金铜色的虹彩金属光，常与钴蓝组合成纹章与卷草图案。",
+    "def_en": "Pottery given a second low-temperature reduction firing with metal oxides, producing an iridescent gold-copper film often combined with cobalt blue in heraldic and arabesque designs.",
+    "cues": [
+      "iridescent metallic sheen",
+      "copper-gold lustre",
+      "cobalt blue with gold",
+      "arabesque and heraldic motifs",
+      "slightly cloudy glaze",
+      "reflective highlights"
+    ],
+    "refs": [
+      "Fatimid lustre bowl, Egypt (11th century, Louvre)",
+      "Hispano-Moresque lustre charger, Manises (15th century, Victoria and Albert Museum)"
+    ],
+    "prompt": "lustreware ceramic, iridescent gold copper sheen, cobalt blue arabesque, heraldic motifs, metallic glaze, Hispano-Moresque pottery",
+    "img_q": "Hispano-Moresque lustreware",
+    "wiki": "Lustreware",
+    "related": [
+      "a12_majolica",
+      "a12_iznik_pottery"
+    ],
+    "tags": [
+      "ceramic",
+      "islamic",
+      "spain",
+      "glaze"
+    ]
+  },
+  {
+    "id": "a12_iznik_pottery",
+    "en": "İznik Pottery",
+    "zh": "伊兹尼克陶",
+    "aliases": [
+      "Iznik ware",
+      "Ottoman Iznik"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Ottoman fritware",
+    "era": "15th-17th century",
+    "origin": "İznik, Anatolia, Turkey",
+    "def_zh": "奥斯曼伊兹尼克的石英胎釉下彩陶，以番茄红、钴蓝与松绿绘出萨兹叶、郁金香与风信子，白底上缠枝满布。",
+    "def_en": "Ottoman fritware from İznik painted under a clear glaze with tomato-red, cobalt and turquoise, its white ground crowded with saz leaves, tulips and hyacinths.",
+    "cues": [
+      "tomato-red relief pigment",
+      "turquoise and cobalt blue",
+      "saz leaf and carnation",
+      "white slip ground",
+      "spiralling vine",
+      "tulip and hyacinth motifs"
+    ],
+    "refs": [
+      "İznik tile panel, Süleymaniye Mosque, Istanbul (1550s)",
+      "İznik ewer with saz leaves (c.1570, British Museum)"
+    ],
+    "prompt": "Iznik pottery, tomato red, cobalt blue turquoise, saz leaf carnation, white ground, Ottoman tile, spiralling vine",
+    "img_q": "Iznik pottery tile",
+    "wiki": "İznik pottery",
+    "related": [
+      "a12_lustreware",
+      "a12_talavera"
+    ],
+    "tags": [
+      "ceramic",
+      "turkey",
+      "ottoman",
+      "tile"
+    ]
+  },
+  {
+    "id": "a12_talavera",
+    "en": "Talavera",
+    "zh": "塔拉韦拉陶",
+    "aliases": [
+      "Talavera poblana",
+      "Mexican maiolica"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Mexican tin-glazed ware",
+    "era": "16th century-present",
+    "origin": "Puebla, Mexico (from Talavera de la Reina, Spain)",
+    "def_zh": "墨西哥普埃布拉的锡釉陶，白底上以钴蓝、黄与黑绘花鸟、徽章与几何边饰，也大量用于建筑立面的彩绘瓷砖。",
+    "def_en": "Puebla tin-glazed maiolica from Mexico, painting birds, flowers and heraldry in cobalt, yellow and black on white, and applied at architectural scale as façade tile.",
+    "cues": [
+      "milky tin glaze",
+      "cobalt blue and yellow",
+      "floral and bird motifs",
+      "tile grid repeat",
+      "dark blue rim line",
+      "slightly rustic brushwork"
+    ],
+    "refs": [
+      "Talavera poblana jar, Puebla (18th century, Museo Franz Mayer)",
+      "Talavera tile façade, Casa de los Muñecos, Puebla (18th century)"
+    ],
+    "prompt": "Talavera pottery, milky tin glaze, cobalt blue yellow, floral bird motifs, tile grid, Mexican maiolica, dark rim line",
+    "img_q": "Talavera pottery Puebla",
+    "wiki": "Talavera pottery",
+    "related": [
+      "a12_majolica",
+      "a12_iznik_pottery"
+    ],
+    "tags": [
+      "ceramic",
+      "mexico",
+      "tin-glaze",
+      "tile"
+    ]
+  },
+  {
+    "id": "a12_barro_negro",
+    "en": "Barro Negro",
+    "zh": "瓦哈卡黑陶",
+    "aliases": [
+      "Barro negro",
+      "Oaxacan black pottery"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Burnished black pottery",
+    "era": "pre-Columbian-present (modern burnish 1950s)",
+    "origin": "San Bartolo Coyotepec, Oaxaca, Mexico",
+    "def_zh": "墨西哥瓦哈卡的无釉黑陶，在未干胎体上反复打磨后低温烧成，表面呈金属般石墨光泽，常镂空出精细花窗。",
+    "def_en": "Unglazed black pottery from Oaxaca, burnished with a quartz stone before firing so the surface takes a graphite-like metallic sheen, often pierced with fine openwork.",
+    "cues": [
+      "metallic black sheen",
+      "burnished unglazed surface",
+      "cut-out filigree openings",
+      "fine incised Zapotec motifs",
+      "graphite polish",
+      "silhouette against light"
+    ],
+    "refs": [
+      "Barro negro olla, San Bartolo Coyotepec, Oaxaca (20th century)",
+      "Doña Rosa - burnished barro negro jug (c.1960)"
+    ],
+    "prompt": "barro negro pottery, burnished black clay, metallic graphite sheen, cut-out openwork, Oaxacan vessel, unglazed surface",
+    "img_q": "Barro negro Oaxaca pottery",
+    "wiki": "Barro negro pottery",
+    "related": [
+      "a12_talavera",
+      "a12_jade_carving"
+    ],
+    "tags": [
+      "ceramic",
+      "mexico",
+      "black",
+      "burnished"
+    ]
+  },
+  {
+    "id": "a12_wedgwood_jasperware",
+    "en": "Wedgwood Jasperware",
+    "zh": "韦奇伍德碧玉陶",
+    "aliases": [
+      "Jasperware",
+      "Wedgwood jasper"
+    ],
+    "domain": "craft",
+    "kind": "style",
+    "category": "Ceramics and glass",
+    "sub": "Neoclassical stoneware",
+    "era": "1774-present",
+    "origin": "Staffordshire, England",
+    "def_zh": "韦奇伍德发明的无釉细炻器，通体染成淡蓝、鼠尾草绿或黑色，表面贴白色古典浮雕，形成类似硬石雕刻的素雅对比。",
+    "def_en": "Wedgwood's unglazed fine stoneware, stained pale blue, sage or black throughout and applied with white classical reliefs, imitating hardstone cameo at an industrial scale.",
+    "cues": [
+      "pale blue jasper body",
+      "white bas-relief classical figures",
+      "matte vitreous surface",
+      "engine-turned borders",
+      "neoclassical medallions",
+      "crisp two-tone contrast"
+    ],
+    "refs": [
+      "Wedgwood - copy of the Portland Vase (1790, British Museum)",
+      "Wedgwood jasperware plaque with Cupid (c.1780)"
+    ],
+    "prompt": "Wedgwood jasperware, pale blue stoneware, white classical relief, matte surface, neoclassical medallion, two-tone cameo, English ceramic",
+    "img_q": "Wedgwood jasperware",
+    "wiki": "Wedgwood",
+    "related": [
+      "a12_cameo_glass",
+      "a12_terra_sigillata"
+    ],
+    "tags": [
+      "ceramic",
+      "england",
+      "neoclassical",
+      "relief"
+    ]
+  },
+  {
+    "id": "a12_art_nouveau_ceramic",
+    "en": "Art Nouveau Ceramic",
+    "zh": "新艺术陶瓷",
+    "aliases": [
+      "Jugendstil ceramics",
+      "Secessionist ware"
+    ],
+    "domain": "craft",
+    "kind": "style",
+    "category": "Ceramics and glass",
+    "sub": "Organic glazed stoneware",
+    "era": "c.1890-1910",
+    "origin": "France / Austria / Hungary / England",
+    "def_zh": "十九世纪末欧洲陶艺，以流动的釉色、雕塑化的女性或植物形态和不对称器形打破学院派对称，代表工坊包括 Zsolnay 与 Minton。",
+    "def_en": "Turn-of-the-century European ceramics that dissolve academic symmetry into flowing glazes, sculpted female or plant forms and irregular silhouettes, exemplified by Zsolnay and Minton.",
+    "cues": [
+      "glazed organic whorls",
+      "pale green and ochre iridescence",
+      "sculpted female bust with flowing hair",
+      "raised tendril relief",
+      "asymmetric rim",
+      "eosin metallic glaze"
+    ],
+    "refs": [
+      "Vilmos Zsolnay - eosin-glazed vase (c.1900)",
+      "Mintons Secessionist ware vase (c.1905)"
+    ],
+    "prompt": "Art Nouveau ceramic, organic whorled form, iridescent green ochre glaze, sculpted flowing hair, raised tendril relief, asymmetric rim",
+    "img_q": "Art Nouveau ceramic vase",
+    "wiki": "",
+    "related": [
+      "a12_murano_glass",
+      "a12_cameo_glass"
+    ],
+    "tags": [
+      "ceramic",
+      "europe",
+      "art-nouveau",
+      "glaze"
+    ]
+  },
+  {
+    "id": "a12_murano_glass",
+    "en": "Murano Glass",
+    "zh": "穆拉诺玻璃",
+    "aliases": [
+      "Venetian glass",
+      "Vetro artistico"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Venetian glassmaking",
+    "era": "13th century-present",
+    "origin": "Murano, Venice, Italy",
+    "def_zh": "威尼斯穆拉诺岛的玻璃工艺，以吹制、千花、金丝与多层套色技术做出高透明、色彩饱和的器皿与装饰件。",
+    "def_en": "Venetian glassmaking on Murano, using blowing, millefiori canes, gold leaf and layered sommerso techniques to produce highly transparent, saturated vessels and ornaments.",
+    "cues": [
+      "sommerso layered glass",
+      "millefiori murrine",
+      "latticino white threads",
+      "gold-leaf inclusions",
+      "bright transparent colour",
+      "polished optical clarity"
+    ],
+    "refs": [
+      "Murano millefiori glass bowl (16th century, Victoria and Albert Museum)",
+      "Carlo Scarpa - Venini sommerso vase (1930s)"
+    ],
+    "prompt": "Murano glass, sommerso layered colour, millefiori canes, latticino threads, gold leaf inclusions, transparent polished surface, Venetian vessel",
+    "img_q": "Murano glass vase",
+    "wiki": "Murano glass",
+    "related": [
+      "a12_cameo_glass",
+      "a12_stained_glass"
+    ],
+    "tags": [
+      "glass",
+      "italy",
+      "venice",
+      "blown"
+    ]
+  },
+  {
+    "id": "a12_stained_glass",
+    "en": "Stained Glass",
+    "zh": "彩色玻璃",
+    "aliases": [
+      "Stained glass",
+      "Vitrail"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Ceramics and glass",
+    "sub": "Leaded coloured glass",
+    "era": "12th century-present",
+    "origin": "Europe ( Gothic flowering )",
+    "def_zh": "以铅条连接彩色玻璃片、并以灰黑颜料绘制细节的建筑窗艺，逆光时呈宝石般饱和色，常见于哥特教堂的玫瑰窗与圣像窗。",
+    "def_en": "Architectural glazing that joins coloured glass panes with lead cames and paints detail in vitreous grisaille, glowing jewel-like when backlit in Gothic lancets and rose windows.",
+    "cues": [
+      "leaded cames",
+      "jewel-toned glass",
+      "grisaille painted details",
+      "rose window radial geometry",
+      "backlit luminous colour",
+      "dark lead contour lines"
+    ],
+    "refs": [
+      "Chartres Cathedral - Notre-Dame de la Belle Verrière (12th-13th century)",
+      "Sainte-Chapelle upper chapel windows (1240s)"
+    ],
+    "prompt": "stained glass window, leaded cames, jewel-toned glass, grisaille detail, rose window geometry, backlit luminous colour, Gothic",
+    "img_q": "Stained glass cathedral window",
+    "wiki": "Stained glass",
+    "related": [
+      "a12_murano_glass",
+      "a12_cameo_glass"
+    ],
+    "tags": [
+      "glass",
+      "europe",
+      "gothic",
+      "architecture"
+    ]
+  },
+  {
+    "id": "a12_cameo_glass",
+    "en": "Cameo Glass",
+    "zh": "浮雕玻璃",
+    "aliases": [
+      "Cameo glass",
+      "Cameo incrustation"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Ceramics and glass",
+    "sub": "Layered relief glass",
+    "era": "1st century BCE-present",
+    "origin": "Rome / Europe",
+    "def_zh": "将两层或多层不同颜色的玻璃套叠吹制，再雕去外层露出底色，形成浮雕式肖像、风景或花卉的玻璃工艺。",
+    "def_en": "Glass made by casing layers of contrasting colours and carving away the outer layer to leave a relief portrait, landscape or floral band against the ground colour.",
+    "cues": [
+      "two-layer glass carved in relief",
+      "opaque white over coloured body",
+      "cameo portrait or scenic band",
+      "translucent ground",
+      "soft matte carved surface",
+      "sharp layer boundary"
+    ],
+    "refs": [
+      "Portland Vase (1st century CE, British Museum)",
+      "Émile Gallé - cameo glass vase with landscape (c.1900)"
+    ],
+    "prompt": "cameo glass vase, layered opaque white over coloured glass, carved relief landscape, translucent ground, matte carved surface, Art Nouveau",
+    "img_q": "Cameo glass vase",
+    "wiki": "Cameo glass",
+    "related": [
+      "a12_murano_glass",
+      "a12_wedgwood_jasperware"
+    ],
+    "tags": [
+      "glass",
+      "rome",
+      "relief",
+      "art-nouveau"
+    ]
+  },
+  {
+    "id": "a12_buncheong",
+    "en": "Buncheong",
+    "zh": "粉青沙器",
+    "aliases": [
+      "Buncheong",
+      "Puncheong"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Joseon slip-decorated stoneware",
+    "era": "14th-16th century",
+    "origin": "Korea",
+    "def_zh": "朝鲜王朝前期的灰青炻器，以白泥浆刷、浸或印花装饰，风格率性粗放，与官窑白瓷的克制形成对照。",
+    "def_en": "Early Joseon grey-green stoneware decorated with white slip by brushing, dipping or stamping, its loose folk energy contrasting with austere official white porcelain.",
+    "cues": [
+      "white slip brushed or stamped",
+      "grey-green stoneware body",
+      "incised lotus and fish",
+      "casual expressive brushwork",
+      "iron-brown accents",
+      "slightly rough matte glaze"
+    ],
+    "refs": [
+      "Buncheong jar, Joseon (15th century, National Museum of Korea)",
+      "Buncheong bowl with stamped design (16th century)"
+    ],
+    "prompt": "buncheong stoneware, white slip brushed decoration, grey green body, incised lotus fish, loose brushwork, matte glaze, Korean ceramics",
+    "img_q": "Buncheong Korean pottery",
+    "wiki": "Buncheong",
+    "related": [
+      "a12_celadon",
+      "a12_raku"
+    ],
+    "tags": [
+      "ceramic",
+      "korea",
+      "joseon",
+      "slip"
+    ]
+  },
+  {
+    "id": "a12_zellige",
+    "en": "Zellige",
+    "zh": "泽利吉马赛克砖",
+    "aliases": [
+      "Zellige",
+      "Zelij",
+      "Moroccan tilework"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Moroccan cut-tile mosaic",
+    "era": "10th century-present",
+    "origin": "Morocco / al-Andalus",
+    "def_zh": "摩洛哥与安达卢西亚的建筑瓷砖，把单色釉陶敲碎成几何小片，反向拼贴出星形与多边形无限重复的墙面。",
+    "def_en": "Moroccan and Andalusian architectural tilework that chips glazed terracotta into small geometric pieces and sets them face-down into endlessly repeating star and polygon patterns.",
+    "cues": [
+      "hand-cut glazed tile mosaic",
+      "interlocking star geometry",
+      "cobalt, green, white and ochre",
+      "matte plaster ground",
+      "thin irregular grout lines",
+      "infinite tessellation"
+    ],
+    "refs": [
+      "Zellige tilework, Bou Inania Madrasa, Fez (14th century)",
+      "Zellige panel, Hassan II Mosque, Casablanca (1990s)"
+    ],
+    "prompt": "zellige tile mosaic, hand-cut glazed pieces, interlocking star geometry, cobalt green white ochre, plaster ground, infinite tessellation, Moroccan architecture",
+    "img_q": "Zellige tile mosaic Morocco",
+    "wiki": "Zellige",
+    "related": [
+      "a12_iznik_pottery",
+      "a12_talavera"
+    ],
+    "tags": [
+      "ceramic",
+      "morocco",
+      "tile",
+      "geometry"
+    ]
+  },
+  {
+    "id": "a12_sancai",
+    "en": "Sancai",
+    "zh": "唐三彩",
+    "aliases": [
+      "Sancai",
+      "Tang three-colour glaze"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Ceramics and glass",
+    "sub": "Tang lead-glazed earthenware",
+    "era": "7th-10th century",
+    "origin": "China (Tang dynasty)",
+    "def_zh": "唐代低温铅釉陶，以琥珀黄、铜绿与乳白釉流淌交融，多塑骆驼、马与胡人俑，釉面开片并聚积成滴。",
+    "def_en": "Tang low-fired lead-glazed earthenware whose amber, copper-green and cream glazes run together on camels, horses and foreigner figures, pooling and crackling.",
+    "cues": [
+      "amber, green and cream lead glaze",
+      "glaze pooling and drips",
+      "moulded camel or horse figures",
+      "crackled glassy surface",
+      "buff earthenware body",
+      "lively Tang modelling"
+    ],
+    "refs": [
+      "Tang sancai camel (8th century, British Museum)",
+      "Tang sancai horse (8th century, Palace Museum, Beijing)"
+    ],
+    "prompt": "sancai Tang pottery, amber green cream glaze, dripping pooled glaze, moulded camel horse, crackled surface, earthenware figure, Chinese tomb ceramic",
+    "img_q": "Tang sancai camel",
+    "wiki": "Sancai",
+    "related": [
+      "a12_jingdezhen_porcelain",
+      "a12_celadon"
+    ],
+    "tags": [
+      "ceramic",
+      "china",
+      "tang",
+      "glaze"
+    ]
+  },
+  {
+    "id": "a12_damascene",
+    "en": "Damascene",
+    "zh": "大马士革镶嵌",
+    "aliases": [
+      "Damascening",
+      "Toledo damascene",
+      "Nunome-zogan"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Metal inlay",
+    "era": "medieval-present",
+    "origin": "Syria / Spain / Japan",
+    "def_zh": "在黑色氧化铁或钢面上凿出细槽、嵌入金或银丝再打磨的金属装饰，金色卷草在暗底上如织锦般闪动。",
+    "def_en": "Metal decoration that cuts fine grooves into blackened iron or steel, hammers in gold or silver wire, and polishes flush so gold scrollwork flickers against a dark ground.",
+    "cues": [
+      "inlaid gold wire on blackened steel",
+      "watered-silk ground pattern",
+      "fine scrollwork",
+      "gold-and-iron contrast",
+      "flush polished surface",
+      "dense border bands"
+    ],
+    "refs": [
+      "Toledo damascene steel plate (16th century, Real Armería, Madrid)",
+      "Japanese nunome-zogan box with gold inlay (Meiji period)"
+    ],
+    "prompt": "damascene metalwork, gold wire inlay on blackened steel, fine scrollwork, flush polished surface, gold and iron contrast, Toledo or Japanese craft",
+    "img_q": "Damascene metalwork",
+    "wiki": "Damascening",
+    "related": [
+      "a12_niello",
+      "a12_cloisonne"
+    ],
+    "tags": [
+      "metal",
+      "inlay",
+      "spain",
+      "japan"
+    ]
+  },
+  {
+    "id": "a12_cloisonne",
+    "en": "Cloisonné",
+    "zh": "景泰蓝（掐丝珐琅）",
+    "aliases": [
+      "Cloisonné",
+      "Jingtailan",
+      "Shippō"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Enamel on metal",
+    "era": "14th century-present (Chinese peak)",
+    "origin": "Byzantium / China / Japan",
+    "def_zh": "在金属胎上用细铜丝掐出图案轮廓，填入各色珐琅釉后反复烧制打磨，形成金线分隔的宝石色块。",
+    "def_en": "Enamelwork in which thin metal wires outline compartments on a metal body, filled with coloured glass enamel and fired and polished so gold lines divide jewel-like fields.",
+    "cues": [
+      "wire cells filled with enamel",
+      "gilded wire outlines",
+      "turquoise, lapis and coral enamel",
+      "polished flat surface",
+      "dragon or lotus motifs",
+      "cloisonné sheen"
+    ],
+    "refs": [
+      "Ming cloisonné incense burner, Xuande reign (15th century, Palace Museum, Beijing)",
+      "Namikawa Yasuyuki - cloisonné vase (c.1900)"
+    ],
+    "prompt": "cloisonne enamel, gold wire cells, turquoise lapis coral enamel, polished flat surface, dragon lotus motifs, Chinese Jingtailan",
+    "img_q": "Cloisonne enamel vase",
+    "wiki": "Cloisonné",
+    "related": [
+      "a12_damascene",
+      "a12_filigree"
+    ],
+    "tags": [
+      "metal",
+      "enamel",
+      "china",
+      "japan"
+    ]
+  },
+  {
+    "id": "a12_filigree",
+    "en": "Filigree",
+    "zh": "花丝（掐丝金银细工）",
+    "aliases": [
+      "Filigree",
+      "Filigrana"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Wirework metal",
+    "era": "antiquity-present",
+    "origin": "Mesopotamia / Greece / Portugal / India",
+    "def_zh": "将金或银拉成极细丝线，扭绞、盘绕并焊接成透空蕾丝状纹样的金属工艺，常用于首饰、盒盖与宗教器物。",
+    "def_en": "Metalwork that draws gold or silver into fine wire, twists and coils it, then solders the curls into openwork lace-like ornament for jewellery, boxes and devotional objects.",
+    "cues": [
+      "twisted wire scrollwork",
+      "openwork lace-like metal",
+      "soldered curls and granules",
+      "silver or gold sheen",
+      "delicate shadow gaps",
+      "symmetric volutes"
+    ],
+    "refs": [
+      "Scythian gold filigree plaque (4th century BCE, Hermitage Museum)",
+      "Portuguese filigree heart pendant (18th century)"
+    ],
+    "prompt": "filigree metalwork, twisted gold wire scrollwork, openwork lace pattern, soldered curls, delicate shadow gaps, jewellery detail",
+    "img_q": "Filigree jewellery detail",
+    "wiki": "Filigree",
+    "related": [
+      "a12_granulation",
+      "a12_cloisonne"
+    ],
+    "tags": [
+      "metal",
+      "wire",
+      "jewellery",
+      "openwork"
+    ]
+  },
+  {
+    "id": "a12_repousse",
+    "en": "Repoussé",
+    "zh": "锤揲（凸纹）",
+    "aliases": [
+      "Repoussé",
+      "Repoussage"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Raised metal relief",
+    "era": "antiquity-present",
+    "origin": "global (Near East, Greece, Europe, Andes)",
+    "def_zh": "从金属板背面锤打出浮雕起伏的技法，正面再用錾子修整细节，适合制作面具、圣物箱与大型装饰板。",
+    "def_en": "The technique of hammering a metal sheet from the reverse to raise relief, then refining the front with punches, used for masks, reliquaries and large decorative panels.",
+    "cues": [
+      "raised relief from reverse hammering",
+      "low rounded contours",
+      "chased surface detail",
+      "sheet-metal thickness variation",
+      "tooled background",
+      "soft highlights on crests"
+    ],
+    "refs": [
+      "Sutton Hoo purse lid (c.620 CE, British Museum)",
+      "Mask of Agamemnon, Mycenae (c.1550 BCE, National Archaeological Museum, Athens)"
+    ],
+    "prompt": "repousse metalwork, raised relief hammered from behind, rounded contours, chased detail, gold sheet, ancient ceremonial mask",
+    "img_q": "Repousse gold mask",
+    "wiki": "Repoussé and chasing",
+    "related": [
+      "a12_chasing",
+      "a12_granulation"
+    ],
+    "tags": [
+      "metal",
+      "relief",
+      "antiquity",
+      "gold"
+    ]
+  },
+  {
+    "id": "a12_chasing",
+    "en": "Chasing",
+    "zh": "錾刻",
+    "aliases": [
+      "Chasing",
+      "Ciselure"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Surface metalwork",
+    "era": "antiquity-present",
+    "origin": "global",
+    "def_zh": "用錾子在金属正面压出凹线、肌理与细节的技法，常与锤揲配合：背面起形，正面錾刻衣纹、羽毛与铭文。",
+    "def_en": "Surface metalwork that presses recessed lines and texture into the front of a sheet with punches, usually finishing a repoussé form by defining drapery, feathers or inscriptions.",
+    "cues": [
+      "recessed lines on metal face",
+      "crisp punch marks",
+      "matte-and-polish contrast",
+      "modelled figure detail",
+      "pitch-supported thin sheet",
+      "fine hatched texture"
+    ],
+    "refs": [
+      "Chased silver-gilt dish, Augsburg (c.1600, Victoria and Albert Museum)",
+      "Chased gold pectoral, Tillya Tepe (1st century CE, National Museum of Afghanistan)"
+    ],
+    "prompt": "chasing metalwork, recessed punch lines, crisp tool marks, modelled drapery detail, silver gilt surface, fine hatched texture",
+    "img_q": "Chased silver metalwork",
+    "wiki": "",
+    "related": [
+      "a12_repousse",
+      "a12_engraving"
+    ],
+    "tags": [
+      "metal",
+      "surface",
+      "technique",
+      "detail"
+    ]
+  },
+  {
+    "id": "a12_engraving",
+    "en": "Engraving",
+    "zh": "金属雕刻（线刻）",
+    "aliases": [
+      "Burin engraving",
+      "Line engraving",
+      "Gravure"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Burin-cut metal",
+    "era": "15th century-present",
+    "origin": "Germany / Italy",
+    "def_zh": "以钢制推刀（burin）在金属板上刻出 V 形凹线，既用于装饰器物，也作为凹版印刷的制版基础，线条锐利均匀。",
+    "def_en": "The cutting of V-shaped grooves into metal with a steel burin, used both to ornament objects and to prepare intaglio printing plates, producing sharp, swelling lines.",
+    "cues": [
+      "burin-cut V grooves",
+      "fine parallel hatching",
+      "bright cut edges",
+      "intaglio plate surface",
+      "sharp linear contour",
+      "cross-hatched shadow"
+    ],
+    "refs": [
+      "Martin Schongauer - engraving of the Temptation of St Anthony (c.1475)",
+      "Albrecht Dürer - Knight, Death and the Devil (1513)"
+    ],
+    "prompt": "burin engraving, V-shaped incised lines, fine parallel hatching, cross-hatched shadow, sharp contour, metal plate intaglio",
+    "img_q": "Engraving print detail",
+    "wiki": "Engraving",
+    "related": [
+      "a12_niello",
+      "a12_chasing"
+    ],
+    "tags": [
+      "metal",
+      "print",
+      "line",
+      "technique"
+    ]
+  },
+  {
+    "id": "a12_niello",
+    "en": "Niello",
+    "zh": "乌银镶嵌",
+    "aliases": [
+      "Niello",
+      "Niello silver"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Black metal inlay",
+    "era": "antiquity-present (Roman to Russian)",
+    "origin": "Egypt / Rome / Russia / Italy",
+    "def_zh": "在银或铜器上刻出凹线，填入银铜铅硫化物黑粉后加热熔固，打磨后留下黑色线条图案，效果近似金属上的版画。",
+    "def_en": "A black sulphide of silver, copper and lead is melted into engraved grooves on silver or bronze and polished flush, leaving dark line drawings that read like prints on metal.",
+    "cues": [
+      "black sulphide inlay in engraved lines",
+      "silver ground with dark drawing",
+      "flat graphic contrast",
+      "fine cross-hatching",
+      "polished flush surface",
+      "iconographic or floral motifs"
+    ],
+    "refs": [
+      "Russian niello icon cover (16th century, Kremlin Armoury)",
+      "Niello silver beaker, Nuremberg (16th century)"
+    ],
+    "prompt": "niello silverwork, black inlaid engraved lines, silver ground, flat graphic contrast, fine cross-hatching, polished metal surface",
+    "img_q": "Niello silver detail",
+    "wiki": "Niello",
+    "related": [
+      "a12_engraving",
+      "a12_damascene"
+    ],
+    "tags": [
+      "metal",
+      "inlay",
+      "black",
+      "silver"
+    ]
+  },
+  {
+    "id": "a12_granulation",
+    "en": "Granulation",
+    "zh": "炸珠（金珠粒）",
+    "aliases": [
+      "Granulation",
+      "Gold granulation"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Fused gold granules",
+    "era": "3rd millennium BCE-present",
+    "origin": "Mesopotamia / Etruria / India",
+    "def_zh": "将极小的金珠以铜盐或胶结剂定位，加热后熔接于金片表面，排成线、三角与螺旋的闪烁颗粒纹。",
+    "def_en": "Tiny gold spheres are positioned with copper salts or an organic binder and heated until they fuse to the gold sheet, arranged in lines, triangles and spirals of shimmering dots.",
+    "cues": [
+      "tiny fused gold spheres",
+      "rows of granules outlining",
+      "no visible solder",
+      "shimmering dotted surface",
+      "Etruscan gold tone",
+      "fine spiral and triangle patterns"
+    ],
+    "refs": [
+      "Etruscan gold fibula with granulation, Cerveteri (7th century BCE, Museo Nazionale Etrusco di Villa Giulia)",
+      "Granulated gold earrings, Tarentum (4th century BCE, British Museum)"
+    ],
+    "prompt": "gold granulation, tiny fused spheres, dotted surface pattern, Etruscan jewellery, no visible solder, shimmering gold detail",
+    "img_q": "Etruscan gold granulation",
+    "wiki": "Granulation (jewellery)",
+    "related": [
+      "a12_filigree",
+      "a12_repousse"
+    ],
+    "tags": [
+      "metal",
+      "gold",
+      "jewellery",
+      "ancient"
+    ]
+  },
+  {
+    "id": "a12_mokume_gane",
+    "en": "Mokume-gane",
+    "zh": "木目金",
+    "aliases": [
+      "Mokume-gane",
+      "Wood-grain metal"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Laminated metal",
+    "era": "17th century-present",
+    "origin": "Japan",
+    "def_zh": "将铜、银、赤铜等不同色金属多层叠合锻接，再钻孔、扭曲、刨削，剖面显出类似木纹的同心流线。",
+    "def_en": "Layers of differently coloured metals are diffusion-bonded, drilled, twisted and planed so the exposed cross-section shows flowing concentric bands like wood grain.",
+    "cues": [
+      "laminated wood-grain metal",
+      "layered copper and shakudo",
+      "swirled contour bands",
+      "etched relief between layers",
+      "warm brown-grey palette",
+      "smooth polished surface"
+    ],
+    "refs": [
+      "Japanese mokume-gane kozuka (19th century, Metropolitan Museum of Art)",
+      "Mokume-gane tsuba, Edo period (18th century)"
+    ],
+    "prompt": "mokume-gane metal, laminated wood-grain pattern, swirled copper layers, etched contour bands, polished surface, Japanese sword fitting",
+    "img_q": "Mokume-gane metal",
+    "wiki": "Mokume-gane",
+    "related": [
+      "a12_damascene",
+      "a12_urushi_lacquer"
+    ],
+    "tags": [
+      "metal",
+      "japan",
+      "laminate",
+      "pattern"
+    ]
+  },
+  {
+    "id": "a12_urushi_lacquer",
+    "en": "Urushi Lacquer",
+    "zh": "漆艺（日本漆）",
+    "aliases": [
+      "Urushi",
+      "Japanese lacquerware",
+      "Maki-e"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Metal, lacquer and jade",
+    "sub": "Tree-sap lacquer",
+    "era": "Jōmon period-present",
+    "origin": "Japan / East Asia",
+    "def_zh": "以漆树汁液反复涂刷阴干形成的坚硬涂层，可在其上撒金粉（maki-e）、嵌螺钿或刻线，成品深邃光泽且耐水。",
+    "def_en": "Coatings of tree-sap lacquer built up in many thin layers and cured in humidity, then dusted with gold (maki-e), inlaid with shell or incised for a deep, durable gloss.",
+    "cues": [
+      "deep glossy black lacquer",
+      "maki-e gold powder",
+      "layered build-up",
+      "soft reflective sheen",
+      "nashiji speckle",
+      "fine incised lines"
+    ],
+    "refs": [
+      "Hon'ami Kōetsu - lacquer writing box with maki-e (17th century, Tokyo National Museum)",
+      "Ogata Kōrin - writing box with maki-e (18th century, Metropolitan Museum of Art)"
+    ],
+    "prompt": "urushi lacquer, deep glossy black surface, maki-e gold powder, nashiji speckle, layered sheen, Japanese writing box",
+    "img_q": "Maki-e lacquer box",
+    "wiki": "Japanese lacquerware",
+    "related": [
+      "a12_carved_cinnabar_lacquer",
+      "a12_nacre_inlay"
+    ],
+    "tags": [
+      "lacquer",
+      "japan",
+      "gold",
+      "craft"
+    ]
+  },
+  {
+    "id": "a12_carved_cinnabar_lacquer",
+    "en": "Carved Cinnabar Lacquer",
+    "zh": "剔红",
+    "aliases": [
+      "Tixi",
+      "Carved lacquer",
+      "Guri lacquer"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Carved lacquer",
+    "era": "Song dynasty-present",
+    "origin": "China",
+    "def_zh": "在胎体上涂数十至上百层朱漆，待半干后以刀深刻出山水、人物或花卉，刀口露出漆层断面，红黑相间。",
+    "def_en": "Dozens to hundreds of cinnabar lacquer layers are built up on a body, then carved while leather-hard into landscapes, figures or flowers, exposing the layer cross-section.",
+    "cues": [
+      "deep red carved relief",
+      "knife-cut facets",
+      "dense scroll ground",
+      "black or yellow underlayers",
+      "rounded glossy carving",
+      "high-relief landscape panels"
+    ],
+    "refs": [
+      "Yuan carved cinnabar lacquer dish (14th century, Palace Museum, Beijing)",
+      "Ming carved lacquer box with dragon (15th century, British Museum)"
+    ],
+    "prompt": "carved cinnabar lacquer, deep red relief, knife-cut facets, dense scroll ground, glossy carved surface, Chinese lacquer box",
+    "img_q": "Carved cinnabar lacquer",
+    "wiki": "Carved lacquer",
+    "related": [
+      "a12_urushi_lacquer",
+      "a12_coromandel_lacquer"
+    ],
+    "tags": [
+      "lacquer",
+      "china",
+      "carving",
+      "red"
+    ]
+  },
+  {
+    "id": "a12_coromandel_lacquer",
+    "en": "Coromandel Lacquer",
+    "zh": "款彩（科罗曼德屏风）",
+    "aliases": [
+      "Coromandel screen",
+      "Kuan cai"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Incised polychrome lacquer",
+    "era": "17th-18th century",
+    "origin": "China (exported via Coromandel Coast)",
+    "def_zh": "中国外销的折叠屏风，在黑色漆地上刻出轮廓并填以红、绿、蓝、金等色，表现庭园、山水与人物故事。",
+    "def_en": "Chinese export folding screens whose black lacquer ground is incised with outlines filled in red, green, blue and gold, depicting gardens, landscapes and narrative scenes.",
+    "cues": [
+      "black lacquer ground",
+      "incised outlines filled with colour",
+      "polychrome landscape panels",
+      "folding screen format",
+      "gold accents",
+      "dense pavilion and figure scenes"
+    ],
+    "refs": [
+      "Coromandel screen, Kangxi period (17th century, Victoria and Albert Museum)",
+      "Coromandel lacquer screen with pavilion scene (c.1700)"
+    ],
+    "prompt": "Coromandel screen, black lacquer ground, incised polychrome landscape, gold accents, folding panels, Chinese export lacquer",
+    "img_q": "Coromandel lacquer screen",
+    "wiki": "Coromandel screen",
+    "related": [
+      "a12_carved_cinnabar_lacquer",
+      "a12_urushi_lacquer"
+    ],
+    "tags": [
+      "lacquer",
+      "china",
+      "screen",
+      "export"
+    ]
+  },
+  {
+    "id": "a12_jade_carving",
+    "en": "Jade Carving",
+    "zh": "玉雕",
+    "aliases": [
+      "Jade carving",
+      "Yu diao",
+      "Glyptic"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Metal, lacquer and jade",
+    "sub": "Hardstone carving",
+    "era": "Neolithic-present",
+    "origin": "China / Mesoamerica / New Zealand",
+    "def_zh": "以琢磨而非雕刻方式加工软玉或硬玉，利用石料天然色带设计纹样，成品温润半透明，常见璧、琮、龙形与山水摆件。",
+    "def_en": "Nephrite or jadeite is ground and polished rather than cut, its natural colour bands worked into the design, yielding warm translucent discs, tubes, dragons and landscape carvings.",
+    "cues": [
+      "translucent green stone",
+      "soft polished lustre",
+      "incised dragon and cloud",
+      "interlocking openwork",
+      "white and spinach variants",
+      "smooth rounded edges"
+    ],
+    "refs": [
+      "Liangzhu jade bi disc (c.3000 BCE, Shanghai Museum)",
+      "Qing jade vase with dragon (18th century, Palace Museum, Beijing)"
+    ],
+    "prompt": "jade carving, translucent green stone, soft polished lustre, incised dragon cloud, interlocking openwork, Chinese hardstone vessel",
+    "img_q": "Chinese jade carving",
+    "wiki": "Jade",
+    "related": [
+      "a12_barro_negro",
+      "a12_bone_carving"
+    ],
+    "tags": [
+      "stone",
+      "china",
+      "carving",
+      "hardstone"
+    ]
+  },
+  {
+    "id": "a12_bone_carving",
+    "en": "Bone Carving",
+    "zh": "骨雕",
+    "aliases": [
+      "Bone carving",
+      "Osteoglyphy"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Metal, lacquer and jade",
+    "sub": "Carved bone",
+    "era": "prehistoric-present",
+    "origin": "global",
+    "def_zh": "以兽骨为材料的雕刻传统，从史前工具与护符到甲骨卜辞、梳子与棋具，表面常带细密刻线与温润米色。",
+    "def_en": "The carving of animal bone into tools, amulets, divination plates, combs and game pieces, its cream surface worked with fine incised ornament and a soft polish.",
+    "cues": [
+      "bleached cream tone",
+      "incised line ornament",
+      "carved relief panels",
+      "smooth polished surface",
+      "small portable form",
+      "aged brown patina in crevices"
+    ],
+    "refs": [
+      "Chinese oracle bone with divination inscription (c.1200 BCE, National Museum of China)",
+      "Anglo-Saxon bone comb case, York (10th century, Yorkshire Museum)"
+    ],
+    "prompt": "bone carving, cream coloured bone, incised ornament, carved relief, smooth polished surface, small antique artefact, aged patina",
+    "img_q": "Bone carving artefact",
+    "wiki": "Bone carving",
+    "related": [
+      "a12_amber_carving",
+      "a12_jade_carving"
+    ],
+    "tags": [
+      "bone",
+      "carving",
+      "antiquity",
+      "small-scale"
+    ]
+  },
+  {
+    "id": "a12_amber_carving",
+    "en": "Amber Carving",
+    "zh": "琥珀雕",
+    "aliases": [
+      "Amber carving",
+      "Baltic amber work"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Metal, lacquer and jade",
+    "sub": "Fossil resin carving",
+    "era": "Neolithic-present",
+    "origin": "Baltic coast / Myanmar / Dominican Republic",
+    "def_zh": "以化石树脂雕刻或车磨的首饰与摆件，蜜黄至橙红色半透明，逆光时内部昆虫与植物碎屑形成独特包裹体景观。",
+    "def_en": "Jewellery and figures carved from fossil resin, translucent honey to orange-red, its insect and plant inclusions glowing when backlit.",
+    "cues": [
+      "honey-gold translucency",
+      "insect inclusions",
+      "warm glowing backlight",
+      "carved cabochon or figure",
+      "cloudy opacity",
+      "soft resinous lustre"
+    ],
+    "refs": [
+      "Amber Room, Catherine Palace, Tsarskoye Selo (18th century, reconstructed 2003)",
+      "Baltic amber bead necklace, Bronze Age (National Museum of Denmark)"
+    ],
+    "prompt": "amber carving, honey gold translucent resin, insect inclusion, warm backlight glow, carved cabochon, soft lustre, Baltic craft",
+    "img_q": "Baltic amber jewellery",
+    "wiki": "Amber",
+    "related": [
+      "a12_bone_carving",
+      "a12_coral_carving"
+    ],
+    "tags": [
+      "amber",
+      "carving",
+      "jewellery",
+      "baltic"
+    ]
+  },
+  {
+    "id": "a12_coral_carving",
+    "en": "Coral Carving",
+    "zh": "珊瑚雕",
+    "aliases": [
+      "Coral carving",
+      "Corallo"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Metal, lacquer and jade",
+    "sub": "Precious coral work",
+    "era": "15th century-present",
+    "origin": "Naples / Trapani / Japan",
+    "def_zh": "以地中海或日本红珊瑚枝雕刻人物、花卉与宗教场景的工艺，材质从鲑粉到牛血红，常与金银底座结合。",
+    "def_en": "The carving of Mediterranean or Japanese red coral into figures, flowers and devotional groups, ranging from salmon to oxblood and usually mounted in gold or silver.",
+    "cues": [
+      "salmon-pink to oxblood colour",
+      "branching silhouette",
+      "carved cameo-like relief",
+      "matte porous surface",
+      "gold mounting",
+      "devotional figure groups"
+    ],
+    "refs": [
+      "Trapani coral and silver nativity group (18th century, Museo Regionale Pepoli)",
+      "Coral carving of a figure, Naples (18th century)"
+    ],
+    "prompt": "coral carving, salmon pink to oxblood, branching coral, carved figures and flowers, gold mounting, baroque devotional craft",
+    "img_q": "Coral carving Trapani",
+    "wiki": "Coral",
+    "related": [
+      "a12_amber_carving",
+      "a12_nacre_inlay"
+    ],
+    "tags": [
+      "coral",
+      "carving",
+      "italy",
+      "devotional"
+    ]
+  },
+  {
+    "id": "a12_nacre_inlay",
+    "en": "Nacre Inlay",
+    "zh": "螺钿镶嵌",
+    "aliases": [
+      "Mother-of-pearl inlay",
+      "Raden",
+      "Nacre"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Shell marquetry",
+    "era": "Tang dynasty-present",
+    "origin": "China / Japan / Korea / Ottoman",
+    "def_zh": "将鲍鱼、珍珠贝切成薄片，嵌于漆木或金属表面，随角度变化泛出虹彩，常拼成花鸟、楼阁与几何纹。",
+    "def_en": "Thin slices of abalone or pearl shell are set into lacquer, wood or metal, shifting through rainbow iridescence with the viewing angle and forming birds, pavilions or geometry.",
+    "cues": [
+      "iridescent mother-of-pearl",
+      "rainbow sheen shifting with angle",
+      "cut floral or geometric pieces",
+      "contrast with dark lacquer",
+      "fine engraved shell lines",
+      "lustrous flat inlay"
+    ],
+    "refs": [
+      "Raden lacquer box, Momoyama Japan (16th century, Tokyo National Museum)",
+      "Ottoman mother-of-pearl and tortoiseshell panel (16th century, Topkapı Palace)"
+    ],
+    "prompt": "mother of pearl inlay, iridescent shell, dark lacquer ground, floral geometric pieces, rainbow sheen, raden craft",
+    "img_q": "Mother of pearl inlay lacquer",
+    "wiki": "Nacre",
+    "related": [
+      "a12_urushi_lacquer",
+      "a12_marquetry"
+    ],
+    "tags": [
+      "shell",
+      "inlay",
+      "japan",
+      "ottoman"
+    ]
+  },
+  {
+    "id": "a12_marquetry",
+    "en": "Marquetry",
+    "zh": "细木镶嵌",
+    "aliases": [
+      "Marquetry",
+      "Intarsia",
+      "Boulle work"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Wood veneer picture",
+    "era": "15th century-present",
+    "origin": "Italy / France / Germany",
+    "def_zh": "把染色的薄木片（有时混入金属或龟甲）按图样锯切拼贴于家具表面，利用木纹方向和深浅塑造光影与透视。",
+    "def_en": "Thin veneers of stained wood, sometimes with metal or shell, are cut to a design and assembled on furniture, grain direction and tone modelling light and perspective.",
+    "cues": [
+      "wood-veneer picture",
+      "grain-direction shading",
+      "contrasting light and dark woods",
+      "tight jigsaw seams",
+      "floral or architectural trompe-l'oeil",
+      "polished flat surface"
+    ],
+    "refs": [
+      "André-Charles Boulle - marquetry commode (c.1700, Louvre)",
+      "Intarsia panel, studiolo of Urbino (c.1475, Palazzo Ducale)"
+    ],
+    "prompt": "marquetry furniture, wood veneer picture, grain shading, contrasting light dark woods, tight seams, floral trompe l'oeil, polished surface",
+    "img_q": "Marquetry furniture detail",
+    "wiki": "Marquetry",
+    "related": [
+      "a12_nacre_inlay",
+      "a12_bookbinding"
+    ],
+    "tags": [
+      "wood",
+      "inlay",
+      "furniture",
+      "europe"
+    ]
+  },
+  {
+    "id": "a12_bidriware",
+    "en": "Bidriware",
+    "zh": "比德里镶嵌金属器",
+    "aliases": [
+      "Bidriware",
+      "Bidri",
+      "Bidar metalwork"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Metal, lacquer and jade",
+    "sub": "Indian blackened-metal inlay",
+    "era": "14th century-present",
+    "origin": "Bidar, Deccan, India",
+    "def_zh": "印度比达尔的锌合金器皿，以土壤化学处理使胎体变黑，再凿槽嵌入银丝铜片，形成黑底亮花的波斯风格纹样。",
+    "def_en": "Indian zinc-alloy vessels from Bidar, blackened by a soil treatment and inlaid with silver or brass wire so bright floral scrollwork flashes against a matte black ground.",
+    "cues": [
+      "blackened zinc alloy ground",
+      "silver inlay floral scroll",
+      "black-and-bright-metal contrast",
+      "hookah and vase forms",
+      "fine engraved hatching",
+      "matte black patina"
+    ],
+    "refs": [
+      "Bidriware huqqa base, Bidar (18th century, Victoria and Albert Museum)",
+      "Bidriware vase with poppy design (17th century, Metropolitan Museum of Art)"
+    ],
+    "prompt": "bidriware metal, blackened zinc alloy, silver inlay floral scroll, black and bright contrast, hookah base, engraved hatching, Indian Deccan craft",
+    "img_q": "Bidriware metal inlay",
+    "wiki": "Bidriware",
+    "related": [
+      "a12_damascene",
+      "a12_niello"
+    ],
+    "tags": [
+      "metal",
+      "india",
+      "inlay",
+      "black"
+    ]
+  },
+  {
+    "id": "a12_tsuba",
+    "en": "Tsuba",
+    "zh": "鐔（日本刀护手）",
+    "aliases": [
+      "Tsuba",
+      "Sword guard"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Metal, lacquer and jade",
+    "sub": "Japanese sword fittings",
+    "era": "15th-19th century",
+    "origin": "Japan",
+    "def_zh": "日本刀柄与刀身之间的小型金属护手，以铁、铜或金合金制成，表面用透雕、镶嵌与錾刻表现龙、风景、家纹与故事。",
+    "def_en": "The small metal guard between Japanese sword hilt and blade, worked in iron, copper or gold alloy with pierced openwork, inlay and chasing for dragons, landscapes, crests and tales.",
+    "cues": [
+      "small oval iron guard",
+      "pierced openwork silhouette",
+      "gold and copper inlay",
+      "family crest or landscape motif",
+      "patinated iron surface",
+      "fine chiselled detail"
+    ],
+    "refs": [
+      "Tsuba with dragon, Edo period (18th century, Metropolitan Museum of Art)",
+      "Tsuba by Umetada Myōju (17th century)"
+    ],
+    "prompt": "tsuba sword guard, small oval iron plate, pierced openwork, gold copper inlay, landscape motif, patinated surface, fine chiselling, Japanese metalwork",
+    "img_q": "Tsuba sword guard",
+    "wiki": "Tsuba",
+    "related": [
+      "a12_mokume_gane",
+      "a12_damascene"
+    ],
+    "tags": [
+      "metal",
+      "japan",
+      "sword",
+      "openwork"
+    ]
+  },
+  {
+    "id": "a12_origami",
+    "en": "Origami",
+    "zh": "折纸",
+    "aliases": [
+      "Origami",
+      "Orikata"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Paper folding",
+    "era": "17th century-present",
+    "origin": "Japan",
+    "def_zh": "仅靠折叠而不剪不粘的纸艺，以山谷折痕把平面纸变成鹤、鱼、花等立体造型，几何折痕本身构成表面纹理。",
+    "def_en": "Japanese paper folding that uses only creases, no cuts or glue, transforming a flat sheet into cranes, fish or flowers whose folded facets form the surface.",
+    "cues": [
+      "folded paper planes",
+      "crane silhouette",
+      "sharp crease lines",
+      "no cuts or glue",
+      "modular polyhedral units",
+      "crisp shadowed facets"
+    ],
+    "refs": [
+      "Hiden Senbazuru Orikata (1797, first origami instruction book)",
+      "Akira Yoshizawa - origami crane and gorilla models (20th century)"
+    ],
+    "prompt": "traditional Japanese origami, folded paper, sharp creases, crane silhouette, geometric facets, no cuts, paper art",
+    "img_q": "Origami paper crane",
+    "wiki": "Origami",
+    "related": [
+      "a12_kirigami",
+      "a12_papier_mache"
+    ],
+    "tags": [
+      "paper",
+      "japan",
+      "folding",
+      "geometry"
+    ]
+  },
+  {
+    "id": "a12_kirigami",
+    "en": "Kirigami",
+    "zh": "剪纸立体（切折纸）",
+    "aliases": [
+      "Kirigami",
+      "Origamic architecture"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Paper and calligraphy",
+    "sub": "Cut-and-fold paper",
+    "era": "17th century-present",
+    "origin": "Japan",
+    "def_zh": "在折纸基础上加入剪切的纸艺，剪口与折线配合，展开时弹出立体建筑、花朵或对称纹样。",
+    "def_en": "Paper craft that adds cutting to folding, so that incisions and hinge folds open into pop-up architecture, flowers or symmetrical patterns.",
+    "cues": [
+      "cut and folded paper",
+      "pop-up three-dimensional form",
+      "symmetrical cut lattice",
+      "hinge fold lines",
+      "white paper shadows",
+      "architectural silhouette"
+    ],
+    "refs": [
+      "Japanese kirigami paper model, Edo period",
+      "Masahiro Chatani - origamic architecture pop-up (1980s)"
+    ],
+    "prompt": "kirigami, cut and folded paper, pop-up architecture, symmetrical lattice, white paper, crisp shadows, Japanese paper craft",
+    "img_q": "Kirigami pop-up paper",
+    "wiki": "Kirigami",
+    "related": [
+      "a12_origami",
+      "a12_papercutting"
+    ],
+    "tags": [
+      "paper",
+      "japan",
+      "cutting",
+      "pop-up"
+    ]
+  },
+  {
+    "id": "a12_papier_mache",
+    "en": "Papier-mâché",
+    "zh": "纸浆塑形",
+    "aliases": [
+      "Papier-mâché",
+      "Paper clay"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Paper and calligraphy",
+    "sub": "Paper pulp forming",
+    "era": "antiquity-present (Kashmir 15th c.)",
+    "origin": "China / Persia / France / England",
+    "def_zh": "把纸撕碎成浆或层层裱糊于模具，干燥后打磨上漆的成型工艺，可做轻质面具、托盘、玩偶与节庆巨偶。",
+    "def_en": "Paper is pulped or layered over a mould, dried, sanded and lacquered, yielding lightweight masks, trays, dolls and carnival giants.",
+    "cues": [
+      "layered paper pulp",
+      "painted lacquer finish",
+      "lightweight hollow form",
+      "smooth gessoed surface",
+      "Kashmiri gold floral painting",
+      "slightly uneven hand-formed edges"
+    ],
+    "refs": [
+      "Kashmiri papier-mâché box (19th century, Victoria and Albert Museum)",
+      "Jennens & Bettridge - papier-mâché tray (c.1830, Birmingham Museum)"
+    ],
+    "prompt": "papier-mache, layered paper form, painted lacquer finish, smooth gesso surface, gold floral painting, lightweight hollow object",
+    "img_q": "Papier-mache craft",
+    "wiki": "Papier-mâché",
+    "related": [
+      "a12_papier_mache",
+      "a12_venetian_mask"
+    ],
+    "tags": [
+      "paper",
+      "forming",
+      "lacquer",
+      "folk"
+    ]
+  },
+  {
+    "id": "a12_quilling",
+    "en": "Quilling",
+    "zh": "衍纸（卷纸）",
+    "aliases": [
+      "Quilling",
+      "Paper filigree"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Paper and calligraphy",
+    "sub": "Rolled paper filigree",
+    "era": "15th century-present",
+    "origin": "Europe",
+    "def_zh": "把窄纸条卷成紧卷或松卷，捏成泪滴、眼形与叶片，再粘成立体浮雕图案的纸艺，常见于宗教盒与贺卡。",
+    "def_en": "Narrow paper strips are rolled, pinched into teardrops, eyes and leaves, and glued into raised filigree panels for devotional boxes and greeting cards.",
+    "cues": [
+      "rolled paper coils",
+      "filigree scroll shapes",
+      "raised paper relief",
+      "gilded strip edges",
+      "symmetrical floral medallions",
+      "soft cast shadows"
+    ],
+    "refs": [
+      "Quilled paper reliquary, Italy (17th century, Victoria and Albert Museum)",
+      "Quilled tea caddy, England (18th century)"
+    ],
+    "prompt": "quilling paper art, rolled paper coils, teardrop shapes, raised filigree relief, gilt edges, floral medallion, delicate shadows",
+    "img_q": "Quilling paper filigree",
+    "wiki": "Quilling",
+    "related": [
+      "a12_papercutting",
+      "a12_filigree"
+    ],
+    "tags": [
+      "paper",
+      "filigree",
+      "europe",
+      "relief"
+    ]
+  },
+  {
+    "id": "a12_papercutting",
+    "en": "Papercutting",
+    "zh": "剪纸（欧洲剪影）",
+    "aliases": [
+      "Papercutting",
+      "Scherenschnitte",
+      "Silhouette"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Paper and calligraphy",
+    "sub": "Cut-paper silhouette",
+    "era": "16th century-present",
+    "origin": "Europe / China / Mexico",
+    "def_zh": "用剪刀或刻刀在单张纸上剪出图像、保留负形的民间纸艺，欧洲传统多为黑色剪影与白色镂空纹样。",
+    "def_en": "Folk paper craft that cuts an image from a single sheet, keeping the negative silhouette; European traditions favour black profile portraits and white openwork.",
+    "cues": [
+      "scissors-cut silhouette",
+      "single-sheet negative space",
+      "symmetrical repeat",
+      "black or white paper",
+      "contrasting ground",
+      "fine paper bridges"
+    ],
+    "refs": [
+      "Hans Christian Andersen - papercut (1860s, Hans Christian Andersen Museum)",
+      "English papercut valentine (c.1840, Victoria and Albert Museum)"
+    ],
+    "prompt": "papercutting, scissors-cut silhouette, single sheet negative space, black paper on white, symmetrical pattern, fine bridges",
+    "img_q": "Papercutting silhouette",
+    "wiki": "Papercutting",
+    "related": [
+      "a12_jianzhi",
+      "a12_scherenschnitte"
+    ],
+    "tags": [
+      "paper",
+      "cutting",
+      "silhouette",
+      "folk"
+    ]
+  },
+  {
+    "id": "a12_jianzhi",
+    "en": "Jianzhi",
+    "zh": "中国剪纸",
+    "aliases": [
+      "Jianzhi",
+      "Chinese paper cutting",
+      "Chuanghua"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Chinese cut paper",
+    "era": "6th century-present",
+    "origin": "China",
+    "def_zh": "中国民间剪纸，以红纸剪刻出福字、生肖、花鸟与窗花，讲究「千剪不断」的连缀线条与对称构图，贴于窗棂增添年节气氛。",
+    "def_en": "Chinese folk paper cutting in red, its auspicious characters, zodiac animals and window flowers built from unbroken connected lines and symmetrical compositions for New Year display.",
+    "cues": [
+      "red dyed paper",
+      "auspicious characters and animals",
+      "scissors or knife cut",
+      "symmetrical window flower",
+      "dense interior cutwork",
+      "unbroken connected lines"
+    ],
+    "refs": [
+      "Chinese window flower papercut, Shaanxi (20th century)",
+      "Jianzhi with double-happiness character (19th century)"
+    ],
+    "prompt": "Chinese jianzhi papercut, red paper, auspicious characters, zodiac animals, symmetrical window flower, dense cutwork, New Year decoration",
+    "img_q": "Chinese paper cutting window flower",
+    "wiki": "Chinese paper cutting",
+    "related": [
+      "a12_papercutting",
+      "a12_wycinanki"
+    ],
+    "tags": [
+      "paper",
+      "china",
+      "cutting",
+      "new-year"
+    ]
+  },
+  {
+    "id": "a12_kirie",
+    "en": "Kirie",
+    "zh": "切り絵（日本刻纸）",
+    "aliases": [
+      "Kirie",
+      "Kiri-e"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Paper and calligraphy",
+    "sub": "Japanese cut picture",
+    "era": "19th century-present",
+    "origin": "Japan",
+    "def_zh": "日本以刻刀在单色纸上刻出整幅画面、再衬以对比底纸的纸艺，线条细如版画，常见风景、人物与动植物题材。",
+    "def_en": "Japanese picture-making that cuts a whole scene from a single sheet with a knife and backs it with contrasting paper, its lines as fine as a print.",
+    "cues": [
+      "cut-paper picture",
+      "monochrome black or white",
+      "intricate pictorial scene",
+      "fine paper bridges",
+      "framed flat composition",
+      "crisp silhouette edges"
+    ],
+    "refs": [
+      "Japanese kirie papercut of a landscape (Meiji period)",
+      "Kirie portrait cut from black paper (c.1900)"
+    ],
+    "prompt": "kirie papercut, cut black paper picture, fine paper bridges, monochrome silhouette, framed scene, Japanese paper art",
+    "img_q": "Kirie Japanese papercut",
+    "wiki": "Kirie",
+    "related": [
+      "a12_jianzhi",
+      "a12_papercutting"
+    ],
+    "tags": [
+      "paper",
+      "japan",
+      "cutting",
+      "picture"
+    ]
+  },
+  {
+    "id": "a12_seal_script",
+    "en": "Seal Script",
+    "zh": "篆书",
+    "aliases": [
+      "Zhuanshu",
+      "Seal character",
+      "Small seal script"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Chinese calligraphic script",
+    "era": "c.220 BCE-present",
+    "origin": "China (Qin standardization)",
+    "def_zh": "秦代统一文字所用的古文字书体，笔画粗细均匀、转角圆转、字形纵长对称，今多用于印章、匾额与金石题跋。",
+    "def_en": "The archaic Chinese script standardised under the Qin, with even stroke weight, rounded corners and tall symmetrical characters, now used chiefly for seals, plaques and inscriptions.",
+    "cues": [
+      "uniform stroke thickness",
+      "rounded corners",
+      "tall symmetrical characters",
+      "red seal paste on paper",
+      "archaic character forms",
+      "even vertical spacing"
+    ],
+    "refs": [
+      "Li Si - Taishan Inscription (219 BCE, rubbing)",
+      "Han dynasty bronze seal (2nd century BCE, Shanghai Museum)"
+    ],
+    "prompt": "seal script calligraphy, uniform even strokes, rounded corners, tall symmetrical characters, red seal paste, archaic Chinese inscription",
+    "img_q": "Chinese seal script",
+    "wiki": "Seal script",
+    "related": [
+      "a12_clerical_script",
+      "a12_regular_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "china",
+      "script",
+      "archaic"
+    ]
+  },
+  {
+    "id": "a12_clerical_script",
+    "en": "Clerical Script",
+    "zh": "隶书",
+    "aliases": [
+      "Lishu",
+      "Clerical script",
+      "Chancery script"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Chinese calligraphic script",
+    "era": "c.200 BCE-200 CE",
+    "origin": "China (Han dynasty)",
+    "def_zh": "汉代通行的书体，由篆书简化而来，横画末端呈「蚕头燕尾」的波磔，字形扁方，是汉字由古文字转向今文字的关键。",
+    "def_en": "The Han-dynasty script that simplified seal forms into flat, wide characters with a swelling 'silkworm head and swallow tail' on horizontal strokes, marking the shift to modern Chinese writing.",
+    "cues": [
+      "flattened wide characters",
+      "silkworm-head swallow-tail horizontals",
+      "even vertical columns",
+      "brush pressure swell at stroke end",
+      "spacious character grid",
+      "slight left-right flaring"
+    ],
+    "refs": [
+      "Cao Quan Stele (185 CE, Xi'an Beilin Museum)",
+      "Shichen Stele (169 CE, Qufu)"
+    ],
+    "prompt": "clerical script calligraphy, flat wide characters, silkworm head swallow tail strokes, Han dynasty stele, ink on paper, even columns",
+    "img_q": "Clerical script calligraphy",
+    "wiki": "Clerical script",
+    "related": [
+      "a12_seal_script",
+      "a12_regular_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "china",
+      "han",
+      "script"
+    ]
+  }
+]

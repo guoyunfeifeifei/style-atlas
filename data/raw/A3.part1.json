@@ -1,0 +1,2208 @@
+[
+  {
+    "id": "a3_daguerreotype",
+    "en": "Daguerreotype",
+    "zh": "达盖尔银版法",
+    "aliases": [
+      "daguerreotype process",
+      "银版摄影"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Early processes (1839-1870)",
+    "era": "1839-c.1860",
+    "origin": "France",
+    "def_zh": "1839年由路易·达盖尔在巴黎公布的第一个实用摄影法：在镀银铜板上形成汞合金影像，每张都是唯一的正像，表面如镜，须倾斜观看。",
+    "def_en": "The first commercially practical photographic process, announced in Paris in 1839 by Louis Daguerre; a unique positive on a silvered copper plate, mirror-like and legible only at an angle.",
+    "cues": [
+      "mirror-like silver surface",
+      "one-off positive",
+      "left-right reversal",
+      "blue-grey to warm brown cast",
+      "razor-sharp detail in one shallow plane",
+      "brass mat and leather case"
+    ],
+    "refs": [
+      "Louis Daguerre - Boulevard du Temple (1838)",
+      "Robert Cornelius - Self-Portrait (1839)",
+      "Southworth & Hawes - The Letter (c.1850)"
+    ],
+    "prompt": "daguerreotype, silvered copper plate portrait, mirror surface, blue-grey cast, sharp detail, brass mat, 1840s studio",
+    "img_q": "daguerreotype portrait 1840s",
+    "wiki": "Daguerreotype",
+    "related": [
+      "calotype",
+      "ambrotype",
+      "tintype"
+    ],
+    "tags": [
+      "historical",
+      "19th-century",
+      "analogue"
+    ]
+  },
+  {
+    "id": "a3_calotype",
+    "en": "Calotype",
+    "zh": "卡罗式摄影法",
+    "aliases": [
+      "Talbotype",
+      "calotype process"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Early processes (1839-1870)",
+    "era": "1841-1860s",
+    "origin": "United Kingdom",
+    "def_zh": "1841年由福克斯·塔尔博特取得专利的纸基负片法，先得纸质负片再晒印正片，因此可复制多张；影像柔和并带明显纸纹。",
+    "def_en": "William Henry Fox Talbot's patented 1841 paper-negative process, which produced a reusable negative and therefore multiple prints; soft, paper-textured and broad in tone.",
+    "cues": [
+      "paper negative grain",
+      "soft focus with feathered edges",
+      "warm sepia-brown",
+      "matte unglazed paper",
+      "visible fibres and imperfections",
+      "brush-coated chemical borders"
+    ],
+    "refs": [
+      "William Henry Fox Talbot - The Open Door (1844)",
+      "William Henry Fox Talbot - The Haystack (1844)",
+      "David Octavius Hill and Robert Adamson - Newhaven Fishwife (1844)"
+    ],
+    "prompt": "calotype, paper negative, soft sepia print, feathered edges, matte paper texture, 1840s, warm sepia-brown, visible fibres and imperfections",
+    "img_q": "calotype photograph 1840s",
+    "wiki": "Calotype",
+    "related": [
+      "daguerreotype",
+      "salt_print",
+      "pictorialism"
+    ],
+    "tags": [
+      "historical",
+      "19th-century",
+      "soft-focus"
+    ]
+  },
+  {
+    "id": "a3_collodion_wet_plate",
+    "en": "Collodion Wet Plate",
+    "zh": "湿版火棉胶摄影",
+    "aliases": [
+      "wet collodion process",
+      "wet plate"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Early processes (1839-1870)",
+    "era": "1851-1880s",
+    "origin": "United Kingdom",
+    "def_zh": "1851年由弗雷德里克·斯科特·阿彻普及的玻璃版法：火棉胶感光层必须在湿润时完成曝光与显影，细节极高，边缘常留倾倒痕迹。",
+    "def_en": "Frederick Scott Archer's 1851 glass-plate process in which the collodion layer had to be exposed and developed while still wet; extremely detailed, with poured edges and chemical marks.",
+    "cues": [
+      "glass plate transparency",
+      "poured collodion ripples at the edge",
+      "high micro-detail",
+      "creamy highlight roll-off",
+      "uneven chemical staining",
+      "blue-black or warm ivory tone"
+    ],
+    "refs": [
+      "Roger Fenton - Valley of the Shadow of Death (1855)",
+      "Julia Margaret Cameron - Iago (1867)",
+      "Carleton Watkins - Cathedral Rock, Yosemite (1861)"
+    ],
+    "prompt": "wet plate collodion, glass negative, poured edges, creamy highlights, chemical stains, 1860s, high micro-detail, creamy highlight roll-off",
+    "img_q": "wet plate collodion portrait",
+    "wiki": "Collodion process",
+    "related": [
+      "ambrotype",
+      "tintype",
+      "albumen_print"
+    ],
+    "tags": [
+      "historical",
+      "19th-century",
+      "analogue"
+    ]
+  },
+  {
+    "id": "a3_tintype",
+    "en": "Tintype",
+    "zh": "铁版摄影",
+    "aliases": [
+      "ferrotype",
+      "melainotype"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Early processes (1839-1870)",
+    "era": "1853-1900s",
+    "origin": "United States",
+    "def_zh": "1853年由汉密尔顿·史密斯在美国推出的低价肖像法：把火棉胶影像做在涂黑铁板上，坚固廉价，常见于流动照相馆与内战士兵随身像。",
+    "def_en": "A cheap 1853 American process by Hamilton Smith that coated a japanned iron plate with collodion, producing a durable, low-cost portrait sold by travelling studios and carried by Civil War soldiers.",
+    "cues": [
+      "dark lacquered iron support",
+      "low-contrast grey-black image",
+      "scratches and pinholes in emulsion",
+      "hand-tinted cheeks",
+      "soft rounded corners",
+      "painted studio backdrop"
+    ],
+    "refs": [
+      "Unidentified photographer - Billy the Kid (c.1880), tintype",
+      "Mathew Brady Studio - Civil War tintype portrait (c.1863)"
+    ],
+    "prompt": "tintype, japanned iron plate, grey-black portrait, hand-tinted cheeks, scratches, 1860s studio, dark lacquered iron support",
+    "img_q": "tintype portrait civil war",
+    "wiki": "Tintype",
+    "related": [
+      "ambrotype",
+      "collodion_wet_plate",
+      "vernacular_photography"
+    ],
+    "tags": [
+      "historical",
+      "19th-century",
+      "portrait"
+    ]
+  },
+  {
+    "id": "a3_ambrotype",
+    "en": "Ambrotype",
+    "zh": "玻璃板正片",
+    "aliases": [
+      "collodion positive",
+      "ambrotype process"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Early processes (1839-1870)",
+    "era": "1850s-1870s",
+    "origin": "United States / United Kingdom",
+    "def_zh": "1850年代流行的玻璃版肖像法：把火棉胶负片用黑漆或黑绒衬底，使负像看起来像正像，装在小巧的丝绒盒中，质感乳白而对比偏低。",
+    "def_en": "A 1850s collodion-on-glass portrait in which a black backing turns the negative into a positive; cased like a daguerreotype, with milky highlights and compressed contrast.",
+    "cues": [
+      "glass plate with black backing",
+      "milky weak highlights",
+      "low overall contrast",
+      "cracked or lifting emulsion",
+      "velvet-lined case",
+      "selectively hand-gilded jewellery"
+    ],
+    "refs": [
+      "Mathew Brady Studio - Ambrotype portrait of a young woman (c.1855)",
+      "Unidentified photographer - Ambrotype of a Civil War soldier (c.1863)"
+    ],
+    "prompt": "ambrotype, collodion positive, black-backed glass, milky highlights, velvet case, 1850s, low overall contrast, cracked or lifting emulsion",
+    "img_q": "ambrotype portrait 1850s",
+    "wiki": "Ambrotype",
+    "related": [
+      "daguerreotype",
+      "tintype",
+      "collodion_wet_plate"
+    ],
+    "tags": [
+      "historical",
+      "19th-century",
+      "portrait"
+    ]
+  },
+  {
+    "id": "a3_albumen_print",
+    "en": "Albumen Print",
+    "zh": "蛋白印相",
+    "aliases": [
+      "albumen silver print"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Print processes (1850-1900)",
+    "era": "1850-c.1900",
+    "origin": "France",
+    "def_zh": "1850年由布朗卡尔-埃夫拉尔推广的印相法：以蛋清黏合银盐涂布纸基，表面光亮，色调由紫褐转为黄褐，是1855至1895年间商业摄影的主流相纸。",
+    "def_en": "Louis Désiré Blanquart-Evrard's 1850 print process, coating paper with egg white and silver salts; glossy, ranging from purple-brown to yellowed, and the dominant commercial paper from 1855 to 1895.",
+    "cues": [
+      "glossy egg-white surface",
+      "purple-brown turning yellow",
+      "fine continuous tone",
+      "albumen cracks and flaking",
+      "gold-toned warm highlights",
+      "thin paper that curls"
+    ],
+    "refs": [
+      "Roger Fenton - Valley of the Shadow of Death (1855)",
+      "Carleton Watkins - Yosemite Valley from the Mariposa Trail (1865-66)",
+      "Julia Margaret Cameron - Sadness (1864)"
+    ],
+    "prompt": "albumen print, glossy paper, purple-brown tone, fine detail, gold-toned highlights, 1860s, glossy egg-white surface, albumen cracks and flaking",
+    "img_q": "albumen print photograph",
+    "wiki": "Albumen print",
+    "related": [
+      "collodion_wet_plate",
+      "salt_print",
+      "gelatin_silver_print"
+    ],
+    "tags": [
+      "historical",
+      "19th-century",
+      "print"
+    ]
+  },
+  {
+    "id": "a3_cyanotype",
+    "en": "Cyanotype",
+    "zh": "蓝晒法",
+    "aliases": [
+      "cyanotype process",
+      "blueprint process"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Print processes (1850-1900)",
+    "era": "1842-",
+    "origin": "United Kingdom",
+    "def_zh": "1842年由约翰·赫歇尔发明的铁盐印相法：柠檬酸铁铵与铁氰化钾经紫外光曝光后生成普鲁士蓝，可作负片印相或物影照片。",
+    "def_en": "Sir John Herschel's 1842 iron-salt contact process, in which ferric ammonium citrate and potassium ferricyanide yield Prussian blue after UV exposure; used for negatives and photograms.",
+    "cues": [
+      "Prussian blue ground",
+      "white negative line",
+      "matte absorbent paper",
+      "brush-coated borders",
+      "sun-bleached patchiness",
+      "botanical silhouette"
+    ],
+    "refs": [
+      "Anna Atkins - Photographs of British Algae: Cyanotype Impressions (1843)",
+      "Anna Atkins - Cystoseira granulata (1843)",
+      "Sir John Herschel - Cyanotype of a fern (1842)"
+    ],
+    "prompt": "cyanotype, Prussian blue, botanical photogram, white silhouette, matte paper, sun print, white negative line, brush-coated borders",
+    "img_q": "cyanotype botanical print",
+    "wiki": "Cyanotype",
+    "related": [
+      "photogram",
+      "cyanotype_toning",
+      "salt_print"
+    ],
+    "tags": [
+      "historical",
+      "19th-century",
+      "alternative-process"
+    ]
+  },
+  {
+    "id": "a3_platinum_print",
+    "en": "Platinum Print",
+    "zh": "铂金印相",
+    "aliases": [
+      "platinotype",
+      "palladiotype"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Print processes (1850-1900)",
+    "era": "1873-1930s",
+    "origin": "United Kingdom",
+    "def_zh": "1873年由威廉·威利斯发明的贵金属印相法：铂盐或钯盐渗入纸纤维，形成哑光、层次极长且几乎不褪色的影像，是画意摄影最珍视的媒材。",
+    "def_en": "William Willis's 1873 process embedding platinum or palladium in the paper fibre, giving a matte image of very long tonal range and near-permanent stability; the prestige medium of Pictorialism.",
+    "cues": [
+      "matte neutral grey-black",
+      "velvety midtones",
+      "no surface gloss",
+      "delicate highlight separation",
+      "warm charcoal or sepia",
+      "paper texture visible"
+    ],
+    "refs": [
+      "Peter Henry Emerson - Gathering Water Lilies (1886)",
+      "Frederick H. Evans - A Sea of Steps (1903)",
+      "Paul Strand - The White Fence (1916)"
+    ],
+    "prompt": "platinum print, matte surface, long tonal range, delicate highlights, warm charcoal, large format, matte neutral grey-black",
+    "img_q": "platinum print photograph",
+    "wiki": "Platinum print",
+    "related": [
+      "pictorialism",
+      "gum_bichromate",
+      "gelatin_silver_print"
+    ],
+    "tags": [
+      "historical",
+      "19th-century",
+      "print",
+      "fine-art"
+    ]
+  },
+  {
+    "id": "a3_gum_bichromate",
+    "en": "Gum Bichromate",
+    "zh": "树胶重铬酸盐印相",
+    "aliases": [
+      "gum print",
+      "gum dichromate"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Print processes (1850-1900)",
+    "era": "1890s-1920s",
+    "origin": "France",
+    "def_zh": "1890年代由罗贝尔·德马希等人复兴的手工印相法：颜料混入阿拉伯树胶与重铬酸盐，刷在纸上逐层曝光，可得柔焦、绘画性色彩与明显笔触。",
+    "def_en": "A hand-coated process revived in the 1890s by Robert Demachy and others: pigment in gum arabic and dichromate is brushed on paper and exposed in layers, giving soft focus, painterly colour and visible brushwork.",
+    "cues": [
+      "brush marks in the emulsion",
+      "muted pigment palette",
+      "soft lost highlights",
+      "visible paper grain",
+      "layered colour shifts",
+      "hand-worked irregular borders"
+    ],
+    "refs": [
+      "Robert Demachy - Struggle (1904)",
+      "Edward Steichen - The Flatiron (1904)",
+      "Heinrich Kühn - Still Life (1905)"
+    ],
+    "prompt": "gum bichromate print, brushed pigment, soft focus, muted colour, visible paper grain, pictorialist, brush marks in the emulsion",
+    "img_q": "gum bichromate pictorialist print",
+    "wiki": "Gum bichromate",
+    "related": [
+      "pictorialism",
+      "platinum_print",
+      "soft_focus"
+    ],
+    "tags": [
+      "historical",
+      "pictorialist",
+      "handmade"
+    ]
+  },
+  {
+    "id": "a3_autochrome",
+    "en": "Autochrome",
+    "zh": "奥托克罗姆彩色干版",
+    "aliases": [
+      "Autochrome Lumière",
+      "autochrome plate"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Colour processes",
+    "era": "1907-1930s",
+    "origin": "France",
+    "def_zh": "1907年由卢米埃尔兄弟推出的加色法彩色透明正片：玻璃上铺染成红绿蓝的土豆淀粉颗粒作滤色层，成像如点彩，色彩柔和偏粉。",
+    "def_en": "The Lumière brothers' 1907 additive colour transparency, using dyed potato-starch grains as a red-green-blue filter mosaic on glass; the result is pointillist, pastel and softly luminous.",
+    "cues": [
+      "starch-grain colour mosaic",
+      "pastel muted colour",
+      "soft focus",
+      "dark reversed transparency",
+      "gilded glass slide",
+      "gentle pink and green cast"
+    ],
+    "refs": [
+      "Lumière brothers - Autochrome portrait (c.1907)",
+      "Albert Kahn - Archives de la Planète: Japan (1912)",
+      "Heinrich Kühn - Autochrome still life (1908)"
+    ],
+    "prompt": "autochrome, starch grain colour, pastel palette, soft focus, early colour glass slide, 1910s, dark reversed transparency",
+    "img_q": "autochrome colour photograph",
+    "wiki": "Autochrome Lumière",
+    "related": [
+      "kodachrome",
+      "c_print",
+      "pictorialism"
+    ],
+    "tags": [
+      "historical",
+      "colour",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_kodachrome",
+    "en": "Kodachrome",
+    "zh": "柯达克罗姆彩色反转片",
+    "aliases": [
+      "Kodachrome film",
+      "K-14"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Photographic processes",
+    "sub": "Colour processes",
+    "era": "1935-2009",
+    "origin": "United States",
+    "def_zh": "1935年由柯达推出的减色法彩色反转片，染料偶合剂在冲洗时才加入，以浓郁红色、干净白色与细腻颗粒著称，2010年停产。",
+    "def_en": "Kodak's 1935 subtractive colour reversal film, whose dye couplers were introduced during processing; celebrated for deep reds, clean whites and fine grain, discontinued in 2010.",
+    "cues": [
+      "deep saturated reds",
+      "clean bright whites",
+      "fine grain",
+      "slightly warm skin tones",
+      "high-contrast transparency",
+      "cardboard slide mount"
+    ],
+    "refs": [
+      "Steve McCurry - Afghan Girl (1984)",
+      "Ernst Haas - Kodachrome street photographs (1950s)",
+      "William Eggleston - Kodachrome studies (1960s-70s)"
+    ],
+    "prompt": "Kodachrome, saturated reds, clean whites, fine grain, colour transparency, mid-century editorial, slightly warm skin tones",
+    "img_q": "Kodachrome colour slide",
+    "wiki": "Kodachrome",
+    "related": [
+      "new_color_photography",
+      "c_print",
+      "film_grain"
+    ],
+    "tags": [
+      "colour",
+      "analogue",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_polaroid",
+    "en": "Polaroid",
+    "zh": "宝丽来即显影",
+    "aliases": [
+      "instant film",
+      "Polaroid SX-70"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Photographic processes",
+    "sub": "Instant & modern film",
+    "era": "1948-",
+    "origin": "United States",
+    "def_zh": "1948年由埃德温·兰德推出的即显影胶片：相机内化学药包完成显影，数分钟得到唯一一张带白边的照片，SX-70之后成为方形一体化格式。",
+    "def_en": "Edwin Land's 1948 instant film, in which a chemical pod inside the camera develops a unique white-bordered print in minutes; the SX-70 later made it a square integral format.",
+    "cues": [
+      "white instant border",
+      "square format",
+      "soft low contrast",
+      "magenta or green colour shift",
+      "chemical streaks and blooms",
+      "glossy plastic surface"
+    ],
+    "refs": [
+      "Ansel Adams - Polaroid Land photographs (1970s)",
+      "Andy Warhol - Polaroid portraits (1970s-80s)",
+      "Walker Evans - Polaroid SX-70 photographs (1973-74)"
+    ],
+    "prompt": "Polaroid, instant film, white border, square format, soft colour shift, chemical bloom, soft low contrast",
+    "img_q": "Polaroid instant photograph",
+    "wiki": "Instant film",
+    "related": [
+      "toy_camera",
+      "vernacular_photography",
+      "snapshot_aesthetic"
+    ],
+    "tags": [
+      "analogue",
+      "instant",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_c_print",
+    "en": "C-Print",
+    "zh": "彩色负片印相",
+    "aliases": [
+      "chromogenic print",
+      "RA-4 print"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Colour processes",
+    "era": "1940s-",
+    "origin": "United States / Germany",
+    "def_zh": "20世纪40年代成熟的彩色负片印相法：感光纸中的染料偶合剂在显影时生成青、品红、黄三层染料，是当代艺术与商业彩色摄影最常用的输出。",
+    "def_en": "The chromogenic print perfected in the 1940s: dye couplers in the paper form cyan, magenta and yellow dyes during development, making it the standard output for art and commercial colour photography.",
+    "cues": [
+      "continuous-tone colour",
+      "slightly cyan shadows",
+      "glossy or matte resin coating",
+      "wide midtone latitude",
+      "dye-cloud grain",
+      "white paper border"
+    ],
+    "refs": [
+      "Nan Goldin - The Ballad of Sexual Dependency (1986)",
+      "Martin Parr - The Last Resort (1986)",
+      "Andreas Gursky - 99 Cent (1999)"
+    ],
+    "prompt": "C-print, chromogenic colour, continuous tone, cyan shadows, glossy surface, large format, glossy or matte resin coating",
+    "img_q": "C-print colour photograph",
+    "wiki": "Chromogenic print",
+    "related": [
+      "new_color_photography",
+      "kodachrome",
+      "dusseldorf_school"
+    ],
+    "tags": [
+      "colour",
+      "print",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a3_gelatin_silver_print",
+    "en": "Gelatin Silver Print",
+    "zh": "明胶银盐印相",
+    "aliases": [
+      "silver gelatin print",
+      "black and white print"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Print processes (1850-1900)",
+    "era": "1871-",
+    "origin": "United Kingdom",
+    "def_zh": "1871年由理查德·马多克斯奠定配方、20世纪成为黑白摄影标准的手工印相：卤化银悬浮于明胶中，可放大、可调色，黑场深而层次连续。",
+    "def_en": "The 1871 silver-halide-in-gelatin process that became the standard black-and-white print of the 20th century; enlargeable, toneable, with deep blacks and continuous gradation.",
+    "cues": [
+      "neutral to warm black",
+      "silver sheen in shadows",
+      "fine grain",
+      "glossy or matte fibre paper",
+      "deep black density",
+      "selenium purple-brown toning"
+    ],
+    "refs": [
+      "Henri Cartier-Bresson - Behind the Gare Saint-Lazare (1932)",
+      "Dorothea Lange - Migrant Mother (1936)",
+      "Ansel Adams - Moonrise, Hernandez, New Mexico (1941)"
+    ],
+    "prompt": "gelatin silver print, black and white, deep blacks, fine grain, fibre paper, neutral to warm black",
+    "img_q": "gelatin silver print photograph",
+    "wiki": "Gelatin silver process",
+    "related": [
+      "platinum_print",
+      "film_grain",
+      "zone_system"
+    ],
+    "tags": [
+      "analogue",
+      "print",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_salt_print",
+    "en": "Salt Print",
+    "zh": "盐纸印相",
+    "aliases": [
+      "salted paper print",
+      "salt paper process"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Early processes (1839-1870)",
+    "era": "1839-1860s",
+    "origin": "United Kingdom",
+    "def_zh": "1839年前后由塔尔博特与赫歇尔发展的最早正片印相法：纸先浸盐再涂硝酸银，日光下直接晒出影像，呈红褐至紫褐，哑光而对比低。",
+    "def_en": "The earliest positive print process, developed around 1839 by Talbot and Herschel: paper salted and brushed with silver nitrate, printed out in sunlight to a matte red-brown or violet-brown.",
+    "cues": [
+      "matte unglazed paper",
+      "red-brown to violet-brown",
+      "faded highlights",
+      "soft edges",
+      "visible paper texture",
+      "low contrast"
+    ],
+    "refs": [
+      "William Henry Fox Talbot - The Open Door (1844)",
+      "David Octavius Hill and Robert Adamson - Newhaven Fishwife (1844)"
+    ],
+    "prompt": "salt print, matte paper, red-brown tone, soft edges, early photography, 1840s, faded highlights, visible paper texture",
+    "img_q": "salt print photograph",
+    "wiki": "Salt print",
+    "related": [
+      "calotype",
+      "albumen_print",
+      "cyanotype"
+    ],
+    "tags": [
+      "historical",
+      "19th-century",
+      "print"
+    ]
+  },
+  {
+    "id": "a3_woodburytype",
+    "en": "Woodburytype",
+    "zh": "伍德伯里式印相",
+    "aliases": [
+      "Woodbury process",
+      "photoglyptie"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Photographic processes",
+    "sub": "Print processes (1850-1900)",
+    "era": "1864-1900s",
+    "origin": "United Kingdom",
+    "def_zh": "1864年由沃尔特·伍德伯里发明的照相制版印相：以明胶浮雕压入铅版，再用染色明胶转印，得到无颗粒、连续调、带浮雕光泽的褐色图像，多用于书籍插图。",
+    "def_en": "Walter Woodbury's 1864 photomechanical process: a gelatin relief pressed into lead and printed with pigmented gelatin, producing a grainless continuous-tone brown image with a slight relief sheen, mainly for book plates.",
+    "cues": [
+      "grainless continuous tone",
+      "warm brown-purple",
+      "glossy relief surface",
+      "fine shadow detail",
+      "letterpress book plate",
+      "slightly raised ink texture"
+    ],
+    "refs": [
+      "Walter Woodbury - Photographs of the Netherlands East Indies (1860s)",
+      "Walter Woodbury - Woodburytype portraits (1865-70s)"
+    ],
+    "prompt": "Woodburytype, grainless brown print, relief sheen, book plate, 1870s, grainless continuous tone, warm brown-purple, glossy relief surface",
+    "img_q": "Woodburytype portrait print",
+    "wiki": "Woodburytype",
+    "related": [
+      "albumen_print",
+      "c_print",
+      "photogram"
+    ],
+    "tags": [
+      "historical",
+      "19th-century",
+      "print"
+    ]
+  },
+  {
+    "id": "a3_pictorialism",
+    "en": "Pictorialism",
+    "zh": "画意摄影",
+    "aliases": [
+      "pictorial photography"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Pictorialism & modernism",
+    "era": "c.1885-1915",
+    "origin": "United Kingdom / Europe / United States",
+    "def_zh": "1880年代中期至一战前后的国际摄影思潮，主张摄影应像绘画一样表达情感：以柔焦、手工印相、寓意性装扮和调色取代纪实细节。",
+    "def_en": "An international movement from the mid-1880s to around 1915 that treated photography as a fine art, using soft focus, handmade prints, allegorical costume and toning rather than documentary detail.",
+    "cues": [
+      "diffused soft focus",
+      "atmospheric haze",
+      "platinum and gum browns",
+      "allegorical costume",
+      "suggestion of brushwork",
+      "vignetted edges",
+      "misty backlight"
+    ],
+    "refs": [
+      "Peter Henry Emerson - Gathering Water Lilies (1886)",
+      "Robert Demachy - Struggle (1904)",
+      "Clarence H. White - The Kiss (1904)"
+    ],
+    "prompt": "pictorialist photograph, soft focus, atmospheric haze, warm platinum tone, allegorical figure, painterly, platinum and gum browns",
+    "img_q": "pictorialist soft focus photograph",
+    "wiki": "Pictorialism",
+    "related": [
+      "photo_secession",
+      "gum_bichromate",
+      "soft_focus"
+    ],
+    "tags": [
+      "pictorialist",
+      "19th-century",
+      "fine-art"
+    ]
+  },
+  {
+    "id": "a3_photo_secession",
+    "en": "Photo-Secession",
+    "zh": "摄影分离派",
+    "aliases": [
+      "The Photo-Secession",
+      "291"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Pictorialism & modernism",
+    "era": "1902-c.1917",
+    "origin": "United States",
+    "def_zh": "1902年由施蒂格利茨在纽约创立，脱离保守的摄影俱乐部，以《Camera Work》和291画廊把画意摄影推向国际现代艺术语境。",
+    "def_en": "Founded in New York in 1902 by Alfred Stieglitz, this group broke from conservative camera clubs and used the journal Camera Work and the 291 gallery to place art photography in a modernist context.",
+    "cues": [
+      "hand-pulled photogravure",
+      "wide margins on tissue",
+      "sparse modern typography",
+      "symbolist nudes",
+      "soft-focus city views",
+      "warm black ink"
+    ],
+    "refs": [
+      "Alfred Stieglitz - The Steerage (1907)",
+      "Edward Steichen - The Flatiron (1904)",
+      "Gertrude Käsebier - The Manger (1903)"
+    ],
+    "prompt": "photo-secession, photogravure, soft focus, symbolist portrait, warm black ink, Camera Work, hand-pulled photogravure, wide margins on tissue",
+    "img_q": "Camera Work photogravure",
+    "wiki": "Photo-Secession",
+    "related": [
+      "pictorialism",
+      "straight_photography",
+      "staged_photography"
+    ],
+    "tags": [
+      "pictorialist",
+      "modernist",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_straight_photography",
+    "en": "Straight Photography",
+    "zh": "直接摄影",
+    "aliases": [
+      "pure photography"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Modernist photography",
+    "era": "c.1900s-1930s",
+    "origin": "United States",
+    "def_zh": "20世纪初兴起的反画意立场：不在底片或相纸上加工，以相机本身的锐利、完整取景和精确影调呈现事物，斯特兰德与韦斯顿使之成为现代摄影基础。",
+    "def_en": "An early 20th-century anti-Pictorialist position that refused negative or print manipulation, relying on the camera's own sharpness, full-frame composition and precise tonality; Strand and Weston made it foundational.",
+    "cues": [
+      "sharp full-frame focus",
+      "no retouching or collage",
+      "crop decided in camera",
+      "high tonal precision",
+      "ordinary subject made monumental",
+      "glossy silver print"
+    ],
+    "refs": [
+      "Paul Strand - Wall Street (1915)",
+      "Edward Weston - Pepper No. 30 (1930)",
+      "Walker Evans - Alabama Tenant Farmer (1936)"
+    ],
+    "prompt": "straight photography, sharp focus, full frame, precise tonality, ordinary subject, black and white, no retouching or collage",
+    "img_q": "straight photography black and white",
+    "wiki": "Straight photography",
+    "related": [
+      "group_f64",
+      "new_objectivity",
+      "new_topographics"
+    ],
+    "tags": [
+      "modernist",
+      "20th-century",
+      "black-and-white"
+    ]
+  },
+  {
+    "id": "a3_group_f64",
+    "en": "Group f/64",
+    "zh": "f/64小组",
+    "aliases": [
+      "f.64 Group"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "Photographic movements",
+    "sub": "Modernist photography",
+    "era": "1932-c.1935",
+    "origin": "United States",
+    "def_zh": "1932年在旧金山成立的摄影小组，成员包括亚当斯、韦斯顿与坎宁安，主张大画幅、极小光圈、全画幅接触印相，以纯粹清晰对抗画意柔焦。",
+    "def_en": "A San Francisco group formed in 1932, including Adams, Weston and Cunningham, advocating large format, the smallest aperture, full-frame contact printing and pure clarity against Pictorialist softness.",
+    "cues": [
+      "extreme depth of field",
+      "full-frame composition",
+      "glossy contact print",
+      "rich black and white",
+      "natural forms and landscape",
+      "precise surface texture"
+    ],
+    "refs": [
+      "Ansel Adams - Clearing Winter Storm (1937)",
+      "Edward Weston - Nautilus (1927)",
+      "Imogen Cunningham - Two Callas (1929)"
+    ],
+    "prompt": "f/64 group, large format, extreme depth of field, full frame, glossy black and white, landscape",
+    "img_q": "Group f/64 landscape photograph",
+    "wiki": "Group f/64",
+    "related": [
+      "straight_photography",
+      "landscape_photography",
+      "zone_system"
+    ],
+    "tags": [
+      "modernist",
+      "20th-century",
+      "black-and-white"
+    ]
+  },
+  {
+    "id": "a3_new_objectivity",
+    "en": "New Objectivity",
+    "zh": "新即物主义摄影",
+    "aliases": [
+      "Neue Sachlichkeit",
+      "New Sobriety"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Modernist photography",
+    "era": "1920s-1930s",
+    "origin": "Germany",
+    "def_zh": "1920年代德国的摄影转向，以伦格-帕奇、桑德与布洛斯费尔特为代表，用平光、正面、极端清晰的影像冷静记录机器、植物与职业类型。",
+    "def_en": "The 1920s German photographic turn exemplified by Renger-Patzsch, Sander and Blossfeldt, recording machines, plants and social types with flat light, frontal framing and clinical sharpness.",
+    "cues": [
+      "flat frontal lighting",
+      "sharp industrial detail",
+      "serial typology",
+      "cool grey tonality",
+      "centred composition",
+      "absence of sentiment"
+    ],
+    "refs": [
+      "Albert Renger-Patzsch - The World Is Beautiful (1928)",
+      "August Sander - People of the 20th Century (1929)",
+      "Karl Blossfeldt - Urformen der Kunst (1928)"
+    ],
+    "prompt": "new objectivity, flat frontal light, sharp industrial detail, typology, cool grey, 1920s, centred composition, absence of sentiment",
+    "img_q": "New Objectivity photography",
+    "wiki": "New Objectivity",
+    "related": [
+      "bauhaus_photography",
+      "straight_photography",
+      "dusseldorf_school"
+    ],
+    "tags": [
+      "modernist",
+      "german",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_bauhaus_photography",
+    "en": "Bauhaus Photography",
+    "zh": "包豪斯摄影",
+    "aliases": [
+      "Neues Sehen",
+      "New Vision"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "Photographic movements",
+    "sub": "Modernist photography",
+    "era": "1923-1933",
+    "origin": "Germany",
+    "def_zh": "1920至30年代包豪斯学院的摄影实验，莫霍利-纳吉等人把相机当作新视觉工具，以俯仰视角、光构成、物影照片与几何裁切训练观看。",
+    "def_en": "Photographic experimentation at the Bauhaus in the 1920s and early 1930s, where Moholy-Nagy and others treated the camera as an instrument of New Vision through extreme angles, light studies, photograms and geometric crops.",
+    "cues": [
+      "bird's-eye and worm's-eye angles",
+      "diagonal construction",
+      "photogram shadows",
+      "geometric crop",
+      "stark black and white",
+      "glass and steel surfaces"
+    ],
+    "refs": [
+      "László Moholy-Nagy - Photogram (1922)",
+      "Lucia Moholy - Bauhaus Building, Dessau (1926)",
+      "Umbo - The Roving Reporter (1928)"
+    ],
+    "prompt": "bauhaus photography, extreme angle, diagonal composition, photogram, geometric crop, high contrast, bird's-eye and worm's-eye angles",
+    "img_q": "Bauhaus New Vision photography",
+    "wiki": "Bauhaus",
+    "related": [
+      "constructivist_photomontage",
+      "new_objectivity",
+      "photogram"
+    ],
+    "tags": [
+      "modernist",
+      "german",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a3_constructivist_photomontage",
+    "en": "Constructivist Photomontage",
+    "zh": "构成主义照片蒙太奇",
+    "aliases": [
+      "Soviet photomontage",
+      "photo-montage"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Modernist photography",
+    "era": "1917-1930s",
+    "origin": "Soviet Union",
+    "def_zh": "1917年革命后苏联先锋派的图像方法：把剪下的照片、色块与铅字按对角线与尺度跳跃拼合，罗琴科与克卢齐斯用它制造宣传性的现代视觉冲击。",
+    "def_en": "A Soviet avant-garde method after 1917 that combined cut photographs, flat colour and type on diagonal axes with abrupt scale shifts; Rodchenko and Klutsis used it for agitational modern graphics.",
+    "cues": [
+      "diagonal red and black",
+      "cut-out photo fragments",
+      "abrupt scale disjunction",
+      "bold sans-serif type",
+      "industrial motifs",
+      "flat graphic ground"
+    ],
+    "refs": [
+      "Alexander Rodchenko - Portrait of Lilya Brik (1924)",
+      "Gustav Klutsis - Under the Banner of Lenin (1931)",
+      "Varvara Stepanova - photomontage posters (1920s)"
+    ],
+    "prompt": "constructivist photomontage, cut photographs, diagonal red black, bold type, scale jump, 1920s, cut-out photo fragments",
+    "img_q": "Soviet constructivist photomontage",
+    "wiki": "Photomontage",
+    "related": [
+      "bauhaus_photography",
+      "socialist_realism_photography",
+      "post_photography"
+    ],
+    "tags": [
+      "modernist",
+      "soviet",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a3_surrealist_photography",
+    "en": "Surrealist Photography",
+    "zh": "超现实主义摄影",
+    "aliases": [
+      "photographie surréaliste"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Modernist photography",
+    "era": "1924-1940s",
+    "origin": "France",
+    "def_zh": "1920年代法国超现实主义运动中的摄影实践，曼·雷、朵拉·玛尔与克劳德·卡恩用日晒、叠印、扭曲与陌生化物件，把照片变成梦与无意识的证据。",
+    "def_en": "Photographic practice within the French Surrealist movement from the 1920s, where Man Ray, Dora Maar and Claude Cahun used solarisation, superimposition, distortion and displaced objects to image dream and the unconscious.",
+    "cues": [
+      "solarised halos",
+      "double-exposed ghosting",
+      "uncanny object placement",
+      "deep black shadows",
+      "distorted anatomy",
+      "dreamlike scale"
+    ],
+    "refs": [
+      "Man Ray - Le Violon d'Ingres (1924)",
+      "Dora Maar - Père Ubu (1936)",
+      "Claude Cahun - Self-Portrait (1928)"
+    ],
+    "prompt": "surrealist photography, solarisation, double exposure, uncanny object, deep shadows, dream logic, solarised halos, double-exposed ghosting",
+    "img_q": "surrealist photograph solarisation",
+    "wiki": "Surrealist photography",
+    "related": [
+      "solarisation",
+      "double_exposure",
+      "staged_photography"
+    ],
+    "tags": [
+      "modernist",
+      "french",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a3_humanist_photography",
+    "en": "Humanist Photography",
+    "zh": "人文主义摄影",
+    "aliases": [
+      "photographie humaniste"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Post-war photography",
+    "era": "1930s-1960s",
+    "origin": "France",
+    "def_zh": "1930至60年代以法国为中心的报告摄影倾向，用轻便35毫米相机在街头捕捉普通人的姿态与温情，强调共通人性而非政治叙事。",
+    "def_en": "A reportage tendency centred on France from the 1930s to the 1960s, using the lightweight 35mm camera to catch ordinary people's gestures and warmth in the street, stressing shared humanity over ideology.",
+    "cues": [
+      "35mm grain",
+      "candid gesture",
+      "café and street settings",
+      "warm humour",
+      "high-contrast black and white",
+      "wide reportage framing"
+    ],
+    "refs": [
+      "Henri Cartier-Bresson - Behind the Gare Saint-Lazare (1932)",
+      "Robert Doisneau - The Kiss by the Hôtel de Ville (1950)",
+      "Willy Ronis - Provençal Nude (1949)"
+    ],
+    "prompt": "humanist photography, candid street, 35mm grain, warm black and white, Paris, everyday people, café and street settings",
+    "img_q": "humanist street photograph Paris",
+    "wiki": "Humanist photography",
+    "related": [
+      "street_photography",
+      "documentary_photography",
+      "photojournalism"
+    ],
+    "tags": [
+      "post-war",
+      "french",
+      "black-and-white"
+    ]
+  },
+  {
+    "id": "a3_fsa_photography",
+    "en": "FSA Photography",
+    "zh": "美国农业安全局摄影",
+    "aliases": [
+      "Farm Security Administration photography",
+      "FSA project"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "Photographic movements",
+    "sub": "Post-war photography",
+    "era": "1935-1944",
+    "origin": "United States",
+    "def_zh": "1935至44年美国农业安全局雇佣的纪实摄影项目，由罗伊·斯特赖克统筹，兰格、埃文斯等人以4x5相机和闪光灯记录大萧条与佃农生活，并配以档案式说明文字。",
+    "def_en": "The U.S. Farm Security Administration's 1935-44 documentary programme, directed by Roy Stryker, in which Lange, Evans and others used 4x5 cameras and flashbulbs to record Depression and tenant-farmer life with archival captions.",
+    "cues": [
+      "flashbulb illumination",
+      "dust-bowl landscape",
+      "documentary caption",
+      "frontal dignity",
+      "4x5 large-format detail",
+      "weathered texture"
+    ],
+    "refs": [
+      "Dorothea Lange - Migrant Mother (1936)",
+      "Walker Evans - Alabama Tenant Farmer (1936)",
+      "Arthur Rothstein - Fleeing a Dust Storm (1936)"
+    ],
+    "prompt": "FSA photography, dust bowl, flashbulb portrait, documentary caption, 4x5, 1930s America, frontal dignity, 4x5 large-format detail",
+    "img_q": "Farm Security Administration photograph",
+    "wiki": "Farm Security Administration",
+    "related": [
+      "documentary_photography",
+      "humanist_photography",
+      "environmental_portrait"
+    ],
+    "tags": [
+      "documentary",
+      "american",
+      "1930s"
+    ]
+  },
+  {
+    "id": "a3_subjective_photography",
+    "en": "Subjective Photography",
+    "zh": "主观摄影",
+    "aliases": [
+      "Subjektive Fotografie"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Post-war photography",
+    "era": "1951-1958",
+    "origin": "West Germany",
+    "def_zh": "1951年由奥托·施泰纳特在萨尔布吕肯发起的战后德国摄影运动，反对单纯记录，以高反差抽象、日晒、动态模糊和暗房实验表达个人视觉。",
+    "def_en": "A post-war German movement launched by Otto Steinert in Saarbrücken in 1951, opposing mere recording and asserting personal vision through high-contrast abstraction, solarisation, motion blur and darkroom experiment.",
+    "cues": [
+      "high-contrast abstraction",
+      "solarisation and negative print",
+      "motion blur",
+      "geometric light shapes",
+      "coarse grain",
+      "dark experimental ground"
+    ],
+    "refs": [
+      "Otto Steinert - Ein-Fuß-Gänger (1950)",
+      "Otto Steinert - Subjektive Fotografie exhibition (1951)",
+      "Peter Keetman - light studies (1950s)"
+    ],
+    "prompt": "subjective photography, high-contrast abstraction, solarisation, motion blur, experimental darkroom, solarisation and negative print, geometric light shapes",
+    "img_q": "Subjektive Fotografie abstract photograph",
+    "wiki": "Subjective photography",
+    "related": [
+      "solarisation",
+      "bauhaus_photography",
+      "post_photography"
+    ],
+    "tags": [
+      "post-war",
+      "german",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a3_new_color_photography",
+    "en": "New Color Photography",
+    "zh": "新彩色摄影",
+    "aliases": [
+      "New Color",
+      "colour photography movement"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Post-war photography",
+    "era": "c.1960s-1980s",
+    "origin": "United States",
+    "def_zh": "1960至80年代把彩色摄影从广告与业余领域提升为艺术语言的美国潮流，埃格尔斯顿、肖尔与迈耶罗维茨以饱和染料色和平凡题材证明色彩本身可以承载情绪。",
+    "def_en": "An American tendency from the 1960s to the 1980s that raised colour photography from advertising and amateur use to an art language; Eggleston, Shore and Meyerowitz showed that saturated dye colour and banal subjects could carry feeling.",
+    "cues": [
+      "saturated dye colour",
+      "banal subject matter",
+      "flat daylight",
+      "democratic framing",
+      "mundane Americana",
+      "colour as emotional subject"
+    ],
+    "refs": [
+      "William Eggleston - The Red Ceiling (1973)",
+      "Stephen Shore - Merced River, Yosemite (1979)",
+      "Joel Meyerowitz - Cape Cod (1976)"
+    ],
+    "prompt": "new colour photography, saturated dye colour, banal Americana, flat daylight, 1970s, large format, banal subject matter",
+    "img_q": "1970s American colour photograph",
+    "wiki": "Color photography",
+    "related": [
+      "new_topographics",
+      "c_print",
+      "kodachrome"
+    ],
+    "tags": [
+      "colour",
+      "american",
+      "post-war"
+    ]
+  },
+  {
+    "id": "a3_new_topographics",
+    "en": "New Topographics",
+    "zh": "新地形摄影",
+    "aliases": [
+      "New Topographics: Photographs of a Man-Altered Landscape"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Post-war photography",
+    "era": "1975-1980s",
+    "origin": "United States",
+    "def_zh": "1975年罗切斯特乔治·伊士曼馆同名展览确立的倾向：以冷面、平光的大画幅影像记录停车场、住宅区与工业边缘，把被人改造的地景当作中立题材。",
+    "def_en": "A tendency codified by the 1975 Rochester exhibition of that name: cool, evenly lit large-format photographs of parking lots, tract housing and industrial edges, treating the man-altered landscape as neutral fact.",
+    "cues": [
+      "deadpan composition",
+      "flat overcast light",
+      "parking lots and tract homes",
+      "neutral muted palette",
+      "large-format clarity",
+      "human presence implied not shown"
+    ],
+    "refs": [
+      "Robert Adams - The New West (1974)",
+      "Lewis Baltz - The New Industrial Parks near Irvine (1974)",
+      "Stephen Shore - Uncommon Places (1982)"
+    ],
+    "prompt": "new topographics, deadpan, flat overcast light, parking lot, tract housing, muted colour, large format, neutral muted palette",
+    "img_q": "New Topographics man-altered landscape",
+    "wiki": "New Topographics",
+    "related": [
+      "dusseldorf_school",
+      "new_color_photography",
+      "straight_photography"
+    ],
+    "tags": [
+      "deadpan",
+      "american",
+      "1970s"
+    ]
+  },
+  {
+    "id": "a3_dusseldorf_school",
+    "en": "Düsseldorf School",
+    "zh": "杜塞尔多夫学派",
+    "aliases": [
+      "Becher School",
+      "Düsseldorfer Photoschule"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "Photographic movements",
+    "sub": "Post-war photography",
+    "era": "1976-",
+    "origin": "West Germany / Germany",
+    "def_zh": "1976年起贝恩德与希拉·贝歇尔在杜塞尔多夫艺术学院培养的摄影学派，古尔斯基、鲁夫、赫弗等人以类型学方法、均匀光和巨幅输出审视工业与日常结构。",
+    "def_en": "The photographic school formed from 1976 in Bernd and Hilla Becher's Düsseldorf class, whose students Gursky, Ruff and Höfer applied typological method, even light and monumental scale to industrial and everyday structures.",
+    "cues": [
+      "monumental print size",
+      "even diffuse light",
+      "frontal symmetry",
+      "serial repetition",
+      "cool desaturated colour",
+      "industrial architecture"
+    ],
+    "refs": [
+      "Bernd and Hilla Becher - Water Towers (1972-80s)",
+      "Andreas Gursky - 99 Cent (1999)",
+      "Thomas Ruff - Portraits (1986)"
+    ],
+    "prompt": "Dusseldorf School, monumental C-print, even light, frontal symmetry, industrial typology, cool colour, serial repetition, fine detail, tonal range, direct observation",
+    "img_q": "Dusseldorf School large colour photograph",
+    "wiki": "Düsseldorf School of Photography",
+    "related": [
+      "new_topographics",
+      "new_objectivity",
+      "c_print"
+    ],
+    "tags": [
+      "german",
+      "contemporary",
+      "deadpan"
+    ]
+  },
+  {
+    "id": "a3_vancouver_school",
+    "en": "Vancouver School",
+    "zh": "温哥华学派",
+    "aliases": [
+      "Vancouver photoconceptualism"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "Photographic movements",
+    "sub": "Contemporary art photography",
+    "era": "1980s-1990s",
+    "origin": "Canada",
+    "def_zh": "1980至90年代以温哥华为中心的摄影观念主义群体，杰夫·沃尔、伊恩·华莱士与罗德尼·格雷厄姆以电影式置景、灯箱展示和艺术史引用重新定义照片的叙事。",
+    "def_en": "A Vancouver-centred photoconceptualist circle of the 1980s and 1990s; Jeff Wall, Ian Wallace and Rodney Graham redefined photographic narrative through cinematic staging, backlit lightboxes and art-historical quotation.",
+    "cues": [
+      "cinematic staging",
+      "backlit lightbox display",
+      "art-historical quotation",
+      "deadpan tableau",
+      "large-scale transparency",
+      "film-set realism"
+    ],
+    "refs": [
+      "Jeff Wall - The Destroyed Room (1978)",
+      "Jeff Wall - Picture for Women (1979)",
+      "Jeff Wall - A Sudden Gust of Wind (1993)"
+    ],
+    "prompt": "Vancouver School, cinematic staged photograph, backlit lightbox, art-historical tableau, large scale, film-set realism, fine detail, tonal range, direct observation",
+    "img_q": "Jeff Wall lightbox photograph",
+    "wiki": "Vancouver School",
+    "related": [
+      "staged_photography",
+      "post_photography",
+      "dusseldorf_school"
+    ],
+    "tags": [
+      "canadian",
+      "contemporary",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "a3_snapshot_aesthetic",
+    "en": "Snapshot Aesthetic",
+    "zh": "快照美学",
+    "aliases": [
+      "snapshot look",
+      "amateur aesthetic"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Photographic movements",
+    "sub": "Post-war photography",
+    "era": "1960s-",
+    "origin": "United States / Europe",
+    "def_zh": "1960年代起被艺术摄影吸收的业余快照外观：直闪、歪斜地平线、随意裁切与日期戳，故意保留家庭相册的即时和不完美。",
+    "def_en": "The amateur snapshot look absorbed into art photography from the 1960s: direct flash, tilted horizons, casual cropping and date stamps, deliberately keeping the immediacy and imperfection of the family album.",
+    "cues": [
+      "on-camera flash",
+      "tilted horizon",
+      "red-eye",
+      "casual crop",
+      "orange date stamp",
+      "harsh falloff"
+    ],
+    "refs": [
+      "Nan Goldin - Nan and Brian in Bed (1983)",
+      "Richard Billingham - Ray's a Laugh (1996)",
+      "Wolfgang Tillmans - snapshot grids (1990s)"
+    ],
+    "prompt": "snapshot aesthetic, direct flash, tilted horizon, red-eye, date stamp, casual framing, harsh falloff, fine detail, tonal range, direct observation",
+    "img_q": "amateur snapshot flash photograph",
+    "wiki": "Snapshot aesthetic",
+    "related": [
+      "vernacular_photography",
+      "flash_photography",
+      "camera_phone_photography"
+    ],
+    "tags": [
+      "casual",
+      "20th-century",
+      "diaristic"
+    ]
+  },
+  {
+    "id": "a3_vernacular_photography",
+    "en": "Vernacular Photography",
+    "zh": "民间摄影",
+    "aliases": [
+      "vernacular photos",
+      "everyday photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic movements",
+    "sub": "Post-war photography",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "指为日常用途而非艺术而拍的影像总和：照相馆肖像、家庭相册、证件照、房产与商品图；其匿名、实用和类型化的视觉近年被艺术史重新审视。",
+    "def_en": "The aggregate of images made for everyday use rather than art: studio portraits, family albums, ID and estate pictures; their anonymous, utilitarian and typological look has been reassessed by art history.",
+    "cues": [
+      "anonymous sitter",
+      "painted studio backdrop",
+      "family-album sequencing",
+      "faded colour",
+      "date stamp",
+      "utilitarian framing"
+    ],
+    "refs": [
+      "Seydou Keïta - Bamako studio portraits (1948-62)",
+      "Malick Sidibé - Studio Malick, Bamako (1960s-70s)",
+      "Unidentified photographer - American family album (1950s)"
+    ],
+    "prompt": "vernacular photography, anonymous studio portrait, family album, faded colour, everyday snapshot, painted studio backdrop, date stamp",
+    "img_q": "vernacular studio portrait Africa",
+    "wiki": "Vernacular photography",
+    "related": [
+      "snapshot_aesthetic",
+      "stock_photography"
+    ],
+    "tags": [
+      "archive",
+      "everyday",
+      "global"
+    ]
+  },
+  {
+    "id": "a3_provoke",
+    "en": "Provoke",
+    "zh": "挑衅",
+    "aliases": [
+      "are-bure-boke",
+      "Provoke era"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Post-war photography",
+    "era": "1968-1970",
+    "origin": "Japan",
+    "def_zh": "1968至70年日本《Provoke》杂志周围的摄影运动，以「粗颗粒、模糊、失焦」为口号，用粗糙高反差影像拒绝战后摄影的精致叙事。",
+    "def_en": "The Japanese movement around the magazine Provoke in 1968-70, whose slogan 'rough, blurry, out of focus' used coarse, high-contrast images to reject the polished narratives of post-war photography.",
+    "cues": [
+      "coarse grain",
+      "out-of-focus blur",
+      "high-contrast charcoal print",
+      "tilted snapshot framing",
+      "urban fragmentation",
+      "rough paper"
+    ],
+    "refs": [
+      "Daido Moriyama - Stray Dog, Misawa (1971)",
+      "Takuma Nakahira - For a Language to Come (1970)",
+      "Yutaka Takanashi - Toshi-e (1974)"
+    ],
+    "prompt": "provoke, are-bure-boke, coarse grain, blurry, out of focus, high contrast, Japanese street, tilted snapshot framing",
+    "img_q": "Provoke are-bure-boke photograph",
+    "wiki": "Provoke (magazine)",
+    "related": [
+      "street_photography",
+      "snapshot_aesthetic",
+      "film_grain"
+    ],
+    "tags": [
+      "japanese",
+      "post-war",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a3_staged_photography",
+    "en": "Staged Photography",
+    "zh": "置景摄影",
+    "aliases": [
+      "tableau photography",
+      "constructed photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic movements",
+    "sub": "Contemporary art photography",
+    "era": "1970s-",
+    "origin": "United States / Canada / Europe",
+    "def_zh": "1970年代后在艺术摄影中成型的做法：像拍电影一样搭景、选角、布光并导演瞬间，以大幅照片呈现虚构却可信的叙事场面。",
+    "def_en": "A practice consolidated in art photography after the 1970s: sets are built, actors cast and moments directed like film, producing large photographs that present a fictional yet plausible narrative scene.",
+    "cues": [
+      "constructed set",
+      "cinematic lighting",
+      "directed actors",
+      "ambiguous narrative",
+      "large-format print",
+      "art-historical tableau"
+    ],
+    "refs": [
+      "Cindy Sherman - Untitled Film Stills (1977-80)",
+      "Jeff Wall - A Sudden Gust of Wind (1993)",
+      "Gregory Crewdson - Twilight (2002)"
+    ],
+    "prompt": "staged photography, constructed set, cinematic lighting, directed actors, ambiguous narrative, large format, art-historical tableau, fine detail, tonal range, direct observation",
+    "img_q": "staged cinematic photograph",
+    "wiki": "Staged photography",
+    "related": [
+      "vancouver_school",
+      "surrealist_photography",
+      "cinemagraph"
+    ],
+    "tags": [
+      "contemporary",
+      "narrative",
+      "constructed"
+    ]
+  },
+  {
+    "id": "a3_post_photography",
+    "en": "Post-Photography",
+    "zh": "后摄影",
+    "aliases": [
+      "postphotography",
+      "photography after photography"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Contemporary art photography",
+    "era": "1990s-",
+    "origin": "Global",
+    "def_zh": "1990年代随数字技术普及出现的概念：当影像可无限复制、修改并在网络中循环，摄影不再以现实印迹为核心，而以挪用、界面与流通为对象。",
+    "def_en": "A concept arising with digital ubiquity in the 1990s: once images are endlessly copied, altered and circulated online, photography is no longer defined by a trace of reality but by appropriation, interface and circulation.",
+    "cues": [
+      "appropriated source image",
+      "digital composite",
+      "screen texture",
+      "metadata overlay",
+      "no original negative",
+      "uncanny manipulation"
+    ],
+    "refs": [
+      "Richard Prince - Untitled (Cowboy) (1989)",
+      "Sherrie Levine - After Walker Evans (1981)",
+      "Thomas Ruff - jpegs (2004-07)"
+    ],
+    "prompt": "post-photography, appropriated image, digital composite, screen texture, metadata, manipulated, no original negative, uncanny manipulation, fine detail, tonal range, direct observation",
+    "img_q": "post-photography appropriated image",
+    "wiki": "Post-photography",
+    "related": [
+      "virtual_photography",
+      "ai_generated_photography"
+    ],
+    "tags": [
+      "digital",
+      "conceptual",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a3_socialist_realism_photography",
+    "en": "Socialist Realism Photography",
+    "zh": "社会主义现实主义摄影",
+    "aliases": [
+      "Socialist Realism",
+      "社会主义现实主义"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Contemporary art photography",
+    "era": "1930s-1980s",
+    "origin": "Soviet Union / China / Eastern Europe",
+    "def_zh": "1930年代起在苏联、中国及东欧确立的国家摄影范式，以低视角、阳光与红旗塑造英雄化的工人、农民与领袖，强调乐观、集体与可宣传的典型形象。",
+    "def_en": "The state photographic idiom established from the 1930s in the USSR, China and Eastern Europe, using low angles, sunlight and red banners to heroicise workers, peasants and leaders as optimistic, collective types.",
+    "cues": [
+      "low-angle heroic figure",
+      "red banner accents",
+      "sunlit optimism",
+      "collective group pose",
+      "retouched glow",
+      "industrial backdrop"
+    ],
+    "refs": [
+      "Max Alpert - Combat (1942)",
+      "Hou Bo - Portrait of Mao Zedong (1950s)",
+      "Xu Xiaobing - Mao Zedong at Yan'an (1940s)"
+    ],
+    "prompt": "socialist realism, heroic worker, low angle, red banner, sunlit optimism, retouched, 1950s poster, collective group pose",
+    "img_q": "socialist realism propaganda photograph",
+    "wiki": "Socialist realism",
+    "related": [
+      "constructivist_photomontage",
+      "staged_photography"
+    ],
+    "tags": [
+      "political",
+      "20th-century",
+      "global"
+    ]
+  },
+  {
+    "id": "a3_photodynamism",
+    "en": "Photodynamism",
+    "zh": "摄影动力学",
+    "aliases": [
+      "Fotodinamismo",
+      "futurist photodynamism"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Photographic movements",
+    "sub": "Modernist photography",
+    "era": "1911-1913",
+    "origin": "Italy",
+    "def_zh": "1911年由布拉加利亚兄弟在罗马提出的未来主义摄影主张：用长曝光记录身体连续运动的轨迹，把静止照片变成速度与能量的可视化。",
+    "def_en": "A Futurist photographic doctrine proposed in Rome in 1911 by the Bragaglia brothers: long exposures record the continuous trace of a moving body, turning the still photograph into a diagram of speed and energy.",
+    "cues": [
+      "long-exposure motion trails",
+      "multiple ghosted limbs",
+      "dark ground",
+      "nervous energy",
+      "blurred silhouette"
+    ],
+    "refs": [
+      "Anton Giulio Bragaglia - Fotodinamismo futurista (1911)",
+      "Anton Giulio Bragaglia - The Greeting (1911)"
+    ],
+    "prompt": "photodynamism, futurist motion blur, long exposure, ghosted limbs, dark ground, 1910s, nervous energy, blurred silhouette",
+    "img_q": "futurist photodynamism motion study",
+    "wiki": "Photodynamism",
+    "related": [
+      "long_exposure",
+      "multiple_exposure",
+      "provoke"
+    ],
+    "tags": [
+      "italian",
+      "modernist",
+      "motion"
+    ]
+  },
+  {
+    "id": "a3_street_photography",
+    "en": "Street Photography",
+    "zh": "街头摄影",
+    "aliases": [
+      "candid photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Documentary & street",
+    "era": "1860s-",
+    "origin": "Global",
+    "def_zh": "在公共空间抓拍陌生人日常的摄影类型，19世纪末随手持相机兴起，20世纪由35毫米机型定型，核心是未摆布的瞬间与城市层次。",
+    "def_en": "Candid photography of strangers' everyday life in public space, emerging with hand cameras in the late 19th century and codified by 35mm in the 20th; its core is the unposed moment and layered city.",
+    "cues": [
+      "candid strangers",
+      "layered foreground",
+      "decisive gesture",
+      "35mm grain",
+      "urban signage",
+      "high contrast"
+    ],
+    "refs": [
+      "Henri Cartier-Bresson - Behind the Gare Saint-Lazare (1932)",
+      "Garry Winogrand - Untitled, New York (1960s)",
+      "Daido Moriyama - Stray Dog, Misawa (1971)"
+    ],
+    "prompt": "street photography, candid stranger, layered foreground, decisive moment, 35mm grain, city, urban signage, high contrast",
+    "img_q": "street photography candid city",
+    "wiki": "Street photography",
+    "related": [
+      "documentary_photography",
+      "humanist_photography",
+      "snapshot_aesthetic"
+    ],
+    "tags": [
+      "urban",
+      "candid",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_documentary_photography",
+    "en": "Documentary Photography",
+    "zh": "纪实摄影",
+    "aliases": [
+      "social documentary"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Documentary & street",
+    "era": "1850s-",
+    "origin": "Global",
+    "def_zh": "以长篇、系统的方式记录真实社会状况的摄影类型，从19世纪城市贫民调查到当代长期项目，通常依靠系列、说明文字与现场光线建立证据性。",
+    "def_en": "A genre that records real social conditions in sustained, systematic bodies of work, from 19th-century slum surveys to contemporary long-term projects, building evidence through sequence, caption and available light.",
+    "cues": [
+      "sequence and caption",
+      "available light",
+      "social context",
+      "wide establishing frame",
+      "unposed subject",
+      "grainy black and white"
+    ],
+    "refs": [
+      "Jacob Riis - How the Other Half Lives (1890)",
+      "Walker Evans - Let Us Now Praise Famous Men (1941)",
+      "Sebastião Salgado - Workers (1993)"
+    ],
+    "prompt": "documentary photography, social reportage, available light, captioned sequence, black and white, wide establishing frame, unposed subject",
+    "img_q": "social documentary photograph",
+    "wiki": "Documentary photography",
+    "related": [
+      "photojournalism",
+      "street_photography",
+      "fsa_photography"
+    ],
+    "tags": [
+      "documentary",
+      "social",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_photojournalism",
+    "en": "Photojournalism",
+    "zh": "新闻摄影",
+    "aliases": [
+      "press photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Documentary & street",
+    "era": "1920s-1930s-",
+    "origin": "Global",
+    "def_zh": "为报刊与通讯社提供新闻图像的摄影实践，1920至30年代随图片杂志与小型相机成熟，要求单幅或图片故事在截止时间内传达事件的峰值。",
+    "def_en": "The practice of supplying news images to newspapers and agencies, matured in the 1920s-30s with picture magazines and small cameras; a single frame or picture story must convey the peak of an event on deadline.",
+    "cues": [
+      "peak action",
+      "35mm urgency",
+      "caption context",
+      "flash fill",
+      "tight crop",
+      "wire-service grain"
+    ],
+    "refs": [
+      "Robert Capa - The Falling Soldier (1936)",
+      "Eddie Adams - Execution of Nguyễn Văn Lém (1968)"
+    ],
+    "prompt": "photojournalism, peak action, 35mm, press photograph, caption context, decisive moment, flash fill, tight crop, wire-service grain",
+    "img_q": "photojournalism news photograph",
+    "wiki": "Photojournalism",
+    "related": [
+      "conflict_photography",
+      "documentary_photography",
+      "street_photography"
+    ],
+    "tags": [
+      "news",
+      "documentary",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_conflict_photography",
+    "en": "Conflict Photography",
+    "zh": "战争摄影",
+    "aliases": [
+      "war photography",
+      "combat photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Documentary & street",
+    "era": "1855-",
+    "origin": "Global",
+    "def_zh": "记录战争、武装冲突及其平民后果的摄影类型，始于1855年克里米亚战争，视觉上以烟尘、废墟、士兵与幸存者构成现场的即时证据。",
+    "def_en": "The photography of war, armed conflict and their civilian aftermath, beginning with the Crimean War in 1855; smoke, ruins, soldiers and survivors form its immediate evidence of the site.",
+    "cues": [
+      "smoke and dust",
+      "desaturated earth tones",
+      "soldier silhouettes",
+      "ruined architecture",
+      "documentary immediacy",
+      "low horizon"
+    ],
+    "refs": [
+      "Roger Fenton - Valley of the Shadow of Death (1855)",
+      "Robert Capa - The Falling Soldier (1936)",
+      "Don McCullin - Shell-shocked Marine, Hue (1968)"
+    ],
+    "prompt": "war photography, smoke and dust, ruined building, soldier silhouette, desaturated earth tones, reportage, documentary immediacy",
+    "img_q": "war photography conflict scene",
+    "wiki": "War photography",
+    "related": [
+      "photojournalism",
+      "documentary_photography",
+      "forensic_photography"
+    ],
+    "tags": [
+      "war",
+      "documentary",
+      "global"
+    ]
+  },
+  {
+    "id": "a3_portrait_photography",
+    "en": "Portrait Photography",
+    "zh": "人像摄影",
+    "aliases": [
+      "portraiture"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "People",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "以单人或小群体为对象、呈现其外貌与性格的摄影类型，从19世纪长时间曝光的照相馆坐像，到20世纪的心理肖像与身份建构。",
+    "def_en": "The photography of a person or small group, describing appearance and character, from the long-exposure 19th-century studio sitting to 20th-century psychological portraiture and identity construction.",
+    "cues": [
+      "single sitter",
+      "direct gaze",
+      "controlled background",
+      "key light shaping",
+      "formal framing",
+      "psychological expression"
+    ],
+    "refs": [
+      "Julia Margaret Cameron - Iago (1867)",
+      "August Sander - The Bricklayer (1928)",
+      "Richard Avedon - In the American West (1985)"
+    ],
+    "prompt": "portrait photography, single sitter, direct gaze, controlled studio light, formal framing, character, key light shaping",
+    "img_q": "studio portrait photograph",
+    "wiki": "Portrait photography",
+    "related": [
+      "environmental_portrait",
+      "beauty_photography",
+      "rembrandt_lighting"
+    ],
+    "tags": [
+      "people",
+      "studio",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_environmental_portrait",
+    "en": "Environmental Portrait",
+    "zh": "环境肖像",
+    "aliases": [
+      "environmental portraiture"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "People",
+    "era": "1920s-",
+    "origin": "United States / Europe",
+    "def_zh": "让被摄者置身其工作或生活空间、以环境物件说明身份的肖像类型，20世纪由纽曼等人确立，人物与场景各占一半叙事。",
+    "def_en": "A portrait genre placing the sitter in their working or living space so that surrounding objects explain identity; established in the 20th century by Newman and others, with person and setting sharing the narrative.",
+    "cues": [
+      "subject among tools",
+      "wide context",
+      "available light",
+      "workplace setting",
+      "environment tells story",
+      "full-body framing"
+    ],
+    "refs": [
+      "Arnold Newman - Igor Stravinsky (1946)",
+      "August Sander - The Bricklayer (1928)"
+    ],
+    "prompt": "environmental portrait, subject among tools, workplace, wide context, available light, full body, environment tells story",
+    "img_q": "environmental portrait craftsman workshop",
+    "wiki": "Environmental portrait",
+    "related": [
+      "portrait_photography",
+      "documentary_photography",
+      "lifestyle_brand_photography"
+    ],
+    "tags": [
+      "people",
+      "context",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_fashion_editorial",
+    "en": "Fashion Editorial",
+    "zh": "时尚大片",
+    "aliases": [
+      "editorial fashion",
+      "fashion story"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Commercial",
+    "era": "1910s-",
+    "origin": "France / United States / United Kingdom",
+    "def_zh": "为时尚杂志拍摄的叙事性时装影像，以当季服装为核心，通过场景、姿态与造型构建数页故事，区别于纯商品目录图。",
+    "def_en": "Narrative fashion imagery made for magazines, centred on seasonal clothing and built into a multi-page story through setting, pose and styling, as distinct from catalogue product shots.",
+    "cues": [
+      "styled garment as subject",
+      "dramatic pose",
+      "location or constructed set",
+      "glossy colour",
+      "editorial spread crop",
+      "art-directed props"
+    ],
+    "refs": [
+      "Richard Avedon - Dovima with Elephants (1955)",
+      "Guy Bourdin - Charles Jourdan campaigns (1970s)",
+      "Peter Lindbergh - White Shirts (1988)"
+    ],
+    "prompt": "fashion editorial, styled garment, dramatic pose, constructed set, glossy colour, magazine spread, art-directed props, fine detail, tonal range, direct observation",
+    "img_q": "fashion editorial photograph",
+    "wiki": "Fashion photography",
+    "related": [
+      "beauty_photography",
+      "product_photography",
+      "influencer_aesthetic"
+    ],
+    "tags": [
+      "fashion",
+      "commercial",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_beauty_photography",
+    "en": "Beauty Photography",
+    "zh": "美妆摄影",
+    "aliases": [
+      "beauty editorial",
+      "cosmetics photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Commercial",
+    "era": "1930s-",
+    "origin": "United States / France",
+    "def_zh": "以皮肤、妆容与五官为对象的商业摄影，多用于美妆广告与杂志封面；以极近裁切、无瑕修图和环形柔光突出质感。",
+    "def_en": "Commercial photography centred on skin, make-up and facial features for cosmetics advertising and magazine covers, using tight crops, flawless retouching and soft frontal light to emphasise texture.",
+    "cues": [
+      "extreme close crop",
+      "flawless retouched skin",
+      "catchlights in the eyes",
+      "glossy lips",
+      "soft clamshell light",
+      "neutral seamless background"
+    ],
+    "refs": [
+      "Irving Penn - Vogue beauty photographs (1940s-50s)",
+      "Richard Avedon - Twiggy (1967)"
+    ],
+    "prompt": "beauty photography, close crop, flawless skin, catchlights, glossy lips, clamshell light, neutral seamless background, fine detail, tonal range, direct observation",
+    "img_q": "beauty cosmetics close-up photograph",
+    "wiki": "",
+    "related": [
+      "fashion_editorial",
+      "clamshell_lighting",
+      "high_key_lighting"
+    ],
+    "tags": [
+      "beauty",
+      "commercial",
+      "studio"
+    ]
+  },
+  {
+    "id": "a3_product_photography",
+    "en": "Product Photography",
+    "zh": "产品摄影",
+    "aliases": [
+      ">still life advertising",
+      "packshot"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Commercial",
+    "era": "1920s-",
+    "origin": "United States / Germany",
+    "def_zh": "为广告与电商拍摄单件商品的类型，核心是可复现的布光：无缝背景、控制反光、锐利边缘与准确色彩，让物件成为唯一主角。",
+    "def_en": "The commercial photography of a single product for advertising or e-commerce, defined by repeatable lighting: seamless background, controlled reflections, sharp edges and accurate colour so the object is the sole subject.",
+    "cues": [
+      "isolated object",
+      "controlled reflection",
+      "seamless background",
+      "macro detail",
+      "gradient shadow",
+      "edge-to-edge sharpness"
+    ],
+    "refs": [
+      "Edward Steichen - Ivory soap advertisement (1920s)",
+      "Irving Penn - Vogue still lifes (1950s)"
+    ],
+    "prompt": "product photography, isolated object, seamless background, controlled reflection, sharp detail, studio, gradient shadow, edge-to-edge sharpness",
+    "img_q": "product packshot studio photograph",
+    "wiki": "Product photography",
+    "related": [
+      "still_life_photography",
+      "e_commerce_packshot",
+      "food_photography"
+    ],
+    "tags": [
+      "commercial",
+      "studio",
+      "object"
+    ]
+  },
+  {
+    "id": "a3_still_life_photography",
+    "en": "Still Life Photography",
+    "zh": "静物摄影",
+    "aliases": [
+      "photographic still life"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Commercial",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "拍摄人为安排的无生命物件的类型，从19世纪学院派构图到现代主义的形式实验，靠物件选择、台面角度与明暗关系制造意义。",
+    "def_en": "The photography of arranged inanimate objects, from 19th-century academic composition to modernist formal experiment, generating meaning through object choice, table-top angle and chiaroscuro.",
+    "cues": [
+      "arranged objects",
+      "table-top perspective",
+      "chiaroscuro",
+      "texture contrast",
+      "shallow depth",
+      "symbolic props"
+    ],
+    "refs": [
+      "Roger Fenton - Still Life with Fruit (1860)",
+      "Edward Weston - Pepper No. 30 (1930)",
+      "Baron Adolf de Meyer - still life (1900s)"
+    ],
+    "prompt": "still life photography, arranged objects, table top, chiaroscuro, texture contrast, studio, shallow depth, symbolic props",
+    "img_q": "still life photograph objects",
+    "wiki": "Still life photography",
+    "related": [
+      "product_photography",
+      "food_photography",
+      "macro_photography"
+    ],
+    "tags": [
+      "object",
+      "studio",
+      "art"
+    ]
+  },
+  {
+    "id": "a3_food_photography",
+    "en": "Food Photography",
+    "zh": "美食摄影",
+    "aliases": [
+      "culinary photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Commercial",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "以食物与餐桌为对象的摄影，19世纪用于菜单与静物，20世纪随彩色杂志与广告成熟，强调新鲜感、温度、纹理与可食用的光泽。",
+    "def_en": "Photography of food and the table, used for menus and still lifes in the 19th century and matured with colour magazines and advertising in the 20th; it stresses freshness, warmth, texture and edible sheen.",
+    "cues": [
+      "overhead table",
+      "steam and freshness",
+      "warm tungsten light",
+      "texture close-up",
+      "styling props",
+      "shallow depth of field"
+    ],
+    "refs": [
+      "Irving Penn - Vogue food photographs (1940s-50s)",
+      "Martin Parr - British Food (1995)",
+      "Carl Warner - Foodscapes (2000s)"
+    ],
+    "prompt": "food photography, overhead table, steam, warm light, texture close-up, styled props, shallow depth of field",
+    "img_q": "food photography styled table",
+    "wiki": "Food photography",
+    "related": [
+      "still_life_photography",
+      "product_photography",
+      "social_media_flat_lay"
+    ],
+    "tags": [
+      "food",
+      "commercial",
+      "studio"
+    ]
+  },
+  {
+    "id": "a3_architectural_photography",
+    "en": "Architectural Photography",
+    "zh": "建筑摄影",
+    "aliases": [
+      "architecture photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "1850s-",
+    "origin": "Global",
+    "def_zh": "以建筑与建成环境为对象的类型，从19世纪大幅湿版记录到现代校正透视的商业拍摄，核心是垂直线、几何秩序与材料质感。",
+    "def_en": "The photography of buildings and the built environment, from 19th-century large-plate records to modern perspective-corrected commercial work, centred on verticals, geometric order and material texture.",
+    "cues": [
+      "corrected verticals",
+      "geometric facade",
+      "raking light",
+      "wide-angle perspective",
+      "human scale reference",
+      "cool neutral palette"
+    ],
+    "refs": [
+      "Eugène Atget - Paris streets and facades (1897-1927)",
+      "Ezra Stoller - Guggenheim Museum (1959)",
+      "Julius Shulman - Case Study House #22 (1960)"
+    ],
+    "prompt": "architectural photography, corrected verticals, geometric facade, raking light, wide angle, human scale reference, cool neutral palette",
+    "img_q": "modern architecture photograph",
+    "wiki": "Architectural photography",
+    "related": [
+      "interior_photography",
+      "real_estate_photography",
+      "tilt_shift"
+    ],
+    "tags": [
+      "architecture",
+      "commercial",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_interior_photography",
+    "en": "Interior Photography",
+    "zh": "室内摄影",
+    "aliases": [
+      "interiors photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "late 1800s-",
+    "origin": "Global",
+    "def_zh": "拍摄室内空间的类型，用窗光与人工补光平衡明暗，以对称、纵深和家具陈设传达尺度与生活方式，服务于杂志、设计与地产。",
+    "def_en": "The photography of interior space, balancing window light and artificial fill to convey scale and lifestyle through symmetry, depth and furnishing, for magazines, design and property marketing.",
+    "cues": [
+      "symmetrical room",
+      "window light",
+      "furniture grouping",
+      "warm wood tones",
+      "deep perspective",
+      "lived-in detail"
+    ],
+    "refs": [
+      "Julius Shulman - Case Study House #22 (1960)",
+      "Candida Höfer - Libraries (1999)",
+      "Todd Hido - House Hunting (2001)"
+    ],
+    "prompt": "interior photography, symmetrical room, window light, furniture, deep perspective, warm wood, lived-in detail, fine detail, tonal range, direct observation",
+    "img_q": "interior design photograph living room",
+    "wiki": "",
+    "related": [
+      "architectural_photography",
+      "real_estate_photography",
+      "hdr"
+    ],
+    "tags": [
+      "interior",
+      "commercial",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_landscape_photography",
+    "en": "Landscape Photography",
+    "zh": "风光摄影",
+    "aliases": [
+      "landscape photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "以自然或乡村地景为对象的类型，从19世纪探索性大画幅到现代彩色与航拍，依赖前中后景层次、光线时刻与尺度感。",
+    "def_en": "The photography of natural or rural terrain, from 19th-century exploratory large format to modern colour and aerial work, relying on foreground-middle-background layering, hour of light and sense of scale.",
+    "cues": [
+      "wide horizon",
+      "foreground-middle-background layering",
+      "golden hour",
+      "atmospheric depth",
+      "small human figure",
+      "large-format detail"
+    ],
+    "refs": [
+      "Carleton Watkins - Yosemite Valley (1865)",
+      "Ansel Adams - Clearing Winter Storm (1937)",
+      "Andreas Gursky - Rhine II (1999)"
+    ],
+    "prompt": "landscape photography, wide horizon, atmospheric depth, golden hour, layered composition, large format, foreground-middle-background layering, small human figure",
+    "img_q": "landscape photograph mountains",
+    "wiki": "Landscape photography",
+    "related": [
+      "seascape_photography",
+      "aerial_photography",
+      "new_topographics"
+    ],
+    "tags": [
+      "nature",
+      "20th-century",
+      "fine-art"
+    ]
+  }
+]

@@ -1,0 +1,1876 @@
+[
+  {
+    "id": "a12_regular_script",
+    "en": "Regular Script",
+    "zh": "楷书",
+    "aliases": [
+      "Kaishu",
+      "Standard script",
+      "Zhenshu"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Chinese calligraphic script",
+    "era": "3rd century-present",
+    "origin": "China (Wei-Jin to Tang)",
+    "def_zh": "笔画独立、结构端正的汉字标准书体，起收笔清晰、横平竖直，唐代欧阳询与颜真卿确立两种典范风格，是印刷字体的源头之一。",
+    "def_en": "The upright standard Chinese script with separate, clearly begun and ended strokes; Ouyang Xun and Yan Zhenqing established its two Tang-era models, later a source for printing types.",
+    "cues": [
+      "separate distinct strokes",
+      "upright square characters",
+      "firm horizontal and vertical axes",
+      "clear brush entry and exit",
+      "even inter-character spacing",
+      "strong central column"
+    ],
+    "refs": [
+      "Ouyang Xun - Jiucheng Palace Stele (632)",
+      "Yan Zhenqing - Duobao Pagoda Stele (752)"
+    ],
+    "prompt": "regular script calligraphy, upright square characters, distinct brush strokes, firm axes, Tang dynasty stele style, black ink on paper",
+    "img_q": "Regular script Chinese calligraphy",
+    "wiki": "Regular script",
+    "related": [
+      "a12_clerical_script",
+      "a12_running_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "china",
+      "tang",
+      "script"
+    ]
+  },
+  {
+    "id": "a12_running_script",
+    "en": "Running Script",
+    "zh": "行书",
+    "aliases": [
+      "Xingshu",
+      "Semi-cursive script"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Chinese calligraphic script",
+    "era": "4th century-present",
+    "origin": "China (Jin dynasty)",
+    "def_zh": "介于楷书与草书之间的书体，笔画相连但字形可辨，行气贯通、大小错落，王羲之《兰亭序》被视为最高典范。",
+    "def_en": "A script between regular and cursive: strokes link and characters lean, yet forms stay legible, with rhythmic column flow; Wang Xizhi's Lantingji Xu is its exemplar.",
+    "cues": [
+      "linked but legible strokes",
+      "varying character size",
+      "flowing vertical rhythm",
+      "slanted brush momentum",
+      "occasional ink pooling",
+      "loose informal spacing"
+    ],
+    "refs": [
+      "Wang Xizhi - Lantingji Xu (353, Palace Museum, Beijing)",
+      "Yan Zhenqing - Draft of a Requiem to My Nephew (758, National Palace Museum, Taipei)"
+    ],
+    "prompt": "running script calligraphy, linked legible strokes, varying character sizes, flowing column rhythm, slanted brush momentum, ink on paper",
+    "img_q": "Running script calligraphy",
+    "wiki": "Semi-cursive script",
+    "related": [
+      "a12_regular_script",
+      "a12_cursive_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "china",
+      "jin",
+      "script"
+    ]
+  },
+  {
+    "id": "a12_cursive_script",
+    "en": "Cursive Script",
+    "zh": "草书",
+    "aliases": [
+      "Caoshu",
+      "Wild cursive",
+      "Kuángcǎo"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Chinese calligraphic script",
+    "era": "2nd century-present",
+    "origin": "China (Han to Tang)",
+    "def_zh": "高度简省连写的书体，笔画连绵、字形缩写，唐代张旭与怀素把它推向纵逸狂放的「狂草」，可读性让位于笔势。",
+    "def_en": "A highly abbreviated, continuously linked script; under Tang calligraphers Zhang Xu and Huaisu it became 'wild cursive', where momentum and abstraction override legibility.",
+    "cues": [
+      "continuous looping strokes",
+      "abbreviated character forms",
+      "wild size variation",
+      "sweeping vertical descenders",
+      "ink density shifts",
+      "breathless diagonal rhythm"
+    ],
+    "refs": [
+      "Zhang Xu - Abdominal Pain Note (c.750, Liaoning Provincial Museum)",
+      "Huaisu - Autobiography (777, National Palace Museum, Taipei)"
+    ],
+    "prompt": "cursive script calligraphy, continuous looping strokes, abbreviated forms, wild size variation, sweeping descenders, expressive ink on paper",
+    "img_q": "Cursive script calligraphy",
+    "wiki": "Cursive script (East Asia)",
+    "related": [
+      "a12_running_script",
+      "a12_shodo"
+    ],
+    "tags": [
+      "calligraphy",
+      "china",
+      "tang",
+      "script"
+    ]
+  },
+  {
+    "id": "a12_shodo",
+    "en": "Shodō",
+    "zh": "日本书道",
+    "aliases": [
+      "Shodō",
+      "Japanese calligraphy"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Japanese brush practice",
+    "era": "7th century-present",
+    "origin": "Japan",
+    "def_zh": "日本以毛笔、墨与和纸书写的书道，强调一笔中的速度、浓淡与余白，形成汉字、假名与近代前卫书三种脉络。",
+    "def_en": "Japanese brush practice on washi with sumi ink, emphasising speed, ink density and ma (negative space) across kanji, kana and modern avant-garde calligraphy.",
+    "cues": [
+      "sumi black on warm washi",
+      "single-breath brush movement",
+      "dry-brush speed streaks",
+      "generous negative space",
+      "red seal accents",
+      "slight paper absorbency halo"
+    ],
+    "refs": [
+      "Hōryūji - Hokke Gisho (7th century, Imperial Household Agency)",
+      "Hon'ami Kōetsu - waka poetry scroll (17th century, Kyoto National Museum)"
+    ],
+    "prompt": "shodo Japanese calligraphy, sumi ink on washi, single-breath brush strokes, dry speed streaks, negative space, red seal",
+    "img_q": "Japanese shodo calligraphy",
+    "wiki": "Japanese calligraphy",
+    "related": [
+      "a12_kana_calligraphy",
+      "a12_cursive_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "japan",
+      "brush",
+      "ink"
+    ]
+  },
+  {
+    "id": "a12_kana_calligraphy",
+    "en": "Kana Calligraphy",
+    "zh": "假名书法",
+    "aliases": [
+      "Kana shodō",
+      "Onnade",
+      "Women's hand"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Japanese syllabary script",
+    "era": "9th century-present",
+    "origin": "Heian court, Japan",
+    "def_zh": "平安宫廷发展出的假名书写，字形圆转连绵、行距宽阔，墨色由浓到枯自然过渡，多书写和歌于装饰性料纸之上。",
+    "def_en": "Heian court writing of the Japanese syllabary, its rounded linked forms widely spaced, ink fading from dark to dry across decorated paper, usually for waka poetry.",
+    "cues": [
+      "rounded flowing kana forms",
+      "wide uneven line spacing",
+      "ink fading to dry brush",
+      "decorated paper ground",
+      "vertical columns",
+      "delicate thin strokes"
+    ],
+    "refs": [
+      "Kokin Wakashū manuscript (11th century, Kyoto National Museum)",
+      "Fujiwara no Teika - Meigetsuki (13th century)"
+    ],
+    "prompt": "kana calligraphy, rounded flowing syllabary, wide line spacing, ink fading to dry brush, decorated paper, vertical columns, Heian Japan",
+    "img_q": "Kana calligraphy Heian",
+    "wiki": "Kana",
+    "related": [
+      "a12_shodo",
+      "a12_running_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "japan",
+      "heian",
+      "kana"
+    ]
+  },
+  {
+    "id": "a12_thuluth",
+    "en": "Thuluth",
+    "zh": "三一体（苏卢斯体）",
+    "aliases": [
+      "Thuluth",
+      "Sulus",
+      "Thuluth script"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Arabic calligraphic script",
+    "era": "9th century-present",
+    "origin": "Abbasid caliphate / Ottoman Empire",
+    "def_zh": "阿拉伯书法的庄严大字体的，字母以宽笔尖写出粗细悬殊的笔画，三分之一的字母带装饰性齿与花结，常用于清真寺铭文与匾额。",
+    "def_en": "A monumental Arabic script whose broad nib makes extreme thick-thin contrast, with a third of each letter carrying decorative teeth and knots, favoured for mosque inscriptions.",
+    "cues": [
+      "extreme thick-thin stroke contrast",
+      "tall vertical alifs",
+      "decorative teeth and knots",
+      "interlocking letter pairs",
+      "dense horizontal baseline",
+      "gold or white on dark ground"
+    ],
+    "refs": [
+      "Ottoman tughra of Suleiman the Magnificent (16th century, Topkapı Palace)",
+      "Mamluk Qur'an in thuluth (14th century, British Library)"
+    ],
+    "prompt": "thuluth Arabic calligraphy, extreme thick thin contrast, tall alifs, decorative knots, interlocking letters, mosque inscription, gold on dark",
+    "img_q": "Thuluth calligraphy",
+    "wiki": "Thuluth",
+    "related": [
+      "a12_naskh",
+      "a12_diwani"
+    ],
+    "tags": [
+      "calligraphy",
+      "arabic",
+      "islamic",
+      "monumental"
+    ]
+  },
+  {
+    "id": "a12_naskh",
+    "en": "Naskh",
+    "zh": "誊抄体（纳斯赫体）",
+    "aliases": [
+      "Naskh",
+      "Naskhī",
+      "Copy hand"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Arabic calligraphic script",
+    "era": "10th century-present",
+    "origin": "Abbasid Iraq / Persia",
+    "def_zh": "阿拉伯书法中最适于抄写《古兰经》的圆润小字体，笔画均衡、字母清晰、带短促的竖点，是今日印刷阿拉伯文的基础。",
+    "def_en": "The rounded, highly legible Arabic book hand perfected for Qur'an copying, with balanced strokes, clear letter separation and short vertical diacritic strokes; the basis of modern Arabic type.",
+    "cues": [
+      "rounded even strokes",
+      "clear separate letters",
+      "short vertical diacritics",
+      "compact baseline rhythm",
+      "modest size on page",
+      "gold verse markers"
+    ],
+    "refs": [
+      "Ibn al-Bawwāb - Qur'an in naskh (1000-01, Chester Beatty Library)",
+      "Mamluk Qur'an manuscript (14th century, British Library)"
+    ],
+    "prompt": "naskh Arabic calligraphy, rounded even strokes, clear letters, short diacritic marks, compact baseline, Quran manuscript page, gold verse markers",
+    "img_q": "Naskh Quran manuscript",
+    "wiki": "Naskh (script)",
+    "related": [
+      "a12_thuluth",
+      "a12_diwani"
+    ],
+    "tags": [
+      "calligraphy",
+      "arabic",
+      "quran",
+      "book-hand"
+    ]
+  },
+  {
+    "id": "a12_diwani",
+    "en": "Diwani",
+    "zh": "迪瓦尼体",
+    "aliases": [
+      "Divani",
+      "Diwani script"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Ottoman chancery script",
+    "era": "16th century-present",
+    "origin": "Ottoman Empire",
+    "def_zh": "奥斯曼宫廷文书体，字母紧密缠绕、上行笔画高耸、点画密集，书写时几乎不间断，用于敕令与勋章铭文，讲究防伪与威严。",
+    "def_en": "The Ottoman chancery hand, its letters tightly interlaced, ascenders towering and dots dense, written almost without lifting the pen for firmans and honorific inscriptions.",
+    "cues": [
+      "tightly interlaced letters",
+      "towering ascenders",
+      "dense clustered dots",
+      "steep diagonal flow",
+      "gold illumination border",
+      "imperial tughra pairing"
+    ],
+    "refs": [
+      "Ottoman imperial firman in divani script (18th century, Topkapı Palace)",
+      "Diwani calligraphy panel by Mustafa Izzet (19th century)"
+    ],
+    "prompt": "diwani Ottoman calligraphy, tightly interlaced letters, towering ascenders, dense dots, steep diagonal flow, gold illuminated border, firman",
+    "img_q": "Diwani Ottoman calligraphy",
+    "wiki": "Diwani",
+    "related": [
+      "a12_thuluth",
+      "a12_nastaliq"
+    ],
+    "tags": [
+      "calligraphy",
+      "ottoman",
+      "chancery",
+      "arabic"
+    ]
+  },
+  {
+    "id": "a12_nastaliq",
+    "en": "Nastaliq",
+    "zh": "波斯体（纳斯塔利格）",
+    "aliases": [
+      "Nastaʿlīq",
+      "Nastaliq",
+      "Persian script"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Perso-Arabic calligraphic script",
+    "era": "14th century-present",
+    "origin": "Iran (Timurid and Safavid courts)",
+    "def_zh": "波斯语书法的核心字体，字形斜挂、笔画如悬垂的丝线，单词沿对角线起伏排列，被形容为「书法的新娘」。",
+    "def_en": "The principal Perso-Arabic script, its sloped words hanging like suspended threads in a cascading diagonal rhythm, traditionally called 'the bride of calligraphy'.",
+    "cues": [
+      "diagonal cascading baseline",
+      "sloped hanging letterforms",
+      "hairline horizontal connectors",
+      "deep bowl curves",
+      "wide word spacing",
+      "delicate tapering strokes"
+    ],
+    "refs": [
+      "Sultan Ali Mashhadi - calligraphy anthology (16th century)",
+      "Mir Emad - nastaliq quatrain (17th century, Louvre)"
+    ],
+    "prompt": "nastaliq Persian calligraphy, diagonal cascading baseline, sloped letterforms, hairline connectors, deep bowls, tapering strokes, Safavid manuscript",
+    "img_q": "Nastaliq Persian calligraphy",
+    "wiki": "Nastaʿlīq",
+    "related": [
+      "a12_diwani",
+      "a12_thuluth"
+    ],
+    "tags": [
+      "calligraphy",
+      "persia",
+      "script",
+      "manuscript"
+    ]
+  },
+  {
+    "id": "a12_roman_square_capitals",
+    "en": "Roman Square Capitals",
+    "zh": "罗马大写字母",
+    "aliases": [
+      "Capitalis monumentalis",
+      "Roman capitals",
+      "Lapidary capitals"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Latin inscriptional lettering",
+    "era": "1st century BCE-4th century CE",
+    "origin": "Rome",
+    "def_zh": "古罗马石碑刻字的拉丁大写体系，笔画粗细随笔势变化，衬线为刻刀自然收尾，比例基于方形与圆形几何。",
+    "def_en": "The Latin inscriptional capitals of Roman stone carving, stroke width modulated by the brush, serifs arising from the chisel, proportions built on square and circle.",
+    "cues": [
+      "monumental capital letters",
+      "modulated thick-thin strokes",
+      "chiselled triangular serifs",
+      "geometric square-circle proportions",
+      "wide letter spacing",
+      "stone-carved shadow depth"
+    ],
+    "refs": [
+      "Trajan's Column inscription (113 CE, Rome)",
+      "Arch of Titus inscription (81 CE, Rome)"
+    ],
+    "prompt": "Roman square capitals, monumental carved letters, thick thin strokes, triangular serifs, geometric proportions, wide spacing, stone inscription",
+    "img_q": "Trajan column inscription",
+    "wiki": "Roman square capitals",
+    "related": [
+      "a12_uncial",
+      "a12_carolingian_minuscule"
+    ],
+    "tags": [
+      "calligraphy",
+      "rome",
+      "lettering",
+      "inscription"
+    ]
+  },
+  {
+    "id": "a12_uncial",
+    "en": "Uncial",
+    "zh": "安色尔体",
+    "aliases": [
+      "Uncial script",
+      "Littera uncialis"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Late antique Latin book hand",
+    "era": "4th-8th century",
+    "origin": "Mediterranean late Roman world / Ireland",
+    "def_zh": "晚期罗马与中世纪早期的圆润拉丁大写书体，字母宽阔、笔画弯曲、少有直线，用于羊皮纸圣经抄本。",
+    "def_en": "A rounded majuscule Latin book hand of late antiquity and the early Middle Ages, its wide curved letters almost without straight strokes, used for parchment Bibles.",
+    "cues": [
+      "rounded wide majuscules",
+      "few straight strokes",
+      "thick even pen width",
+      "parchment warm ground",
+      "insular decorative initials",
+      "close line spacing"
+    ],
+    "refs": [
+      "Codex Sinaiticus (4th century, British Library)",
+      "Book of Kells (c.800, Trinity College Dublin)"
+    ],
+    "prompt": "uncial script, rounded wide capital letters, even pen width, parchment ground, insular decorated initials, early medieval manuscript page",
+    "img_q": "Uncial manuscript page",
+    "wiki": "Uncial script",
+    "related": [
+      "a12_roman_square_capitals",
+      "a12_carolingian_minuscule"
+    ],
+    "tags": [
+      "calligraphy",
+      "medieval",
+      "latin",
+      "manuscript"
+    ]
+  },
+  {
+    "id": "a12_carolingian_minuscule",
+    "en": "Carolingian Minuscule",
+    "zh": "加洛林小写体",
+    "aliases": [
+      "Caroline minuscule",
+      "Carolingian script"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Medieval Latin book hand",
+    "era": "c.780-900",
+    "origin": "Carolingian Empire (Aachen / Tours)",
+    "def_zh": "查理曼宫廷改革推行的清晰小写书体，字母彼此分离、字形圆润、词间留空，成为现代小写字母的直接祖先。",
+    "def_en": "The clear minuscule promoted by Charlemagne's court, with separated rounded letters and word spacing, making it the direct ancestor of modern lowercase.",
+    "cues": [
+      "separated rounded lowercase",
+      "clear word spacing",
+      "short ascenders",
+      "even vertical rhythm",
+      "red rubric headings",
+      "generous parchment margins"
+    ],
+    "refs": [
+      "Godescalc Evangelistary (781-83, Bibliothèque nationale de France)",
+      "Utrecht Psalter (c.820, University Library Utrecht)"
+    ],
+    "prompt": "Carolingian minuscule, separated rounded lowercase letters, clear word spacing, red rubrics, parchment page, generous margins, medieval manuscript",
+    "img_q": "Carolingian minuscule manuscript",
+    "wiki": "Carolingian minuscule",
+    "related": [
+      "a12_uncial",
+      "a12_blackletter"
+    ],
+    "tags": [
+      "calligraphy",
+      "medieval",
+      "latin",
+      "book-hand"
+    ]
+  },
+  {
+    "id": "a12_blackletter",
+    "en": "Blackletter",
+    "zh": "哥特体（黑体字）",
+    "aliases": [
+      "Gothic script",
+      "Textura",
+      "Fraktur"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Gothic book hand",
+    "era": "12th-16th century",
+    "origin": "Northern Europe",
+    "def_zh": "中世纪晚期北欧的紧密书体，垂直笔画粗重、字间距极窄、页面呈均匀的黑色肌理，Gutenberg 圣经即用此体印刷。",
+    "def_en": "The dense northern European Gothic book hand, its heavy vertical strokes and tight spacing turning the page into an even black texture; Gutenberg's Bible was set in it.",
+    "cues": [
+      "heavy vertical strokes",
+      "diamond-shaped feet",
+      "tight letter spacing",
+      "uniform black page texture",
+      "angular broken curves",
+      "red and blue initials"
+    ],
+    "refs": [
+      "Gutenberg Bible (1455, Gutenberg Museum)",
+      "Très Riches Heures du Duc de Berry (c.1414, Musée Condé)"
+    ],
+    "prompt": "blackletter Gothic script, heavy vertical strokes, diamond feet, tight spacing, dense black page texture, illuminated initials, medieval manuscript",
+    "img_q": "Blackletter Gothic manuscript",
+    "wiki": "Blackletter",
+    "related": [
+      "a12_carolingian_minuscule",
+      "a12_italic_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "gothic",
+      "latin",
+      "type"
+    ]
+  },
+  {
+    "id": "a12_italic_script",
+    "en": "Italic Script",
+    "zh": "人文主义斜体（意大利体）",
+    "aliases": [
+      "Cancellaresca",
+      "Chancery italic",
+      "Humanist italic"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Renaissance chancery hand",
+    "era": "15th-16th century",
+    "origin": "Italy",
+    "def_zh": "文艺复兴意大利文书体，字形向右倾斜、笔画连贯、比例修长，经 Aldus Manutius 与 Arrighi 规范后成为印刷斜体原型。",
+    "def_en": "The Renaissance Italian chancery hand, sloped, linked and narrow, codified by Aldus Manutius and Arrighi and adapted as the model for printed italics.",
+    "cues": [
+      "forward-sloped letters",
+      "linked cursive strokes",
+      "narrow elegant proportions",
+      "crisp nib contrast",
+      "generous line spacing",
+      "humanist lowercase forms"
+    ],
+    "refs": [
+      "Aldus Manutius - Hypnerotomachia Poliphili (1499)",
+      "Ludovico degli Arrighi - La Operina (1522)"
+    ],
+    "prompt": "italic chancery calligraphy, forward sloped letters, linked strokes, narrow proportions, crisp nib contrast, Renaissance humanist manuscript",
+    "img_q": "Renaissance italic calligraphy",
+    "wiki": "Italic script",
+    "related": [
+      "a12_blackletter",
+      "a12_copperplate"
+    ],
+    "tags": [
+      "calligraphy",
+      "renaissance",
+      "italy",
+      "script"
+    ]
+  },
+  {
+    "id": "a12_copperplate",
+    "en": "Copperplate",
+    "zh": "铜版体（英式圆体）",
+    "aliases": [
+      "English roundhand",
+      "Copperplate script",
+      "Round hand"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Engraved-model calligraphy",
+    "era": "17th-19th century",
+    "origin": "England / France",
+    "def_zh": "以铜版雕刻为范本的圆体书法，粗细由弹性笔尖压出，上行细如发丝、下行宽厚，字母带椭圆环与装饰性花笔。",
+    "def_en": "Roundhand modelled on copperplate engraving, its hairlines and swollen shades produced by a flexible nib, with oval loops and ornamental flourishes.",
+    "cues": [
+      "extreme hairline-to-shade contrast",
+      "oval letter loops",
+      "forward slant",
+      "connected cursive baseline",
+      "ornamental flourishes",
+      "engraved-looking smooth curves"
+    ],
+    "refs": [
+      "George Bickham - The Universal Penman (1741)",
+      "Joseph Champion - calligraphy specimen (18th century)"
+    ],
+    "prompt": "copperplate calligraphy, hairline and shade contrast, oval loops, forward slant, connected cursive, ornamental flourish, engraved elegance",
+    "img_q": "Copperplate calligraphy",
+    "wiki": "Copperplate script",
+    "related": [
+      "a12_italic_script",
+      "a12_spencerian"
+    ],
+    "tags": [
+      "calligraphy",
+      "england",
+      "roundhand",
+      "pen"
+    ]
+  },
+  {
+    "id": "a12_spencerian",
+    "en": "Spencerian",
+    "zh": "斯宾塞体",
+    "aliases": [
+      "Spencerian script",
+      "American penmanship"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "American business penmanship",
+    "era": "1840s-1920s",
+    "origin": "United States",
+    "def_zh": "美国十九世纪商业手写体，以极细上线、厚重下行、开阔椭圆与右倾节奏为特征，曾是学校标准书写并用于账本与信函。",
+    "def_en": "Nineteenth-century American business handwriting with hairline upstrokes, weighted downstrokes, broad ovals and a pronounced rightward rhythm, taught in schools and used in ledgers.",
+    "cues": [
+      "hairline upstrokes",
+      "weighted shaded downstrokes",
+      "broad open ovals",
+      "strong rightward slant",
+      "flourished capital letters",
+      "even connected baseline"
+    ],
+    "refs": [
+      "Platt Rogers Spencer - penmanship specimen (c.1850)",
+      "Zaner-Bloser penmanship chart (1890s)"
+    ],
+    "prompt": "Spencerian script, hairline upstrokes, shaded downstrokes, broad ovals, rightward slant, flourished capitals, 19th century American penmanship",
+    "img_q": "Spencerian penmanship",
+    "wiki": "Spencerian script",
+    "related": [
+      "a12_copperplate",
+      "a12_brush_lettering"
+    ],
+    "tags": [
+      "calligraphy",
+      "america",
+      "penmanship",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a12_brush_lettering",
+    "en": "Brush Lettering",
+    "zh": "软笔手写字母",
+    "aliases": [
+      "Brush lettering",
+      "Brush pen calligraphy",
+      "Modern calligraphy"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Paper and calligraphy",
+    "sub": "Contemporary brush script",
+    "era": "20th century-present",
+    "origin": "United States / global",
+    "def_zh": "以毛笔或软头笔写成的展示性字母，靠压力变化产生粗下笔与细连笔，字形可自由拉长、反弹与混排，常见于海报与包装。",
+    "def_en": "Display lettering drawn with a brush or flexible brush pen, where pressure creates thick downstrokes and thin connectors, freely stretched and bounced for posters and packaging.",
+    "cues": [
+      "pressure-driven thick-thin strokes",
+      "bouncy uneven baseline",
+      "loose connected script",
+      "visible brush bristle edges",
+      "high-contrast colour on paper",
+      "overlapping flourish tails"
+    ],
+    "refs": [
+      "Wes Wilson - Fillmore Auditorium poster lettering (1967)",
+      "Japanese shop-sign brush lettering (early 20th century)"
+    ],
+    "prompt": "brush lettering, pressure-driven thick thin strokes, bouncy baseline, loose connected script, bristle edges, poster display lettering, ink",
+    "img_q": "Brush lettering poster",
+    "wiki": "",
+    "related": [
+      "a12_spencerian",
+      "a12_sign_painting"
+    ],
+    "tags": [
+      "lettering",
+      "brush",
+      "contemporary",
+      "display"
+    ]
+  },
+  {
+    "id": "a12_graffiti_pen",
+    "en": "Graffiti Pen",
+    "zh": "涂鸦手写（马克笔标签）",
+    "aliases": [
+      "Handstyle",
+      "Tagging",
+      "Graffiti tagging"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Paper and calligraphy",
+    "sub": "Urban marker lettering",
+    "era": "1970s-present",
+    "origin": "New York / Philadelphia, United States",
+    "def_zh": "涂鸦文化中以马克笔或喷漆快速写成的签名式字母，讲究一笔连贯、字距压缩与个人化的「handstyle」，是涂鸦者的身份签名。",
+    "def_en": "The quick signature lettering of graffiti culture, written with marker or spray in one continuous flow, its compressed spacing and personal 'handstyle' acting as the writer's identity.",
+    "cues": [
+      "continuous one-stroke tag",
+      "compressed interlocking letters",
+      "marker bleed edges",
+      "illegible personal handstyle",
+      "high-contrast outline on wall",
+      "repeated signature variation"
+    ],
+    "refs": [
+      "TAKI 183 - tag, New York (1971)",
+      "Dondi White - Children of the Grave Part 3 (1983)"
+    ],
+    "prompt": "graffiti tag, marker handstyle, continuous one-stroke letters, compressed interlocking forms, bleed edges, urban signature, high contrast",
+    "img_q": "Graffiti tag handstyle",
+    "wiki": "Graffiti",
+    "related": [
+      "a12_brush_lettering",
+      "a12_sign_painting"
+    ],
+    "tags": [
+      "lettering",
+      "graffiti",
+      "urban",
+      "marker"
+    ]
+  },
+  {
+    "id": "a12_sign_painting",
+    "en": "Sign Painting",
+    "zh": "手绘招牌",
+    "aliases": [
+      "Sign painting",
+      "Signwriting",
+      "Showcard writing"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Paper and calligraphy",
+    "sub": "Commercial lettering craft",
+    "era": "19th century-present",
+    "origin": "Europe / North America",
+    "def_zh": "以漆和长毛刷在玻璃、金属或木板上手绘店招与广告字的工艺，讲究一笔完成、粗细均匀，并辅以金箔、阴影与装饰边框。",
+    "def_en": "The craft of painting shop and advertising lettering by hand in enamel on glass, metal or wood, each stroke made in one pass, often with gold leaf, shading and ruled borders.",
+    "cues": [
+      "single-stroke painted letters",
+      "enamel gloss on glass",
+      "gold-leaf gilding",
+      "drop shadow and outline",
+      "symmetrical panel layout",
+      "slight brush-edge texture"
+    ],
+    "refs": [
+      "Coca-Cola hand-painted wall sign (1920s)",
+      "London Transport hand-painted bus blinds (1930s)"
+    ],
+    "prompt": "hand-painted sign, enamel lettering on glass, single-stroke letters, gold leaf gilding, drop shadow, symmetrical layout, vintage shopfront",
+    "img_q": "Hand painted sign lettering",
+    "wiki": "Sign painting",
+    "related": [
+      "a12_brush_lettering",
+      "a12_graffiti_pen"
+    ],
+    "tags": [
+      "lettering",
+      "signage",
+      "commercial",
+      "enamel"
+    ]
+  },
+  {
+    "id": "a12_uchen",
+    "en": "Uchen",
+    "zh": "乌金体（藏文楷书）",
+    "aliases": [
+      "Uchen",
+      "Dbu can",
+      "Tibetan headed script"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Tibetan calligraphic script",
+    "era": "7th century-present",
+    "origin": "Tibet",
+    "def_zh": "藏文的主要楷体，字母顶部有平直横头、笔画粗壮方正、竖画下沉，书写于长条 pecha 经纸上，用于佛经与官方文书。",
+    "def_en": "The principal Tibetan headed script, its letters capped by a straight horizontal bar over bold square bodies, written on long pecha pages for sutras and official documents.",
+    "cues": [
+      "tall angular Tibetan letters",
+      "thick horizontal head stroke",
+      "deep vertical descenders",
+      "black ink on cream pecha paper",
+      "red marginal marks",
+      "dense block-like word units"
+    ],
+    "refs": [
+      "Tibetan pecha manuscript in uchen script (14th century, British Library)",
+      "Uchen calligraphy from a Tibetan sutra (18th century)"
+    ],
+    "prompt": "uchen Tibetan calligraphy, angular headed letters, thick horizontal top stroke, deep descenders, black ink on cream pecha paper, red marks",
+    "img_q": "Tibetan uchen manuscript",
+    "wiki": "Tibetan script",
+    "related": [
+      "a12_shodo",
+      "a12_seal_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "tibet",
+      "script",
+      "buddhist"
+    ]
+  },
+  {
+    "id": "a12_kufic",
+    "en": "Kufic",
+    "zh": "库法体",
+    "aliases": [
+      "Kufic",
+      "Kufi",
+      "Kufic script"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Paper and calligraphy",
+    "sub": "Early Arabic calligraphic script",
+    "era": "7th-12th century",
+    "origin": "Kufa, Iraq / early Islamic world",
+    "def_zh": "最早的阿拉伯书法体之一，字形方正、笔画粗直、以几何模块构成，早期古兰经与建筑铭文多用，强调纪念性与节奏。",
+    "def_en": "One of the earliest Arabic scripts, angular and built on a geometric module with bold horizontals, used for early Qur'ans and architectural inscriptions for monumental rhythm.",
+    "cues": [
+      "angular geometric letters",
+      "wide horizontal strokes",
+      "sparse early diacritics",
+      "brick-like rhythmic spacing",
+      "monumental stone or tile setting",
+      "square module proportions"
+    ],
+    "refs": [
+      "Kufic Qur'an (9th century, Bibliothèque nationale de France)",
+      "Kufic inscription, Great Mosque of Kairouan (9th century)"
+    ],
+    "prompt": "kufic Arabic calligraphy, angular geometric letters, wide horizontals, brick-like rhythm, monumental inscription, early Quran page, square proportions",
+    "img_q": "Kufic calligraphy",
+    "wiki": "Kufic",
+    "related": [
+      "a12_thuluth",
+      "a12_naskh"
+    ],
+    "tags": [
+      "calligraphy",
+      "arabic",
+      "islamic",
+      "angular"
+    ]
+  },
+  {
+    "id": "a12_venetian_mask",
+    "en": "Venetian Mask",
+    "zh": "威尼斯面具",
+    "aliases": [
+      "Maschera veneziana",
+      "Bauta",
+      "Colombina"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Carnival mask making",
+    "era": "13th century-present",
+    "origin": "Venice, Italy",
+    "def_zh": "威尼斯狂欢节的纸浆或皮革面具，覆盖全脸或仅遮眼，表面施金箔、蛋彩与夸张彩绘，bauta 与 colombina 为典型形制。",
+    "def_en": "Papier-mâché or leather masks of the Venetian carnival, full-face or eye-only, finished with gilding, tempera and exaggerated painting; the bauta and colombina are canonical forms.",
+    "cues": [
+      "papier-mâché mask shell",
+      "gilded and painted surface",
+      "exaggerated arched brows",
+      "full-face or half-face silhouette",
+      "crackled antique finish",
+      "feather and ribbon trim"
+    ],
+    "refs": [
+      "Venetian bauta mask (18th century, Museo Correr)",
+      "Venetian colombina mask (c.1900)"
+    ],
+    "prompt": "Venetian carnival mask, papier-mache shell, gilded painted surface, arched brows, half-face silhouette, feather trim, antique finish",
+    "img_q": "Venetian carnival mask",
+    "wiki": "Carnival of Venice",
+    "related": [
+      "a12_noh_mask",
+      "a12_papier_mache"
+    ],
+    "tags": [
+      "mask",
+      "italy",
+      "carnival",
+      "papier-mache"
+    ]
+  },
+  {
+    "id": "a12_noh_mask",
+    "en": "Noh Mask",
+    "zh": "能面",
+    "aliases": [
+      "Nōmen",
+      "Noh mask",
+      "Nohmen"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Japanese theatre mask",
+    "era": "14th century-present",
+    "origin": "Japan",
+    "def_zh": "日本能剧所用木雕面具，表面以胡粉打底、矿物颜料细描，表情在中性与极端之间微妙摆动，随演员角度改变光影。",
+    "def_en": "Carved wooden masks of Japanese Noh theatre, primed in gofun and painted with mineral pigments, their neutral-yet-extreme expressions shifting with the actor's angle and light.",
+    "cues": [
+      "carved wood mask",
+      "chalk-white gofun ground",
+      "subtle painted brows and lips",
+      "neutral ambiguous expression",
+      "small eye openings",
+      "aged patina in crevices"
+    ],
+    "refs": [
+      "Noh mask of Okina, Konparu school (16th century, Tokyo National Museum)",
+      "Noh mask of Hannya (17th century, Metropolitan Museum of Art)"
+    ],
+    "prompt": "Noh mask, carved wood, chalk white gofun, subtle painted features, neutral expression, small eye openings, Japanese theatre mask",
+    "img_q": "Noh mask",
+    "wiki": "Noh",
+    "related": [
+      "a12_venetian_mask",
+      "a12_african_mask"
+    ],
+    "tags": [
+      "mask",
+      "japan",
+      "theatre",
+      "carving"
+    ]
+  },
+  {
+    "id": "a12_african_mask",
+    "en": "African Mask",
+    "zh": "非洲面具",
+    "aliases": [
+      "Dan mask",
+      "Gelede mask",
+      "Pende mask"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Sub-Saharan mask carving",
+    "era": "precolonial-present",
+    "origin": "West and Central Africa",
+    "def_zh": "撒哈拉以南非洲的雕刻面具传统，以整块轻木凿成，表面常涂高岭土、赭石或植物油，比例抽象、五官简化，用于仪式与 masquerade。",
+    "def_en": "Sub-Saharan carved mask traditions that hollow a light wood block and finish it with kaolin, ochre or oil, abstracting facial proportion and feature for ritual masquerade.",
+    "cues": [
+      "carved lightweight wood",
+      "abstracted facial planes",
+      "kaolin white or ochre patina",
+      "high forehead and slit eyes",
+      "attached fibre or raffia fringe",
+      "tool-marked surface"
+    ],
+    "refs": [
+      "Dan guère mask, Côte d'Ivoire (19th century, Metropolitan Museum of Art)",
+      "Gelede mask, Yoruba (early 20th century, British Museum)"
+    ],
+    "prompt": "African carved mask, abstract facial planes, kaolin white patina, slit eyes, raffia fringe, tool-marked wood, ritual masquerade",
+    "img_q": "African carved mask",
+    "wiki": "African art",
+    "related": [
+      "a12_noh_mask",
+      "a12_totem_pole"
+    ],
+    "tags": [
+      "mask",
+      "africa",
+      "carving",
+      "ritual"
+    ]
+  },
+  {
+    "id": "a12_totem_pole",
+    "en": "Totem Pole",
+    "zh": "图腾柱",
+    "aliases": [
+      "Totem pole",
+      "Crest pole",
+      "House post"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Northwest Coast carving",
+    "era": "18th century-present",
+    "origin": "Haida, Tlingit, Kwakwaka'wakw, Pacific Northwest Coast",
+    "def_zh": "北美西北海岸原住民的巨木雕刻柱，自上而下叠置家族徽记动物与神话人物，以formline 眼形、U 形与厚唇轮廓构成。",
+    "def_en": "Monumental red-cedar poles of the Pacific Northwest Coast, stacking crest animals and mythic beings in formline ovoids, U-forms and thick-lipped contours.",
+    "cues": [
+      "monumental red cedar pole",
+      "stacked crest figures",
+      "formline ovoid eyes",
+      "black, red and turquoise paint",
+      "deep undercut relief",
+      "totemic vertical composition"
+    ],
+    "refs": [
+      "Haida totem pole, Skidegate (c.1880, Royal BC Museum)",
+      "Gitanyow totem pole, British Columbia (19th century)"
+    ],
+    "prompt": "totem pole, red cedar carving, stacked crest figures, formline ovoid eyes, black red turquoise paint, deep relief, Pacific Northwest Coast",
+    "img_q": "Totem pole Haida",
+    "wiki": "Totem pole",
+    "related": [
+      "a12_chilkat_weaving",
+      "a12_african_mask"
+    ],
+    "tags": [
+      "carving",
+      "north-america",
+      "indigenous",
+      "monumental"
+    ]
+  },
+  {
+    "id": "a12_santos_carving",
+    "en": "Santos Carving",
+    "zh": "桑托斯圣像雕",
+    "aliases": [
+      "Santos",
+      "Bulto",
+      "Santo"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Hispanic devotional carving",
+    "era": "16th-19th century",
+    "origin": "Spain / Mexico / New Mexico / Philippines",
+    "def_zh": "西语美洲与菲律宾的天主教圣像木雕，分全雕的 bulto 与浮雕的 retablo 两类，表面以石膏打底、天然颜料平涂，衣饰与面容民间化。",
+    "def_en": "Hispanic Catholic devotional figures carved in wood, either full-round bulto or relief retablo, primed in gesso and painted in earth pigments with folk-stylised faces and drapery.",
+    "cues": [
+      "carved cottonwood figure",
+      "gesso and earth-pigment paint",
+      "flat frontal pose",
+      "folk-stylised face",
+      "carved drapery folds",
+      "aged chipped paint"
+    ],
+    "refs": [
+      "José Rafael Aragón - San Isidro Labrador bulto (c.1830, Colorado Springs Fine Arts Center)",
+      "Santos figure, New Mexico (19th century, Smithsonian American Art Museum)"
+    ],
+    "prompt": "santos carving, carved wood devotional figure, gesso and earth pigment, flat frontal pose, folk stylised face, carved drapery, aged paint",
+    "img_q": "Santos carving New Mexico",
+    "wiki": "Santos (art)",
+    "related": [
+      "a12_retablo",
+      "a12_ex_voto"
+    ],
+    "tags": [
+      "carving",
+      "devotional",
+      "latin-america",
+      "folk"
+    ]
+  },
+  {
+    "id": "a12_alebrije",
+    "en": "Alebrije",
+    "zh": "阿莱布里赫（墨西哥幻兽）",
+    "aliases": [
+      "Alebrije",
+      "Alebrijes"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Mexican fantasy carving",
+    "era": "1930s-present",
+    "origin": "Mexico City / Oaxaca, Mexico",
+    "def_zh": "墨西哥彩绘木雕幻兽，由多种动物特征拼合而成，表面以密集点线绘出鳞、羽与花纹，Oaxaca 的 copal 木雕尤为著名。",
+    "def_en": "Mexican painted wood fantasy creatures combining animal parts, their surfaces covered in dense dots and lines for scales, feathers and pattern; Oaxacan copal-wood figures are the best known.",
+    "cues": [
+      "hybrid animal anatomy",
+      "bright saturated base colour",
+      "dense dot-and-line patterning",
+      "copal wood carving",
+      "spiky horns and wings",
+      "fine black outline detail"
+    ],
+    "refs": [
+      "Pedro Linares - alebrije (c.1960, Museo de Arte Popular)",
+      "Manuel Jiménez - carved alebrije figure (1970s)"
+    ],
+    "prompt": "alebrije, Mexican fantasy animal carving, hybrid anatomy, bright saturated colours, dense dot line patterning, copal wood, spiky horns, folk art",
+    "img_q": "Alebrije Oaxaca",
+    "wiki": "Alebrije",
+    "related": [
+      "a12_santos_carving",
+      "a12_papel_picado"
+    ],
+    "tags": [
+      "carving",
+      "mexico",
+      "fantasy",
+      "painted"
+    ]
+  },
+  {
+    "id": "a12_papel_picado",
+    "en": "Papel Picado",
+    "zh": "墨西哥剪纸旗",
+    "aliases": [
+      "Papel picado",
+      "Papel picado banners"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Mexican perforated paper",
+    "era": "19th century-present",
+    "origin": "Mexico (Puebla / Mexico City)",
+    "def_zh": "墨西哥节庆用的薄页纸镂空旗串，以凿子和模具一次刻穿数十层，图案包括骷髅、花卉、圣像与文字，悬挂时随风翻动。",
+    "def_en": "Mexican festival banners of tissue paper cut through in stacks with chisels and pattern blocks, bearing skulls, flowers, saints or text and strung to flutter in the wind.",
+    "cues": [
+      "tissue-paper perforation",
+      "stacked chisel-cut repeat",
+      "string of rectangular banners",
+      "calavera and floral motifs",
+      "bright magenta, orange and purple",
+      "delicate hanging negative space"
+    ],
+    "refs": [
+      "Papel picado banner for Día de Muertos (20th century)",
+      "Mexican papel picado with calavera design (c.1970)"
+    ],
+    "prompt": "papel picado, perforated tissue paper banners, chisel-cut patterns, calavera motifs, bright magenta orange purple, strung flags, Mexican festival",
+    "img_q": "Papel picado banners",
+    "wiki": "Papel picado",
+    "related": [
+      "a12_sugar_skull",
+      "a12_jianzhi"
+    ],
+    "tags": [
+      "paper",
+      "mexico",
+      "festival",
+      "cutwork"
+    ]
+  },
+  {
+    "id": "a12_sugar_skull",
+    "en": "Sugar Skull",
+    "zh": "糖骷髅",
+    "aliases": [
+      "Calavera de azúcar",
+      "Sugar skull"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Mexican sugar craft",
+    "era": "18th century-present",
+    "origin": "Mexico",
+    "def_zh": "墨西哥亡灵节用来供奉的糖制骷髅头，以白砂糖压制、蛋白霜粘合，额部与眼眶用彩色糖霜、锡纸与亮片装饰。",
+    "def_en": "Mexican Day of the Dead skulls moulded from sugar, joined with meringue and decorated on forehead and eye sockets with coloured icing, foil and sequins.",
+    "cues": [
+      "white sugar skull form",
+      "bright icing scrollwork",
+      "sequin and foil accents",
+      "flowered eye sockets",
+      "frontal symmetrical decoration",
+      "slightly granular surface"
+    ],
+    "refs": [
+      "Calavera de azúcar, Mexico (20th century)",
+      "Sugar skull with amate paper decoration, Puebla (c.1960)"
+    ],
+    "prompt": "sugar skull, white sugar form, bright icing scrollwork, sequins, flowered eye sockets, symmetrical decoration, Day of the Dead craft",
+    "img_q": "Sugar skull calavera",
+    "wiki": "Calavera",
+    "related": [
+      "a12_papel_picado",
+      "a12_day_of_the_dead_altar"
+    ],
+    "tags": [
+      "mexico",
+      "festival",
+      "sugar",
+      "skull"
+    ]
+  },
+  {
+    "id": "a12_day_of_the_dead_altar",
+    "en": "Day of the Dead Altar",
+    "zh": "亡灵节祭坛",
+    "aliases": [
+      "Ofrenda",
+      "Altar de muertos"
+    ],
+    "domain": "craft",
+    "kind": "format",
+    "category": "Folk and decorative arts",
+    "sub": "Mexican votive installation",
+    "era": "pre-Columbian-present (modern form 20th c.)",
+    "origin": "Mexico",
+    "def_zh": "墨西哥亡灵节家中或广场搭建的多层祭坛，以橙色万寿菊、蜡烛、糖骷髅、pan de muerto 与逝者照片堆出拱形层级。",
+    "def_en": "The multi-tiered Mexican Day of the Dead ofrenda, built from marigolds, candles, sugar skulls, pan de muerto and photographs of the dead into an arched hierarchy.",
+    "cues": [
+      "tiered altar structure",
+      "orange cempasúchil marigolds",
+      "flickering candle rows",
+      "papel picado arch",
+      "photographs and personal objects",
+      "fruit, bread and skull offerings"
+    ],
+    "refs": [
+      "Day of the Dead ofrenda, Michoacán (20th century)",
+      "Ofrenda with cempasúchil and pan de muerto, Mexico City (c.1980)"
+    ],
+    "prompt": "Day of the Dead ofrenda, tiered altar, orange marigolds, candle rows, papel picado arch, photographs, sugar skulls, pan de muerto, Mexican festival",
+    "img_q": "Day of the Dead ofrenda altar",
+    "wiki": "Day of the Dead",
+    "related": [
+      "a12_sugar_skull",
+      "a12_papel_picado"
+    ],
+    "tags": [
+      "mexico",
+      "festival",
+      "installation",
+      "votive"
+    ]
+  },
+  {
+    "id": "a12_retablo",
+    "en": "Retablo",
+    "zh": "雷塔布洛（圣像画板）",
+    "aliases": [
+      "Retablo",
+      "Retablo pintado"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Hispanic devotional panel",
+    "era": "16th-19th century",
+    "origin": "Spain / Peru / Mexico / New Mexico",
+    "def_zh": "西语美洲家庭或教堂用的小型木制圣像画板，以石膏底和矿物颜料平涂圣徒、基督与圣母，构图正面、背景简省。",
+    "def_en": "Small painted wooden devotional panels of the Hispanic world, showing saints, Christ or the Virgin in flat frontal composition on gesso with mineral pigments.",
+    "cues": [
+      "small wooden panel",
+      "gesso and mineral pigment",
+      "frontal iconic figure",
+      "flat gold or plain background",
+      "hand-lettered saint name",
+      "cracked aged varnish"
+    ],
+    "refs": [
+      "Peruvian retablo box with nativity (19th century, Museo de América)",
+      "New Mexican retablo of San Miguel (c.1820, Museum of Spanish Colonial Art)"
+    ],
+    "prompt": "retablo painting, small wooden devotional panel, frontal saint figure, gesso mineral pigment, flat background, hand-lettered name, aged varnish",
+    "img_q": "Retablo devotional painting",
+    "wiki": "Retablo",
+    "related": [
+      "a12_santos_carving",
+      "a12_ex_voto"
+    ],
+    "tags": [
+      "painting",
+      "devotional",
+      "latin-america",
+      "panel"
+    ]
+  },
+  {
+    "id": "a12_ex_voto",
+    "en": "Ex-voto",
+    "zh": "还愿画",
+    "aliases": [
+      "Ex-voto",
+      "Retablo de milagro",
+      "Votive painting"
+    ],
+    "domain": "craft",
+    "kind": "genre",
+    "category": "Folk and decorative arts",
+    "sub": "Votive narrative painting",
+    "era": "16th century-present",
+    "origin": "Mexico / Italy / Spain / Latin America",
+    "def_zh": "信徒为答谢神迹而委托的小幅还愿画，画面描绘车祸、病愈或海难场景，上方绘圣母或圣徒，下方手写见证文字与日期。",
+    "def_en": "A small votive painting commissioned in thanks for a miracle, depicting a shipwreck, illness or accident below the intervening saint, with a handwritten testimony and date.",
+    "cues": [
+      "small tin or canvas panel",
+      "narrative accident scene",
+      "saint apparition in upper zone",
+      "handwritten testimony below",
+      "naive perspective",
+      "dated inscription and names"
+    ],
+    "refs": [
+      "Mexican ex-voto on tin (1890s, Museum of International Folk Art)",
+      "Ex-voto thanking the Virgin of Guadalupe (c.1900)"
+    ],
+    "prompt": "ex-voto painting, small tin panel, accident narrative scene, saint apparition above, handwritten testimony, naive perspective, dated inscription",
+    "img_q": "Mexican ex-voto painting",
+    "wiki": "Votive offering",
+    "related": [
+      "a12_retablo",
+      "a12_santos_carving"
+    ],
+    "tags": [
+      "painting",
+      "votive",
+      "latin-america",
+      "narrative"
+    ]
+  },
+  {
+    "id": "a12_weathervane",
+    "en": "Weathervane",
+    "zh": "风向标",
+    "aliases": [
+      "Weathervane",
+      "Weathercock",
+      "Wind vane"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Metal silhouette craft",
+    "era": "9th century-present",
+    "origin": "Europe / North America",
+    "def_zh": "装在屋脊或谷仓顶的转动风向标，以铁片或铜片剪成马、鱼、公鸡或帆船剪影，常镀金，尾翼与箭杆保持平衡。",
+    "def_en": "A pivoting roof ornament cut from sheet iron or copper as a horse, fish, rooster or ship, often gilded, with a tail fin balancing the arrow on a vertical spindle.",
+    "cues": [
+      "flat sheet-metal silhouette",
+      "gilded or verdigris surface",
+      "animal or ship profile",
+      "arrow and pivot spindle",
+      "openwork cut details",
+      "silhouette against sky"
+    ],
+    "refs": [
+      "Gilded horse weathervane, New England (c.1850, American Folk Art Museum)",
+      "Sheep weathervane, Lancaster County, Pennsylvania (c.1860)"
+    ],
+    "prompt": "weathervane, flat metal silhouette, gilded horse or rooster, arrow and pivot, openwork detail, verdigris surface, barn roof ornament",
+    "img_q": "Weathervane gilded",
+    "wiki": "Weather vane",
+    "related": [
+      "a12_scrimshaw",
+      "a12_tramp_art"
+    ],
+    "tags": [
+      "metal",
+      "folk",
+      "america",
+      "silhouette"
+    ]
+  },
+  {
+    "id": "a12_scrimshaw",
+    "en": "Scrimshaw",
+    "zh": "骨牙刻画（捕鲸工艺）",
+    "aliases": [
+      "Scrimshaw",
+      "Whaler's art"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Engraved whalebone",
+    "era": "18th-19th century",
+    "origin": "American and British whaling fleets",
+    "def_zh": "捕鲸水手在鲸牙、鲸骨或贝壳上刻出船舶、海战与女子画像，再以墨或烟灰擦入刻线，形成黑白细线图案。",
+    "def_en": "Whalers incised ships, battles and portraits into sperm-whale teeth, bone or shell, rubbing ink or soot into the lines to produce fine black-and-white drawings.",
+    "cues": [
+      "cream whalebone surface",
+      "fine black incised linework",
+      "ship and harbour scenes",
+      "polished curved tooth form",
+      "hatched shading",
+      "inked line fill"
+    ],
+    "refs": [
+      "Sperm whale tooth scrimshaw with ship portrait (19th century, New Bedford Whaling Museum)",
+      "Scrimshaw ditty box, American whaling (c.1840, Nantucket Whaling Museum)"
+    ],
+    "prompt": "scrimshaw, engraved whale tooth, fine black incised lines, ship portrait, polished cream surface, hatched shading, whaling folk art",
+    "img_q": "Scrimshaw whale tooth",
+    "wiki": "Scrimshaw",
+    "related": [
+      "a12_bone_carving",
+      "a12_weathervane"
+    ],
+    "tags": [
+      "bone",
+      "engraving",
+      "maritime",
+      "folk"
+    ]
+  },
+  {
+    "id": "a12_tramp_art",
+    "en": "Tramp Art",
+    "zh": "流浪汉木雕（层叠刻木）",
+    "aliases": [
+      "Tramp art",
+      "Chip-carved folk art"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Layered chip carving",
+    "era": "1870s-1940s",
+    "origin": "United States / Germany",
+    "def_zh": "用雪茄盒薄木片层层叠刻、以几何缺口粘接成塔状盒、相框与神龛的民间木工，表面呈锯齿与金字塔状浮雕。",
+    "def_en": "Folk woodwork that stacks notched cigar-box wood into tiered boxes, frames and shrines, its surfaces built from pyramids and sawtooth chip-carved layers.",
+    "cues": [
+      "layered notched wood",
+      "pyramidal chip-carved tiers",
+      "sawtooth edge profile",
+      "reclaimed cigar-box wood",
+      "symmetrical stacked form",
+      "dark stained patina"
+    ],
+    "refs": [
+      "Tramp art box, United States (c.1900, American Folk Art Museum)",
+      "Tramp art picture frame with chip carving (c.1920)"
+    ],
+    "prompt": "tramp art, layered notched wood, pyramidal chip carving, sawtooth edges, stacked symmetrical box, reclaimed cigar box wood, dark patina",
+    "img_q": "Tramp art wood carving",
+    "wiki": "Tramp art",
+    "related": [
+      "a12_marquetry",
+      "a12_weathervane"
+    ],
+    "tags": [
+      "wood",
+      "carving",
+      "america",
+      "folk"
+    ]
+  },
+  {
+    "id": "a12_theorem_painting",
+    "en": "Theorem Painting",
+    "zh": "模板静物画",
+    "aliases": [
+      "Theorem painting",
+      "Theorem stencil"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Folk and decorative arts",
+    "sub": "Stencilled still life",
+    "era": "1800-1850",
+    "origin": "New England, United States",
+    "def_zh": "美国东北部女子学院教授的模板静物画，用多层镂空纸模在丝绒或纸上刷出水果、花篮与鸟，边缘柔和、色块平涂。",
+    "def_en": "A stencilled still life taught in New England female academies, built from layered paper stencils brushed onto velvet or paper so fruit, baskets and birds sit in soft flat colour.",
+    "cues": [
+      "stencilled flat colour",
+      "velvet or paper ground",
+      "fruit and flower basket motifs",
+      "soft blurred stencil edges",
+      "symmetrical centred composition",
+      "muted earth pigment palette"
+    ],
+    "refs": [
+      "Theorem painting of fruit on velvet (c.1830, American Folk Art Museum)",
+      "Theorem still life, New England (c.1825)"
+    ],
+    "prompt": "theorem painting, stencilled still life, flat colour fruit basket, velvet ground, soft stencil edges, muted earth pigments, American folk art",
+    "img_q": "Theorem painting stencil still life",
+    "wiki": "Theorem painting",
+    "related": [
+      "a12_scherenschnitte",
+      "a12_papercutting"
+    ],
+    "tags": [
+      "painting",
+      "stencil",
+      "america",
+      "folk"
+    ]
+  },
+  {
+    "id": "a12_scherenschnitte",
+    "en": "Scherenschnitte",
+    "zh": "德裔剪纸",
+    "aliases": [
+      "Scherenschnitte",
+      "Scissor cutting"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "German-Swiss cut paper",
+    "era": "16th century-present",
+    "origin": "Germany / Switzerland / Pennsylvania",
+    "def_zh": "德语区的对称剪纸，将纸折叠后剪出心形、鸟、树与花环，展开成镜像图案，宾州德裔移民把它用于情书与出生证明。",
+    "def_en": "German-Swiss symmetrical paper cutting, folded and scissored into hearts, birds, trees and wreaths that open into mirrored designs, carried to Pennsylvania as valentines and certificates.",
+    "cues": [
+      "folded symmetrical cut",
+      "heart and bird motifs",
+      "mirrored repeat",
+      "white paper on dark ground",
+      "fine scissor bridges",
+      "decorative border frame"
+    ],
+    "refs": [
+      "Scherenschnitte valentine, Pennsylvania German (c.1830, Philadelphia Museum of Art)",
+      "German scherenschnitte birth certificate (c.1800)"
+    ],
+    "prompt": "scherenschnitte, folded symmetrical paper cutting, hearts birds trees, mirrored repeat, white paper on dark ground, fine bridges, German folk art",
+    "img_q": "Scherenschnitte paper cutting",
+    "wiki": "Scherenschnitte",
+    "related": [
+      "a12_papercutting",
+      "a12_wycinanki"
+    ],
+    "tags": [
+      "paper",
+      "germany",
+      "cutting",
+      "symmetry"
+    ]
+  },
+  {
+    "id": "a12_wycinanki",
+    "en": "Wycinanki",
+    "zh": "波兰剪纸",
+    "aliases": [
+      "Wycinanki",
+      "Polish papercut"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Polish layered cut paper",
+    "era": "19th century-present",
+    "origin": "Poland (Kurpie, Łowicz, Kaszuby)",
+    "def_zh": "波兰乡村的多彩剪纸，用多层不同色纸叠剪出公鸡、生命树与花环，边缘常呈锯齿或圆弧，贴在白墙与梁上。",
+    "def_en": "Polish rural papercuts layering differently coloured sheets into roosters, trees of life and wreaths, their edges scalloped or fringed, pasted on white walls and beams.",
+    "cues": [
+      "layered multicolour paper",
+      "rooster and tree-of-life motifs",
+      "scalloped and fringed edges",
+      "stacked colour registration",
+      "symmetrical folk composition",
+      "bold red green yellow"
+    ],
+    "refs": [
+      "Polish wycinanki with rooster, Kurpie region (c.1900)",
+      "Wycinanki of a tree of life, Łowicz (20th century)"
+    ],
+    "prompt": "wycinanki Polish papercut, layered multicolour paper, rooster tree of life, scalloped fringed edges, symmetrical folk design, red green yellow",
+    "img_q": "Wycinanki Polish papercut",
+    "wiki": "Wycinanki",
+    "related": [
+      "a12_scherenschnitte",
+      "a12_jianzhi"
+    ],
+    "tags": [
+      "paper",
+      "poland",
+      "cutting",
+      "colour"
+    ]
+  },
+  {
+    "id": "a12_pysanky",
+    "en": "Pysanky",
+    "zh": "乌克兰彩蛋",
+    "aliases": [
+      "Pysanky",
+      "Pysanka",
+      "Ukrainian Easter egg"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Wax-resist egg decorating",
+    "era": "antiquity-present",
+    "origin": "Ukraine",
+    "def_zh": "乌克兰以蜡防染在生鸡蛋上逐层染色、最后去蜡的彩蛋，用 kistka 笔画出星、麦穗、太阳与生命树等几何符码。",
+    "def_en": "Ukrainian wax-resist eggs drawn with a kistka stylus and dyed in successive baths, building star, wheat, sun and tree-of-life geometry in strong bands of colour.",
+    "cues": [
+      "wax-resist dyed eggshell",
+      "fine kistka linework",
+      "concentric bands of colour",
+      "star and wheat motifs",
+      "high-contrast black and red",
+      "glossy varnished shell"
+    ],
+    "refs": [
+      "Pysanka, Hutsul region (19th century)",
+      "Pysanka with Trypillian motif (c.1900)"
+    ],
+    "prompt": "pysanky Ukrainian egg, wax-resist dyed shell, fine kistka lines, concentric colour bands, star wheat motifs, glossy surface, folk craft",
+    "img_q": "Pysanky Ukrainian Easter egg",
+    "wiki": "Pysanky",
+    "related": [
+      "a12_batik",
+      "a12_wycinanki"
+    ],
+    "tags": [
+      "egg",
+      "ukraine",
+      "resist-dye",
+      "folk"
+    ]
+  },
+  {
+    "id": "a12_marbled_paper",
+    "en": "Marbled Paper",
+    "zh": "大理石纹纸",
+    "aliases": [
+      "Ebru",
+      "Marbled paper",
+      "Papier marbré"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Folk and decorative arts",
+    "sub": "Floating-ink paper",
+    "era": "15th century-present",
+    "origin": "Persia / Ottoman Empire / Europe",
+    "def_zh": "在水面滴洒颜料、用针梳理出石纹、羽纹与花形，再把纸覆上吸印的工艺，常用于书籍环衬、封皮与书法底纸。",
+    "def_en": "Ink is floated on a thickened water bath, combed into stone, feather and flower patterns, then lifted onto paper for book endpapers, covers and calligraphy grounds.",
+    "cues": [
+      "floating ink stone pattern",
+      "combed wavy veins",
+      "feather and tulip motifs",
+      "veined concentric rings",
+      "rich indigo, red and gold",
+      "matte absorbent paper"
+    ],
+    "refs": [
+      "Ottoman ebru marbled paper (17th century, Topkapı Palace)",
+      "Marbled endpaper, France (18th century, Victoria and Albert Museum)"
+    ],
+    "prompt": "marbled paper, floating ink stone pattern, combed wavy veins, feather motifs, indigo red gold, endpaper texture, Turkish ebru",
+    "img_q": "Marbled paper ebru",
+    "wiki": "Paper marbling",
+    "related": [
+      "a12_bookbinding",
+      "a12_urushi_lacquer"
+    ],
+    "tags": [
+      "paper",
+      "marbling",
+      "ottoman",
+      "book"
+    ]
+  },
+  {
+    "id": "a12_bookbinding",
+    "en": "Bookbinding",
+    "zh": "书籍装帧",
+    "aliases": [
+      "Bookbinding",
+      "Reliure",
+      "Tooled binding"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Decorative book craft",
+    "era": "medieval-present",
+    "origin": "Europe / Islamic world / East Asia",
+    "def_zh": "以皮革、布料或纸板制作书壳并装饰书脊与封面的工艺，包括烫金、压花、镶嵌与缝线，是书籍物质形态的设计。",
+    "def_en": "The craft of building and decorating book covers and spines in leather, cloth or board, using gold tooling, blind stamping, inlay and sewing to shape the book as an object.",
+    "cues": [
+      "gold-tooled leather cover",
+      "blind-stamped geometric panels",
+      "raised spine bands",
+      "gilt dentelle border",
+      "silk endbands",
+      "aged leather patina"
+    ],
+    "refs": [
+      "Grolier binding, Paris (16th century, Bibliothèque nationale de France)",
+      "Kelmscott Press - The Works of Geoffrey Chaucer (1896)"
+    ],
+    "prompt": "bookbinding, gold-tooled leather cover, blind-stamped panels, raised spine bands, gilt border, silk endbands, antique book craft",
+    "img_q": "Antique bookbinding leather",
+    "wiki": "Bookbinding",
+    "related": [
+      "a12_marbled_paper",
+      "a12_marquetry"
+    ],
+    "tags": [
+      "book",
+      "leather",
+      "tooling",
+      "craft"
+    ]
+  },
+  {
+    "id": "a12_wayang_kulit",
+    "en": "Wayang Kulit",
+    "zh": "爪哇皮影",
+    "aliases": [
+      "Wayang kulit",
+      "Javanese shadow puppet"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Javanese shadow theatre",
+    "era": "10th century-present",
+    "origin": "Java / Bali, Indonesia",
+    "def_zh": "印尼爪哇与巴厘的皮革影偶，以水牛皮雕镂成侧面人物，四肢可动，演出时背光投射于白幕，形成精细的黑色剪影。",
+    "def_en": "Javanese and Balinese leather shadow puppets, cut in profile from buffalo hide with articulated limbs, projected as intricate black silhouettes on a backlit cotton screen.",
+    "cues": [
+      "flat buffalo-hide puppet",
+      "pierced filigree silhouette",
+      "articulated joints and rods",
+      "gold and red painted detail",
+      "elongated profile face",
+      "shadow cast on cotton screen"
+    ],
+    "refs": [
+      "Wayang kulit figure of Arjuna, Java (19th century, Tropenmuseum)",
+      "Wayang kulit gunungan, Java (c.1900)"
+    ],
+    "prompt": "wayang kulit shadow puppet, flat buffalo hide, pierced filigree silhouette, articulated limbs, gold red detail, elongated profile, backlit screen",
+    "img_q": "Wayang kulit puppet Java",
+    "wiki": "Wayang kulit",
+    "related": [
+      "a12_piying",
+      "a12_african_mask"
+    ],
+    "tags": [
+      "puppet",
+      "indonesia",
+      "shadow",
+      "theatre"
+    ]
+  },
+  {
+    "id": "a12_bark_painting",
+    "en": "Bark Painting",
+    "zh": "树皮画",
+    "aliases": [
+      "Bark painting",
+      "Arnhem Land bark painting"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Australian Aboriginal painting",
+    "era": "19th century-present",
+    "origin": "Arnhem Land, Northern Territory, Australia",
+    "def_zh": "澳大利亚阿纳姆地原住民在桉树皮上以天然赭石与高岭土作画，用细密交叉网纹（rarrk）填满动物与祖先形象。",
+    "def_en": "Arnhem Land Aboriginal painting on eucalyptus bark with earth ochres and kaolin, filling ancestral figures and animals with fine crosshatched rarrk.",
+    "cues": [
+      "eucalyptus bark ground",
+      "earth ochre and white pigment",
+      "crosshatch rarrk infill",
+      "x-ray animal anatomy",
+      "unframed irregular edge",
+      "dot and line clan designs"
+    ],
+    "refs": [
+      "Yirawala - bark painting (1960s, National Gallery of Australia)",
+      "Aboriginal bark painting, Arnhem Land (20th century)"
+    ],
+    "prompt": "Aboriginal bark painting, eucalyptus bark, earth ochre white pigment, crosshatch rarrk infill, x-ray animal anatomy, clan design, Arnhem Land",
+    "img_q": "Aboriginal bark painting",
+    "wiki": "Bark painting",
+    "related": [
+      "a12_totem_pole",
+      "a12_chilkat_weaving"
+    ],
+    "tags": [
+      "painting",
+      "australia",
+      "indigenous",
+      "ochre"
+    ]
+  },
+  {
+    "id": "a12_piying",
+    "en": "Piying",
+    "zh": "皮影",
+    "aliases": [
+      "Piying",
+      "Chinese shadow puppet",
+      "Pi ying"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Folk and decorative arts",
+    "sub": "Chinese shadow theatre",
+    "era": "11th century-present",
+    "origin": "Shaanxi / Hebei, China",
+    "def_zh": "中国皮影戏的驴皮影偶，经刮薄、雕镂、染色与熨平，人物侧脸镂空、色彩透光，由竹签操纵于纱幕之后。",
+    "def_en": "Chinese shadow puppets cut from scraped donkey hide, pierced, dyed and pressed flat, their translucent profile faces and coloured costume details manipulated by rods behind a screen.",
+    "cues": [
+      "carved donkey-hide puppet",
+      "pierced translucent face",
+      "rod-controlled limbs",
+      "strong black outline",
+      "red and green translucent dye",
+      "profile cut-out silhouette"
+    ],
+    "refs": [
+      "Qing dynasty shadow puppet, Hebei (19th century, British Museum)",
+      "Chinese shadow puppet, Shaanxi (19th century)"
+    ],
+    "prompt": "Chinese piying shadow puppet, carved donkey hide, pierced translucent profile, rod-controlled limbs, black outline, red green dye, screen silhouette",
+    "img_q": "Chinese shadow puppet",
+    "wiki": "Chinese shadow puppetry",
+    "related": [
+      "a12_wayang_kulit",
+      "a12_noh_mask"
+    ],
+    "tags": [
+      "puppet",
+      "china",
+      "shadow",
+      "hide"
+    ]
+  }
+]

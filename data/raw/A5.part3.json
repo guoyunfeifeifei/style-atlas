@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "a5_propaganda_poster",
+    "en": "Propaganda Poster",
+    "zh": "宣传海报",
+    "aliases": [
+      "Political propaganda poster",
+      "Agitprop poster"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Posters & graphic",
+    "sub": "Persuasive mass communication",
+    "era": "c.1914-present",
+    "origin": "Europe / worldwide",
+    "def_zh": "国家或政治组织用于动员、征兵与意识形态宣传的大幅海报，以直接口号、强烈对比与单一行动号召为特征，一战期间成为现代大众宣传模板。",
+    "def_en": "Large-format poster used by states or political movements for mobilisation, recruitment and ideology, characterised by a direct slogan, strong contrast and one call to action; World War I established the modern template.",
+    "cues": [
+      "direct imperative slogan",
+      "pointing finger gesture",
+      "strong red black contrast",
+      "single heroic figure",
+      "bold sans-serif type"
+    ],
+    "refs": [
+      "Alfred Leete - Lord Kitchener Wants You (1914)",
+      "James Montgomery Flagg - I Want You for U.S. Army (1917)",
+      "Dmitry Moor - Have You Volunteered? (1920)"
+    ],
+    "prompt": "propaganda poster, direct imperative slogan, pointing finger, strong red black contrast, heroic figure, bold sans serif type, mass mobilisation",
+    "img_q": "propaganda poster Kitchener",
+    "wiki": "Propaganda",
+    "related": [
+      "soviet_constructivist_poster",
+      "cultural_revolution_poster",
+      "political_cartoon"
+    ],
+    "tags": [
+      "poster",
+      "politics",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a5_soviet_constructivist_poster",
+    "en": "Soviet Constructivist Poster",
+    "zh": "苏联构成主义海报",
+    "aliases": [
+      "Russian Constructivist poster",
+      "Agitprop constructivism"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "Revolutionary geometric graphic design",
+    "era": "c.1919-1932",
+    "origin": "Soviet Russia",
+    "def_zh": "十月革命后俄国先锋派的海报语言，以对角线构图、红黑几何形、粗壮无衬线字与照片蒙太奇直接服务政治动员，李西茨基与罗德琴科为代表。",
+    "def_en": "Post-Revolution Russian avant-garde poster language using diagonal composition, red-and-black geometry, heavy sans-serif type and photomontage in direct political service, exemplified by Lissitzky and Rodchenko.",
+    "cues": [
+      "diagonal dynamic axis",
+      "red black white palette",
+      "geometric wedge shape",
+      "heavy condensed sans-serif",
+      "photomontage scale contrast"
+    ],
+    "refs": [
+      "El Lissitzky - Beat the Whites with the Red Wedge (1919)",
+      "Alexander Rodchenko - Books advertising poster (1924)",
+      "Gustav Klutsis - photomontage posters (1930s)"
+    ],
+    "prompt": "soviet constructivist poster, diagonal axis, red black white, geometric wedge, heavy sans serif, photomontage scale contrast, revolutionary graphic design",
+    "img_q": "Soviet constructivist poster Lissitzky",
+    "wiki": "Constructivism (art)",
+    "related": [
+      "bauhaus_poster",
+      "propaganda_poster",
+      "political_photomontage"
+    ],
+    "tags": [
+      "poster",
+      "soviet",
+      "avant-garde"
+    ]
+  },
+  {
+    "id": "a5_polish_poster_school",
+    "en": "Polish Poster School",
+    "zh": "波兰海报学派",
+    "aliases": [
+      "Polish School of Posters",
+      "Polska szkoła plakatu"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "Surreal film and theatre posters",
+    "era": "c.1950-1989",
+    "origin": "Poland",
+    "def_zh": "1950年代至80年代波兰国家委托下的海报创作群体，为电影与戏剧设计隐喻性、超现实甚至恐怖的图像，以手绘质感、拼贴与强烈个人笔迹对抗社会主义现实主义。",
+    "def_en": "Circle of Polish poster artists working on state commissions from the 1950s to 1989, creating metaphorical, surreal and often macabre film and theatre images with painterly texture, collage and strong personal mark-making against Socialist Realism.",
+    "cues": [
+      "surreal visual metaphor",
+      "macabre organic form",
+      "painterly torn paper edge",
+      "restricted sombre palette",
+      "hand-painted eccentric lettering"
+    ],
+    "refs": [
+      "Jan Lenica - Wozzeck poster (1964)",
+      "Franciszek Starowieyski - The Saragossa Manuscript poster (1965)",
+      "Henryk Tomaszewski - theatre posters (1950s-60s)"
+    ],
+    "prompt": "polish poster school, surreal metaphor, macabre organic form, painterly torn edge, sombre palette, eccentric hand lettering, film poster",
+    "img_q": "Polish poster school Jan Lenica",
+    "wiki": "Polish School of Posters",
+    "related": [
+      "film_poster",
+      "surrealism"
+    ],
+    "tags": [
+      "poster",
+      "poland",
+      "film"
+    ]
+  },
+  {
+    "id": "a5_cuban_poster",
+    "en": "Cuban Poster",
+    "zh": "古巴海报",
+    "aliases": [
+      "Cuban cinema poster",
+      "OSPAAAL poster"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "Revolutionary screen-printed graphics",
+    "era": "c.1959-1980s",
+    "origin": "Cuba",
+    "def_zh": "1959年革命后古巴电影学院与 OSPAAAL 制作的丝网海报，以高饱和荧光色、照片拼贴、手绘插画与实验字体宣传电影与第三世界团结。",
+    "def_en": "Screen-printed posters by Cuba's ICAIC film institute and OSPAAAL after 1959, using saturated fluorescent colour, photo collage, hand-drawn illustration and experimental type for cinema and Third World solidarity.",
+    "cues": [
+      "fluorescent saturated colour",
+      "photo-silkscreen collage",
+      "bold experimental lettering",
+      "revolutionary iconography",
+      "flat screenprint ink"
+    ],
+    "refs": [
+      "Cuban cinema poster for Lucía (1968)",
+      "OSPAAAL solidarity posters (1966-80s)",
+      "René Mederos - ICAIC posters (1960s-70s)"
+    ],
+    "prompt": "cuban poster, fluorescent saturated colour, photo silkscreen collage, experimental lettering, revolutionary iconography, flat ink, cinema",
+    "img_q": "Cuban film poster ICAIC",
+    "wiki": "Cuban cinema posters",
+    "related": [
+      "screenprint",
+      "propaganda_poster",
+      "polish_poster_school"
+    ],
+    "tags": [
+      "poster",
+      "cuba",
+      "screenprint"
+    ]
+  },
+  {
+    "id": "a5_swiss_poster",
+    "en": "Swiss Poster",
+    "zh": "瑞士海报",
+    "aliases": [
+      "International Typographic Style poster",
+      "Basel poster"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "Grid-based modernist graphic design",
+    "era": "c.1950-present",
+    "origin": "Switzerland",
+    "def_zh": "1950年代瑞士国际主义平面设计风格的海报，以数学网格、无衬线字体、非对称留白与照片或纯几何形为核心，强调客观清晰的视觉传达。",
+    "def_en": "Posters of the 1950s Swiss International Typographic Style, built on mathematical grids, sans-serif type, asymmetric whitespace and photography or pure geometry for objective clarity.",
+    "cues": [
+      "strict modular grid",
+      "asymmetric white space",
+      "Helvetica-like sans-serif",
+      "one photographic image",
+      "geometric reduction"
+    ],
+    "refs": [
+      "Josef Müller-Brockmann - Beethoven poster (1955)",
+      "Armin Hofmann - Giselle poster (1959)",
+      "Basel theatre poster series (1960s)"
+    ],
+    "prompt": "swiss poster, strict modular grid, asymmetric white space, helvetica sans serif, single photographic image, geometric reduction, international typographic style",
+    "img_q": "Swiss style poster Müller-Brockmann",
+    "wiki": "International Typographic Style",
+    "related": [
+      "bauhaus_poster",
+      "minimalist_film_poster"
+    ],
+    "tags": [
+      "poster",
+      "switzerland",
+      "modernist"
+    ]
+  },
+  {
+    "id": "a5_psychedelic_concert_poster",
+    "en": "Psychedelic Concert Poster",
+    "zh": "迷幻摇滚海报",
+    "aliases": [
+      "San Francisco psychedelic poster",
+      "Fillmore poster"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "1960s counterculture graphics",
+    "era": "c.1966-1972",
+    "origin": "USA (San Francisco)",
+    "def_zh": "1960年代旧金山 Fillmore 与 Avalon 舞厅的摇滚演出海报，以液态扭曲字体、互补荧光色、对称装饰与致幻视觉为特征，与 LSD 文化同步。",
+    "def_en": "Rock concert posters for San Francisco's Fillmore and Avalon ballrooms in the late 1960s, featuring liquefied lettering, complementary fluorescent colour, symmetrical ornament and hallucinatory imagery tied to LSD culture.",
+    "cues": [
+      "liquefied wavy lettering",
+      "complementary fluorescent colour",
+      "symmetrical mandala ornament",
+      "high contrast vibrating edge",
+      "art nouveau-derived curve"
+    ],
+    "refs": [
+      "Wes Wilson - Fillmore Auditorium posters (1966-67)",
+      "Victor Moscoso - Neon Rose posters (1967)",
+      "Rick Griffin - Grateful Dead posters (1967)"
+    ],
+    "prompt": "psychedelic concert poster, liquefied wavy lettering, fluorescent complementary colour, symmetrical mandala, vibrating edge, art nouveau curve, 1960s rock",
+    "img_q": "psychedelic concert poster Fillmore",
+    "wiki": "Psychedelic art",
+    "related": [
+      "art_nouveau_poster",
+      "underground_comix",
+      "letterpress_gig_poster"
+    ],
+    "tags": [
+      "poster",
+      "usa",
+      "counterculture"
+    ]
+  },
+  {
+    "id": "a5_wpa_poster",
+    "en": "WPA Poster",
+    "zh": "WPA 海报",
+    "aliases": [
+      "Federal Art Project poster",
+      "New Deal poster"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "New Deal public information art",
+    "era": "c.1935-1943",
+    "origin": "USA",
+    "def_zh": "美国大萧条时期工程振兴署联邦艺术计划下的公共海报，宣传就业、公共卫生、国家公园与文化活动，以平涂色块、简洁剪影与社会主义现实主义影响为特征。",
+    "def_en": "Public posters produced under the US Works Progress Administration's Federal Art Project during the Depression, promoting employment, health, national parks and culture with flat colour, simple silhouettes and Social Realist influence.",
+    "cues": [
+      "flat silkscreen colour",
+      "simple monumental silhouette",
+      "public-service slogan",
+      "earthy American palette",
+      "streamlined geometric form"
+    ],
+    "refs": [
+      "WPA Federal Art Project posters (1935-43)",
+      "Work Pays America poster (1937)",
+      "See America national parks posters (1930s)"
+    ],
+    "prompt": "wpa poster, flat silkscreen colour, monumental silhouette, public service slogan, earthy american palette, streamlined geometry, new deal",
+    "img_q": "WPA poster national parks",
+    "wiki": "Federal Art Project",
+    "related": [
+      "propaganda_poster",
+      "travel_poster"
+    ],
+    "tags": [
+      "poster",
+      "usa",
+      "1930s"
+    ]
+  },
+  {
+    "id": "a5_travel_poster",
+    "en": "Travel Poster",
+    "zh": "旅游海报",
+    "aliases": [
+      "Railway poster",
+      "Tourism poster"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Posters & graphic",
+    "sub": "Tourism advertising",
+    "era": "c.1890-present",
+    "origin": "Europe / USA",
+    "def_zh": "铁路、航运与旅游局委托的旅游广告海报，以理想化风景、休闲人物与目的地字体为特征，20世纪20至30年代的装饰艺术风格为其黄金期。",
+    "def_en": "Tourism advertising posters commissioned by railways, shipping lines and tourist boards, featuring idealised landscape, leisure figures and destination lettering; Art Deco in the 1920s-30s was its golden age.",
+    "cues": [
+      "idealised sunlit landscape",
+      "deco geometric framing",
+      "leisure figure silhouette",
+      "destination name lettering",
+      "saturated sky gradient"
+    ],
+    "refs": [
+      "A.M. Cassandre - Étoile du Nord (1927)",
+      "Roger Broders - French Riviera posters (1920s-30s)",
+      "Visit Palestine poster (1936)"
+    ],
+    "prompt": "travel poster, idealised sunlit landscape, deco geometric frame, leisure silhouette, destination lettering, saturated sky gradient, tourism",
+    "img_q": "vintage travel poster riviera",
+    "wiki": "Travel poster",
+    "related": [
+      "art_nouveau_poster",
+      "wpa_poster",
+      "swiss_poster"
+    ],
+    "tags": [
+      "poster",
+      "travel",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a5_film_poster",
+    "en": "Film Poster",
+    "zh": "电影海报",
+    "aliases": [
+      "Movie poster",
+      "Cinema affiche"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Posters & graphic",
+    "sub": "Cinema advertising",
+    "era": "c.1908-present",
+    "origin": "Europe / USA",
+    "def_zh": "电影发行时用于宣传的印刷海报，以明星面孔、关键场景与类型化字体在几秒内传递影片气质，从手绘石印到现代摄影合成不断演变。",
+    "def_en": "Printed poster advertising a film's release, conveying its tone within seconds through star faces, key scenes and genre-specific typography, evolving from painted lithography to modern photo compositing.",
+    "cues": [
+      "star face close-up",
+      "key scene montage",
+      "genre-coded typography",
+      "dramatic tagline",
+      "high-contrast key art"
+    ],
+    "refs": [
+      "Metropolis poster (1927)",
+      "Casablanca poster (1942)",
+      "Saul Bass - Vertigo poster (1958)"
+    ],
+    "prompt": "film poster, star face close up, key scene montage, genre coded typography, dramatic tagline, high contrast key art, cinema advertising",
+    "img_q": "classic film poster Vertigo",
+    "wiki": "Film poster",
+    "related": [
+      "polish_poster_school",
+      "exploitation_poster",
+      "minimalist_film_poster"
+    ],
+    "tags": [
+      "poster",
+      "film",
+      "advertising"
+    ]
+  },
+  {
+    "id": "a5_exploitation_poster",
+    "en": "Exploitation Poster",
+    "zh": "剥削电影海报",
+    "aliases": [
+      "Grindhouse poster",
+      "B-movie poster"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Posters & graphic",
+    "sub": "Sensational low-budget cinema advertising",
+    "era": "c.1930s-1980s",
+    "origin": "USA",
+    "def_zh": "低成本类型片（恐怖、飞车、性剥削、黑人 exploitation）的发行海报，以耸动标语、裸露或血腥暗示与刺眼配色在报摊争夺注意力。",
+    "def_en": "Release posters for low-budget genre films such as horror, biker, sexploitation and blaxploitation, competing for newsstand attention with lurid taglines, implied nudity or gore and jarring colour.",
+    "cues": [
+      "sensational all-caps tagline",
+      "lurid red yellow palette",
+      "implied violence or nudity",
+      "collage of shocking vignettes",
+      "grindhouse grain"
+    ],
+    "refs": [
+      "Reefer Madness poster (1936)",
+      "Faster, Pussycat! Kill! Kill! poster (1965)",
+      "The Texas Chain Saw Massacre poster (1974)"
+    ],
+    "prompt": "exploitation movie poster, sensational all caps tagline, lurid red yellow, shocking vignette collage, grindhouse grain, low budget cinema",
+    "img_q": "exploitation movie poster grindhouse",
+    "wiki": "Exploitation film",
+    "related": [
+      "film_poster",
+      "pulp_illustration"
+    ],
+    "tags": [
+      "poster",
+      "usa",
+      "cinema"
+    ]
+  },
+  {
+    "id": "a5_japanese_poster_design",
+    "en": "Japanese Poster Design",
+    "zh": "日本海报设计",
+    "aliases": [
+      "Japanese graphic design poster",
+      "Nihon no posutā"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Posters & graphic",
+    "sub": "Postwar Japanese graphics",
+    "era": "c.1950-present",
+    "origin": "Japan",
+    "def_zh": "二战后日本平面设计海报传统，将传统纹样、书法笔触、浮世绘构图与摄影、极简几何并置，以横尾忠则、田中一光与福田繁雄为代表。",
+    "def_en": "Postwar Japanese graphic poster tradition juxtaposing traditional motifs, calligraphic brushwork and ukiyo-e composition with photography and minimal geometry, exemplified by Tadanori Yokoo, Ikko Tanaka and Shigeo Fukuda.",
+    "cues": [
+      "ukiyo-e-derived flat composition",
+      "calligraphic brush stroke",
+      "vivid flat colour field",
+      "photographic cutout collage",
+      "playful optical illusion"
+    ],
+    "refs": [
+      "Tadanori Yokoo - 1968 posters",
+      "Ikko Tanaka - Nihon Buyo poster (1981)",
+      "Shigeo Fukuda - Victory 1945 poster (1975)"
+    ],
+    "prompt": "japanese poster design, ukiyo-e flat composition, calligraphic brush stroke, vivid flat colour, photographic cutout, optical illusion, postwar graphic",
+    "img_q": "Japanese poster design Ikko Tanaka",
+    "wiki": "Japanese graphic design",
+    "related": [
+      "ukiyo_e_woodblock",
+      "swiss_poster"
+    ],
+    "tags": [
+      "poster",
+      "japan",
+      "graphic-design"
+    ]
+  },
+  {
+    "id": "a5_chinese_calendar_poster",
+    "en": "Chinese Calendar Poster",
+    "zh": "月份牌",
+    "aliases": [
+      "Yuefenpai",
+      "Shanghai calendar poster"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Posters & graphic",
+    "sub": "Republican-era commercial advertising",
+    "era": "c.1890-1950",
+    "origin": "China (Shanghai)",
+    "def_zh": "清末至民国上海的商业月份牌广告画，以擦笔水彩绘制柔光美人、时装与香烟品牌，附西历农历对照，是早期中国商业视觉现代性的代表。",
+    "def_en": "Commercial calendar posters from late-Qing and Republican Shanghai, painted in rubbed-pencil watercolour with soft-lit beauties, fashion and cigarette branding plus Gregorian and lunar calendars; a key image of Chinese commercial modernity.",
+    "cues": [
+      "soft rubbed-pencil skin",
+      "rose-cheek beauty face",
+      "cheongsam fashion detail",
+      "calendar grid border",
+      "brand product inset"
+    ],
+    "refs": [
+      "Hang Zhiying - Shanghai calendar posters (1920s-30s)",
+      "Zheng Mantuo - yuefenpai illustrations (1920s)",
+      "Shanghai tobacco calendar poster (1930s)"
+    ],
+    "prompt": "chinese calendar poster, soft rubbed pencil skin, rose cheek beauty, cheongsam fashion, calendar grid border, brand inset, shanghai 1930s",
+    "img_q": "Chinese calendar poster yuefenpai",
+    "wiki": "Yuefenpai",
+    "related": [
+      "advertising_illustration",
+      "art_nouveau_poster"
+    ],
+    "tags": [
+      "poster",
+      "china",
+      "shanghai"
+    ]
+  },
+  {
+    "id": "a5_propaganda_woodcut",
+    "en": "Propaganda Woodcut",
+    "zh": "抗战木刻",
+    "aliases": [
+      "Chinese Woodcut Movement",
+      "Xinhua woodcut"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "Chinese left-wing print agitation",
+    "era": "c.1931-1949",
+    "origin": "China",
+    "def_zh": "1930年代鲁迅倡导的中国新兴木刻运动，青年木刻家用粗犷黑白刀刻表现农民、工人与抗战，作为宣传与左翼文化武器，风格受德国表现主义影响。",
+    "def_en": "China's New Woodcut Movement promoted by Lu Xun from 1931, in which young artists used bold black-and-white carving for peasants, workers and resistance propaganda, inflected by German Expressionism.",
+    "cues": [
+      "rough black knife cut",
+      "emaciated worker figure",
+      "high-contrast no midtone",
+      "slogan banner",
+      "expressionist angular face"
+    ],
+    "refs": [
+      "Li Hua - Roar (1935)",
+      "Chinese New Woodcut Movement prints (1931-49)",
+      "Käthe Kollwitz - Never Again War (1924)"
+    ],
+    "prompt": "propaganda woodcut, rough black knife cut, worker figure, high contrast, slogan banner, expressionist angular face, chinese resistance print",
+    "img_q": "Chinese woodcut movement print",
+    "wiki": "Chinese Woodcut Movement",
+    "related": [
+      "woodcut",
+      "propaganda_poster",
+      "social_realism"
+    ],
+    "tags": [
+      "poster",
+      "china",
+      "woodcut"
+    ]
+  },
+  {
+    "id": "a5_situationist_detournement",
+    "en": "Situationist Détournement",
+    "zh": "情境主义挪用",
+    "aliases": [
+      "Détournement",
+      "Situationist poster"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Posters & graphic",
+    "sub": "Critical image appropriation",
+    "era": "c.1957-1972 (revival 2000s)",
+    "origin": "France",
+    "def_zh": "情境主义国际使用的图像战术：挪用广告、漫画或名画并篡改文字与语境，使原意崩塌、生成批判性新义，1968年五月风暴海报将其推向街头。",
+    "def_en": "Image tactic of the Situationist International: hijack an advertisement, comic or masterpiece and alter its text or context so the original meaning collapses into critique; the May 1968 posters brought it to the street.",
+    "cues": [
+      "appropriated commercial image",
+      "rewritten caption contradiction",
+      "cut-and-paste seam",
+      "screenprinted flat ink",
+      "slogan overprint"
+    ],
+    "refs": [
+      "Guy Debord - The Society of the Spectacle (1967)",
+      "Atelier Populaire - May 1968 posters",
+      "Asger Jorn - détourned paintings (1959-60)"
+    ],
+    "prompt": "situationist detournement, appropriated commercial image, contradictory rewritten caption, cut and paste seam, flat screenprint ink, slogan overprint",
+    "img_q": "Situationist detournement poster May 1968",
+    "wiki": "Détournement",
+    "related": [
+      "political_photomontage",
+      "collage",
+      "propaganda_poster"
+    ],
+    "tags": [
+      "poster",
+      "france",
+      "critical"
+    ]
+  },
+  {
+    "id": "a5_art_nouveau_poster",
+    "en": "Art Nouveau Poster",
+    "zh": "新艺术海报",
+    "aliases": [
+      "Affiche Art nouveau",
+      "Jugendstil poster"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "Decorative fin-de-siècle advertising",
+    "era": "c.1890-1914",
+    "origin": "France / Belgium / Austria",
+    "def_zh": "19世纪末新艺术运动的海报形式，以鞭形曲线、植物纹样、平面装饰色与优雅女性形象为特征，穆夏与谢雷将其变为巴黎街头的视觉景观。",
+    "def_en": "Fin-de-siècle Art Nouveau poster form featuring whiplash curves, botanical ornament, flat decorative colour and elegant female figures; Mucha and Chéret turned it into the visual spectacle of Paris streets.",
+    "cues": [
+      "whiplash curve",
+      "botanical hair ornament",
+      "flat decorative colour",
+      "asymmetric ornamental frame",
+      "muted gold olive rose"
+    ],
+    "refs": [
+      "Alphonse Mucha - Gismonda poster (1894)",
+      "Jules Chéret - Folies Bergère posters (1870s-90s)",
+      "Aubrey Beardsley - The Yellow Book (1894)"
+    ],
+    "prompt": "art nouveau poster, whiplash curve, botanical hair ornament, flat decorative colour, asymmetric frame, muted gold olive rose, fin de siecle",
+    "img_q": "Art Nouveau poster Mucha",
+    "wiki": "Art Nouveau",
+    "related": [
+      "poster_illustration",
+      "psychedelic_concert_poster",
+      "symbolism"
+    ],
+    "tags": [
+      "poster",
+      "france",
+      "1890s"
+    ]
+  },
+  {
+    "id": "a5_bauhaus_poster",
+    "en": "Bauhaus Poster",
+    "zh": "包豪斯海报",
+    "aliases": [
+      "Bauhaus typography poster",
+      "Weimar Bauhaus graphic"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "Posters & graphic",
+    "sub": "German modernist design education",
+    "era": "c.1919-1933",
+    "origin": "Germany",
+    "def_zh": "魏玛与德绍包豪斯学院的海报与印刷设计，以几何构成、无衬线字体实验、红黑对比与摄影拼贴为特征，将工艺与工业标准化结合。",
+    "def_en": "Posters and print design from the Weimar and Dessau Bauhaus, combining geometric construction, experimental sans-serif type, red-black contrast and photo collage with craft-industrial standardisation.",
+    "cues": [
+      "primary geometric shape",
+      "red black diagonal",
+      "constructed sans-serif type",
+      "photographic collage",
+      "functional white space"
+    ],
+    "refs": [
+      "Herbert Bayer - Bauhaus exhibition poster (1923)",
+      "Joost Schmidt - Bauhaus exhibition poster (1923)",
+      "László Moholy-Nagy - typophoto designs (1920s)"
+    ],
+    "prompt": "bauhaus poster, primary geometric shape, red black diagonal, constructed sans serif, photographic collage, functional white space, modernist",
+    "img_q": "Bauhaus exhibition poster 1923",
+    "wiki": "Bauhaus",
+    "related": [
+      "soviet_constructivist_poster",
+      "swiss_poster"
+    ],
+    "tags": [
+      "poster",
+      "germany",
+      "modernist"
+    ]
+  },
+  {
+    "id": "a5_taller_de_grafica_popular_poster",
+    "en": "Taller de Gráfica Popular Poster",
+    "zh": "大众版画工坊海报",
+    "aliases": [
+      "TGP poster",
+      "Mexican popular graphic"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "Mexican collective political printmaking",
+    "era": "c.1937-1970s",
+    "origin": "Mexico",
+    "def_zh": "1937年成立于墨西哥城的集体版画工坊，以木刻与石版制作农民、工人与反法西斯题材的海报和传单，风格承袭波萨达的民间版画与壁画运动的粗犷写实。",
+    "def_en": "Mexico City collective print workshop founded in 1937, producing woodcut and lithograph posters and broadsides on peasant, labour and anti-fascist themes in a bold realist idiom descended from Posada and muralism.",
+    "cues": [
+      "bold woodcut contour",
+      "monumental peasant figure",
+      "hand-lettered slogan",
+      "black red limited ink",
+      "folk corrido narrative"
+    ],
+    "refs": [
+      "Taller de Gráfica Popular - founding (1937)",
+      "Leopoldo Méndez - TGP prints (1940s-50s)",
+      "Elizabeth Catlett - Sharecropper (1952)"
+    ],
+    "prompt": "taller de grafica popular poster, bold woodcut contour, monumental peasant figure, hand lettered slogan, black red ink, mexican political print",
+    "img_q": "Taller de Grafica Popular print",
+    "wiki": "Taller de Gráfica Popular",
+    "related": [
+      "propaganda_woodcut",
+      "muralism",
+      "social_realism"
+    ],
+    "tags": [
+      "poster",
+      "mexico",
+      "collective"
+    ]
+  },
+  {
+    "id": "a5_iranian_revolutionary_poster",
+    "en": "Iranian Revolutionary Poster",
+    "zh": "伊朗革命海报",
+    "aliases": [
+      "Iranian poster art",
+      "Enghelab posters"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "1979 revolution graphics",
+    "era": "c.1979-1989",
+    "origin": "Iran",
+    "def_zh": "1979年伊朗伊斯兰革命期间及之后的海报创作，混合左翼游击美学、什叶派殉道图像与波斯书法，以红黑白绿、模板与木刻质感为特征。",
+    "def_en": "Poster production during and after Iran's 1979 Islamic Revolution, blending leftist guerrilla aesthetics, Shiite martyrdom imagery and Persian calligraphy in red, black, white and green with stencil and woodcut texture.",
+    "cues": [
+      "martyr portrait with halo",
+      "Persian calligraphy overlay",
+      "red black green palette",
+      "stencil spray texture",
+      "raised fist or tulip motif"
+    ],
+    "refs": [
+      "Iranian revolutionary posters (1979)",
+      "Sadegh Tabrizi - revolutionary poster designs (1979-80s)",
+      "Iranian war posters (1980-88)"
+    ],
+    "prompt": "iranian revolutionary poster, martyr portrait halo, persian calligraphy, red black green, stencil texture, raised fist, 1979 revolution",
+    "img_q": "Iranian revolutionary poster 1979",
+    "wiki": "Iranian Revolution",
+    "related": [
+      "propaganda_poster",
+      "political_photomontage"
+    ],
+    "tags": [
+      "poster",
+      "iran",
+      "revolution"
+    ]
+  },
+  {
+    "id": "a5_vietnamese_propaganda_poster",
+    "en": "Vietnamese Propaganda Poster",
+    "zh": "越南宣传画",
+    "aliases": [
+      "Vietnamese wartime poster",
+      "Tranh cổ động"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Posters & graphic",
+    "sub": "Socialist realist mobilisation",
+    "era": "c.1945-1986",
+    "origin": "Vietnam",
+    "def_zh": "越南抗法与抗美战争至革新开放前的宣传画，以水粉手绘、明亮饱和色、英雄工农兵形象与越南语标语为特征，画面常融入竹丛、稻田与生产场景。",
+    "def_en": "Vietnamese mobilisation posters from the anti-French and American wars to Đổi Mới, hand-painted in gouache with bright saturated colour, heroic worker-peasant-soldier figures and Vietnamese slogans set among bamboo, rice fields and production scenes.",
+    "cues": [
+      "hand-painted gouache flatness",
+      "heroic worker peasant soldier",
+      "bright red yellow green",
+      "bamboo and rice field setting",
+      "Vietnamese brush lettering"
+    ],
+    "refs": [
+      "Vietnamese resistance posters (1946-54)",
+      "Vietnamese war propaganda posters (1960s-70s)",
+      "Hanoi poster workshop prints (1970s)"
+    ],
+    "prompt": "vietnamese propaganda poster, hand painted gouache, heroic worker soldier, bright red yellow green, bamboo rice field, vietnamese lettering, socialist realism",
+    "img_q": "Vietnamese propaganda poster",
+    "wiki": "Propaganda in Vietnam",
+    "related": [
+      "propaganda_poster",
+      "social_realism",
+      "chinese_calendar_poster"
+    ],
+    "tags": [
+      "poster",
+      "vietnam",
+      "socialist"
+    ]
+  },
+  {
+    "id": "a5_north_korean_propaganda_poster",
+    "en": "North Korean Propaganda Poster",
+    "zh": "朝鲜宣传画",
+    "aliases": [
+      "DPRK poster",
+      "Chosŏn sŏnjŏn hwabo"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Posters & graphic",
+    "sub": "State socialist mobilisation",
+    "era": "c.1953-present",
+    "origin": "North Korea",
+    "def_zh": "朝鲜民主主义人民共和国的国家宣传海报，以高饱和平涂、理想化工农兵与领袖形象、反美标语和朝鲜文美术字为特征，画面洁净明亮近乎广告。",
+    "def_en": "State propaganda posters of the DPRK, using highly saturated flat colour, idealised workers, farmers, soldiers and leaders, anti-US slogans and decorative Korean lettering in a clean, almost advertising brightness.",
+    "cues": [
+      "hyper-saturated flat colour",
+      "idealised smiling worker",
+      "anti-imperialist slogan",
+      "decorative Korean lettering",
+      "clean bright utopian sky"
+    ],
+    "refs": [
+      "North Korean state posters (1960s-80s)",
+      "DPRK agricultural propaganda posters (1970s)",
+      "North Korean anti-US posters (1960s-70s)"
+    ],
+    "prompt": "north korean propaganda poster, hyper saturated flat colour, idealised smiling worker, anti imperialist slogan, korean lettering, bright utopian sky",
+    "img_q": "North Korean propaganda poster",
+    "wiki": "Propaganda in North Korea",
+    "related": [
+      "propaganda_poster",
+      "chinese_calendar_poster",
+      "social_realism"
+    ],
+    "tags": [
+      "poster",
+      "north-korea",
+      "state"
+    ]
+  },
+  {
+    "id": "a5_cultural_revolution_poster",
+    "en": "Cultural Revolution Poster",
+    "zh": "文革宣传画",
+    "aliases": [
+      "Chinese Cultural Revolution poster",
+      "Maoist poster"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Posters & graphic",
+    "sub": "Chinese Maoist mass imagery",
+    "era": "c.1966-1976",
+    "origin": "China",
+    "def_zh": "中国文化大革命期间的国家宣传画，以毛泽东形象、放射状光芒、红宝书、工农兵群像与革命标语为固定图式，色彩以正红与暖黄为主。",
+    "def_en": "State posters of China's Cultural Revolution, built on fixed iconography of Mao, radiating sunrays, the Little Red Book, worker-peasant-soldier groups and revolutionary slogans, dominated by pure red and warm yellow.",
+    "cues": [
+      "radiating sun rays",
+      "Mao portrait or red book",
+      "worker peasant soldier group",
+      "pure red and warm yellow",
+      "bold propaganda slogan"
+    ],
+    "refs": [
+      "Chinese Cultural Revolution posters (1966-76)",
+      "Chairman Mao portrait posters (1960s)",
+      "Red Guard recruitment posters (1966-68)"
+    ],
+    "prompt": "cultural revolution poster, radiating sun rays, mao portrait, red book, worker peasant soldier group, pure red yellow, revolutionary slogan",
+    "img_q": "Chinese Cultural Revolution poster",
+    "wiki": "Cultural Revolution",
+    "related": [
+      "propaganda_poster",
+      "social_realism",
+      "chinese_calendar_poster"
+    ],
+    "tags": [
+      "poster",
+      "china",
+      "maoist"
+    ]
+  },
+  {
+    "id": "a5_grunge_typography_poster",
+    "en": "Grunge Typography Poster",
+    "zh": "垃圾摇滚字体海报",
+    "aliases": [
+      "Grunge graphic design",
+      "Ray Gun style"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Posters & graphic",
+    "sub": "1990s deconstructivist graphics",
+    "era": "c.1990-2000",
+    "origin": "USA / UK",
+    "def_zh": "1990年代伴随垃圾摇滚音乐兴起的平面设计风格，以做旧字体、重叠图层、扫描噪点与故意反可读性的排版为特征，大卫·卡森《Ray Gun》为代表。",
+    "def_en": "1990s graphic style born with grunge music, using distressed type, overlapping layers, scanner noise and deliberate anti-legibility in layout, exemplified by David Carson's Ray Gun.",
+    "cues": [
+      "distressed photocopied type",
+      "overlapping illegible layers",
+      "scanner dust and noise",
+      "torn paper edge",
+      "off-register ink"
+    ],
+    "refs": [
+      "David Carson - Ray Gun magazine (1992-95)",
+      "Emigre magazine layouts (1984-2005)",
+      "Grunge typography posters (1990s)"
+    ],
+    "prompt": "grunge typography poster, distressed photocopied type, overlapping illegible layers, scanner noise, torn paper edge, off register ink, 1990s",
+    "img_q": "grunge typography poster Ray Gun",
+    "wiki": "Grunge typography",
+    "related": [
+      "indie_zine",
+      "risograph",
+      "swiss_poster"
+    ],
+    "tags": [
+      "poster",
+      "usa",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a5_political_photomontage",
+    "en": "Political Photomontage",
+    "zh": "政治照片蒙太奇",
+    "aliases": [
+      "Photomontage",
+      "Fotomontage"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Posters & graphic",
+    "sub": "Cut-photo political critique",
+    "era": "c.1915-1940s (revival 1970s)",
+    "origin": "Germany / Soviet Russia",
+    "def_zh": "将新闻照片剪裁、拼接并配以标语以制造政治批判的图像技术，1920年代德国达达与苏联先锋派发展成熟，哈特菲尔德使其成为反法西斯武器。",
+    "def_en": "Image technique cutting and reassembling press photographs with slogans to produce political critique, matured in 1920s German Dada and Soviet avant-garde and weaponised against fascism by John Heartfield.",
+    "cues": [
+      "cut-photo hard seam",
+      "impossible scale juxtaposition",
+      "black-and-white newsprint grain",
+      "slogan caption block",
+      "monumental hand or face"
+    ],
+    "refs": [
+      "John Heartfield - AIZ covers (1930s)",
+      "Hannah Höch - Cut with the Kitchen Knife (1919)",
+      "Martha Rosler - House Beautiful: Bringing the War Home (1967-72)"
+    ],
+    "prompt": "political photomontage, cut photo seam, impossible scale juxtaposition, newsprint grain, slogan caption, monumental hand, anti fascist",
+    "img_q": "John Heartfield photomontage",
+    "wiki": "Photomontage",
+    "related": [
+      "situationist_detournement",
+      "collage",
+      "soviet_constructivist_poster"
+    ],
+    "tags": [
+      "poster",
+      "germany",
+      "photomontage"
+    ]
+  },
+  {
+    "id": "a5_letterpress_gig_poster",
+    "en": "Letterpress Gig Poster",
+    "zh": "活版演出海报",
+    "aliases": [
+      "Hatch Show Print poster",
+      "Country music poster"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Posters & graphic",
+    "sub": "Wood-type music advertising",
+    "era": "c.1879-present",
+    "origin": "USA (Nashville)",
+    "def_zh": "以木活字与凸版印刷制作的演出海报，常见于美国乡村与摇滚现场，以粗壮展示字体、限量双色套印与手工压痕为特征，Hatch Show Print 为百年代表。",
+    "def_en": "Concert poster printed from wood type and relief blocks, common in American country and rock venues, characterised by heavy display lettering, limited two-colour runs and hand-pressed impression; Hatch Show Print is the century-old exemplar.",
+    "cues": [
+      "heavy wood display type",
+      "two-colour overprint",
+      "hand-pressed ink bite",
+      "stacked name hierarchy",
+      "ornamental rule divider"
+    ],
+    "refs": [
+      "Hatch Show Print - Nashville posters (1879-)",
+      "Frank Kozik - gig posters (1990s)",
+      "Grand Ole Opry letterpress posters (20th century)"
+    ],
+    "prompt": "letterpress gig poster, heavy wood display type, two colour overprint, hand pressed ink bite, stacked name hierarchy, ornamental rule, concert",
+    "img_q": "Hatch Show Print letterpress poster",
+    "wiki": "Hatch Show Print",
+    "related": [
+      "letterpress",
+      "psychedelic_concert_poster",
+      "album_cover_art"
+    ],
+    "tags": [
+      "poster",
+      "music",
+      "letterpress"
+    ]
+  },
+  {
+    "id": "a5_minimalist_film_poster",
+    "en": "Minimalist Film Poster",
+    "zh": "极简电影海报",
+    "aliases": [
+      "Alternative movie poster",
+      "Minimal key art"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Posters & graphic",
+    "sub": "Reductive cinematic key art",
+    "era": "c.1958-present (boom 2010s)",
+    "origin": "USA / UK",
+    "def_zh": "以单一符号、大面积负空间与极简字体概括整部影片的当代电影海报风格，源自索尔·巴斯，2010年代由 Mondo 与独立设计师复兴为收藏版画。",
+    "def_en": "Contemporary film poster style condensing a whole film into one symbol, large negative space and minimal type; rooted in Saul Bass and revived as collector screenprints by Mondo and independent designers in the 2010s.",
+    "cues": [
+      "single symbolic silhouette",
+      "vast negative space",
+      "restricted two-colour palette",
+      "minimal sans-serif title",
+      "geometric reduction"
+    ],
+    "refs": [
+      "Saul Bass - Anatomy of a Murder poster (1959)",
+      "Olly Moss - alternative movie posters (2010s)",
+      "Mondo - screenprinted film posters (2010s)"
+    ],
+    "prompt": "minimalist film poster, single symbolic silhouette, vast negative space, restricted two colour palette, minimal sans serif title, geometric reduction",
+    "img_q": "minimalist movie poster Saul Bass",
+    "wiki": "Film poster",
+    "related": [
+      "swiss_poster",
+      "film_poster"
+    ],
+    "tags": [
+      "poster",
+      "film",
+      "minimal"
+    ]
+  },
+  {
+    "id": "a5_graffiti",
+    "en": "Graffiti",
+    "zh": "涂鸦",
+    "aliases": [
+      "Graffiti art",
+      "Spraycan art"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Street, tattoo & other",
+    "sub": "Illegal urban mark-making",
+    "era": "c.1967-present",
+    "origin": "USA (Philadelphia / New York)",
+    "def_zh": "在公共墙面、列车与城市设施上以喷漆或记号笔留下的署名、标语与图像，源于1960年代费城与纽约的 tagging 文化，后发展为全球街头艺术的基础语言。",
+    "def_en": "Names, slogans and images applied with spray paint or markers to public walls, trains and urban fixtures, emerging from 1960s Philadelphia and New York tagging culture and becoming the base language of global street art.",
+    "cues": [
+      "aerosol spray edge",
+      "tag signature flow",
+      "layered wall texture",
+      "dripping paint",
+      "urban concrete ground"
+    ],
+    "refs": [
+      "Cornbread - Philadelphia tags (1967-)",
+      "Jean-Michel Basquiat - SAMO tags (1978-79)",
+      "Keith Haring - subway chalk drawings (1980-85)"
+    ],
+    "prompt": "graffiti, aerosol spray edge, flowing tag signature, layered wall texture, dripping paint, urban concrete, street writing",
+    "img_q": "graffiti tag wall",
+    "wiki": "Graffiti",
+    "related": [
+      "wildstyle",
+      "stencil_art",
+      "wheatpaste"
+    ],
+    "tags": [
+      "street",
+      "urban",
+      "spray"
+    ]
+  },
+  {
+    "id": "a5_wildstyle",
+    "en": "Wildstyle",
+    "zh": "狂野风格涂鸦",
+    "aliases": [
+      "Wild style",
+      "Complex lettering"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Street, tattoo & other",
+    "sub": "Interlocking graffiti lettering",
+    "era": "c.1974-present",
+    "origin": "USA (New York)",
+    "def_zh": "1970年代纽约地铁涂鸦发展出的高度复杂字体风格，字母相互穿插、拉伸、加箭头与连接线，可读性被刻意压低，以显示写手的技巧与风格。",
+    "def_en": "Highly complex graffiti lettering developed on 1970s New York subway cars, with letters interlocking, stretching, sprouting arrows and connectors and readability deliberately suppressed to display the writer's skill.",
+    "cues": [
+      "interlocking letter forms",
+      "arrow and connector extensions",
+      "3D block shadow",
+      "outline-in-outline colour",
+      "reduced legibility"
+    ],
+    "refs": [
+      "Dondi White - Children of the Grave (1983)",
+      "Lee Quiñones - subway whole cars (1980s)",
+      "Zephyr - wildstyle pieces (1980s)"
+    ],
+    "prompt": "wildstyle graffiti, interlocking letters, arrow extensions, 3d block shadow, outline in outline colour, reduced legibility, new york subway",
+    "img_q": "wildstyle graffiti piece",
+    "wiki": "Wildstyle",
+    "related": [
+      "graffiti",
+      "stencil_art"
+    ],
+    "tags": [
+      "street",
+      "graffiti",
+      "lettering"
+    ]
+  },
+  {
+    "id": "a5_stencil_art",
+    "en": "Stencil Art",
+    "zh": "模板涂鸦",
+    "aliases": [
+      "Stencil graffiti",
+      "Pochoir"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Street, tattoo & other",
+    "sub": "Cut-mask spray imaging",
+    "era": "c.1980-present (street)",
+    "origin": "France / UK",
+    "def_zh": "用纸板或胶片镂刻出图形，再以喷漆透过镂空部分在墙面复制单一图像的街头技法，边缘硬朗、可快速重复，布莱克·勒·拉与班克斯使其广为人知。",
+    "def_en": "Street technique cutting an image into card or acetate and spraying through the aperture to reproduce a hard-edged graphic quickly and repeatedly, popularised by Blek le Rat and Banksy.",
+    "cues": [
+      "hard stencil edge",
+      "single flat black image",
+      "cut-bridge gaps",
+      "repeated identical figure",
+      "wall grit under paint"
+    ],
+    "refs": [
+      "Blek le Rat - Paris stencil art (1980s-)",
+      "Banksy - London stencils (1990s-)",
+      "Shepard Fairey - OBEY stencils (1989-)"
+    ],
+    "prompt": "stencil street art, hard stencil edge, flat black image, cut bridge gaps, repeated figure, wall grit, spray paint",
+    "img_q": "stencil graffiti Banksy",
+    "wiki": "Stencil graffiti",
+    "related": [
+      "graffiti",
+      "screenprint",
+      "wheatpaste"
+    ],
+    "tags": [
+      "street",
+      "stencil",
+      "spray"
+    ]
+  },
+  {
+    "id": "a5_muralism",
+    "en": "Muralism",
+    "zh": "壁画运动",
+    "aliases": [
+      "Mexican muralism",
+      "Muralismo"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Street, tattoo & other",
+    "sub": "Monumental public painting",
+    "era": "c.1920-1950s",
+    "origin": "Mexico",
+    "def_zh": "1920年代墨西哥革命后由国家资助的大型公共壁画运动，里维拉、奥罗斯科与西凯罗斯在公共建筑墙面以纪念碑式人物讲述民族历史、阶级与革命。",
+    "def_en": "State-sponsored monumental public mural movement after the Mexican Revolution, in which Rivera, Orozco and Siqueiros painted national history, class and revolution with monumental figures on public buildings.",
+    "cues": [
+      "monumental figure scale",
+      "fresco earth pigment",
+      "crowded historical allegory",
+      "rounded volumetric body",
+      "public wall architecture"
+    ],
+    "refs": [
+      "Diego Rivera - The History of Mexico (1929-35)",
+      "José Clemente Orozco - The Epic of American Civilization (1932-34)",
+      "David Alfaro Siqueiros - América Tropical (1932)"
+    ],
+    "prompt": "mexican muralism, monumental figure scale, fresco earth pigment, crowded historical allegory, volumetric body, public wall, revolutionary",
+    "img_q": "Mexican muralism Diego Rivera",
+    "wiki": "Mexican muralism",
+    "related": [
+      "graffiti",
+      "social_realism",
+      "taller_de_grafica_popular_poster"
+    ],
+    "tags": [
+      "street",
+      "mexico",
+      "mural"
+    ]
+  },
+  {
+    "id": "a5_sticker_art",
+    "en": "Sticker Art",
+    "zh": "贴纸艺术",
+    "aliases": [
+      "Slap tag",
+      "Sticker bombing"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Street, tattoo & other",
+    "sub": "Adhesive street marking",
+    "era": "c.1980-present",
+    "origin": "USA / Europe",
+    "def_zh": "把预制不干胶贴纸贴在公共设施上的街头表达，图像小、复制快、可无穷变体，常为插画式角色、标语或品牌恶搞，是街头艺术中最易流通的形式。",
+    "def_en": "Street practice of adhering pre-printed vinyl stickers to public surfaces, small, endlessly reproducible and variant, often illustrated characters, slogans or brand parodies; the most easily circulated street-art form.",
+    "cues": [
+      "die-cut vinyl edge",
+      "small repeated character",
+      "peeling sticker corner",
+      "flat vector colour",
+      "lamppost or sign surface"
+    ],
+    "refs": [
+      "Shepard Fairey - OBEY stickers (1989-)",
+      "Cost and Revs - sticker tags (1990s)",
+      "Sticker art exchanges (2000s-)"
+    ],
+    "prompt": "sticker art, die cut vinyl edge, repeated character, peeling corner, flat vector colour, lamppost surface, street sticker bombing",
+    "img_q": "street art stickers",
+    "wiki": "Sticker art",
+    "related": [
+      "wheatpaste",
+      "graffiti",
+      "vector_illustration"
+    ],
+    "tags": [
+      "street",
+      "sticker",
+      "urban"
+    ]
+  },
+  {
+    "id": "a5_wheatpaste",
+    "en": "Wheatpaste",
+    "zh": "小麦糊海报",
+    "aliases": [
+      "Wheat paste poster",
+      "Paste-up"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Street, tattoo & other",
+    "sub": "Pasted paper street art",
+    "era": "c.1970s-present",
+    "origin": "Europe / USA",
+    "def_zh": "用面粉与水煮成糊，把大幅纸质图像粘贴到墙面的街头技法，纸面起皱、边缘撕裂、层层覆盖形成时间痕迹，适合大幅黑白摄影与插画。",
+    "def_en": "Street technique brushing flour-and-water paste onto a wall and smoothing large paper images into it; wrinkles, torn edges and layered over-pasting record time, suited to large black-and-white photos and illustrations.",
+    "cues": [
+      "wrinkled pasted paper",
+      "torn ragged edge",
+      "layered over-pasting",
+      "matte paper absorption",
+      "large-scale photo image"
+    ],
+    "refs": [
+      "Shepard Fairey - OBEY wheatpaste campaign (1989-)",
+      "Banksy - London wheatpastes (2000s)",
+      "JR - Women Are Heroes (2008-)"
+    ],
+    "prompt": "wheatpaste street art, wrinkled paper, torn ragged edge, layered over pasting, matte absorption, large photo image, urban wall",
+    "img_q": "wheatpaste street art poster",
+    "wiki": "Wheatpaste",
+    "related": [
+      "sticker_art",
+      "graffiti",
+      "poster_illustration"
+    ],
+    "tags": [
+      "street",
+      "paper",
+      "urban"
+    ]
+  },
+  {
+    "id": "a5_american_traditional_tattoo",
+    "en": "American Traditional Tattoo",
+    "zh": "美式传统纹身",
+    "aliases": [
+      "Old school tattoo",
+      "Traditional tattoo"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Street, tattoo & other",
+    "sub": "Bold-outline Western tattooing",
+    "era": "c.1900-present",
+    "origin": "USA",
+    "def_zh": "20世纪初美国形成的纹身风格，以粗黑轮廓、有限的红黄绿黑配色、扁平填色与象征性图案（锚、鹰、玫瑰、匕首）为特征，经斯波尔丁与格里姆确立为行业标准。",
+    "def_en": "American tattoo style formed in the early 20th century with bold black outlines, a limited red-yellow-green-black palette, flat fill and symbolic motifs such as anchors, eagles, roses and daggers, standardised by Spaulding and Grimm.",
+    "cues": [
+      "bold black outline",
+      "flat red yellow green fill",
+      "limited four-colour palette",
+      "iconic flash motif",
+      "no soft gradient"
+    ],
+    "refs": [
+      "Spaulding and Rogers - tattoo flash (1875)",
+      "Bert Grimm - flash sheets (1920s-50s)",
+      "Don Ed Hardy - American traditional tattoos (1970s-80s)"
+    ],
+    "prompt": "american traditional tattoo, bold black outline, flat red yellow green, iconic flash motif, no gradient, old school tattoo design",
+    "img_q": "American traditional tattoo flash",
+    "wiki": "Old school tattoo",
+    "related": [
+      "sailor_jerry_flash",
+      "neo_traditional_tattoo",
+      "chicano_tattoo"
+    ],
+    "tags": [
+      "tattoo",
+      "usa",
+      "traditional"
+    ]
+  },
+  {
+    "id": "a5_sailor_jerry_flash",
+    "en": "Sailor Jerry Flash",
+    "zh": "水手杰瑞纹身手稿",
+    "aliases": [
+      "Sailor Jerry style",
+      "Honolulu tattoo flash"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Street, tattoo & other",
+    "sub": "Nautical flash-sheet tattooing",
+    "era": "c.1930-1973",
+    "origin": "USA (Honolulu)",
+    "def_zh": "诺曼·柯林斯在夏威夷檀香山创作的手绘纹身手稿风格，以航海图案（船锚、燕子、草裙舞女、鲨鱼）与粗线单色或四色平涂为特征，手稿纸泛黄。",
+    "def_en": "Hand-painted tattoo flash style of Norman 'Sailor Jerry' Collins in Honolulu, featuring nautical motifs such as anchors, swallows, hula girls and sharks in bold outline with flat single or four-colour fill on aged paper.",
+    "cues": [
+      "nautical motif icon",
+      "hand-painted flash sheet",
+      "aged yellow paper",
+      "bold single-weight outline",
+      "flat red blue black fill"
+    ],
+    "refs": [
+      "Sailor Jerry Collins - flash sheets (1940s-70s)",
+      "Sailor Jerry - Honolulu tattoo shop (1940s-70s)",
+      "Norman Keith Collins - tattoo flash archive (20th century)"
+    ],
+    "prompt": "sailor jerry tattoo flash, nautical motif, hand painted sheet, aged yellow paper, bold outline, flat red blue black, hula girl anchor",
+    "img_q": "Sailor Jerry tattoo flash",
+    "wiki": "Sailor Jerry",
+    "related": [
+      "american_traditional_tattoo",
+      "irezumi"
+    ],
+    "tags": [
+      "tattoo",
+      "usa",
+      "nautical"
+    ]
+  },
+  {
+    "id": "a5_irezumi",
+    "en": "Irezumi",
+    "zh": "日式纹身",
+    "aliases": [
+      "Japanese tattoo",
+      "Horimono"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Street, tattoo & other",
+    "sub": "Japanese full-body tattooing",
+    "era": "c.1700-present",
+    "origin": "Japan",
+    "def_zh": "日本传统纹身，以大面积连续性构图覆盖背、胸、臂、腿，题材为鲤鱼、龙、武士、风神雷神与波浪，用 tebori 手雕或机雕配合黑灰与彩色。",
+    "def_en": "Japanese traditional tattooing covering back, chest, arms and legs in one continuous composition, with koi, dragons, warriors, wind and thunder gods and waves, applied by hand-tool tebori or machine in black-grey and colour.",
+    "cues": [
+      "full-body continuous composition",
+      "koi and wave motif",
+      "dragon scale detail",
+      "ukiyo-e-derived pose",
+      "black grey with red accent"
+    ],
+    "refs": [
+      "Utagawa Kuniyoshi - Suikoden series (1827-30)",
+      "Horiyoshi III - 108 Heroes of the Suikoden (1990s)",
+      "Don Ed Hardy - Japanese-style tattoos (1970s-80s)"
+    ],
+    "prompt": "irezumi japanese tattoo, full body composition, koi and wave, dragon scale, ukiyo-e pose, black grey red accent, tebori",
+    "img_q": "Japanese irezumi tattoo",
+    "wiki": "Irezumi",
+    "related": [
+      "sailor_jerry_flash",
+      "ukiyo_e_woodblock",
+      "blackwork_tattoo"
+    ],
+    "tags": [
+      "tattoo",
+      "japan",
+      "traditional"
+    ]
+  },
+  {
+    "id": "a5_blackwork_tattoo",
+    "en": "Blackwork Tattoo",
+    "zh": "黑工纹身",
+    "aliases": [
+      "Blackwork",
+      "Blackout tattoo"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Street, tattoo & other",
+    "sub": "Solid black coverage",
+    "era": "c.1990s-present (traditional roots older)",
+    "origin": "Europe / Polynesia",
+    "def_zh": "以大面积纯黑墨覆盖皮肤、靠留白或负形构成图案的当代纹身风格，源头包括波利尼西亚与婆罗洲的传统黑墨刺青，视觉强烈、几何感重。",
+    "def_en": "Contemporary tattoo style covering large skin areas in solid black ink, shaping pattern through reserved skin or negative space; rooted in Polynesian and Bornean traditional black tattooing, visually stark and geometric.",
+    "cues": [
+      "solid black fill",
+      "negative-space pattern",
+      "geometric band composition",
+      "sharp boundary edge",
+      "high contrast skin"
+    ],
+    "refs": [
+      "Marquesan traditional tattoos (pre-1900)",
+      "Borneo Kayan hand tattoos (traditional)",
+      "Blackout tattoo movement (2010s)"
+    ],
+    "prompt": "blackwork tattoo, solid black fill, negative space pattern, geometric band, sharp boundary, high contrast skin, bold coverage",
+    "img_q": "blackwork tattoo solid black",
+    "wiki": "Blackwork tattoo",
+    "related": [
+      "dotwork_tattoo",
+      "irezumi",
+      "cyber_sigilism"
+    ],
+    "tags": [
+      "tattoo",
+      "black",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a5_dotwork_tattoo",
+    "en": "Dotwork Tattoo",
+    "zh": "点刺纹身",
+    "aliases": [
+      "Dotwork",
+      "Stippling tattoo"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Street, tattoo & other",
+    "sub": "Stippled shading",
+    "era": "c.1990s-present",
+    "origin": "Europe / USA",
+    "def_zh": "用单针逐点刺入墨点、以点距疏密构成渐变与图像的纹身风格，常与曼陀罗、神圣几何、宗教图案结合，质感细腻如铜版点刻。",
+    "def_en": "Tattoo style building gradient and image from individually stippled ink dots whose spacing controls tone, often combined with mandala, sacred geometry and religious motifs, with a fineness akin to engraving.",
+    "cues": [
+      "dense stipple dot field",
+      "dot-spacing gradient",
+      "mandala radial symmetry",
+      "fine single-needle texture",
+      "black grey only"
+    ],
+    "refs": [
+      "Thomas Hooper - dotwork tattoos (2000s-)",
+      "Mandala dotwork tattoos (2010s)",
+      "Georges Seurat - pointillist studies (1886)"
+    ],
+    "prompt": "dotwork tattoo, dense stipple field, dot spacing gradient, mandala radial symmetry, fine single needle, black grey, sacred geometry",
+    "img_q": "dotwork tattoo mandala",
+    "wiki": "Dotwork",
+    "related": [
+      "blackwork_tattoo",
+      "fine_line_tattoo",
+      "pointillism"
+    ],
+    "tags": [
+      "tattoo",
+      "stipple",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a5_neo_traditional_tattoo",
+    "en": "Neo-Traditional Tattoo",
+    "zh": "新传统纹身",
+    "aliases": [
+      "Neotraditional tattoo",
+      "Illustrative tattoo"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Street, tattoo & other",
+    "sub": "Illustrative revival tattooing",
+    "era": "c.1980s-present",
+    "origin": "USA / Europe",
+    "def_zh": "1980年代起对美式传统纹身的复兴与扩展，保留粗轮廓却引入更丰富的色彩层次、装饰性框架、自然主题与绘画性光影，构图更大更插画化。",
+    "def_en": "Revival and expansion of American traditional tattooing from the 1980s, keeping bold outlines while adding richer colour layering, ornamental framing, nature motifs and painterly light for larger, more illustrative compositions.",
+    "cues": [
+      "bold outline with colour gradient",
+      "ornamental frame",
+      "nature motif with painterly light",
+      "larger illustrative composition",
+      "jewel-tone palette"
+    ],
+    "refs": [
+      "Guy Aitchison - neo-traditional tattoos (1990s)",
+      "Tony Ciavarro - neo-traditional work (2000s)",
+      "Aaron Bell - neo-traditional tattoos (2000s-)"
+    ],
+    "prompt": "neo traditional tattoo, bold outline with colour gradient, ornamental frame, nature motif, painterly light, large illustrative composition, jewel tone",
+    "img_q": "neo-traditional tattoo illustrative colour",
+    "wiki": "Neo-traditional tattooing",
+    "related": [
+      "american_traditional_tattoo",
+      "fine_line_tattoo"
+    ],
+    "tags": [
+      "tattoo",
+      "illustrative",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a5_fine_line_tattoo",
+    "en": "Fine-Line Tattoo",
+    "zh": "细线纹身",
+    "aliases": [
+      "Fine line tattoo",
+      "Single-needle tattoo"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Street, tattoo & other",
+    "sub": "Delicate single-needle work",
+    "era": "c.2010s-present",
+    "origin": "USA / South Korea / Europe",
+    "def_zh": "2010年代兴起的极细单针纹身风格，线条如铅笔稿、留白多、图案小巧精致，常为植物、文字、轮廓肖像，视觉轻盈近乎暂时性。",
+    "def_en": "2010s tattoo style using ultra-fine single needles to draw pencil-thin lines with abundant negative space and small delicate motifs such as botanicals, script and contour portraits, visually light and nearly ephemeral.",
+    "cues": [
+      "hairline single-needle stroke",
+      "abundant negative space",
+      "tiny delicate motif",
+      "no heavy shading",
+      "pencil-sketch fragility"
+    ],
+    "refs": [
+      "Dr. Woo - fine-line tattoos (2010s)",
+      "Single-needle tattoo trend (2010s)",
+      "Minimalist botanical tattoos (2010s)"
+    ],
+    "prompt": "fine line tattoo, hairline single needle stroke, abundant negative space, tiny delicate motif, no heavy shading, pencil sketch fragility, minimalist",
+    "img_q": "fine line tattoo",
+    "wiki": "Fine line tattoo",
+    "related": [
+      "dotwork_tattoo",
+      "neo_traditional_tattoo"
+    ],
+    "tags": [
+      "tattoo",
+      "minimal",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a5_trash_polka",
+    "en": "Trash Polka",
+    "zh": "垃圾波尔卡纹身",
+    "aliases": [
+      "Trashpolka",
+      "Trash Polka tattoo"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Street, tattoo & other",
+    "sub": "Collage-style graphic tattooing",
+    "era": "c.2000s-present",
+    "origin": "Germany (Würzburg)",
+    "def_zh": "2000年代由德国 Buena Vista Tattoo Club 开创的纹身风格，把写实肖像、几何图形、书法与红黑颜料泼溅拼贴在一起，刻意制造混乱与不对称。",
+    "def_en": "Tattoo style originated by Germany's Buena Vista Tattoo Club in the 2000s, collaging realistic portraits, geometry, script and red-black paint splatter into deliberately chaotic asymmetry.",
+    "cues": [
+      "red black only palette",
+      "paint splatter smear",
+      "realistic portrait fragment",
+      "collage asymmetry",
+      "brush-script overlay"
+    ],
+    "refs": [
+      "Volker Merschky and Simone Pfaff - Buena Vista Tattoo Club (2000s)",
+      "Buena Vista Tattoo Club - Trash Polka style (2000s)",
+      "Trash Polka tattoo style (2000s-)"
+    ],
+    "prompt": "trash polka tattoo, red black palette, paint splatter smear, realistic portrait fragment, collage asymmetry, brush script overlay, chaotic graphic",
+    "img_q": "trash polka tattoo",
+    "wiki": "Trash polka",
+    "related": [
+      "collage",
+      "blackwork_tattoo",
+      "neo_traditional_tattoo"
+    ],
+    "tags": [
+      "tattoo",
+      "germany",
+      "collage"
+    ]
+  },
+  {
+    "id": "a5_chicano_tattoo",
+    "en": "Chicano Tattoo",
+    "zh": "奇卡诺纹身",
+    "aliases": [
+      "Chicano style tattoo",
+      "LA black and grey"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Street, tattoo & other",
+    "sub": "Los Angeles black-and-grey",
+    "era": "c.1950s-present",
+    "origin": "USA (Los Angeles)",
+    "def_zh": "洛杉矶墨西哥裔社区发展的纹身风格，以黑灰写实、细线书法、宗教图像（瓜达卢佩圣母、十字架）、家庭姓名与烟雾质感为特征。",
+    "def_en": "Tattoo style developed in Los Angeles's Mexican-American communities, characterised by black-and-grey realism, fine script, religious imagery such as the Virgin of Guadalupe and crosses, family names and smoky shading.",
+    "cues": [
+      "black and grey smooth shading",
+      "fine cursive script",
+      "religious icon portrait",
+      "smoke and rose motif",
+      "soft airbrushed gradient"
+    ],
+    "refs": [
+      "Freddy Negrete - black-and-grey tattoos (1970s-)",
+      "Mister Cartoon - Los Angeles lettering (1990s-)",
+      "Chicano script tattoos (1970s-)"
+    ],
+    "prompt": "chicano tattoo, black and grey shading, fine cursive script, religious icon portrait, smoke and rose, soft gradient, los angeles style",
+    "img_q": "Chicano style tattoo",
+    "wiki": "Chicano tattoo",
+    "related": [
+      "american_traditional_tattoo",
+      "fine_line_tattoo"
+    ],
+    "tags": [
+      "tattoo",
+      "usa",
+      "chicano"
+    ]
+  },
+  {
+    "id": "a5_cyber_sigilism",
+    "en": "Cyber Sigilism",
+    "zh": "赛博符印纹身",
+    "aliases": [
+      "Cyber sigil tattoo",
+      "Neo-sigilism"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Street, tattoo & other",
+    "sub": "Internet-era occult graphics",
+    "era": "c.2020-present",
+    "origin": "USA / Europe (online)",
+    "def_zh": "2020年代在社交媒体兴起的纹身与图形风格，把魔法符印、哥特字体、金属铬质感与故障艺术混合成尖锐细黑的抽象符号，追求神秘与病毒式传播。",
+    "def_en": "Tattoo and graphic style that emerged online in the 2020s, fusing magical sigils, gothic lettering, chrome metal and glitch art into sharp thin black abstract symbols designed for mystery and viral spread.",
+    "cues": [
+      "thin spiky black sigil",
+      "chrome liquid metal",
+      "gothic blackletter fragment",
+      "glitch distortion",
+      "occult symmetry"
+    ],
+    "refs": [
+      "Cyber sigilism tattoo trend (2020s)",
+      "Austin Osman Spare - sigil drawings (1900s-50s)",
+      "Glitch art (1990s-)"
+    ],
+    "prompt": "cyber sigilism, thin spiky black sigil, chrome liquid metal, gothic blackletter fragment, glitch distortion, occult symmetry, internet tattoo",
+    "img_q": "cyber sigilism tattoo",
+    "wiki": "Sigil",
+    "related": [
+      "blackwork_tattoo",
+      "grunge_typography_poster"
+    ],
+    "tags": [
+      "tattoo",
+      "digital",
+      "occult"
+    ]
+  },
+  {
+    "id": "a5_pinstriping",
+    "en": "Pinstriping",
+    "zh": "细条纹拉花",
+    "aliases": [
+      "Pin striping",
+      "Custom linework"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Street, tattoo & other",
+    "sub": "Hand-drawn vehicle decoration",
+    "era": "c.1920s-present",
+    "origin": "USA",
+    "def_zh": "用细毛刷和专用漆在汽车、摩托车与招牌上拉出等宽细线的装饰技法，线条流畅对称、末端收尖，20世纪50年代热 rod 文化中由 Von Dutch 推向艺术化。",
+    "def_en": "Decoration technique pulling narrow parallel lines with a sword brush and specialist enamel on cars, motorcycles and signs; lines are fluid, symmetrical and taper to points, artisticised in 1950s hot-rod culture by Von Dutch.",
+    "cues": [
+      "hairline parallel stripe",
+      "tapered spear end",
+      "symmetrical scroll motif",
+      "glossy enamel surface",
+      "contrasting outline on chrome"
+    ],
+    "refs": [
+      "Von Dutch - pinstriping (1950s)",
+      "Dean Jeffries - pinstriping (1950s-60s)",
+      "Ed Roth - custom paint and striping (1960s)"
+    ],
+    "prompt": "pinstriping, hairline parallel stripe, tapered spear end, symmetrical scroll, glossy enamel, chrome outline, hot rod custom paint",
+    "img_q": "pinstriping hot rod",
+    "wiki": "Pinstriping",
+    "related": [
+      "sign_painting",
+      "graffiti"
+    ],
+    "tags": [
+      "street",
+      "custom",
+      "line"
+    ]
+  },
+  {
+    "id": "a5_sign_painting",
+    "en": "Sign Painting",
+    "zh": "手写招牌",
+    "aliases": [
+      "Signwriting",
+      "Commercial lettering"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Street, tattoo & other",
+    "sub": "Hand-lettered commercial craft",
+    "era": "c.1800-present",
+    "origin": "Europe / USA",
+    "def_zh": "用手工刷字、金箔与玻璃镀金制作店铺招牌、橱窗与车辆的工艺，讲究字体结构、笔画收锋与远距可读性，20世纪中期被塑料与数码印刷取代后复兴为手工艺。",
+    "def_en": "Craft of hand-brushing letterforms, gold leaf and glass gilding for shop signs, windows and vehicles, governed by letter structure, stroke taper and distance legibility; displaced by plastic and digital print, then revived as craft.",
+    "cues": [
+      "hand-brushed letterform",
+      "gold leaf glint",
+      "drop shadow lettering",
+      "glass gilding reflection",
+      "perfect stroke taper"
+    ],
+    "refs": [
+      "David A. Smith - gold leaf glass signs (1980s-)",
+      "Mike Meyer - sign painting (2000s-)",
+      "American sign painter trade cards (1900s-30s)"
+    ],
+    "prompt": "sign painting, hand brushed letterform, gold leaf glint, drop shadow lettering, glass gilding reflection, stroke taper, commercial shop sign",
+    "img_q": "hand painted sign lettering",
+    "wiki": "Sign painting",
+    "related": [
+      "letterpress",
+      "pinstriping",
+      "typography"
+    ],
+    "tags": [
+      "street",
+      "lettering",
+      "craft"
+    ]
+  },
+  {
+    "id": "a5_chalk_art",
+    "en": "Chalk Art",
+    "zh": "粉笔街画",
+    "aliases": [
+      "Pavement art",
+      "Madonnari"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Street, tattoo & other",
+    "sub": "Ephemeral pavement drawing",
+    "era": "c.1500s-present",
+    "origin": "Italy / Europe",
+    "def_zh": "用彩色粉笔或色粉在街道地面绘制的临时图像，意大利 madonnari 传统绘制宗教画，现代发展出利用透视变形的三维立体地面画。",
+    "def_en": "Temporary images drawn on pavement with coloured chalk or pastel; Italian madonnari drew religious subjects, while modern practice includes anamorphic 3D ground drawings that resolve from one viewpoint.",
+    "cues": [
+      "chalky pigment dust",
+      "pavement stone texture",
+      "anamorphic perspective distortion",
+      "soft blended colour",
+      "ephemeral outdoor light"
+    ],
+    "refs": [
+      "Italian madonnari - pavement Madonnas (16th century-)",
+      "Kurt Wenner - 3D chalk art (1980s-)",
+      "Julian Beever - pavement drawings (1990s-)"
+    ],
+    "prompt": "chalk pavement art, chalky pigment dust, stone texture, anamorphic perspective, soft blended colour, ephemeral outdoor light, street drawing",
+    "img_q": "3D chalk pavement art",
+    "wiki": "Pavement art",
+    "related": [
+      "sand_art",
+      "pastel"
+    ],
+    "tags": [
+      "street",
+      "chalk",
+      "ephemeral"
+    ]
+  },
+  {
+    "id": "a5_sand_art",
+    "en": "Sand Art",
+    "zh": "沙画",
+    "aliases": [
+      "Sand painting",
+      "Sand animation"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Street, tattoo & other",
+    "sub": "Ephemeral sand imagery",
+    "era": "traditional-present",
+    "origin": "Navajo / Tibetan / global",
+    "def_zh": "以彩色沙粒在平面或灯箱上撒绘图像的传统与表演形式，包括 Navajo 治病沙画、藏传沙坛城与现场沙动画，强调过程性与最终消散。",
+    "def_en": "Traditional and performance practice of pouring coloured sand into images, including Navajo healing sandpaintings, Tibetan sand mandalas and live sand animation, defined by process and eventual dispersal.",
+    "cues": [
+      "granular sand ridge",
+      "symmetrical mandala ring",
+      "ochre mineral palette",
+      "backlit glowing grain",
+      "ritual destruction"
+    ],
+    "refs": [
+      "Navajo sandpainting (traditional)",
+      "Tibetan sand mandala (traditional)",
+      "Kseniya Simonova - sand animation (2009)"
+    ],
+    "prompt": "sand art, granular sand ridge, symmetrical mandala ring, ochre mineral palette, backlit glowing grain, ephemeral ritual image",
+    "img_q": "Tibetan sand mandala",
+    "wiki": "Sandpainting",
+    "related": [
+      "chalk_art",
+      "tibetan_thangka"
+    ],
+    "tags": [
+      "street",
+      "sand",
+      "ephemeral"
+    ]
+  }
+]

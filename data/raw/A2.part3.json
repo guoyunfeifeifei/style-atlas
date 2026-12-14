@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "a2_bengal_school",
+    "en": "Bengal School",
+    "zh": "孟加拉画派",
+    "aliases": [
+      "Bengal School of Art",
+      "Indian wash painting"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "South Asian visual traditions",
+    "sub": "Indian nationalist modernism",
+    "era": "c.1900-1940",
+    "origin": "Calcutta, India",
+    "def_zh": "印度反殖民民族主义绘画运动，阿巴宁德拉纳特·泰戈尔倡导；以淡彩水洗、雾状柔边、莫卧儿与阿旃陀母题重塑印度图像传统，抵抗学院派油画。",
+    "def_en": "Indian anti-colonial nationalist painting movement led by Abanindranath Tagore; pale wash technique, misty soft edges and Mughal-Ajanta motifs revive an Indian image tradition against academic oil painting.",
+    "cues": [
+      "pale watercolour wash",
+      "soft misty edge",
+      "muted olive and sepia",
+      "Mughal or Ajanta motif",
+      "delicate line",
+      "nationalist allegorical figure"
+    ],
+    "refs": [
+      "Abanindranath Tagore - Bharat Mata (1905)",
+      "Nandalal Bose - Sati (1907)",
+      "Gaganendranath Tagore - Untitled (1910s)"
+    ],
+    "prompt": "bengal school painting, pale watercolour wash, soft misty edge, muted olive sepia, mughal motif, delicate line, indian nationalist allegory",
+    "img_q": "Abanindranath Tagore Bharat Mata painting",
+    "wiki": "Bengal School of Art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "modern",
+      "nationalist",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_deccani_painting",
+    "en": "Deccani Painting",
+    "zh": "德干细密画",
+    "aliases": [
+      "Deccan school",
+      "Bijapur painting",
+      "Golconda painting"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "South Asian visual traditions",
+    "sub": "Indian court painting",
+    "era": "c.1560-1800",
+    "origin": "Deccan sultanates, India",
+    "def_zh": "比贾布尔、戈尔孔达等德干苏丹国的宫廷细密画，与莫卧儿、拉杰普特三足鼎立；以高饱和金地、修长人物、浓紫与金色、波斯—土耳其影响的头巾与梦幻夜色著称。",
+    "def_en": "Court painting of the Deccan sultanates such as Bijapur and Golconda, a third tradition beside Mughal and Rajput; saturated gold grounds, elongated figures, deep purple and gold, Persian-Turkish turbans and dreamlike night colour.",
+    "cues": [
+      "gold or deep purple ground",
+      "elongated elegant figure",
+      "tall Persian turban",
+      "saturated lilac and gold",
+      "dreamlike nocturnal light",
+      "ornate floral border"
+    ],
+    "refs": [
+      "Anonymous - Ibrahim Adil Shah II (c.1590)",
+      "Anonymous - Chand Bibi Hawking (c.1750)",
+      "Anonymous - Bijapur Ragamala (17th c.)"
+    ],
+    "prompt": "deccani miniature painting, gold ground, elongated figure, tall turban, saturated lilac and gold, nocturnal light, ornate floral border, indian court",
+    "img_q": "Deccani painting Bijapur",
+    "wiki": "Deccan painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "court",
+      "miniature",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_kolam",
+    "en": "Kolam",
+    "zh": "科拉姆地画",
+    "aliases": [
+      "Rangoli",
+      "Muggu",
+      "Floor drawing"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "South Indian floor art",
+    "era": "traditional; documented 20th century",
+    "origin": "Tamil Nadu, India",
+    "def_zh": "南印度妇女每日清晨在门前以米粉绘制的几何地画，围绕点阵拉出闭合曲线；以点、环、对称迷宫构成，兼具祈福与喂鸟功能，雨水即消。",
+    "def_en": "Daily geometric floor drawing made by women at the threshold in Tamil Nadu, rice flour pulled into closed loops around a dot grid; point, ring and symmetrical labyrinth encode blessing and feed birds before rain erases them.",
+    "cues": [
+      "dot grid array",
+      "closed looping line",
+      "symmetrical labyrinth",
+      "white rice flour on earth",
+      "ephemeral ground scale",
+      "no shading flat line"
+    ],
+    "refs": [
+      "Anonymous - Kolam with rice flour (20th c.)",
+      "Anonymous - Margali kolam (20th c.)",
+      "Anonymous - Tamil Nadu doorstep kolam (20th c.)"
+    ],
+    "prompt": "kolam floor drawing, dot grid, closed looping line, symmetrical labyrinth, white rice flour, ephemeral, south indian threshold art",
+    "img_q": "Kolam rangoli Tamil Nadu",
+    "wiki": "Kolam",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ephemeral",
+      "geometry",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_pala_manuscript",
+    "en": "Pala Manuscript Painting",
+    "zh": "帕拉写本插图",
+    "aliases": [
+      "Pala miniature",
+      "Bengal palm-leaf manuscript"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "Bengal Buddhist book art",
+    "era": "c.10th-12th century",
+    "origin": "Bengal / Bihar, India",
+    "def_zh": "波罗王朝佛教棕榈叶写本的插图，绘于狭长叶面上；以细线、平涂矿物色和宝蓝色背景描绘佛、菩萨与度母，人物呈三弯式，书页边缘饰几何纹。",
+    "def_en": "Illustrations in Pala-period Buddhist palm-leaf manuscripts of Bengal and Bihar; narrow leaves carry fine line, flat mineral colour and lapis fields depicting Buddhas, bodhisattvas and Taras in triple-bend pose.",
+    "cues": [
+      "narrow horizontal leaf format",
+      "lapis blue field",
+      "fine black contour",
+      "tribhanga figure",
+      "flat mineral colour",
+      "geometric border strip"
+    ],
+    "refs": [
+      "Anonymous - Astasahasrika Prajnaparamita (1015)",
+      "Anonymous - Pancharaksha manuscript (12th c.)",
+      "Anonymous - Pala Taras (11th c.)"
+    ],
+    "prompt": "pala palm leaf manuscript, narrow format, lapis blue field, fine contour, tribhanga buddha, flat mineral colour, geometric border, bengal buddhist",
+    "img_q": "Pala manuscript painting palm leaf",
+    "wiki": "Pala art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "buddhist",
+      "manuscript",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_navajo_sand_painting",
+    "en": "Navajo Sand Painting",
+    "zh": "纳瓦霍沙画",
+    "aliases": [
+      "Diné sandpainting",
+      "Dry painting",
+      "iikááh"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "American visual traditions",
+    "sub": "Diné ceremonial art",
+    "era": "traditional; documented 19th-20th century",
+    "origin": "Southwest United States",
+    "def_zh": "纳瓦霍（Diné）疗愈仪式中在地面撒彩沙绘制的临时图像，由药师按神话图式铺设；以矿物与花粉色带、对称神祇排列和中心圣环构成，仪式后即毁。",
+    "def_en": "Ephemeral images poured in coloured sand on the ground during Diné healing ceremonies; a medicine person lays out mythic figures in symmetrical bands of mineral and pollen colour around a central sacred centre, then destroys them.",
+    "cues": [
+      "coloured sand granules",
+      "radial symmetrical figure",
+      "earth ochre and turquoise",
+      "central sacred circle",
+      "ephemeral ground scale",
+      "stylised deity with corn"
+    ],
+    "refs": [
+      "Anonymous - Whirling Logs sand painting (20th c.)",
+      "Anonymous - Navajo healing ceremony (20th c.)",
+      "Anonymous - Mother Earth sand painting (20th c.)"
+    ],
+    "prompt": "navajo sand painting, coloured sand granules, radial symmetry, earth ochre turquoise, central sacred circle, stylised deity, ephemeral ceremony",
+    "img_q": "Navajo sand painting ceremony",
+    "wiki": "Sandpainting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ceremonial",
+      "diné",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_pueblo_pottery",
+    "en": "Pueblo Pottery",
+    "zh": "普韦布洛陶器",
+    "aliases": [
+      "Pueblo ceramics",
+      "Puebloan pottery"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "American visual traditions",
+    "sub": "Southwest ceramic tradition",
+    "era": "c.1000-present",
+    "origin": "New Mexico / Arizona",
+    "def_zh": "美国西南普韦布洛各族的无釉手捏陶，包括黑陶、彩绘白底与马鞍形罐；以云雷纹、几何带和负形设计覆盖器身，弧面使图案随转动变形。",
+    "def_en": "Hand-coiled unglazed pottery of the Pueblo peoples of the Southwest, including blackware, painted white-slip jars and seed bowls; cloud, rain and geometric bands wrap the curved body so pattern shifts as the vessel turns.",
+    "cues": [
+      "hand-coiled matte surface",
+      "black-on-black polish",
+      "white slip red paint",
+      "curvilinear geometric band",
+      "negative-space design",
+      "round vessel silhouette"
+    ],
+    "refs": [
+      "Maria Martinez - Black-on-black jar (1920s)",
+      "Nampeyo - Hopi jar (1900s)",
+      "Anonymous - Mimbres bowl (11th c.)"
+    ],
+    "prompt": "pueblo pottery, hand coiled matte, black on black polish, white slip red paint, geometric band, negative space design, round vessel",
+    "img_q": "Pueblo pottery Maria Martinez",
+    "wiki": "Pueblo pottery",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ceramic",
+      "southwest",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_haida_formline",
+    "en": "Haida Formline",
+    "zh": "海达形线艺术",
+    "aliases": [
+      "Formline art",
+      "Northwest Coast formline"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "American visual traditions",
+    "sub": "Northwest Coast design system",
+    "era": "c.18th century-present",
+    "origin": "Haida Gwaii, Canada",
+    "def_zh": "西北海岸海达人的二维图形语言，以连续粗细变化的「形线」勾出动物主体，内填卵形、U形与S形；左右对称、可识别物种，用于图腾柱、独木舟与版画。",
+    "def_en": "Two-dimensional design system of the Haida and neighbouring Northwest Coast peoples; a swelling and tapering formline outlines the creature, filled with ovoid, U and S shapes in bilaterally symmetrical, species-specific patterns.",
+    "cues": [
+      "swelling tapering formline",
+      "ovoid eye shape",
+      "U and S fillers",
+      "bilateral symmetry",
+      "black red white palette",
+      "animal crest identity"
+    ],
+    "refs": [
+      "Bill Reid - The Raven and the First Men (1980)",
+      "Charles Edenshaw - Argillite pole (19th c.)",
+      "Anonymous - Haida totem pole (19th c.)"
+    ],
+    "prompt": "haida formline art, swelling tapering line, ovoid eye, U and S filler, bilateral symmetry, black red white, northwest coast crest",
+    "img_q": "Haida formline art totem",
+    "wiki": "Formline art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "design",
+      "northwest-coast",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_button_blanket",
+    "en": "Button Blanket",
+    "zh": "纽扣毯",
+    "aliases": [
+      "Northwest Coast button blanket",
+      "Robes with buttons"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "American visual traditions",
+    "sub": "Northwest Coast ceremonial regalia",
+    "era": "c.1850-present",
+    "origin": "British Columbia / Alaska",
+    "def_zh": "西北海岸原住民的仪式披毯，在深蓝呢料上以红呢贴缝出家族纹章，再以珍珠母纽扣勾边；穿者起舞时毯面如移动的徽记。",
+    "def_en": "Ceremonial robe of the Northwest Coast made from dark blue wool, with red wool appliqué forming the family crest and mother-of-pearl buttons outlining it; when danced, the blanket becomes a moving heraldic field.",
+    "cues": [
+      "navy wool ground",
+      "red appliqué crest",
+      "white button outline",
+      "symmetrical animal emblem",
+      "fringe hem",
+      "worn ceremonial scale"
+    ],
+    "refs": [
+      "Anonymous - Tlingit button blanket (19th c.)",
+      "Anonymous - Kwakwaka'wakw button blanket (20th c.)",
+      "Anonymous - Haida dancing blanket (20th c.)"
+    ],
+    "prompt": "northwest coast button blanket, navy wool, red applique crest, white button outline, symmetrical animal emblem, fringe hem, ceremonial regalia",
+    "img_q": "Button blanket Northwest Coast",
+    "wiki": "Button blanket",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "regalia",
+      "textile",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_maya_codex",
+    "en": "Maya Codex",
+    "zh": "玛雅抄本",
+    "aliases": [
+      "Maya codices",
+      "Codex style vase"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "American visual traditions",
+    "sub": "Mesoamerican book painting",
+    "era": "c.10th-16th century",
+    "origin": "Maya region (Yucatan, Guatemala)",
+    "def_zh": "前哥伦布时期玛雅以树皮纸和鹿皮折叠成册的抄本，现存四部；以黑褐线描、红蓝平涂和象形文字栏记录历法、金星运行与仪式，人物侧脸、比例程式化。",
+    "def_en": "Pre-Columbian Maya folding books on bark paper or deerskin, of which four survive; black-brown line, flat red and blue fields and glyph columns record calendars, Venus tables and ritual, with profile figures in canonical proportion.",
+    "cues": [
+      "accordion-folded page",
+      "black-brown outline",
+      "flat Maya blue and red",
+      "glyph column divider",
+      "profile figure with sloping forehead",
+      "codex-style ceramic palette"
+    ],
+    "refs": [
+      "Anonymous - Dresden Codex (11th-12th c.)",
+      "Anonymous - Madrid Codex (15th c.)",
+      "Anonymous - Paris Codex (13th c.)"
+    ],
+    "prompt": "maya codex, accordion fold page, black outline, maya blue and red, glyph column, profile figure, pre columbian book painting",
+    "img_q": "Maya codex Dresden",
+    "wiki": "Maya codex",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "pre-columbian",
+      "manuscript",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_aztec_codex",
+    "en": "Aztec Codex",
+    "zh": "阿兹特克抄本",
+    "aliases": [
+      "Codex Mendoza",
+      "Mexica codex",
+      "Tonalamatl"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "American visual traditions",
+    "sub": "Mesoamerican pictorial manuscript",
+    "era": "c.14th-16th century",
+    "origin": "Central Mexico",
+    "def_zh": "墨西哥谷地的图画文字手稿，殖民早期如《门多萨抄本》由原住民画师与修士合作；以黑色轮廓、矿物平涂、方位分区和象形符号记录贡赋、历法与历史。",
+    "def_en": "Pictorial manuscripts of the Mexican basin, including colonial-era collaborations such as the Codex Mendoza; black outline, flat mineral colour, directional divisions and pictographic glyphs record tribute, calendar and history.",
+    "cues": [
+      "black ink contour",
+      "flat mineral pigment",
+      "directional quadrant layout",
+      "pictographic glyph",
+      "tribute list grid",
+      "folded screenfold page"
+    ],
+    "refs": [
+      "Anonymous - Codex Borbonicus (16th c.)",
+      "Anonymous - Codex Mendoza (1542)",
+      "Anonymous - Florentine Codex (1577)"
+    ],
+    "prompt": "aztec codex, black ink contour, flat mineral pigment, directional quadrants, pictographic glyph, tribute grid, screenfold manuscript",
+    "img_q": "Codex Mendoza Aztec",
+    "wiki": "Aztec codex",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "pre-columbian",
+      "manuscript",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_moche_fineline",
+    "en": "Moche Fineline Painting",
+    "zh": "莫切细线绘画",
+    "aliases": [
+      "Moche fineline",
+      "Mochica painting"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "American visual traditions",
+    "sub": "Peruvian ceramic painting",
+    "era": "c.100-800 CE",
+    "origin": "North coast Peru",
+    "def_zh": "秘鲁莫切文化的陶器细线绘画，以红褐与奶油色在旋转器身上绘制；线条极细、叙事连续，描绘祭祀、战斗、航行与神话生物，画面可绕器一周阅读。",
+    "def_en": "Ceramic painting of the Moche culture of north-coast Peru, drawn in red-brown and cream around a rotating vessel; extremely fine continuous line narrates ritual, combat, seafaring and mythic beings readable around the circumference.",
+    "cues": [
+      "fine red-brown line",
+      "cream slip ground",
+      "stirrup-spout vessel",
+      "continuous wrap-around narrative",
+      "profile ritual scene",
+      "flat no shading"
+    ],
+    "refs": [
+      "Anonymous - Moche stirrup vessel (5th c.)",
+      "Anonymous - Moche fineline warrior scene (4th c.)",
+      "Anonymous - Moche presentation scene (3rd c.)"
+    ],
+    "prompt": "moche fineline painting, fine red brown line, cream slip, stirrup vessel, wrap around narrative, profile ritual, peruvian ceramic",
+    "img_q": "Moche pottery fineline painting",
+    "wiki": "Moche culture",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ceramic",
+      "pre-columbian",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_nazca_pottery",
+    "en": "Nazca Pottery",
+    "zh": "纳斯卡陶器",
+    "aliases": [
+      "Nasca pottery",
+      "Nazca polychrome"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "American visual traditions",
+    "sub": "Peruvian ceramic tradition",
+    "era": "c.100 BCE-700 CE",
+    "origin": "South coast Peru",
+    "def_zh": "秘鲁纳斯卡文化的彩陶，以白、红、黑、橙等十余种矿物色在光滑器表上绘制；纹样有 trophy head、神话猫科与几何边框，色彩边界清晰、平涂无光影。",
+    "def_en": "Polychrome pottery of the Nazca culture of south-coast Peru, painted with up to a dozen mineral colours on a smooth slip; trophy heads, mythic felines and geometric borders are flat with crisp colour boundaries and no shading.",
+    "cues": [
+      "polychrome mineral slip",
+      "crisp colour boundary",
+      "trophy head motif",
+      "mythic feline figure",
+      "double-spout vessel",
+      "geometric border band"
+    ],
+    "refs": [
+      "Anonymous - Nazca polychrome bowl (4th c.)",
+      "Anonymous - Nazca trophy head vessel (3rd c.)",
+      "Anonymous - Nazca double-spout jar (5th c.)"
+    ],
+    "prompt": "nazca pottery, polychrome slip, crisp colour boundary, trophy head, mythic feline, double spout vessel, geometric border, peruvian ceramic",
+    "img_q": "Nazca pottery Peru",
+    "wiki": "Nazca culture",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ceramic",
+      "pre-columbian",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_mola",
+    "en": "Mola",
+    "zh": "莫拉反转贴布",
+    "aliases": [
+      "Mola blouse",
+      "Kuna mola",
+      "Dule mola"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "American visual traditions",
+    "sub": "Kuna textile art",
+    "era": "c.19th century-present",
+    "origin": "Guna Yala, Panama",
+    "def_zh": "巴拿马库纳妇女的复合贴布绣，用于上衣前后片；多层彩布剪洞后反向缝制，露出下层颜色形成轮廓，图案有几何迷宫、动物与政治海报式图像。",
+    "def_en": "Layered appliqué made by Guna women for blouse panels in Panama; several coloured cloths are cut away and reverse-applied so lower layers emerge as outlines, producing geometric labyrinths, animals and poster-like imagery.",
+    "cues": [
+      "reverse appliqué layer",
+      "cut-away colour outline",
+      "geometric labyrinth",
+      "dense hand stitching",
+      "orange red black palette",
+      "symmetrical blouse panel"
+    ],
+    "refs": [
+      "Anonymous - Mola blouse panel (20th c.)",
+      "Anonymous - Kuna mola with bird (20th c.)",
+      "Anonymous - Mola geometric maze (20th c.)"
+    ],
+    "prompt": "mola reverse applique, cut away layers, colour outline, geometric labyrinth, dense stitching, orange red black, kuna textile panel",
+    "img_q": "Mola blouse Kuna Panama",
+    "wiki": "Mola (art form)",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "applique",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_otomi_embroidery",
+    "en": "Otomi Embroidery",
+    "zh": "奥托米刺绣",
+    "aliases": [
+      "Tenango",
+      "Otomí embroidery",
+      "Tenango de Doria"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "American visual traditions",
+    "sub": "Mexican textile art",
+    "era": "c.1960s-present (older embroidery tradition)",
+    "origin": "Hidalgo, Mexico",
+    "def_zh": "墨西哥伊达尔戈州奥托米人的白棉布彩绣，原用于仪式服饰，20世纪60年代后发展为商品；以彩色动物、花卉与神话生物密布画面，轮廓内以缎针填充。",
+    "def_en": "Coloured cotton embroidery of the Otomi of Hidalgo, Mexico, originally ritual dress and commercialised from the 1960s; animals, flowers and mythic creatures crowd the white ground, filled with satin stitch inside outlined forms.",
+    "cues": [
+      "white cotton ground",
+      "satin-stitch fill",
+      "dense animal and flower motif",
+      "rainbow palette",
+      "outlined silhouette",
+      "all-over no empty space"
+    ],
+    "refs": [
+      "Anonymous - Tenango embroidery (1970s)",
+      "Anonymous - Otomi animal cloth (1980s)",
+      "Anonymous - Tenango de Doria textile (20th c.)"
+    ],
+    "prompt": "otomi tenango embroidery, white cotton ground, satin stitch fill, dense animal flower motif, rainbow palette, outlined silhouette, mexican textile",
+    "img_q": "Otomi tenango embroidery Mexico",
+    "wiki": "Tenango embroidery",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "embroidery",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_tigua_painting",
+    "en": "Tigua Painting",
+    "zh": "蒂瓜画",
+    "aliases": [
+      "Tigua school",
+      "Pintura de Tigua"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "American visual traditions",
+    "sub": "Ecuadorian naive painting",
+    "era": "c.1970s-present",
+    "origin": "Tigua, Ecuador",
+    "def_zh": "厄瓜多尔安第斯蒂瓜地区的农牧民画派，以羊皮纸或画布绘安第斯山村生活；色彩明快、透视扁平，梯田、火山、集市与神话并置，原为鼓面装饰。",
+    "def_en": "Ecuadorian Andean peasant painting from Tigua, originally drum-head decoration; bright flat colour depicts terraced fields, volcanoes, markets and myth side by side with naive perspective on parchment or canvas.",
+    "cues": [
+      "bright flat colour",
+      "terraced field geometry",
+      "volcano and condor motif",
+      "bird's-eye village view",
+      "naive perspective",
+      "Andean textile pattern detail"
+    ],
+    "refs": [
+      "Julio Toaquiza - Andean landscape (1980s)",
+      "Alfonso Toaquiza - Tigua painting (1970s)",
+      "Anonymous - Tigua drum painting (20th c.)"
+    ],
+    "prompt": "tigua painting ecuador, bright flat colour, terraced fields, volcano condor, bird's eye village, naive perspective, andean folk art",
+    "img_q": "Tigua painting Ecuador",
+    "wiki": "Tigua painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "naive",
+      "andean",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_mexican_retablo",
+    "en": "Mexican Retablo",
+    "zh": "墨西哥还愿板画",
+    "aliases": [
+      "Retablo",
+      "Santero painting",
+      "Tin retablo"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "American visual traditions",
+    "sub": "Mexican devotional painting",
+    "era": "c.18th-20th century",
+    "origin": "Mexico (New Mexico in the north)",
+    "def_zh": "墨西哥与美西南家庭祭坛上的小铁皮圣像画，由 santero 画工绘制；以平涂油彩、金色光环和对称圣像为中心，四周常饰花边，用于私人祈祷而非叙事还愿。",
+    "def_en": "Small tin devotional icons painted by santeros for home altars in Mexico and the US Southwest; flat oil colour, gilt halo and a symmetrical saint fill the panel, bordered with floral ornament for private prayer rather than narrative vow.",
+    "cues": [
+      "small tin sheet",
+      "flat oil colour",
+      "gilt halo",
+      "symmetrical frontal saint",
+      "floral painted border",
+      "dark aged varnish"
+    ],
+    "refs": [
+      "Anonymous - Retablo of San Cristobal (19th c.)",
+      "Anonymous - Retablo of the Virgin of Guadalupe (19th c.)",
+      "Anonymous - Santero retablo, New Mexico (19th c.)"
+    ],
+    "prompt": "mexican retablo, small tin painting, flat oil colour, gilt halo, frontal saint, floral border, aged varnish, home altar icon",
+    "img_q": "Mexican retablo tin painting",
+    "wiki": "Retablo",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "devotional",
+      "tin",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_arpillera",
+    "en": "Arpillera",
+    "zh": "智利拼布画",
+    "aliases": [
+      "Chilean arpillera",
+      "Burlap appliqué"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "American visual traditions",
+    "sub": "Chilean textile protest art",
+    "era": "c.1970s-present",
+    "origin": "Chile",
+    "def_zh": "智利军政府时期妇女以麻袋布拼缝的叙事挂毯，记录失踪者、贫民区生活与抗争；以碎布贴缝人物、刺绣文字和密集场景构成，边缘粗糙、色彩朴素。",
+    "def_en": "Narrative burlap appliqué made by Chilean women under the military dictatorship, recording the disappeared, shantytown life and resistance; scrap-cloth figures, embroidered text and crowded scenes sit on rough, plainly coloured ground.",
+    "cues": [
+      "burlap coarse weave",
+      "scrap-cloth figure",
+      "embroidered caption",
+      "crowded small-scale scene",
+      "muted earth palette",
+      "raw frayed edge"
+    ],
+    "refs": [
+      "Anonymous - Arpillera of Villa La Reina (1970s)",
+      "Anonymous - Chilean arpillera of protest (1980s)",
+      "Anonymous - Arpillera de la Vicaría (1970s)"
+    ],
+    "prompt": "chilean arpillera, burlap weave, scrap cloth figures, embroidered caption, crowded scene, muted earth palette, frayed edge, protest textile",
+    "img_q": "Chilean arpillera textile",
+    "wiki": "Arpillera",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "protest",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_cuzco_school",
+    "en": "Cuzco School",
+    "zh": "库斯科画派",
+    "aliases": [
+      "Escuela Cusqueña",
+      "Cusco painting"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "American visual traditions",
+    "sub": "Colonial Peruvian painting",
+    "era": "c.1550-1800",
+    "origin": "Cuzco, Peru",
+    "def_zh": "西班牙殖民时期秘鲁库斯科的宗教画派，由原住民与混血画师绘制；以金箔压花、繁复花卉边框、平面化圣像和安第斯纹样融入基督教图像为特征。",
+    "def_en": "Colonial religious painting school of Cuzco, Peru, produced by Indigenous and mestizo artists; embossed gold leaf, dense floral borders, flattened holy figures and Andean motifs enter Christian iconography.",
+    "cues": [
+      "embossed gold leaf",
+      "dense floral border",
+      "flattened frontal saint",
+      "Andean textile motif",
+      "rich red and gold",
+      "dark colonial varnish"
+    ],
+    "refs": [
+      "Diego Quispe Tito - The Last Judgment (17th c.)",
+      "Marcos Zapata - Last Supper (1753)",
+      "Anonymous - Cuzco school Virgin (18th c.)"
+    ],
+    "prompt": "cuzco school painting, embossed gold leaf, dense floral border, flattened saint, andean motif, rich red gold, colonial peruvian baroque",
+    "img_q": "Cuzco school painting Peru",
+    "wiki": "Cusco School",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "colonial",
+      "religious",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_peruvian_retablo",
+    "en": "Peruvian Retablo",
+    "zh": "秘鲁木盒圣龛",
+    "aliases": [
+      "Retablo ayacuchano",
+      "Cajón de san Marcos",
+      "Ayacucho retablo"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "American visual traditions",
+    "sub": "Andean portable shrine",
+    "era": "c.18th century-present",
+    "origin": "Ayacucho, Peru",
+    "def_zh": "安第斯木盒圣龛，双开门内以石膏泥塑彩绘人物分层布置；原为圣徒龛，20世纪后扩展为节庆、市场、灾难与政治场景的微缩世界。",
+    "def_en": "Andean wooden box shrine whose double doors open onto tiers of painted plaster figures; originally a saint niche, from the 20th century it expands into miniature festival, market, disaster and political scenes.",
+    "cues": [
+      "double-door wooden box",
+      "painted plaster figurine",
+      "tiered miniature scene",
+      "bright Andean colour",
+      "gold foil interior",
+      "folk narrative detail"
+    ],
+    "refs": [
+      "Joaquín López Antay - Retablo (1970s)",
+      "Anonymous - Ayacucho retablo (20th c.)",
+      "Anonymous - Cajón de San Marcos (19th c.)"
+    ],
+    "prompt": "peruvian retablo, wooden box shrine, painted plaster figures, tiered miniature scene, bright andean colour, gold interior, folk diorama",
+    "img_q": "Peruvian retablo Ayacucho",
+    "wiki": "",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "craft",
+      "devotional",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_inuit_printmaking",
+    "en": "Inuit Printmaking",
+    "zh": "因纽特版画",
+    "aliases": [
+      "Cape Dorset prints",
+      "Inuit art",
+      "Kinngait Studios"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "American visual traditions",
+    "sub": "Arctic Canadian print art",
+    "era": "c.1959-present",
+    "origin": "Cape Dorset (Kinngait), Canada",
+    "def_zh": "1959年加拿大金盖特（开普多塞特）工作室推动的因纽特版画运动；以石版、铜版与刻刀在石面上绘制，题材为动物精灵、萨满变形与极地生活，造型圆润、留白多。",
+    "def_en": "Inuit print movement launched at Cape Dorset (Kinngait) in 1959; stonecut, lithograph and engraving depict animal spirits, shamanic transformation and Arctic life in rounded forms with generous white space.",
+    "cues": [
+      "stonecut textured edge",
+      "bold black contour",
+      "rounded animal form",
+      "large white negative space",
+      "shamanic transformation",
+      "cool grey and ochre ink"
+    ],
+    "refs": [
+      "Kenojuak Ashevak - The Enchanted Owl (1960)",
+      "Pitseolak Ashoona - Untitled (1960s)",
+      "Anonymous - Cape Dorset print (1960s)"
+    ],
+    "prompt": "inuit print, stonecut texture, bold black contour, rounded animal, white negative space, shamanic transformation, arctic canadian graphic",
+    "img_q": "Kenojuak Ashevak Enchanted Owl print",
+    "wiki": "Inuit art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "print",
+      "arctic",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_ledger_art",
+    "en": "Ledger Art",
+    "zh": "账本画",
+    "aliases": [
+      "Plains ledger drawing",
+      "Ledger book art"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "American visual traditions",
+    "sub": "Plains Indigenous drawing",
+    "era": "c.1860-1930",
+    "origin": "Great Plains, United States",
+    "def_zh": "北美大平原原住民在被没收的账簿纸上用铅笔、蜡笔与水彩绘制的叙事画；以侧面人物、连续战功场景和空白账格并用，记录战争、仪式与监禁生活。",
+    "def_en": "Narrative drawing by Plains Indigenous artists on confiscated ledger paper, in pencil, crayon and watercolour; profile figures and continuous coup scenes share the page with the printed accounting grid, recording war, ceremony and imprisonment.",
+    "cues": [
+      "ruled ledger paper ground",
+      "profile figure with trailing feather",
+      "flat colour fill",
+      "continuous action sequence",
+      "blank space between scenes",
+      "crayon and pencil line"
+    ],
+    "refs": [
+      "Howling Wolf - Untitled ledger drawing (1870s)",
+      "Wohaw - Self-Portrait (1877)",
+      "Anonymous - Cheyenne ledger book (19th c.)"
+    ],
+    "prompt": "ledger art, ruled paper ground, profile figure with feather, flat colour, continuous action, blank space, crayon pencil drawing, plains indian",
+    "img_q": "Plains ledger art drawing",
+    "wiki": "Ledger art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "drawing",
+      "plains",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_gee_bend_quilts",
+    "en": "Gee's Bend Quilts",
+    "zh": "吉斯本德拼布",
+    "aliases": [
+      "Gee's Bend quilts",
+      "Boykin quilts"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "American visual traditions",
+    "sub": "Alabama quilt tradition",
+    "era": "c.1920s-present",
+    "origin": "Gee's Bend, Alabama",
+    "def_zh": "美国阿拉巴马州吉斯本德非裔社区妇女的拼布被，使用旧衣与工装布；以大胆几何块面、意外色差和不规则「即兴」构图著称，被视为抽象艺术。",
+    "def_en": "Quilts made by women in the Gee's Bend community of Alabama from worn clothing and work cloth; bold geometric blocks, unexpected colour clashes and irregular improvised composition are read as abstract art.",
+    "cues": [
+      "improvised geometric block",
+      "worn denim and corduroy",
+      "unexpected colour clash",
+      "irregular quilt line",
+      "large scale asymmetry",
+      "visible hand stitching"
+    ],
+    "refs": [
+      "Annie Mae Young - Work-clothes quilt (1970s)",
+      "Loretta Pettway - Medallion quilt (1960s)",
+      "Mary Lee Bendolph - Quilt (1990s)"
+    ],
+    "prompt": "gees bend quilt, improvised geometry, worn denim, colour clash, irregular line, large asymmetry, hand stitched, alabama textile",
+    "img_q": "Gee's Bend quilt Alabama",
+    "wiki": "",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "quilt",
+      "textile",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_brazilian_cordel",
+    "en": "Brazilian Cordel Woodcut",
+    "zh": "巴西科德尔木刻",
+    "aliases": [
+      "Literatura de cordel",
+      "Cordel woodcut",
+      "Xilogravura"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "American visual traditions",
+    "sub": "Northeastern Brazilian print",
+    "era": "c.1930s-present",
+    "origin": "Pernambuco, Brazil",
+    "def_zh": "巴西东北部廉价诗册「科德尔」的封面木刻，悬挂在集市绳上出售；以粗犷黑白刻线、夸张人物、骷髅与土匪形象构成强烈叙事封面。",
+    "def_en": "Woodcut covers for northeastern Brazilian chapbooks sold hanging from strings in markets; coarse black-and-white gouging, exaggerated figures, skeletons and bandit imagery make a punchy narrative cover.",
+    "cues": [
+      "black and white woodcut",
+      "coarse gouge line",
+      "exaggerated figure",
+      "skeleton and bandit motif",
+      "high contrast",
+      "small chapbook format"
+    ],
+    "refs": [
+      "J. Borges - Cordel cover (1970s)",
+      "Anonymous - Cordel woodcut cover (20th c.)",
+      "Anonymous - Literatura de cordel (1960s)"
+    ],
+    "prompt": "brazilian cordel woodcut, black and white, coarse gouge, exaggerated figure, skeleton bandit, high contrast, chapbook cover",
+    "img_q": "Brazilian cordel woodcut cover",
+    "wiki": "Cordel literature",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "print",
+      "folk",
+      "brazilian"
+    ]
+  },
+  {
+    "id": "a2_haitian_drapo",
+    "en": "Haitian Vodou Flag",
+    "zh": "海地伏都旗",
+    "aliases": [
+      "Drapo Vodou",
+      "Vodou banner",
+      "Sequined flag"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "American visual traditions",
+    "sub": "Haitian ritual textile",
+    "era": "c.19th century-present",
+    "origin": "Haiti",
+    "def_zh": "海地伏都教仪式用旗，在缎面或棉布上以亮片、珠子缝出神祇（lwa）符号与圣像；对称构图、金属闪光与密集缝珠形成强烈的祭坛视觉。",
+    "def_en": "Ritual flags of Haitian Vodou, sequins and beads sewn onto satin or cotton to depict lwa symbols and saint imagery; symmetrical composition, metallic sparkle and dense beading create an altar-facing visual.",
+    "cues": [
+      "sequin and bead fill",
+      "metallic sparkle",
+      "symmetrical emblem",
+      "satin ground",
+      "lwa symbol",
+      "dense stitched outline"
+    ],
+    "refs": [
+      "Myrlande Constant - Drapo (1990s)",
+      "Pierrot Barra - Vodou flag (1990s)",
+      "Anonymous - Drapo Vodou (20th c.)"
+    ],
+    "prompt": "haitian vodou flag, sequin bead fill, metallic sparkle, symmetrical emblem, satin ground, lwa symbol, stitched outline, ritual textile",
+    "img_q": "Haitian Vodou flag drapo",
+    "wiki": "",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ritual",
+      "textile",
+      "caribbean"
+    ]
+  },
+  {
+    "id": "a2_mexican_muralism",
+    "en": "Mexican Muralism",
+    "zh": "墨西哥壁画运动",
+    "aliases": [
+      "Muralismo",
+      "Mexican Renaissance"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "American visual traditions",
+    "sub": "Mexican public art",
+    "era": "c.1920-1950",
+    "origin": "Mexico",
+    "def_zh": "墨西哥革命后由政府资助的公共壁画运动，里维拉、奥罗斯科、西凯罗斯为代表；以巨幅墙面、夸张农民与工人形象、历史叙事叠置和社会主义寓言构成。",
+    "def_en": "State-sponsored public mural movement after the Mexican Revolution, led by Rivera, Orozco and Siqueiros; monumental walls, exaggerated peasant and worker bodies, layered historical narrative and socialist allegory.",
+    "cues": [
+      "monumental wall scale",
+      "exaggerated worker body",
+      "layered historical episode",
+      "earth red and ochre",
+      "political allegory",
+      "fresco matte surface"
+    ],
+    "refs": [
+      "Diego Rivera - Man at the Crossroads (1934)",
+      "José Clemente Orozco - The Epic of American Civilization (1934)",
+      "David Alfaro Siqueiros - Portrait of the Bourgeoisie (1939)"
+    ],
+    "prompt": "mexican muralism, monumental wall, exaggerated worker figure, layered history, earth red ochre, political allegory, matte fresco",
+    "img_q": "Diego Rivera Mexican mural",
+    "wiki": "Mexican muralism",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "mural",
+      "political",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_talavera_pottery",
+    "en": "Talavera Pottery",
+    "zh": "塔拉韦拉陶",
+    "aliases": [
+      "Talavera poblana",
+      "Puebla pottery",
+      "Majolica"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "American visual traditions",
+    "sub": "Mexican majolica",
+    "era": "c.16th century-present",
+    "origin": "Puebla, Mexico",
+    "def_zh": "墨西哥普埃布拉的锡釉彩陶，承西班牙与伊斯兰陶艺；以白釉底、钴蓝为主并辅黄绿红，绘缠枝花卉、动物与几何边饰，釉面光亮。",
+    "def_en": "Tin-glazed majolica of Puebla, Mexico, descended from Spanish and Islamic ceramics; a white glaze ground carries predominantly cobalt blue with yellow, green and red floral scrolls, animals and geometric borders.",
+    "cues": [
+      "white tin glaze",
+      "cobalt blue dominant",
+      "floral vine scroll",
+      "yellow green accent",
+      "glossy reflective surface",
+      "symmetrical plate layout"
+    ],
+    "refs": [
+      "Anonymous - Puebla talavera jar (18th c.)",
+      "Anonymous - Talavera plate (19th c.)",
+      "Anonymous - Talavera tile panel (18th c.)"
+    ],
+    "prompt": "talavera poblana pottery, white tin glaze, cobalt blue, floral vine scroll, yellow green accent, glossy surface, mexican majolica",
+    "img_q": "Talavera pottery Puebla",
+    "wiki": "Talavera (pottery)",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ceramic",
+      "majolica",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_aboriginal_dot_painting",
+    "en": "Aboriginal Dot Painting",
+    "zh": "原住民点画",
+    "aliases": [
+      "Dot painting",
+      "Western Desert art",
+      "Papunya dots"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Oceanian visual traditions",
+    "sub": "Australian Indigenous painting",
+    "era": "c.1971-present",
+    "origin": "Central Desert, Australia",
+    "def_zh": "澳大利亚西部沙漠原住民 acrylic 绘画，以密集圆点覆盖画面；点既是遮蔽神圣信息的屏障，也是地形与身体彩绘的转译，常配同心圆与路径符号。",
+    "def_en": "Australian Western Desert acrylic painting in which dense dots cover the surface; dots both veil restricted knowledge and translate body paint and terrain, combined with concentric circles and journey lines.",
+    "cues": [
+      "dense dot field",
+      "concentric circle waterhole",
+      "journey path line",
+      "earth ochre and bright acrylic",
+      "aerial map viewpoint",
+      "layered overpainting"
+    ],
+    "refs": [
+      "Clifford Possum Tjapaltjarri - Warlugulong (1977)",
+      "Anonymous - Yuendumu school doors (1984)",
+      "Emily Kame Kngwarreye - Untitled (1990s)"
+    ],
+    "prompt": "aboriginal dot painting, dense dot field, concentric circle, journey line, earth ochre and acrylic, aerial viewpoint, central desert",
+    "img_q": "Aboriginal dot painting Australia",
+    "wiki": "Australian Aboriginal dot painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "indigenous",
+      "painting",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_papunya_tula",
+    "en": "Papunya Tula",
+    "zh": "帕普尼亚图拉画派",
+    "aliases": [
+      "Papunya Tula Artists",
+      "Western Desert movement",
+      "Papunya board painting"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Oceanian visual traditions",
+    "sub": "Australian Desert painting movement",
+    "era": "1971-present",
+    "origin": "Papunya, Northern Territory",
+    "def_zh": "1971年由杰弗里·巴顿在帕普尼亚推动的原住民绘画运动，长者首次将沙画与身体彩绘图式移到画板；早期以圆形、U形与点构成，后发展为大尺度点阵。",
+    "def_en": "Painting movement begun at Papunya in 1971 when Geoffrey Bardon encouraged elders to transfer sand and body designs to board; early works use circles, U-shapes and dots before expanding into large-scale dot fields.",
+    "cues": [
+      "board or canvas ground",
+      "U-shape seated figure",
+      "concentric circle site",
+      "restricted motif veiled by dots",
+      "earth pigment palette",
+      "aerial ceremony map"
+    ],
+    "refs": [
+      "Kaapa Mbitjana Tjampitjinpa - Untitled (1971)",
+      "Geoffrey Bardon - Honey Ant Dreaming mural (1971)",
+      "Clifford Possum Tjapaltjarri - Warlugulong (1977)"
+    ],
+    "prompt": "papunya tula painting, board ground, U shape figure, concentric circle site, veiled motif, earth pigment, aerial ceremony map",
+    "img_q": "Papunya Tula painting 1971",
+    "wiki": "Papunya Tula",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "indigenous",
+      "movement",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_x_ray_style",
+    "en": "X-Ray Style",
+    "zh": "X光风格",
+    "aliases": [
+      "X-ray painting",
+      "Arnhem Land x-ray art"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Oceanian visual traditions",
+    "sub": "Arnhem Land rock art",
+    "era": "c.4000 BP-present",
+    "origin": "Arnhem Land, Australia",
+    "def_zh": "澳大利亚阿纳姆地岩画与树皮画传统，以轮廓线画出动物外形并显露其脊椎、内脏与猎物；内部分区填以交叉线、点与色块，呈解剖透视图。",
+    "def_en": "Rock and bark painting tradition of Arnhem Land that outlines an animal and reveals its spine, organs and stomach contents; internal compartments are filled with crosshatch, dots and colour blocks as an anatomical cutaway.",
+    "cues": [
+      "animal outline cutaway",
+      "visible spine and organs",
+      "crosshatch internal fill",
+      "ochre red yellow white",
+      "black contour",
+      "profile body full interior"
+    ],
+    "refs": [
+      "Anonymous - X-ray kangaroo, Arnhem Land (20th c.)",
+      "Anonymous - Barramundi x-ray bark painting (20th c.)",
+      "Anonymous - X-ray rock art, Ubirr (prehistoric, c.3000 BP)"
+    ],
+    "prompt": "x ray style aboriginal art, animal cutaway, visible spine organs, crosshatch fill, ochre red yellow, black contour, arnhem land",
+    "img_q": "Aboriginal x-ray art kangaroo",
+    "wiki": "X-ray style art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "indigenous",
+      "rock-art",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_maori_kowhaiwhai",
+    "en": "Kowhaiwhai",
+    "zh": "毛利卷曲纹样",
+    "aliases": [
+      "Kōwhaiwhai",
+      "Maori rafter pattern"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Oceanian visual traditions",
+    "sub": "Maori architectural painting",
+    "era": "c.18th century-present",
+    "origin": "New Zealand",
+    "def_zh": "毛利会堂屋椽上的卷曲植物纹样，红、白、黑三色绘制；以 koru 螺旋、分叉藤蔓与对称镜像构成，讲述祖先谱系与部落叙事。",
+    "def_en": "Curvilinear rafter painting in Maori meeting houses, in red, white and black; koru spirals, forked vines and mirrored symmetry encode ancestral genealogy and tribal narrative.",
+    "cues": [
+      "koru spiral",
+      "forked vine scroll",
+      "red white black palette",
+      "mirrored symmetry",
+      "rafter panel rhythm",
+      "flat painted wood"
+    ],
+    "refs": [
+      "Anonymous - Kowhaiwhai, Te Whare Runanga (1940)",
+      "Anonymous - Rafter painting, Mataatua (19th c.)",
+      "Anonymous - Kowhaiwhai panel (20th c.)"
+    ],
+    "prompt": "maori kowhaiwhai, koru spiral, forked vine, red white black, mirrored symmetry, painted rafter panel, new zealand maori",
+    "img_q": "Maori kowhaiwhai rafter pattern",
+    "wiki": "Kowhaiwhai",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "maori",
+      "pattern",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_maori_tamoko",
+    "en": "Tā Moko",
+    "zh": "毛利面部纹身",
+    "aliases": [
+      "Ta moko",
+      "Moko",
+      "Maori tattoo"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceanian visual traditions",
+    "sub": "Maori body marking",
+    "era": "pre-contact-present",
+    "origin": "New Zealand",
+    "def_zh": "毛利人的面部与身体刺青，以凿刀在皮肤上刻出凹槽而非针刺；螺旋与对称曲线贴合面部骨骼，既是身份谱系也是成年礼。",
+    "def_en": "Maori facial and body marking cut into the skin with a chisel rather than punctured; spirals and symmetrical curves follow the bone structure and encode descent and status.",
+    "cues": [
+      "chisel-cut grooved line",
+      "spiral on cheek and nose",
+      "symmetrical facial layout",
+      "blue-black pigment",
+      "skin contour following",
+      "dense curvilinear coverage"
+    ],
+    "refs": [
+      "Gottfried Lindauer - Tamati Waka Nene (1874)",
+      "Anonymous - Moko portrait (19th c.)",
+      "Anonymous - Ta moko facial pattern (19th c.)"
+    ],
+    "prompt": "maori ta moko, chisel grooved line, facial spiral, symmetrical layout, blue black pigment, skin contour, new zealand tattoo",
+    "img_q": "Maori moko facial tattoo portrait",
+    "wiki": "Tā moko",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "body-art",
+      "maori",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_sepik_art",
+    "en": "Sepik Art",
+    "zh": "塞皮克艺术",
+    "aliases": [
+      "Sepik River art",
+      "Iatmul art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceanian visual traditions",
+    "sub": "Papua New Guinean art",
+    "era": "c.19th century-present",
+    "origin": "Sepik River, Papua New Guinea",
+    "def_zh": "巴布亚新几内亚塞皮克河流域的雕刻与绘画，以祖先面具、鳄鱼形独木舟与 Haus Tambaran 立面为主；表面刻满旋涡纹，涂白、赭红与黑，强调长鼻与钩喙。",
+    "def_en": "Sculpture and painting of the Sepik River basin in Papua New Guinea, centred on ancestor masks, crocodile canoes and spirit-house facades; surfaces are incised with spirals and painted white, ochre and black, with long noses and hooked beaks.",
+    "cues": [
+      "long hooked nose",
+      "incised spiral surface",
+      "white ochre black paint",
+      "crocodile scale motif",
+      "ancestor mask symmetry",
+      "fibre and shell attachment"
+    ],
+    "refs": [
+      "Anonymous - Sepik ancestor mask (19th c.)",
+      "Anonymous - Iatmul crocodile spirit mask (20th c.)",
+      "Anonymous - Sepik shield (19th c.)"
+    ],
+    "prompt": "sepik river art, long hooked nose, incised spiral, white ochre black, crocodile motif, ancestor mask, papua new guinea carving",
+    "img_q": "Sepik mask Papua New Guinea",
+    "wiki": "Sepik",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "indigenous",
+      "sculpture",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_asmat_art",
+    "en": "Asmat Art",
+    "zh": "阿斯马特艺术",
+    "aliases": [
+      "Asmat carving",
+      "Asmat bisj"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceanian visual traditions",
+    "sub": "Papuan sculpture",
+    "era": "c.19th century-present",
+    "origin": "Asmat region, Papua, Indonesia",
+    "def_zh": "印尼巴布亚阿斯马特族的木雕，以 bisj 祖先柱、独木舟与盾牌为主；人物与螳螂形体纵向堆叠，表面刻细密旋纹并以石灰、赭石填色。",
+    "def_en": "Wood carving of the Asmat of Papuan Indonesia, notably bisj ancestor poles, canoes and shields; human and mantis forms stack vertically, incised with fine scrollwork and filled with lime and ochre.",
+    "cues": [
+      "vertical stacked figure",
+      "mantis head shape",
+      "fine incised scroll",
+      "lime white and ochre fill",
+      "phallic ancestor pole",
+      "dense horror vacui"
+    ],
+    "refs": [
+      "Anonymous - Asmat bisj pole (20th c.)",
+      "Anonymous - Asmat shield (19th c.)",
+      "Anonymous - Asmat ancestor figure (20th c.)"
+    ],
+    "prompt": "asmat carving, vertical stacked figures, mantis head, fine incised scroll, lime white ochre, ancestor pole, papuan sculpture",
+    "img_q": "Asmat bisj pole carving",
+    "wiki": "Asmat people",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "indigenous",
+      "sculpture",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_tapa_cloth",
+    "en": "Tapa Cloth",
+    "zh": "树皮布",
+    "aliases": [
+      "Masi",
+      "Ngatu",
+      "Kapa"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Oceanian visual traditions",
+    "sub": "Pacific barkcloth",
+    "era": "c.18th century-present",
+    "origin": "Fiji / Tonga / Samoa / Hawaii",
+    "def_zh": "太平洋岛屿以构树内皮捶打成薄片的树皮布，拼接后以染料手绘或印版压印；常见几何格网、菱形与植物纹，色为赭红、黑与米白。",
+    "def_en": "Pacific barkcloth beaten from paper-mulberry bast, joined into large sheets and hand-painted or stamped; geometric grids, diamonds and plant motifs appear in ochre, black and off-white.",
+    "cues": [
+      "beaten bark texture",
+      "grid and diamond motif",
+      "ochre black off-white",
+      "hand-painted repeat",
+      "large seamed sheet",
+      "matte fibrous surface"
+    ],
+    "refs": [
+      "Anonymous - Tongan ngatu (19th c.)",
+      "Anonymous - Fijian masi (20th c.)",
+      "Anonymous - Hawaiian kapa (19th c.)"
+    ],
+    "prompt": "tapa cloth, beaten bark texture, grid diamond motif, ochre black off white, hand painted repeat, large seamed sheet, pacific textile",
+    "img_q": "Tapa cloth Tonga ngatu",
+    "wiki": "Tapa cloth",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "barkcloth",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_tiwi_painting",
+    "en": "Tiwi Painting",
+    "zh": "蒂维绘画",
+    "aliases": [
+      "Tiwi art",
+      "Tiwi design",
+      "Tiwi ochre painting"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Oceanian visual traditions",
+    "sub": "Australian Tiwi art",
+    "era": "c.19th century-present",
+    "origin": "Tiwi Islands, Australia",
+    "def_zh": "澳大利亚蒂维群岛的绘画与身体彩绘，以密集点线、几何带与高对比色覆盖器物与画布；早期用于葬礼柱与仪式，20世纪后转为 acrylic 绘画。",
+    "def_en": "Painting and body design of the Tiwi Islands, Australia, covering objects and canvas with dense dotting, geometric bands and high contrast; once used on burial poles and ceremony, from the 20th century in acrylic.",
+    "cues": [
+      "dense dot and dash field",
+      "high contrast band",
+      "geometric stripe",
+      "ochre and acrylic colour",
+      "all-over no focal point",
+      "ceremonial object scale"
+    ],
+    "refs": [
+      "Anonymous - Tiwi burial pole (19th c.)",
+      "Kitty Kantilla - Untitled (1990s)",
+      "Anonymous - Tiwi body design (20th c.)"
+    ],
+    "prompt": "tiwi painting, dense dot and dash, high contrast band, geometric stripe, ochre acrylic, all over pattern, australian indigenous",
+    "img_q": "Tiwi art painting",
+    "wiki": "Tiwi people",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "indigenous",
+      "pattern",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_torres_strait_linocut",
+    "en": "Torres Strait Linocut",
+    "zh": "托雷斯海峡版画",
+    "aliases": [
+      "Torres Strait printmaking",
+      "Alick Tipoti style"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Oceanian visual traditions",
+    "sub": "Australian Islander printmaking",
+    "era": "c.1990s-present",
+    "origin": "Torres Strait Islands, Australia",
+    "def_zh": "托雷斯海峡岛民当代版画，以 linocut 为主；黑色底上刻出细密白线，描绘独木舟、海龟、儒艮与祖先面具，构图常为放射或对称的仪式性图案。",
+    "def_en": "Contemporary printmaking of the Torres Strait Islanders, mainly linocut; fine white lines cut from a black ground depict canoes, turtles, dugongs and ancestor masks in radiating or symmetrical ceremonial layout.",
+    "cues": [
+      "black linocut ground",
+      "fine white incised line",
+      "dugong and turtle motif",
+      "radiating ceremonial layout",
+      "high contrast",
+      "dense pattern fill"
+    ],
+    "refs": [
+      "Alick Tipoti - Dugong (1990s)",
+      "Dennis Nona - Untitled (1990s)",
+      "Anonymous - Torres Strait linocut (2000s)"
+    ],
+    "prompt": "torres strait linocut, black ground, fine white line, dugong turtle, radiating layout, high contrast, islander printmaking",
+    "img_q": "Torres Strait Islander linocut",
+    "wiki": "Torres Strait Islanders",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "print",
+      "indigenous",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_hawaiian_quilt",
+    "en": "Hawaiian Quilt",
+    "zh": "夏威夷拼布",
+    "aliases": [
+      "Kapa quilt",
+      "Hawaiian quilt",
+      "Appliqué quilt"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Oceanian visual traditions",
+    "sub": "Hawaiian textile art",
+    "era": "c.1820-present",
+    "origin": "Hawaii",
+    "def_zh": "夏威夷妇女19世纪起制作的贴布被，受传教士拼布影响但改用整幅底布；以单一植物母题对称展开、白色底上单色贴布，并以放射状绗缝线强调叶脉。",
+    "def_en": "Hawaiian appliqué quilts made from the 1820s, adapting missionary patchwork to a whole-cloth ground; a single plant motif expands symmetrically in one colour on white, with radiating quilt stitching echoing leaf veins.",
+    "cues": [
+      "single plant motif",
+      "bilateral symmetry",
+      "white whole-cloth ground",
+      "one-colour appliqué",
+      "radiant echo quilting",
+      "large empty field"
+    ],
+    "refs": [
+      "Anonymous - Hawaiian quilt (19th c.)",
+      "Anonymous - Breadfruit quilt pattern (20th c.)",
+      "Anonymous - Na Kihapai quilt (20th c.)"
+    ],
+    "prompt": "hawaiian quilt, single plant motif, bilateral symmetry, white ground, one colour applique, radiant quilting, textile",
+    "img_q": "Hawaiian quilt applique",
+    "wiki": "Hawaiian quilt",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "quilt",
+      "textile",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_malagan",
+    "en": "Malagan",
+    "zh": "马拉甘仪式雕刻",
+    "aliases": [
+      "Malanggan",
+      "New Ireland art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceanian visual traditions",
+    "sub": "New Ireland ritual art",
+    "era": "c.19th century-present",
+    "origin": "New Ireland, Papua New Guinea",
+    "def_zh": "巴布亚新几内亚新爱尔兰岛的丧葬仪式雕刻，包含面具、立柱与 frieze；以镂空木雕、黑白红彩绘和层层堆叠的鸟鱼人形构成，仪式结束后多被弃置。",
+    "def_en": "Funerary carvings of New Ireland, including masks, posts and friezes; openwork wood, black-white-red painting and stacked bird, fish and human forms are made for a ceremony and then abandoned.",
+    "cues": [
+      "openwork pierced carving",
+      "black white red paint",
+      "stacked bird fish figure",
+      "symmetrical vertical composition",
+      "shell eye inlay",
+      "ephemeral ceremonial use"
+    ],
+    "refs": [
+      "Anonymous - Malagan carving, New Ireland (19th c.)",
+      "Anonymous - Malagan mask (20th c.)",
+      "Anonymous - Malagan frieze (19th c.)"
+    ],
+    "prompt": "malagan new ireland carving, openwork wood, black white red, stacked bird fish figure, symmetrical vertical, shell inlay, ceremonial",
+    "img_q": "Malagan carving New Ireland",
+    "wiki": "Malagan",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ritual",
+      "sculpture",
+      "oceanian"
+    ]
+  },
+  {
+    "id": "a2_petrykivka",
+    "en": "Petrykivka Painting",
+    "zh": "佩特里基夫卡彩绘",
+    "aliases": [
+      "Petrykivka decorative painting",
+      "Петриківський розпис"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Folk, naive and self-taught",
+    "sub": "Ukrainian decorative painting",
+    "era": "c.18th century-present",
+    "origin": "Petrykivka, Ukraine",
+    "def_zh": "乌克兰第聂伯河畔佩特里基夫卡的墙面与器物彩绘，以猫尾笔点染；画面由卷曲花茎、浆果、火鸟与麦穗组成，白底上红绿黄对比，留白透气。",
+    "def_en": "Ukrainian wall and object painting from Petrykivka on the Dnieper, applied with a cat-hair brush; curling stems, berries, firebirds and wheat ears contrast red, green and yellow on white with airy reserve.",
+    "cues": [
+      "cat-hair brush dabs",
+      "curling floral stem",
+      "firebird motif",
+      "white ground with reserve",
+      "red green yellow contrast",
+      "symmetrical frieze band"
+    ],
+    "refs": [
+      "Anonymous - Petrykivka panel (20th c.)",
+      "Anonymous - Petrykivka chest (19th c.)",
+      "Anonymous - Petrykivka wall painting (20th c.)"
+    ],
+    "prompt": "petrykivka painting, brush dabs, curling floral stem, firebird, white ground, red green yellow, ukrainian decorative folk art",
+    "img_q": "Petrykivka painting Ukraine",
+    "wiki": "Petrykivka decorative painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "folk",
+      "decorative",
+      "ukrainian"
+    ]
+  },
+  {
+    "id": "a2_indian_truck_art",
+    "en": "South Asian Truck Art",
+    "zh": "南亚卡车彩绘",
+    "aliases": [
+      "Pakistani truck art",
+      "Jingle truck",
+      "Truck painting"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Folk, naive and self-taught",
+    "sub": "South Asian vehicle decoration",
+    "era": "c.1950s-present",
+    "origin": "Pakistan / India / Afghanistan",
+    "def_zh": "南亚货运卡车与巴士的整车彩绘装饰，以木雕、金属片、链条与灯光叠加；画面满布花卉、清真寺、眼睛、明星与诗句，色彩极饱和，边缘挂满流苏。",
+    "def_en": "Whole-vehicle decoration of South Asian trucks and buses, layering carved wood, metal appliqué, chains and lights; flowers, mosques, eyes, film stars and couplets fill every surface in saturated colour, hung with tassels.",
+    "cues": [
+      "saturated multicolour panel",
+      "floral and mosque motif",
+      "mirror and metal applique",
+      "fringed tassel edge",
+      "dense horror vacui",
+      "symmetrical vehicle front"
+    ],
+    "refs": [
+      "Haider Ali - Truck art (2010s)",
+      "Anonymous - Pakistani jingle truck (20th c.)",
+      "Anonymous - Indian truck painting (21st c.)"
+    ],
+    "prompt": "south asian truck art, saturated multicolour, floral mosque motif, mirror applique, tassel fringe, dense ornament, painted vehicle",
+    "img_q": "Pakistani truck art",
+    "wiki": "Truck art in South Asia",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "vernacular",
+      "contemporary",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_santos_carving",
+    "en": "Santos Carving",
+    "zh": "桑托斯圣像雕刻",
+    "aliases": [
+      "Santo",
+      "Bulto",
+      "New Mexican santero"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Folk, naive and self-taught",
+    "sub": "Hispano devotional carving",
+    "era": "c.18th-19th century",
+    "origin": "New Mexico",
+    "def_zh": "新墨西哥与科罗拉多河谷的民间圣像雕刻，由 santero 制作；以本地杨木雕出圣徒或基督，涂以石膏底和矿物色，面部简括、关节处常以木销连接。",
+    "def_en": "Folk devotional carving of New Mexico and the Upper Rio Grande, made by santeros; local aspen is shaped into saints or Christ, gessoed and painted in earth colours, with simplified faces and pinned joints.",
+    "cues": [
+      "carved aspen wood",
+      "gesso and earth pigment",
+      "simplified facial feature",
+      "pinned articulated joint",
+      "flat frontal saint",
+      "worn paint edge"
+    ],
+    "refs": [
+      "José Aragón - Santo (19th c.)",
+      "Anonymous - New Mexico bulto (19th c.)",
+      "Anonymous - Cristo crucificado, Chimayó (19th c.)"
+    ],
+    "prompt": "new mexico santo carving, aspen wood, gesso earth pigment, simplified face, flat frontal saint, worn paint, hispano devotional folk",
+    "img_q": "New Mexico santo bulto carving",
+    "wiki": "Santo (art)",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "carving",
+      "devotional",
+      "folk"
+    ]
+  },
+  {
+    "id": "a2_scrimshaw",
+    "en": "Scrimshaw",
+    "zh": "鲸牙刻绘",
+    "aliases": [
+      "Scrimshaw",
+      "Whale tooth engraving"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Folk, naive and self-taught",
+    "sub": "Maritime folk engraving",
+    "era": "c.1820-1880",
+    "origin": "Whaling ships, North Atlantic / Pacific",
+    "def_zh": "19世纪捕鲸船员在抹香鲸牙与鲸骨上刻画的工艺；以针尖划出细线，填入烟灰或墨，描绘船只、海战、妇女与故乡风景，表面保留象牙色。",
+    "def_en": "Craft of 19th-century whalers, who incised sperm-whale teeth and bone with a needle and rubbed soot or ink into the line; ships, sea battles, women and home scenes sit on the ivory surface.",
+    "cues": [
+      "ivory tooth surface",
+      "fine black incised line",
+      "nautical scene",
+      "hatched sky and sea",
+      "curved support distortion",
+      "polished patina"
+    ],
+    "refs": [
+      "Anonymous - Sperm whale tooth scrimshaw (19th c.)",
+      "Anonymous - Whaling scene scrimshaw (1840s)",
+      "Anonymous - Scrimshaw busk (1830s)"
+    ],
+    "prompt": "scrimshaw whale tooth, ivory surface, fine black incision, nautical scene, hatched sea, polished patina, maritime folk engraving",
+    "img_q": "Scrimshaw whale tooth engraving",
+    "wiki": "Scrimshaw",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "engraving",
+      "maritime",
+      "folk"
+    ]
+  },
+  {
+    "id": "a2_tramp_art",
+    "en": "Tramp Art",
+    "zh": "流浪汉刻木",
+    "aliases": [
+      "Tramp art",
+      "Notched wood craft"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Folk, naive and self-taught",
+    "sub": "American folk woodwork",
+    "era": "c.1870-1940",
+    "origin": "United States",
+    "def_zh": "美国19世纪末兴起的刻木工艺，以雪茄盒薄木片层层叠刻、错位粘合成塔状；表面呈锯齿阶梯与皇冠形，几何重复，常作镜框、盒与教堂模型。",
+    "def_en": "American notch-carving craft of the late 19th century, in which thin cigar-box wood is layered and offset into towers; stepped sawtooth and crown profiles repeat geometrically on frames, boxes and church models.",
+    "cues": [
+      "notched sawtooth edge",
+      "layered stepped pyramid",
+      "cigar box wood",
+      "crown and spire silhouette",
+      "geometric repetition",
+      "dark aged varnish"
+    ],
+    "refs": [
+      "Anonymous - Tramp art frame (late 19th c.)",
+      "Anonymous - Crown of thorns box (early 20th c.)",
+      "Anonymous - Tramp art church (1930s)"
+    ],
+    "prompt": "tramp art, notched sawtooth edge, layered stepped form, cigar box wood, crown silhouette, geometric repetition, dark varnish, folk carving",
+    "img_q": "Tramp art frame carving",
+    "wiki": "Tramp art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "carving",
+      "folk",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_yard_show",
+    "en": "Yard Show",
+    "zh": "庭院艺术环境",
+    "aliases": [
+      "Yard art",
+      "Folk art environment",
+      "Visionary environment"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Folk, naive and self-taught",
+    "sub": "American vernacular environment",
+    "era": "c.1920s-present",
+    "origin": "United States",
+    "def_zh": "美国自学者在自家院落、门廊与围栏上用废弃物、油漆、标牌与雕像构建的沉浸式视觉环境；以密集并置、强烈色彩和私人象征体系为特征。",
+    "def_en": "Immersive environments built by self-taught American artists in their yards, porches and fences from salvage, paint, signs and statues; dense juxtaposition, strong colour and a private symbolic system define them.",
+    "cues": [
+      "salvage assemblage",
+      "painted sign text",
+      "dense object clustering",
+      "strong primary colour",
+      "handmade figure statue",
+      "domestic scale environment"
+    ],
+    "refs": [
+      "Sam Rodia - Watts Towers (1921-1954)",
+      "Herbert Singleton - Yard show (1980s)",
+      "Anonymous - American yard show (20th c.)"
+    ],
+    "prompt": "yard show environment, salvage assemblage, painted sign, dense clustering, primary colour, handmade statue, vernacular american folk art",
+    "img_q": "American folk art yard show",
+    "wiki": "",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "environment",
+      "vernacular",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_roman_glass_icon",
+    "en": "Romanian Glass Icon",
+    "zh": "罗马尼亚玻璃圣像",
+    "aliases": [
+      "Transylvanian glass icon",
+      "Icoană pe sticlă"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Folk, naive and self-taught",
+    "sub": "Transylvanian folk icon",
+    "era": "c.18th-20th century",
+    "origin": "Transylvania, Romania",
+    "def_zh": "特兰西瓦尼亚农民画在玻璃背面的东正教圣像，由巡游画师制作；以反绘技法、粗黑轮廓、鲜明红蓝绿和金色装饰构成，人物平面、表情质朴。",
+    "def_en": "Orthodox icons painted on the reverse of glass by itinerant Transylvanian peasant painters; reverse painting, coarse black outline, bright red-blue-green and gold ornament produce flat, plain-spoken figures.",
+    "cues": [
+      "reverse glass painting",
+      "coarse black contour",
+      "bright red blue green",
+      "gold ornamental border",
+      "flat frontal saint",
+      "cracked glass glaze"
+    ],
+    "refs": [
+      "Anonymous - Romanian glass icon (19th c.)",
+      "Anonymous - Transylvanian glass icon (18th c.)",
+      "Anonymous - Nicula glass icon (19th c.)"
+    ],
+    "prompt": "romanian glass icon, reverse painting, coarse black contour, bright red blue green, gold border, flat frontal saint, transylvanian folk",
+    "img_q": "Romanian glass icon Transylvania",
+    "wiki": "",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "icon",
+      "folk",
+      "romanian"
+    ]
+  },
+  {
+    "id": "a2_pysanky",
+    "en": "Pysanky",
+    "zh": "乌克兰彩蛋",
+    "aliases": [
+      "Pysanka",
+      "Ukrainian Easter egg",
+      "Batik egg"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Folk, naive and self-taught",
+    "sub": "Ukrainian egg decoration",
+    "era": "traditional; documented 19th century",
+    "origin": "Ukraine",
+    "def_zh": "乌克兰以蜡防染法装饰的复活节彩蛋，用 kistka 笔写蜡、层层浸染；几何纹样有太阳、麦穗、生命树与无限带，色序由浅到深，最后除蜡显色。",
+    "def_en": "Ukrainian Easter eggs decorated by wax resist, drawing with a kistka stylus and dyeing in successive baths; sun, wheat, tree-of-life and meander motifs follow a light-to-dark colour sequence before the wax is melted off.",
+    "cues": [
+      "wax-resist fine line",
+      "geometric meander band",
+      "sun and wheat motif",
+      "layered dye saturation",
+      "egg curvature distortion",
+      "matte shell surface"
+    ],
+    "refs": [
+      "Anonymous - Ukrainian pysanka (19th c.)",
+      "Anonymous - Trypillian motif pysanka (20th c.)",
+      "Anonymous - Hutsul pysanka (19th c.)"
+    ],
+    "prompt": "ukrainian pysanky, wax resist line, geometric meander, sun wheat motif, layered dye, egg curvature, folk batik decoration",
+    "img_q": "Ukrainian pysanky Easter eggs",
+    "wiki": "Pysanky",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "folk",
+      "wax-resist",
+      "ukrainian"
+    ]
+  },
+  {
+    "id": "a2_wycinanki",
+    "en": "Wycinanki",
+    "zh": "波兰剪纸",
+    "aliases": [
+      "Wycinanka",
+      "Polish papercut",
+      "Kurpie wycinanka"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Folk, naive and self-taught",
+    "sub": "Polish papercut",
+    "era": "c.19th century-present",
+    "origin": "Poland (Kurpie, Łowicz)",
+    "def_zh": "波兰乡村以羊皮纸或彩纸剪出的窗饰与装饰，多用对称折叠剪法；库尔皮派以单色红或绿剪出公鸡、树与星，罗维奇派则叠色多层、轮廓繁复。",
+    "def_en": "Polish rural papercut decorations, usually cut from folded paper for windows and interiors; Kurpie examples are single-colour red or green roosters, trees and stars, while Łowicz work layers several colours in ornate silhouette.",
+    "cues": [
+      "folded symmetry",
+      "rooster and tree motif",
+      "single red or green sheet",
+      "layered multicolour silhouette",
+      "dense zigzag border",
+      "scissors-cut edge"
+    ],
+    "refs": [
+      "Anonymous - Kurpie wycinanka (19th c.)",
+      "Anonymous - Polish wycinanki rooster (20th c.)",
+      "Anonymous - Łowicz wycinanka (20th c.)"
+    ],
+    "prompt": "polish wycinanki papercut, folded symmetry, rooster tree motif, red green sheet, layered silhouette, zigzag border, folk paper craft",
+    "img_q": "Polish wycinanki papercut",
+    "wiki": "Wycinanki",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "papercut",
+      "folk",
+      "polish"
+    ]
+  },
+  {
+    "id": "a2_arbol_de_la_vida",
+    "en": "Tree of Life Candelabra",
+    "zh": "生命之树烛台",
+    "aliases": [
+      "Árbol de la vida",
+      "Metepec tree of life",
+      "Clay candelabra"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Folk, naive and self-taught",
+    "sub": "Mexican ceramic folk art",
+    "era": "c.18th century-present",
+    "origin": "Metepec, Mexico",
+    "def_zh": "墨西哥梅特佩克的泥塑「生命之树」，以手工捏塑的亚当夏娃、花果、鸟兽与骷髅层层附着于烛台树形；未上釉彩绘，色彩浓烈、结构繁密。",
+    "def_en": "Metepec clay 'tree of life' candelabra, built by hand-applying Adam and Eve, flowers, birds and skulls to a branching tree form; painted in bright unglazed colour with dense, clustering structure.",
+    "cues": [
+      "hand-modelled clay figure",
+      "branching tree armature",
+      "unglazed bright paint",
+      "Adam and Eve motif",
+      "dense applied ornament",
+      "candelabra silhouette"
+    ],
+    "refs": [
+      "Anonymous - Tree of Life candelabra, Metepec (20th c.)",
+      "Anonymous - Metepec arbol de la vida (19th c.)",
+      "Anonymous - Tree of Life with skulls (20th c.)"
+    ],
+    "prompt": "mexican tree of life candelabra, hand modelled clay, branching armature, bright unglazed paint, adam and eve, dense ornament, metepec",
+    "img_q": "Metepec tree of life clay",
+    "wiki": "Tree of Life (Mexican pottery)",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ceramic",
+      "folk",
+      "mexican"
+    ]
+  }
+]

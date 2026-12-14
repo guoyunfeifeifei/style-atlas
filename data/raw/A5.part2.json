@@ -1,0 +1,2079 @@
+[
+  {
+    "id": "a5_poster_illustration",
+    "en": "Poster Illustration",
+    "zh": "海报插画",
+    "aliases": [
+      "Lithographic poster art",
+      "Affiche illustrée"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Large-format commercial art",
+    "era": "c.1860-present",
+    "origin": "France / Europe",
+    "def_zh": "为剧场、商品与展览创作的大幅石印海报插画，以远距可读的平面色块、夸张姿态与装饰性文字为特征，19世纪末巴黎成为其黄金舞台。",
+    "def_en": "Large-format lithographic poster illustration for theatre, products and exhibitions, built for distance reading with flat colour masses, stylised gesture and integrated lettering; late-19th-century Paris was its golden stage.",
+    "cues": [
+      "flat distance-readable colour",
+      "stylised dancing gesture",
+      "integrated hand lettering",
+      "decorative border frame",
+      "large empty colour field"
+    ],
+    "refs": [
+      "Jules Chéret - Folies Bergère posters (1870s-90s)",
+      "Henri de Toulouse-Lautrec - Moulin Rouge: La Goulue (1891)",
+      "Ludwig Hohlwein - menswear posters (1910s)"
+    ],
+    "prompt": "poster illustration, flat distance readable colour, stylised gesture, integrated hand lettering, decorative border, large colour field, vintage lithograph",
+    "img_q": "vintage French poster illustration",
+    "wiki": "Poster",
+    "related": [
+      "art_nouveau_poster",
+      "advertising_illustration",
+      "chromolithography"
+    ],
+    "tags": [
+      "illustration",
+      "poster",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a5_persian_miniature",
+    "en": "Persian Miniature",
+    "zh": "波斯细密画",
+    "aliases": [
+      "Persian miniature painting",
+      "Negargari"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Illustration genres",
+    "sub": "Persianate manuscript painting",
+    "era": "c.1300-1700",
+    "origin": "Iran / Central Asia",
+    "def_zh": "波斯与波斯语文化圈的手抄本细密画，以平面俯瞰式构图、金色天空、程式化人物与精细书法边框描绘史诗、宫廷与爱情场景。",
+    "def_en": "Manuscript miniature painting of Iran and the Persianate world, using flat aerial composition, golden skies, stylised figures and fine calligraphic borders to depict epic, courtly and romantic scenes.",
+    "cues": [
+      "flat aerial viewpoint",
+      "gold leaf sky",
+      "stylised profile figure",
+      "ornate calligraphic border",
+      "carpet-like garden pattern"
+    ],
+    "refs": [
+      "Kamāl al-Dīn Behzād - The Seduction of Yusuf (1488)",
+      "Sultan Muhammad - Shahnameh of Shah Tahmasp (1520s)",
+      "Reza Abbasi - single-sheet paintings (1600s)"
+    ],
+    "prompt": "persian miniature, flat aerial viewpoint, gold leaf sky, stylised profile figure, ornate calligraphic border, carpet garden pattern, safavid",
+    "img_q": "Persian miniature painting",
+    "wiki": "Persian miniature",
+    "related": [
+      "mughal_miniature",
+      "ottoman_miniature",
+      "rajasthani_miniature"
+    ],
+    "tags": [
+      "illustration",
+      "iran",
+      "manuscript"
+    ]
+  },
+  {
+    "id": "a5_mughal_miniature",
+    "en": "Mughal Miniature",
+    "zh": "莫卧儿细密画",
+    "aliases": [
+      "Mughal painting",
+      "Mughal manuscript illustration"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Illustration genres",
+    "sub": "South Asian court painting",
+    "era": "c.1550-1850",
+    "origin": "India (Mughal Empire)",
+    "def_zh": "莫卧儿宫廷工坊的手抄本与单页绘画，融合波斯平面传统与欧洲透视、明暗和肖像写实，以精细笔触、金箔与自然观察著称。",
+    "def_en": "Manuscript and album painting from Mughal court workshops, fusing Persian flat tradition with European perspective, shading and portrait naturalism, noted for minute brushwork, gold and empirical observation.",
+    "cues": [
+      "naturalistic imperial portrait",
+      "European perspective depth",
+      "minute brush detail",
+      "gold leaf halo",
+      "lush garden backdrop"
+    ],
+    "refs": [
+      "Basawan - Akbarnama illustrations (1590s)",
+      "Abu'l-Hasan - Jahangir and Shah Abbas (1618)",
+      "Ustad Mansur - dodo study (1620s)"
+    ],
+    "prompt": "mughal miniature, naturalistic imperial portrait, european perspective, minute brush detail, gold halo, lush garden, indian court painting",
+    "img_q": "Mughal miniature painting",
+    "wiki": "Mughal painting",
+    "related": [
+      "persian_miniature",
+      "rajasthani_miniature"
+    ],
+    "tags": [
+      "illustration",
+      "india",
+      "manuscript"
+    ]
+  },
+  {
+    "id": "a5_ottoman_miniature",
+    "en": "Ottoman Miniature",
+    "zh": "奥斯曼细密画",
+    "aliases": [
+      "Ottoman painting",
+      "Turkish miniature"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Illustration genres",
+    "sub": "Ottoman court manuscript art",
+    "era": "c.1450-1800",
+    "origin": "Turkey (Ottoman Empire)",
+    "def_zh": "奥斯曼宫廷画坊的手抄本插图，以扁平叙事、鲜明色块、saz 风格卷叶与程式化人物记录苏丹功业、节庆与史诗，较少使用透视。",
+    "def_en": "Ottoman court workshop manuscript illustration using flat narration, bright colour blocks, saz-style curling leaves and stylised figures to record sultanic deeds, festivals and epic, largely without perspective.",
+    "cues": [
+      "flat narrative strip",
+      "saz curling leaf motif",
+      "bright coral turquoise",
+      "stylised turbaned figure",
+      "gold-framed court scene"
+    ],
+    "refs": [
+      "Shah Quli - saz-style drawings (1520s)",
+      "Nakkaş Osman - Surname-i Hümayun (1582)",
+      "Levni - Surname festival paintings (1720s)"
+    ],
+    "prompt": "ottoman miniature, flat narrative, saz curling leaf, bright coral turquoise, turbaned figure, gold frame, court festival manuscript",
+    "img_q": "Ottoman miniature painting",
+    "wiki": "Ottoman miniature",
+    "related": [
+      "persian_miniature",
+      "mughal_miniature"
+    ],
+    "tags": [
+      "illustration",
+      "turkey",
+      "manuscript"
+    ]
+  },
+  {
+    "id": "a5_tibetan_thangka",
+    "en": "Tibetan Thangka",
+    "zh": "藏传唐卡",
+    "aliases": [
+      "Thangka",
+      "Tangka"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Illustration genres",
+    "sub": "Himalayan devotional scroll painting",
+    "era": "c.1100-present",
+    "origin": "Tibet / Himalayas",
+    "def_zh": "藏传佛教的卷轴画，以矿物颜料在棉布上绘制坛城、佛像与护法，构图对称、色彩浓烈、金线勾边，兼具修行观想与仪式功能。",
+    "def_en": "Tibetan Buddhist scroll painting on cotton using mineral pigments for mandalas, Buddhas and protectors, with symmetrical composition, intense colour and gold outlining, serving both visualisation practice and ritual.",
+    "cues": [
+      "symmetrical mandala composition",
+      "mineral pigment intensity",
+      "gold outline detail",
+      "wrathful deity iconography",
+      "silk brocade mount"
+    ],
+    "refs": [
+      "Tibetan thangka of Vajrabhairava (18th century)",
+      "Tibetan sand mandala (traditional)",
+      "Rubin Museum thangka collection (14th-19th century)"
+    ],
+    "prompt": "tibetan thangka, symmetrical mandala, mineral pigment intensity, gold outline, wrathful deity, silk brocade mount, himalayan buddhist painting",
+    "img_q": "Tibetan thangka painting",
+    "wiki": "Thangka",
+    "related": [
+      "sand_art",
+      "byzantine_icon",
+      "persian_miniature"
+    ],
+    "tags": [
+      "illustration",
+      "tibet",
+      "sacred"
+    ]
+  },
+  {
+    "id": "a5_byzantine_icon",
+    "en": "Byzantine Icon",
+    "zh": "拜占庭圣像",
+    "aliases": [
+      "Byzantine icon painting",
+      "Orthodox icon"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Illustration genres",
+    "sub": "Eastern Orthodox devotional painting",
+    "era": "c.500-1453 (continuing)",
+    "origin": "Byzantium / Greece / Balkans",
+    "def_zh": "拜占庭与东正教传统的木板圣像画，以金底、蛋彩、正面构图、反透视与程式化面容表现基督、圣母与圣徒，强调神圣临在而非写实。",
+    "def_en": "Wood-panel devotional painting of the Byzantine and Orthodox tradition, using gold ground, egg tempera, frontal composition, reverse perspective and stylised faces for Christ, the Virgin and saints, stressing sacred presence over realism.",
+    "cues": [
+      "gold leaf ground",
+      "frontal elongated figure",
+      "reverse perspective",
+      "almond-shaped stylised eye",
+      "egg tempera earth colour"
+    ],
+    "refs": [
+      "Christ Pantocrator - Saint Catherine's Monastery (6th century)",
+      "Theotokos of Vladimir (12th century)",
+      "Andrei Rublev - Trinity (1411)"
+    ],
+    "prompt": "byzantine icon, gold leaf ground, frontal elongated figure, reverse perspective, almond eye, egg tempera, orthodox sacred painting",
+    "img_q": "Byzantine icon gold",
+    "wiki": "Byzantine art",
+    "related": [
+      "russian_icon_painting",
+      "tibetan_thangka"
+    ],
+    "tags": [
+      "illustration",
+      "byzantium",
+      "sacred"
+    ]
+  },
+  {
+    "id": "a5_russian_icon_painting",
+    "en": "Russian Icon Painting",
+    "zh": "俄罗斯圣像画",
+    "aliases": [
+      "Russian icon",
+      "Novgorod icon"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Illustration genres",
+    "sub": "Russian Orthodox devotional art",
+    "era": "c.1100-1700",
+    "origin": "Russia",
+    "def_zh": "俄罗斯东正教圣像传统，承拜占庭金底与蛋彩，却发展出更温暖的朱红、柔和的形体与深邃的精神性，鲁布廖夫与狄奥尼西为代表。",
+    "def_en": "Russian Orthodox icon tradition inheriting Byzantine gold ground and egg tempera but developing warmer vermilion, softer modelling and deeper spirituality, exemplified by Rublev and Dionysius.",
+    "cues": [
+      "warm vermilion red",
+      "gold ground",
+      "soft rounded figure",
+      "egg tempera crackle",
+      "Russian inscription border"
+    ],
+    "refs": [
+      "Andrei Rublev - Trinity (1411)",
+      "Dionysius - Crucifixion (1500)",
+      "Theotokos of Vladimir (12th century)"
+    ],
+    "prompt": "russian icon painting, warm vermilion, gold ground, soft rounded figure, egg tempera crackle, inscription border, orthodox devotional art",
+    "img_q": "Russian icon Rublev Trinity",
+    "wiki": "Russian icons",
+    "related": [
+      "byzantine_icon",
+      "tibetan_thangka"
+    ],
+    "tags": [
+      "illustration",
+      "russia",
+      "sacred"
+    ]
+  },
+  {
+    "id": "a5_rinpa_school",
+    "en": "Rinpa School",
+    "zh": "琳派",
+    "aliases": [
+      "Rinpa",
+      "Kōrin school"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "Illustration genres",
+    "sub": "Japanese decorative painting",
+    "era": "c.1600-1850",
+    "origin": "Japan (Kyoto / Edo)",
+    "def_zh": "江户时代日本装饰画派，以金箔背景、大胆裁切构图、tarashikomi 滴墨渗化与四季花木母题著称，强调设计与工艺的结合。",
+    "def_en": "Edo-period Japanese decorative school known for gold-leaf grounds, bold cropped composition, tarashikomi ink pooling and seasonal flower motifs, emphasising design and craft over narrative.",
+    "cues": [
+      "gold leaf background",
+      "bold cropped composition",
+      "tarashikomi ink bloom",
+      "seasonal flower motif",
+      "flat decorative rhythm"
+    ],
+    "refs": [
+      "Tawaraya Sōtatsu - Wind God and Thunder God (17th century)",
+      "Ogata Kōrin - Irises (c.1710)",
+      "Sakai Hōitsu - Flowering Plants of Summer and Autumn (1820s)"
+    ],
+    "prompt": "rinpa school, gold leaf background, bold cropped composition, tarashikomi ink bloom, seasonal flower motif, flat decorative rhythm, japanese",
+    "img_q": "Rinpa Korin irises screen",
+    "wiki": "Rinpa school",
+    "related": [
+      "ukiyo_e_woodblock",
+      "art_nouveau"
+    ],
+    "tags": [
+      "illustration",
+      "japan",
+      "decorative"
+    ]
+  },
+  {
+    "id": "a5_gongbi",
+    "en": "Gongbi",
+    "zh": "工笔",
+    "aliases": [
+      "Gongbi painting",
+      "Meticulous brush"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Chinese fine-line court painting",
+    "era": "c.600-present",
+    "origin": "China",
+    "def_zh": "中国画工整细致的画法，以极细墨线勾勒轮廓、层层矿物色渲染，多用于宫廷人物、花鸟与叙事长卷，讲究法度与装饰性。",
+    "def_en": "Meticulous Chinese painting method outlining forms with extremely fine ink lines and building colour in layered mineral washes, used for court figures, birds-and-flowers and narrative handscrolls with rule-bound decorative finish.",
+    "cues": [
+      "hair-fine contour line",
+      "layered mineral colour wash",
+      "flat silk ground",
+      "ornate costume pattern",
+      "precise symmetrical detail"
+    ],
+    "refs": [
+      "Gu Hongzhong - Night Revels of Han Xizai (10th century)",
+      "Emperor Huizong - Court Ladies Preparing Newly Woven Silk (12th century)",
+      "Qiu Ying - Spring Morning in the Han Palace (16th century)"
+    ],
+    "prompt": "gongbi painting, hair fine contour, layered mineral colour, flat silk ground, ornate costume, precise detail, chinese court painting",
+    "img_q": "gongbi Chinese painting",
+    "wiki": "Gongbi",
+    "related": [
+      "xieyi",
+      "persian_miniature",
+      "ukiyo_e_woodblock"
+    ],
+    "tags": [
+      "illustration",
+      "china",
+      "court"
+    ]
+  },
+  {
+    "id": "a5_xieyi",
+    "en": "Xieyi",
+    "zh": "写意",
+    "aliases": [
+      "Xieyi painting",
+      "Freehand ink"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Chinese expressive ink painting",
+    "era": "c.1000-present",
+    "origin": "China",
+    "def_zh": "中国画写意画法，以简练奔放的笔墨直取对象神韵，留白与书法性笔触高于形似，梁楷、徐渭与齐白石为其代表。",
+    "def_en": "Expressive Chinese ink painting that captures the spirit of a subject with abbreviated, unrestrained brushwork, valuing reserved white and calligraphic stroke over likeness, exemplified by Liang Kai, Xu Wei and Qi Baishi.",
+    "cues": [
+      "single loaded ink brushstroke",
+      "vast reserved white paper",
+      "calligraphic rhythm",
+      "wet ink bleed",
+      "abbreviated form"
+    ],
+    "refs": [
+      "Liang Kai - Six Persimmons (13th century)",
+      "Xu Wei - Grapes (16th century)",
+      "Qi Baishi - ink shrimp (20th century)"
+    ],
+    "prompt": "xieyi ink painting, single loaded brushstroke, vast white paper, calligraphic rhythm, wet ink bleed, abbreviated form, chinese freehand",
+    "img_q": "xieyi Chinese ink painting",
+    "wiki": "Xieyi",
+    "related": [
+      "gongbi",
+      "ink_line_illustration",
+      "rinpa_school"
+    ],
+    "tags": [
+      "illustration",
+      "china",
+      "ink"
+    ]
+  },
+  {
+    "id": "a5_kalighat_painting",
+    "en": "Kalighat Painting",
+    "zh": "卡利加特画",
+    "aliases": [
+      "Kalighat pat",
+      "Calcutta pat painting"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "Illustration genres",
+    "sub": "Bengali urban folk painting",
+    "era": "c.1830-1930",
+    "origin": "India (Calcutta)",
+    "def_zh": "19世纪加尔各答卡利加特神庙周边出售的民间水彩画，以迅捷粗放的轮廓线、平涂亮色与印度教神祇、妓女、社会讽刺题材为特征。",
+    "def_en": "Folk watercolour paintings sold around Calcutta's Kalighat temple in the 19th century, marked by swift bold contours, flat bright colour and subjects ranging from Hindu deities to courtesans and social satire.",
+    "cues": [
+      "swift bold contour",
+      "flat bright watercolour",
+      "large almond eye",
+      "religious or satirical subject",
+      "plain paper ground"
+    ],
+    "refs": [
+      "Kalighat painting of Durga (19th century)",
+      "Kalighat cat with fish painting (19th century)",
+      "Kalighat pat paintings (1860s-1930s)"
+    ],
+    "prompt": "kalighat painting, swift bold contour, flat bright watercolour, large almond eye, hindu deity, plain paper, bengal folk art",
+    "img_q": "Kalighat painting Calcutta folk art",
+    "wiki": "Kalighat painting",
+    "related": [
+      "rajasthani_miniature",
+      "ukiyo_e_woodblock"
+    ],
+    "tags": [
+      "illustration",
+      "india",
+      "folk"
+    ]
+  },
+  {
+    "id": "a5_rajasthani_miniature",
+    "en": "Rajasthani Miniature",
+    "zh": "拉贾斯坦细密画",
+    "aliases": [
+      "Rajput painting",
+      "Rajasthani painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Illustration genres",
+    "sub": "Rajput court painting",
+    "era": "c.1600-1900",
+    "origin": "India (Rajasthan)",
+    "def_zh": "印度拉贾斯坦各土邦的宫廷细密画，以高饱和平涂、侧面人物、装饰性自然与克里希纳、拉达的爱情及史诗题材为特征。",
+    "def_en": "Court miniature painting of the Rajput states of Rajasthan, using saturated flat colour, profile figures, decorative nature and themes of Krishna, Radha and epic romance.",
+    "cues": [
+      "saturated flat colour",
+      "profile figure",
+      "decorative lotus pond",
+      "gold ornament detail",
+      "monsoon cloud motif"
+    ],
+    "refs": [
+      "Mewar Ramayana (1649)",
+      "Kishangarh - Bani Thani (c.1750)",
+      "Bundi - Rasikapriya illustrations (17th century)"
+    ],
+    "prompt": "rajasthani miniature, saturated flat colour, profile figure, lotus pond, gold ornament, monsoon cloud, rajput court painting",
+    "img_q": "Rajput miniature painting",
+    "wiki": "Rajput painting",
+    "related": [
+      "mughal_miniature",
+      "persian_miniature",
+      "kalighat_painting"
+    ],
+    "tags": [
+      "illustration",
+      "india",
+      "court"
+    ]
+  },
+  {
+    "id": "a5_batik",
+    "en": "Batik",
+    "zh": "蜡染",
+    "aliases": [
+      "Wax-resist dyeing",
+      "Batik tulis"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Wax-resist textile patterning",
+    "era": "c.1500-present (Javanese court)",
+    "origin": "Indonesia (Java)",
+    "def_zh": "用热蜡在棉布上描画防染图案、再浸染去蜡的印尼传统工艺，蜡裂产生细碎冰裂纹，色多为靛蓝、苏木棕与米白，纹样含身份与仪式含义。",
+    "def_en": "Indonesian wax-resist textile craft: draw patterns in hot wax on cotton, dye, then remove the wax; wax cracks leave fine marbling, with indigo, soga brown and cream prevailing and motifs carrying status and ritual meaning.",
+    "cues": [
+      "wax crackle marbling",
+      "indigo and soga brown",
+      "repeating organic motif",
+      "hand-drawn canting line",
+      "cream negative ground"
+    ],
+    "refs": [
+      "Javanese batik sarong (19th century)",
+      "Pekalongan batik (20th century)",
+      "UNESCO recognition of Indonesian batik (2009)"
+    ],
+    "prompt": "batik textile, wax crackle marbling, indigo soga brown, repeating organic motif, hand drawn canting line, cream ground, javanese pattern",
+    "img_q": "Javanese batik textile",
+    "wiki": "Batik",
+    "related": [
+      "pattern_design",
+      "surface_pattern"
+    ],
+    "tags": [
+      "craft",
+      "indonesia",
+      "textile"
+    ]
+  },
+  {
+    "id": "a5_aboriginal_australian_dot_painting",
+    "en": "Aboriginal Australian Dot Painting",
+    "zh": "澳洲原住民点画",
+    "aliases": [
+      "Papunya dot painting",
+      "Aboriginal dot art"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Illustration genres",
+    "sub": "Western Desert acrylic painting",
+    "era": "c.1971-present",
+    "origin": "Australia (Papunya)",
+    "def_zh": "1971年始于澳洲西部沙漠 Papunya 社区的原住民 acrylic 绘画，以密集圆点、同心圆与蜿蜒路径编码梦境、水源与土地，色彩从赭石扩展到明亮丙烯。",
+    "def_en": "Aboriginal acrylic painting that began at Papunya in Australia's Western Desert in 1971, encoding Dreaming, water and country in dense dots, concentric circles and meandering paths, with palettes expanding from ochre to bright acrylic.",
+    "cues": [
+      "dense dot infill",
+      "concentric circle motif",
+      "aerial map-like composition",
+      "ochre or bright acrylic",
+      "meandering path line"
+    ],
+    "refs": [
+      "Clifford Possum Tjapaltjarri - Warlugulong (1977)",
+      "Emily Kame Kngwarreye - Untitled (1990s)",
+      "Papunya Tula artists (1971-)"
+    ],
+    "prompt": "aboriginal dot painting, dense dot infill, concentric circles, aerial map composition, ochre acrylic, meandering path, western desert",
+    "img_q": "Aboriginal dot painting Papunya",
+    "wiki": "Papunya Tula",
+    "related": [
+      "sand_art",
+      "pattern_design"
+    ],
+    "tags": [
+      "illustration",
+      "australia",
+      "indigenous"
+    ]
+  },
+  {
+    "id": "a5_ethiopian_manuscript_illumination",
+    "en": "Ethiopian Manuscript Illumination",
+    "zh": "埃塞俄比亚手抄本插图",
+    "aliases": [
+      "Ethiopian illumination",
+      "Ge'ez manuscript art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Illustration genres",
+    "sub": "Horn of Africa Christian book art",
+    "era": "c.500-1800",
+    "origin": "Ethiopia",
+    "def_zh": "埃塞俄比亚正教手抄本的插图传统，以鲜明蛋彩、正面大眼人物、几何边框与 Ge'ez 文字为特征，早期加里马福音书可见晚期古典影响。",
+    "def_en": "Illumination tradition of Ethiopian Orthodox manuscripts, using vivid egg tempera, frontal figures with large eyes, geometric frames and Ge'ez script; the early Garima Gospels show late-antique influence.",
+    "cues": [
+      "frontal figure with large eyes",
+      "vivid flat egg tempera",
+      "geometric interlace border",
+      "Ge'ez script column",
+      "parchment warm ground"
+    ],
+    "refs": [
+      "Garima Gospels (6th century)",
+      "Ethiopian Miracles of Mary manuscript (17th century)",
+      "Lake Tana monastery manuscripts (18th century)"
+    ],
+    "prompt": "ethiopian manuscript illumination, frontal figure, large eyes, vivid egg tempera, geometric interlace border, geez script, parchment ground",
+    "img_q": "Ethiopian manuscript illumination",
+    "wiki": "Ethiopian art",
+    "related": [
+      "byzantine_icon",
+      "persian_miniature"
+    ],
+    "tags": [
+      "illustration",
+      "ethiopia",
+      "manuscript"
+    ]
+  },
+  {
+    "id": "a5_airbrush_illustration",
+    "en": "Airbrush Illustration",
+    "zh": "喷笔插画",
+    "aliases": [
+      "Airbrush art",
+      "Aerograph"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Compressed-air pigment spraying",
+    "era": "c.1890-present",
+    "origin": "USA / Europe",
+    "def_zh": "用压缩空气将颜料雾化喷涂的绘画技法，可产生无笔触的连续渐变、光滑皮肤与金属高光，20世纪中期成为广告、汽车与海报插画的主流。",
+    "def_en": "Painting technique atomising pigment with compressed air to produce brushstroke-free continuous gradients, flawless skin and metallic highlights; mainstream for mid-20th-century advertising, automotive and poster illustration.",
+    "cues": [
+      "seamless gradient",
+      "no visible brushstroke",
+      "glossy skin highlight",
+      "chrome metallic sheen",
+      "soft edge falloff"
+    ],
+    "refs": [
+      "George Petty - airbrushed Petty Girl (1930s)",
+      "Alberto Vargas - airbrushed pin-ups (1940s)",
+      "Hajime Sorayama - airbrush chrome (1980s)"
+    ],
+    "prompt": "airbrush illustration, seamless gradient, no brushstroke, glossy skin highlight, chrome metallic sheen, soft edge falloff, retro commercial",
+    "img_q": "airbrush illustration pin-up",
+    "wiki": "Airbrush",
+    "related": [
+      "pin_up_illustration",
+      "advertising_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "technique",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a5_vector_illustration",
+    "en": "Vector Illustration",
+    "zh": "矢量插画",
+    "aliases": [
+      "Vector art",
+      "Flat vector illustration"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Mathematical curve-based digital art",
+    "era": "c.1985-present",
+    "origin": "USA / Europe",
+    "def_zh": "以贝塞尔曲线与色块在软件中构建、可无限缩放的数字插画，视觉上边缘锐利、色块平净，2010年代形成企业扁平插画与编辑插画的通用语言。",
+    "def_en": "Digital illustration built from Bézier curves and colour shapes in software, infinitely scalable with razor-clean edges and flat fills; became the common language of corporate and editorial illustration in the 2010s.",
+    "cues": [
+      "razor-clean bezier edge",
+      "flat geometric colour shape",
+      "no texture",
+      "limited palette",
+      "scalable crisp detail"
+    ],
+    "refs": [
+      "Charley Harper - graphic wildlife illustrations (1960s)",
+      "Malika Favre - vector editorial illustration (2010s)",
+      "Corporate flat vector style (2010s)"
+    ],
+    "prompt": "vector illustration, razor clean bezier edge, flat geometric colour, no texture, limited palette, scalable crisp detail, digital graphic",
+    "img_q": "vector illustration flat design",
+    "wiki": "Vector graphics",
+    "related": [
+      "infographic",
+      "sticker_art",
+      "airbrush_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "digital",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a5_collage",
+    "en": "Collage",
+    "zh": "拼贴",
+    "aliases": [
+      "Papier collé",
+      "Cut-and-paste art"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Assembled paper image",
+    "era": "c.1912-present",
+    "origin": "France / Germany",
+    "def_zh": "把纸张、印刷品、照片与现成物粘贴到同一平面上的艺术手法，1912年由布拉克与毕加索引入立体主义，以异质材料的并置制造新意义。",
+    "def_en": "Art technique adhering paper, printed matter, photographs and found objects onto one surface, introduced into Cubism by Braque and Picasso in 1912 and generating meaning through heterogeneous juxtaposition.",
+    "cues": [
+      "visible cut paper edge",
+      "heterogeneous material clash",
+      "glue stain and wrinkle",
+      "printed text fragment",
+      "layered flat depth"
+    ],
+    "refs": [
+      "Georges Braque - Fruit Dish and Glass (1912)",
+      "Kurt Schwitters - Merz pictures (1920s)",
+      "Henri Matisse - cut-outs (1940s-50s)"
+    ],
+    "prompt": "collage, visible cut paper edge, heterogeneous material clash, glue stain, printed text fragment, layered flat depth, mixed media",
+    "img_q": "collage artwork Schwitters",
+    "wiki": "Collage",
+    "related": [
+      "decollage",
+      "political_photomontage",
+      "trash_polka"
+    ],
+    "tags": [
+      "illustration",
+      "technique",
+      "mixed-media"
+    ]
+  },
+  {
+    "id": "a5_decollage",
+    "en": "Décollage",
+    "zh": "撕揭拼贴",
+    "aliases": [
+      "Decollage",
+      "Torn poster art"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Subtractive poster layering",
+    "era": "c.1949-present",
+    "origin": "France",
+    "def_zh": "与拼贴相反：从层层叠加的街头海报上撕掉表层，露出下层残片与撕裂边缘，以城市消费图像的破坏痕迹构成抽象画面，新现实主义代表技法。",
+    "def_en": "The reverse of collage: tear away layers of pasted street posters to expose underlying fragments and ragged edges, composing abstraction from the damage done to urban commercial imagery; a key Nouveau Réalisme technique.",
+    "cues": [
+      "ragged torn paper edge",
+      "layered poster fragments",
+      "faded commercial print",
+      "accidental rip composition",
+      "urban wall residue"
+    ],
+    "refs": [
+      "Raymond Hains - affiches lacérées (1949-)",
+      "Jacques Villeglé - décollage posters (1950s-)",
+      "Mimmo Rotella - décollage (1950s-60s)"
+    ],
+    "prompt": "decollage, ragged torn paper edge, layered poster fragments, faded commercial print, accidental rip composition, urban wall residue, nouveau realisme",
+    "img_q": "decollage torn posters",
+    "wiki": "Décollage",
+    "related": [
+      "collage",
+      "wheatpaste",
+      "graffiti"
+    ],
+    "tags": [
+      "illustration",
+      "technique",
+      "urban"
+    ]
+  },
+  {
+    "id": "a5_cyanotype",
+    "en": "Cyanotype",
+    "zh": "蓝晒",
+    "aliases": [
+      "Cyanotype print",
+      "Blueprint"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Iron-salt photographic print",
+    "era": "c.1842-present",
+    "origin": "England",
+    "def_zh": "1842年赫歇尔发明的铁盐感光印相法，涂布感光液后以物体或底片曝光、水洗显影，得到普鲁士蓝底白图像的独特蓝色画面。",
+    "def_en": "Iron-salt contact printing invented by Sir John Herschel in 1842: coat paper with sensitiser, expose under objects or a negative, wash in water, and a Prussian-blue image on white appears.",
+    "cues": [
+      "Prussian blue ground",
+      "white silhouetted form",
+      "matte paper absorption",
+      "soft photogram edge",
+      "botanical specimen shadow"
+    ],
+    "refs": [
+      "Anna Atkins - Photographs of British Algae (1843)",
+      "Sir John Herschel - cyanotype invention (1842)",
+      "Cyanotype photograms (19th century)"
+    ],
+    "prompt": "cyanotype print, prussian blue ground, white silhouette, matte paper, soft photogram edge, botanical shadow, iron salt photography",
+    "img_q": "cyanotype Anna Atkins algae",
+    "wiki": "Cyanotype",
+    "related": [
+      "photogram",
+      "botanical_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "photography",
+      "blue"
+    ]
+  },
+  {
+    "id": "a5_golden_age_comic_book",
+    "en": "Golden Age Comic Book",
+    "zh": "黄金时代美漫",
+    "aliases": [
+      "Golden Age of Comic Books",
+      "GA comics"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Comics",
+    "sub": "American newsstand comics",
+    "era": "c.1938-1956",
+    "origin": "USA",
+    "def_zh": "1938年《动作漫画》第一期刊出超人至1950年代中期美国漫画的成型期，确立超级英雄类型、十美分薄本与报摊发行，画面平涂原色、叙事直白。",
+    "def_en": "The formative era of US comic books from Action Comics #1 in 1938 to the mid-1950s, establishing the superhero genre, the ten-cent floppy and newsstand distribution with flat primary colour and direct storytelling.",
+    "cues": [
+      "flat primary red blue yellow",
+      "newsprint paper yellowing",
+      "thick even ink outline",
+      "rectangular caption box",
+      "simple frontal staging"
+    ],
+    "refs": [
+      "Jerry Siegel and Joe Shuster - Action Comics #1 (1938)",
+      "Joe Simon and Jack Kirby - Captain America Comics #1 (1941)",
+      "Will Eisner - The Spirit (1940-52)"
+    ],
+    "prompt": "golden age comic book, flat primary colours, newsprint texture, thick ink outline, caption box, simple frontal staging, 1940s superhero",
+    "img_q": "Golden Age comic book cover",
+    "wiki": "Golden Age of Comic Books",
+    "related": [
+      "silver_age_comic_book",
+      "superhero_comics"
+    ],
+    "tags": [
+      "comics",
+      "usa",
+      "1930s"
+    ]
+  },
+  {
+    "id": "a5_silver_age_comic_book",
+    "en": "Silver Age Comic Book",
+    "zh": "白银时代美漫",
+    "aliases": [
+      "Silver Age of Comic Books",
+      "SA comics"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Comics",
+    "sub": "American superhero revival",
+    "era": "c.1956-1970",
+    "origin": "USA",
+    "def_zh": "1956年《展示橱》第四期重启闪电侠至1970年前后的美国漫画时期，以科幻设定、更明亮的四色印刷与杰克·科比的爆炸性动势线条为标志。",
+    "def_en": "US comics from The Flash's 1956 revival in Showcase #4 to around 1970, marked by science-fiction premises, brighter four-colour printing and Jack Kirby's explosive kinetic linework.",
+    "cues": [
+      "bright saturated four-colour",
+      "Kirby crackle energy dots",
+      "extreme foreshortened action pose",
+      "bold black contour",
+      "cosmic sci-fi background"
+    ],
+    "refs": [
+      "Gardner Fox and Carmine Infantino - Showcase #4 (1956)",
+      "Stan Lee and Jack Kirby - Fantastic Four #1 (1961)",
+      "Stan Lee and Steve Ditko - Amazing Fantasy #15 (1962)"
+    ],
+    "prompt": "silver age comic book, bright four colour, kirby crackle energy, extreme foreshortened action, bold contour, cosmic sci fi background, 1960s",
+    "img_q": "Silver Age comic book Fantastic Four",
+    "wiki": "Silver Age of Comic Books",
+    "related": [
+      "golden_age_comic_book",
+      "bronze_age_comic_book",
+      "superhero_comics"
+    ],
+    "tags": [
+      "comics",
+      "usa",
+      "1960s"
+    ]
+  },
+  {
+    "id": "a5_bronze_age_comic_book",
+    "en": "Bronze Age Comic Book",
+    "zh": "青铜时代美漫",
+    "aliases": [
+      "Bronze Age of Comic Books",
+      "BA comics"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Comics",
+    "sub": "American socially conscious comics",
+    "era": "c.1970-1985",
+    "origin": "USA",
+    "def_zh": "1970年代初至1985年前后的美国主流漫画时期，题材转向毒品、种族、贫困与心理阴暗面，画风受地下漫画与写实插画影响，色调转沉。",
+    "def_en": "Mainstream US comics from the early 1970s to about 1985, turning to drugs, race, poverty and psychological darkness, with moodier colour and realism absorbed from underground and illustration.",
+    "cues": [
+      "muted earthy colour",
+      "heavy shadow rendering",
+      "social-issue street setting",
+      "realistic anatomy",
+      "gritty textured background"
+    ],
+    "refs": [
+      "Denny O'Neil and Neal Adams - Green Lantern/Green Arrow #76 (1970)",
+      "Roy Thomas and Barry Windsor-Smith - Conan the Barbarian #1 (1970)",
+      "Len Wein and Bernie Wrightson - Swamp Thing #1 (1971)"
+    ],
+    "prompt": "bronze age comic, muted earthy colour, heavy shadow rendering, social issue street scene, realistic anatomy, gritty texture, 1970s",
+    "img_q": "Bronze Age comic book cover",
+    "wiki": "Bronze Age of Comic Books",
+    "related": [
+      "silver_age_comic_book",
+      "horror_comics",
+      "noir_comics"
+    ],
+    "tags": [
+      "comics",
+      "usa",
+      "1970s"
+    ]
+  },
+  {
+    "id": "a5_underground_comix",
+    "en": "Underground Comix",
+    "zh": "地下漫画",
+    "aliases": [
+      "Underground comics",
+      "Comix"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Comics",
+    "sub": "Countercultural self-publishing",
+    "era": "c.1968-1980",
+    "origin": "USA",
+    "def_zh": "1960年代末美国反文化运动中的自出版漫画，绕过漫画准则管理局，以露骨性、毒品、政治讽刺与怪诞角色为特征，笔触粗糙、手工印刷感强。",
+    "def_en": "Countercultural US self-published comics from the late 1960s that bypassed the Comics Code, featuring explicit sex, drugs, political satire and grotesque characters with rough, handmade printing.",
+    "cues": [
+      "grotesque caricature",
+      "dense crosshatched shading",
+      "psychedelic page pattern",
+      "hand-lettered balloon",
+      "uneven offset ink"
+    ],
+    "refs": [
+      "Robert Crumb - Zap Comix #1 (1968)",
+      "Gilbert Shelton - The Fabulous Furry Freak Brothers (1968)",
+      "Wimmen's Comix collective (1972)"
+    ],
+    "prompt": "underground comix, grotesque caricature, dense crosshatching, psychedelic page pattern, hand lettered balloon, uneven offset ink, counterculture",
+    "img_q": "underground comix Zap Crumb",
+    "wiki": "Underground comix",
+    "related": [
+      "alternative_comics",
+      "indie_zine"
+    ],
+    "tags": [
+      "comics",
+      "usa",
+      "counterculture"
+    ]
+  },
+  {
+    "id": "a5_alternative_comics",
+    "en": "Alternative Comics",
+    "zh": "另类漫画",
+    "aliases": [
+      "Alt comics",
+      "Independent comics"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Comics",
+    "sub": "Literary independent comics",
+    "era": "c.1980-present",
+    "origin": "USA / Canada / UK",
+    "def_zh": "1980年代起脱离主流超级英雄工业的独立漫画，强调作者个人视角、自传、文学性与形式实验，画风从极简线描到表现主义涂鸦不等。",
+    "def_en": "Independent comics from the 1980s onward outside the superhero mainstream, emphasising authorial voice, autobiography, literary ambition and formal experiment in styles from minimal line to expressionist scrawl.",
+    "cues": [
+      "personal idiosyncratic line",
+      "autobiographical everyday scene",
+      "loose page grid",
+      "muted or riso palette",
+      "handwritten lettering"
+    ],
+    "refs": [
+      "Jaime and Gilbert Hernandez - Love and Rockets #1 (1982)",
+      "Daniel Clowes - Eightball #1 (1989)",
+      "Chris Ware - Acme Novelty Library (1993-)"
+    ],
+    "prompt": "alternative comic, personal idiosyncratic line, autobiographical everyday scene, loose page grid, muted palette, handwritten lettering, indie",
+    "img_q": "alternative comics Love and Rockets",
+    "wiki": "Alternative comics",
+    "related": [
+      "underground_comix",
+      "graphic_novel",
+      "indie_zine"
+    ],
+    "tags": [
+      "comics",
+      "independent",
+      "literary"
+    ]
+  },
+  {
+    "id": "a5_graphic_novel",
+    "en": "Graphic Novel",
+    "zh": "图像小说",
+    "aliases": [
+      "Graphic novel",
+      "Long-form comic"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Comics",
+    "sub": "Book-length comics",
+    "era": "c.1978-present",
+    "origin": "USA / Europe",
+    "def_zh": "以书籍形式出版的完整长篇漫画叙事，强调统一世界观、章节结构与文学深度，1978年艾斯纳《与神的契约》使该词进入主流。",
+    "def_en": "Book-length comics narrative published as a unified volume, stressing sustained world-building, chapter structure and literary depth; Will Eisner's A Contract with God (1978) brought the term into the mainstream.",
+    "cues": [
+      "book-format page design",
+      "sustained visual motif",
+      "chapter title pages",
+      "varied panel rhythm",
+      "mature restrained palette"
+    ],
+    "refs": [
+      "Will Eisner - A Contract with God (1978)",
+      "Art Spiegelman - Maus (1986)",
+      "Alan Moore and Dave Gibbons - Watchmen (1986-87)"
+    ],
+    "prompt": "graphic novel page, book format design, sustained visual motif, chapter title page, varied panel rhythm, mature restrained palette, long form comic",
+    "img_q": "graphic novel page Maus",
+    "wiki": "Graphic novel",
+    "related": [
+      "alternative_comics",
+      "bande_dessinee"
+    ],
+    "tags": [
+      "comics",
+      "book",
+      "narrative"
+    ]
+  },
+  {
+    "id": "a5_superhero_comics",
+    "en": "Superhero Comics",
+    "zh": "超级英雄漫画",
+    "aliases": [
+      "Superhero comic",
+      "Cape comics"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Costumed hero adventure",
+    "era": "c.1938-present",
+    "origin": "USA",
+    "def_zh": "以拥有超常能力或装备的蒙面英雄为主角的漫画类型，核心视觉是紧身制服、标志性徽记、夸张肌肉与城市上空的动态构图。",
+    "def_en": "Comic genre centred on masked or costumed heroes with extraordinary powers or equipment, whose core imagery is the skintight suit, emblem, exaggerated musculature and dynamic city-airborne composition.",
+    "cues": [
+      "skintight costume with emblem",
+      "heroic low-angle pose",
+      "billowing cape",
+      "city skyline backdrop",
+      "impact burst effect"
+    ],
+    "refs": [
+      "Joe Shuster - Superman #1 (1939)",
+      "Jack Kirby - X-Men #1 (1963)",
+      "Frank Miller - The Dark Knight Returns (1986)"
+    ],
+    "prompt": "superhero comic, skintight costume emblem, heroic low angle pose, billowing cape, city skyline, impact burst, dynamic action",
+    "img_q": "superhero comic book cover",
+    "wiki": "Superhero comics",
+    "related": [
+      "golden_age_comic_book",
+      "silver_age_comic_book",
+      "chibi"
+    ],
+    "tags": [
+      "comics",
+      "usa",
+      "genre"
+    ]
+  },
+  {
+    "id": "a5_noir_comics",
+    "en": "Noir Comics",
+    "zh": "黑色电影漫画",
+    "aliases": [
+      "Crime noir comic",
+      "Noir bande dessinée"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Hardboiled crime",
+    "era": "c.1940s-present",
+    "origin": "USA / France",
+    "def_zh": "借用黑色电影视觉语言的犯罪漫画：高反差黑白、百叶窗阴影、雨夜街道、蛇蝎美人与第一人称旁白，强调宿命与道德灰区。",
+    "def_en": "Crime comics borrowing film-noir visual language: high-contrast black and white, venetian-blind shadows, rain-slick streets, femme fatales and first-person narration, stressing fatalism and moral grey zones.",
+    "cues": [
+      "high-contrast chiaroscuro",
+      "venetian blind shadow",
+      "rain-slick night street",
+      "femme fatale silhouette",
+      "cigarette smoke haze"
+    ],
+    "refs": [
+      "Frank Miller - Sin City (1991-2000)",
+      "Ed Brubaker and Sean Phillips - Criminal (2006-)",
+      "Jacques Tardi - Adèle Blanc-Sec (1976-)"
+    ],
+    "prompt": "noir comic, high contrast chiaroscuro, venetian blind shadow, rain slick street, femme fatale silhouette, cigarette smoke, hardboiled crime",
+    "img_q": "noir comic Sin City",
+    "wiki": "Crime comics",
+    "related": [
+      "film_noir",
+      "crime_fiction"
+    ],
+    "tags": [
+      "comics",
+      "crime",
+      "noir"
+    ]
+  },
+  {
+    "id": "a5_horror_comics",
+    "en": "Horror Comics",
+    "zh": "恐怖漫画",
+    "aliases": [
+      "Horror comic",
+      "Terror comics"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Fear and the grotesque",
+    "era": "c.1947-present",
+    "origin": "USA / Japan",
+    "def_zh": "以恐惧、怪物与超自然威胁为核心的漫画类型，从EC漫画的哥特式恐怖到日本恐怖漫画的心理惊悚，常用浓黑阴影、扭曲透视与突发暴力。",
+    "def_en": "Comic genre built on fear, monsters and supernatural threat, from EC's gothic horror to Japanese psychological horror, using dense black shadow, warped perspective and sudden violence.",
+    "cues": [
+      "dense black shadow",
+      "warped dutch-angle perspective",
+      "gothic crypt setting",
+      "lurid green red accent",
+      "exaggerated screaming face"
+    ],
+    "refs": [
+      "EC Comics - Tales from the Crypt #1 (1950)",
+      "Kazuo Umezu - The Drifting Classroom (1972)",
+      "Mike Mignola - Hellboy: Seed of Destruction (1994)"
+    ],
+    "prompt": "horror comic, dense black shadow, warped perspective, gothic crypt, lurid green red accent, screaming face, macabre atmosphere",
+    "img_q": "horror comic EC Tales from the Crypt",
+    "wiki": "Horror comics",
+    "related": [
+      "bronze_age_comic_book",
+      "gothic_horror"
+    ],
+    "tags": [
+      "comics",
+      "horror",
+      "genre"
+    ]
+  },
+  {
+    "id": "a5_newspaper_strip",
+    "en": "Newspaper Strip",
+    "zh": "报纸连环漫画",
+    "aliases": [
+      "Comic strip",
+      "Daily strip"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Comics",
+    "sub": "Serial press comics",
+    "era": "c.1895-present",
+    "origin": "USA",
+    "def_zh": "报纸上按日或周日连载的短篇漫画，通常三至四格，以黑白线描和固定角色推进连续或单元故事，是20世纪大众视觉文化的基础形式。",
+    "def_en": "Short comics serialised daily or Sunday in newspapers, usually three or four panels, using black-and-white line and recurring characters for continuity or gag stories; a foundation of 20th-century mass visual culture.",
+    "cues": [
+      "three-to-four panel row",
+      "black line on newsprint",
+      "recurring character silhouette",
+      "speech balloon economy",
+      "cliffhanger final panel"
+    ],
+    "refs": [
+      "Winsor McCay - Little Nemo in Slumberland (1905-11)",
+      "Charles Schulz - Peanuts (1950-2000)",
+      "Bill Watterson - Calvin and Hobbes (1985-95)"
+    ],
+    "prompt": "newspaper comic strip, three panel row, black line on newsprint, recurring character, speech balloon, cliffhanger final panel, daily strip",
+    "img_q": "newspaper comic strip Peanuts",
+    "wiki": "Comic strip",
+    "related": [
+      "political_cartoon",
+      "golden_age_comic_book"
+    ],
+    "tags": [
+      "comics",
+      "newspaper",
+      "serial"
+    ]
+  },
+  {
+    "id": "a5_political_cartoon",
+    "en": "Political Cartoon",
+    "zh": "政治漫画",
+    "aliases": [
+      "Editorial cartoon",
+      "Press cartoon"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Satirical press commentary",
+    "era": "c.1720-present",
+    "origin": "UK / USA / Europe",
+    "def_zh": "以单幅讽刺画评论时政的报刊体裁，依靠夸张的漫画家征、标签文字与视觉隐喻，常见于社论版，从吉尔雷到纳斯特确立现代形式。",
+    "def_en": "Single-panel satirical press genre commenting on current politics through exaggerated symbols, labels and visual metaphor, established in modern form by Gillray and Thomas Nast.",
+    "cues": [
+      "single panel allegory",
+      "exaggerated political likeness",
+      "hand-lettered label",
+      "hatching ink shading",
+      "symbolic scale contrast"
+    ],
+    "refs": [
+      "James Gillray - The Plumb-pudding in Danger (1805)",
+      "Thomas Nast - Boss Tweed cartoons (1871)",
+      "Herblock - Watergate cartoons (1970s)"
+    ],
+    "prompt": "political cartoon, single panel allegory, exaggerated likeness, hand lettered label, ink hatching, symbolic scale contrast, editorial satire",
+    "img_q": "political cartoon Thomas Nast",
+    "wiki": "Political cartoon",
+    "related": [
+      "caricature",
+      "editorial_conceptual_illustration",
+      "propaganda_poster"
+    ],
+    "tags": [
+      "comics",
+      "politics",
+      "satire"
+    ]
+  },
+  {
+    "id": "a5_caricature",
+    "en": "Caricature",
+    "zh": "漫画肖像",
+    "aliases": [
+      "Caricature portrait",
+      "Lampoon portrait"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Exaggerated likeness",
+    "era": "c.1600-present",
+    "origin": "Italy / France / UK",
+    "def_zh": "通过夸张、变形人物最有辨识度的五官与体态来制造幽默或讽刺的肖像画，源于16世纪意大利的怪诞头像，18世纪英国成为独立版画类型。",
+    "def_en": "Portrait that exaggerates and distorts a subject's most recognisable features and bearing for humour or satire, rooted in 16th-century Italian grotesque heads and established as a print genre in 18th-century Britain.",
+    "cues": [
+      "oversized signature feature",
+      "shrunken body proportion",
+      "elastic facial distortion",
+      "economical ink line",
+      "recognisable posture"
+    ],
+    "refs": [
+      "Honoré Daumier - Robert Macaire series (1836-38)",
+      "Al Hirschfeld - Broadway caricatures (1940s-90s)",
+      "David Levine - New York Review of Books portraits (1963-2000s)"
+    ],
+    "prompt": "caricature portrait, oversized signature feature, shrunken body proportion, elastic facial distortion, economical ink line, satirical likeness",
+    "img_q": "caricature drawing Al Hirschfeld",
+    "wiki": "Caricature",
+    "related": [
+      "political_cartoon",
+      "editorial_conceptual_illustration"
+    ],
+    "tags": [
+      "comics",
+      "portrait",
+      "satire"
+    ]
+  },
+  {
+    "id": "a5_bande_dessinee",
+    "en": "Bande Dessinée",
+    "zh": "法比漫画",
+    "aliases": [
+      "Franco-Belgian comics",
+      "BD"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Comics",
+    "sub": "Francophone album comics",
+    "era": "c.1900-present",
+    "origin": "France / Belgium / Switzerland",
+    "def_zh": "法语区漫画传统，以精装48页 album、清晰分镜与高度完成的彩色绘制为特征，题材涵盖历险、科幻、西部与历史，代表作为《丁丁历险记》《阿斯特里克斯》。",
+    "def_en": "Francophone comics tradition built around the 48-page hardcover album, clear panel staging and highly finished colour, spanning adventure, science fiction, western and history in series such as Tintin and Asterix.",
+    "cues": [
+      "48-page album proportion",
+      "clear panel staging",
+      "fully painted colour",
+      "ligne claire or detailed realism",
+      "serial album cover"
+    ],
+    "refs": [
+      "Hergé - Tintin (1929-76)",
+      "René Goscinny and Albert Uderzo - Asterix (1961-)",
+      "Jean-Michel Charlier and Jean Giraud - Blueberry (1963-)"
+    ],
+    "prompt": "bande dessinee, 48 page album, clear panel staging, fully painted colour, detailed realism, francophone comic, adventure",
+    "img_q": "bande dessinee Tintin album",
+    "wiki": "Bande dessinée",
+    "related": [
+      "ligne_claire",
+      "graphic_novel",
+      "fumetti"
+    ],
+    "tags": [
+      "comics",
+      "france",
+      "belgium"
+    ]
+  },
+  {
+    "id": "a5_ligne_claire",
+    "en": "Ligne Claire",
+    "zh": "清线派",
+    "aliases": [
+      "Clear line",
+      "Ligne claire"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Comics",
+    "sub": "Uniform contour cartooning",
+    "era": "c.1940s-present",
+    "origin": "Belgium / France / Netherlands",
+    "def_zh": "由埃尔热确立的漫画绘制风格：所有形体用等粗黑线勾勒，不依赖排线明暗，填以平涂纯色，透视清晰、人物与背景同等锐利。",
+    "def_en": "Comics drawing style codified by Hergé: every form outlined in a black line of uniform weight, no hatching for modelling, filled with flat pure colour, with clear perspective and figures as crisp as background.",
+    "cues": [
+      "uniform line weight",
+      "no hatching",
+      "flat pure flat colour",
+      "clear deep perspective",
+      "equal focus foreground background"
+    ],
+    "refs": [
+      "Hergé - The Blue Lotus (1936)",
+      "Joost Swarte - Modern Art comics (1970s-80s)",
+      "François Schuiten - Les Cités obscures (1983-)"
+    ],
+    "prompt": "ligne claire comic, uniform line weight, no hatching, flat pure colour, clear deep perspective, crisp equal focus, belgian clear line",
+    "img_q": "ligne claire Tintin",
+    "wiki": "Ligne claire",
+    "related": [
+      "bande_dessinee",
+      "ink_line_illustration"
+    ],
+    "tags": [
+      "comics",
+      "belgium",
+      "style"
+    ]
+  },
+  {
+    "id": "a5_fumetti",
+    "en": "Fumetti",
+    "zh": "意大利漫画",
+    "aliases": [
+      "Italian comics",
+      "Fumetto"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Comics",
+    "sub": "Italian newsstand comics",
+    "era": "c.1908-present",
+    "origin": "Italy",
+    "def_zh": "意大利漫画传统，以薄本期刊、强对比黑白绘制与成人向类型（西部、恐怖、情色、犯罪）著称，也指用真人照片拼成的 photo-fumetti。",
+    "def_en": "Italian comics tradition of slim newsstand periodicals with high-contrast black-and-white art and adult genres such as western, horror, erotic and crime; the term also covers photonovel comics assembled from photographs.",
+    "cues": [
+      "high-contrast black and white",
+      "dense ink shadow",
+      "slim digest format",
+      "dramatic close-up face",
+      "gothic or western setting"
+    ],
+    "refs": [
+      "Gian Luigi Bonelli and Aurelio Galleppini - Tex Willer (1948-)",
+      "Angela and Luciana Giussani - Diabolik (1962-)",
+      "Tiziano Sclavi - Dylan Dog (1986-)"
+    ],
+    "prompt": "italian fumetti comic, high contrast black and white, dense ink shadow, slim digest, dramatic close up, gothic western setting",
+    "img_q": "Italian fumetti Diabolik",
+    "wiki": "Fumetti",
+    "related": [
+      "bande_dessinee",
+      "noir_comics"
+    ],
+    "tags": [
+      "comics",
+      "italy",
+      "newsstand"
+    ]
+  },
+  {
+    "id": "a5_manhwa",
+    "en": "Manhwa",
+    "zh": "韩国漫画",
+    "aliases": [
+      "Korean comics",
+      "Manhwa"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Comics",
+    "sub": "Korean comics",
+    "era": "c.1909-present",
+    "origin": "Korea",
+    "def_zh": "韩国漫画传统，20世纪以租书店薄本与报纸连载发展，现代作品多为全彩数字绘制，题材覆盖浪漫、动作、惊悚与历史。",
+    "def_en": "Korean comics tradition that grew through rental-shop digest books and newspaper serials, with modern works mostly full-colour digital art across romance, action, thriller and history.",
+    "cues": [
+      "full-colour digital rendering",
+      "clean cel shading",
+      "tall vertical panel",
+      "glossy hair highlight",
+      "Korean urban setting"
+    ],
+    "refs": [
+      "Min-Woo Hyung - Priest (1998-2007)",
+      "Jeon Geuk-jin and Park Jin-hwan - The Breaker (2007-10)",
+      "Yoon Tae-ho - Moss (2007)"
+    ],
+    "prompt": "manhwa comic, full colour digital, clean cel shading, tall vertical panel, glossy hair highlight, korean urban setting, drama",
+    "img_q": "manhwa comic illustration",
+    "wiki": "Manhwa",
+    "related": [
+      "webtoon",
+      "manhua",
+      "manga"
+    ],
+    "tags": [
+      "comics",
+      "korea",
+      "digital"
+    ]
+  },
+  {
+    "id": "a5_manhua",
+    "en": "Manhua",
+    "zh": "中国漫画",
+    "aliases": [
+      "Chinese comics",
+      "Manhua"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Comics",
+    "sub": "Chinese comics",
+    "era": "c.1900-present",
+    "origin": "China / Hong Kong / Taiwan",
+    "def_zh": "中国漫画传统，20世纪初以报刊讽刺画起步，香港武侠漫画与当代全彩网络漫画为其两大分支，常带水墨笔意与武打动势。",
+    "def_en": "Chinese comics tradition beginning with early-20th-century satirical press cartoons, branching into Hong Kong martial-arts comics and contemporary full-colour web manhua, often carrying ink-brush flavour and martial movement.",
+    "cues": [
+      "ink-brush texture",
+      "wuxia martial pose",
+      "saturated full colour",
+      "dense action speed line",
+      "Chinese architectural detail"
+    ],
+    "refs": [
+      "Alfonso Wong - Old Master Q (1962-)",
+      "Ma Wing-shing - Chinese Hero (1980-)",
+      "Chan Mou - The Ravages of Time (2001-)"
+    ],
+    "prompt": "manhua comic, ink brush texture, wuxia martial pose, saturated colour, action speed lines, chinese architecture, martial arts",
+    "img_q": "manhua Chinese comic",
+    "wiki": "Manhua",
+    "related": [
+      "manhwa",
+      "manga",
+      "webtoon"
+    ],
+    "tags": [
+      "comics",
+      "china",
+      "hong-kong"
+    ]
+  },
+  {
+    "id": "a5_webtoon",
+    "en": "Webtoon",
+    "zh": "条漫",
+    "aliases": [
+      "Vertical scroll comic",
+      "Digital webcomic"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Comics",
+    "sub": "Vertical-scroll digital comics",
+    "era": "c.2003-present",
+    "origin": "South Korea",
+    "def_zh": "为手机竖屏滚动阅读设计的数字漫画格式，分镜按纵向连续排布、无翻页，常用全彩、大留白与每话结尾悬念，2000年代由韩国门户网站推广。",
+    "def_en": "Digital comic format designed for vertical phone scrolling, with panels arranged in one continuous column rather than pages, usually full colour with generous whitespace and a cliffhanger per episode, popularised by Korean portals in the 2000s.",
+    "cues": [
+      "continuous vertical panel flow",
+      "smartphone-width gutter",
+      "full-colour cel shading",
+      "large cinematic pause",
+      "episode-end cliffhanger"
+    ],
+    "refs": [
+      "Tower of God - SIU (2010-)",
+      "Noblesse - Son Jeho and Lee Kwangsu (2007-)",
+      "Lookism - Park Tae-joon (2014-)"
+    ],
+    "prompt": "webtoon, continuous vertical panels, smartphone width, full colour cel shading, cinematic pause, cliffhanger ending, korean digital comic",
+    "img_q": "webtoon vertical comic",
+    "wiki": "Webtoon",
+    "related": [
+      "manhwa",
+      "manhua",
+      "comic_book_layout"
+    ],
+    "tags": [
+      "comics",
+      "korea",
+      "digital"
+    ]
+  },
+  {
+    "id": "a5_shonen_manga",
+    "en": "Shōnen Manga",
+    "zh": "少年漫画",
+    "aliases": [
+      "Shonen manga",
+      "Boys' manga"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Japanese boys' action manga",
+    "era": "c.1950s-present",
+    "origin": "Japan",
+    "def_zh": "以青少年男性为目标读者的日本漫画类型，核心是友情、努力、胜利，视觉上依赖放射状速度线、夸张冲击帧与逐格升级的战斗节奏。",
+    "def_en": "Japanese manga aimed at adolescent boys, built on friendship, effort and victory, visually driven by radial speed lines, exaggerated impact frames and escalating fight rhythm.",
+    "cues": [
+      "radial speed lines",
+      "impact frame with white flash",
+      "extreme action foreshortening",
+      "screentone muscle shading",
+      "determined shouting face"
+    ],
+    "refs": [
+      "Akira Toriyama - Dragon Ball (1984-95)",
+      "Eiichiro Oda - One Piece (1997-)",
+      "Masashi Kishimoto - Naruto (1999-2014)"
+    ],
+    "prompt": "shonen manga, radial speed lines, impact frame, extreme foreshortening, screentone muscle shading, shouting face, action battle",
+    "img_q": "shonen manga action page",
+    "wiki": "Shōnen manga",
+    "related": [
+      "seinen_manga",
+      "shojo_manga",
+      "gekiga"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "manga"
+    ]
+  },
+  {
+    "id": "a5_shojo_manga",
+    "en": "Shōjo Manga",
+    "zh": "少女漫画",
+    "aliases": [
+      "Shojo manga",
+      "Girls' manga"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Japanese girls' romance manga",
+    "era": "c.1950s-present",
+    "origin": "Japan",
+    "def_zh": "以少女为目标读者的日本漫画类型，重情感与关系，视觉上以闪烁大眼、花瓣与星星装饰、跨页情绪化构图和柔美线条为标志。",
+    "def_en": "Japanese manga for girl readers, focused on emotion and relationships, marked by sparkling oversized eyes, flower-and-star ornament, emotional double-page composition and delicate line.",
+    "cues": [
+      "sparkling oversized eyes",
+      "flower petal overlay",
+      "soft screentone glow",
+      "decorative panel border",
+      "romantic two-page spread"
+    ],
+    "refs": [
+      "Riyoko Ikeda - The Rose of Versailles (1972-73)",
+      "Naoko Takeuchi - Sailor Moon (1991-97)",
+      "CLAMP - Cardcaptor Sakura (1996-2000)"
+    ],
+    "prompt": "shojo manga, sparkling oversized eyes, flower petal overlay, soft screentone glow, decorative border, romantic spread, delicate line",
+    "img_q": "shojo manga page",
+    "wiki": "Shōjo manga",
+    "related": [
+      "josei_manga",
+      "shonen_manga",
+      "moe"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "manga"
+    ]
+  },
+  {
+    "id": "a5_seinen_manga",
+    "en": "Seinen Manga",
+    "zh": "青年漫画",
+    "aliases": [
+      "Seinen manga",
+      "Young men's manga"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Japanese mature-audience manga",
+    "era": "c.1960s-present",
+    "origin": "Japan",
+    "def_zh": "面向成年男性读者的日本漫画类型，题材涵盖政治、犯罪、职场与哲学，画风写实细腻、阴影层次丰富、叙事节奏缓慢。",
+    "def_en": "Japanese manga for adult men, covering politics, crime, work and philosophy with realistic detailed drawing, layered shading and slower narrative pacing.",
+    "cues": [
+      "realistic detailed anatomy",
+      "dense crosshatched shadow",
+      "restrained muted palette",
+      "cinematic wide panel",
+      "adult urban setting"
+    ],
+    "refs": [
+      "Kentaro Miura - Berserk (1989-2021)",
+      "Naoki Urasawa - Monster (1994-2001)",
+      "Takehiko Inoue - Vagabond (1998-2015)"
+    ],
+    "prompt": "seinen manga, realistic detailed anatomy, dense crosshatched shadow, muted palette, cinematic wide panel, adult urban setting, mature",
+    "img_q": "seinen manga page",
+    "wiki": "Seinen manga",
+    "related": [
+      "gekiga",
+      "shonen_manga",
+      "josei_manga"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "manga"
+    ]
+  },
+  {
+    "id": "a5_gekiga",
+    "en": "Gekiga",
+    "zh": "剧画",
+    "aliases": [
+      "Dramatic pictures",
+      "Gekiga"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Comics",
+    "sub": "Japanese cinematic adult manga",
+    "era": "c.1957-1980s",
+    "origin": "Japan",
+    "def_zh": "1957年由辰巳嘉裕提出、对抗儿童漫画的成人剧画运动，采用电影式分镜、粗黑阴影与写实沉重的社会题材，奠定青年漫画的视觉基础。",
+    "def_en": "Adult 'dramatic pictures' movement launched by Yoshihiro Tatsumi in 1957 against children's manga, using cinematic panel sequencing, heavy black shadow and grim social realism that shaped later seinen manga.",
+    "cues": [
+      "cinematic panel sequencing",
+      "heavy black shadow",
+      "gritty urban realism",
+      "angular anxious faces",
+      "muted sepia grey"
+    ],
+    "refs": [
+      "Yoshihiro Tatsumi - A Drifting Life (2008)",
+      "Sanpei Shirato - Kamui Den (1964-71)",
+      "Kazuo Koike and Ryoichi Ikegami - Crying Freeman (1986-88)"
+    ],
+    "prompt": "gekiga manga, cinematic panel sequencing, heavy black shadow, gritty urban realism, angular anxious face, muted sepia grey, adult drama",
+    "img_q": "gekiga manga Tatsumi",
+    "wiki": "Gekiga",
+    "related": [
+      "seinen_manga",
+      "alternative_comics"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "adult"
+    ]
+  },
+  {
+    "id": "a5_chibi",
+    "en": "Chibi",
+    "zh": "Q版",
+    "aliases": [
+      "Chibi",
+      "Super-deformed cute"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Comics",
+    "sub": "Manga cute proportion",
+    "era": "c.1980s-present",
+    "origin": "Japan",
+    "def_zh": "日本漫画与同人文化中的可爱化比例风格，将角色压缩为二至三头身、放大头部与眼睛、简化四肢，用于搞笑、周边与表情化叙事。",
+    "def_en": "Cute proportion convention in manga and fan culture compressing characters to two or three heads tall with enlarged head and eyes and simplified limbs, used for comedy, merchandise and emotive shorthand.",
+    "cues": [
+      "two-to-three head proportion",
+      "oversized head and eyes",
+      "stubby simplified limbs",
+      "rounded soft contour",
+      "pastel candy colour"
+    ],
+    "refs": [
+      "Momoko Sakura - Chibi Maruko-chan (1986-)",
+      "Kiyohiko Azuma - Azumanga Daioh (1999-2002)",
+      "Kagami Yoshimizu - Lucky Star (2003-)"
+    ],
+    "prompt": "chibi style, two head proportion, oversized head and eyes, stubby limbs, rounded contour, pastel candy colour, cute manga",
+    "img_q": "chibi character illustration",
+    "wiki": "Chibi (style)",
+    "related": [
+      "super_deformed",
+      "moe",
+      "shojo_manga"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "cute"
+    ]
+  },
+  {
+    "id": "a5_super_deformed",
+    "en": "Super-Deformed",
+    "zh": "SD 变形",
+    "aliases": [
+      "SD",
+      "Super deformed"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Comics",
+    "sub": "Compressed action parody",
+    "era": "c.1980s-present",
+    "origin": "Japan",
+    "def_zh": "日本动画与游戏衍生文化中的二头身变形风格，把机械或角色压缩成大头短身却保留原设定细节，常用于搞笑、模型套件与 SD 高达。",
+    "def_en": "Two-head-tall deformation style from Japanese anime and game spin-offs that compresses mecha or characters while preserving design detail, used for parody, model kits and SD Gundam.",
+    "cues": [
+      "two-head tall body",
+      "oversized helmet head",
+      "preserved mecha detail",
+      "stubby dynamic action pose",
+      "toy-like glossy finish"
+    ],
+    "refs": [
+      "SD Gundam franchise (1985-)",
+      "SD Sengokuden model kit line (1989-)",
+      "BB Senshi SD Gundam model kits (1987-)"
+    ],
+    "prompt": "super deformed, two head tall, oversized helmet head, preserved mecha detail, stubby action pose, toy glossy finish, chibi parody",
+    "img_q": "SD Gundam super deformed",
+    "wiki": "Super deformed",
+    "related": [
+      "chibi",
+      "mecha"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "parody"
+    ]
+  },
+  {
+    "id": "a5_moe",
+    "en": "Moe",
+    "zh": "萌系",
+    "aliases": [
+      "Moe",
+      "Moe aesthetic"
+    ],
+    "domain": "image",
+    "kind": "aesthetic",
+    "category": "Comics",
+    "sub": "Affection-driven character appeal",
+    "era": "c.1990s-present",
+    "origin": "Japan",
+    "def_zh": "1990年代日本御宅文化形成的角色审美，以引发保护欲与亲近感的可爱特征为核心：大眼睛、柔软发丝、微小姿态与柔和粉彩光。",
+    "def_en": "Character aesthetic formed in 1990s Japanese otaku culture, centred on features that trigger protectiveness and affection: huge eyes, soft hair, small gestures and pastel glow.",
+    "cues": [
+      "huge glossy eyes",
+      "soft strand of hair",
+      "pastel pink blue glow",
+      "small vulnerable gesture",
+      "blush cheek highlight"
+    ],
+    "refs": [
+      "K-On! - Kakifly (2007-12)",
+      "Lucky Star - Kagami Yoshimizu (2003-)",
+      "Clannad - Key and Itaru Hinoue (2004)"
+    ],
+    "prompt": "moe anime style, huge glossy eyes, soft hair strand, pastel pink glow, vulnerable gesture, blush highlight, cute character appeal",
+    "img_q": "moe anime character",
+    "wiki": "Moe (slang)",
+    "related": [
+      "chibi",
+      "shojo_manga",
+      "bishoujo"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "aesthetic"
+    ]
+  },
+  {
+    "id": "a5_yaoi",
+    "en": "Yaoi",
+    "zh": "耽美",
+    "aliases": [
+      "Boys' love",
+      "BL",
+      "Shōnen-ai"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Male-male romance manga",
+    "era": "c.1970s-present",
+    "origin": "Japan",
+    "def_zh": "日本以男性同性恋爱为题材的漫画类型，早期由少女漫画家开创，主角多为俊美纤细的 bishōnen，强调情感张力与唯美画面。",
+    "def_en": "Japanese manga genre of male-male romance, pioneered by shōjo artists, usually featuring beautiful slender bishōnen and emphasising emotional tension and aestheticised intimacy.",
+    "cues": [
+      "slender bishonen figure",
+      "intense eye contact",
+      "decorative floral backdrop",
+      "soft focus blush",
+      "elegant long fingers"
+    ],
+    "refs": [
+      "Keiko Takemiya - The Poem of Wind and Trees (1976-84)",
+      "Shungiku Nakamura - Junjou Romantica (2002-)",
+      "Natsuki Kizu - Given (2013-)"
+    ],
+    "prompt": "yaoi manga, slender bishonen, intense eye contact, floral backdrop, soft focus blush, elegant fingers, boys love romance",
+    "img_q": "yaoi manga illustration",
+    "wiki": "Yaoi",
+    "related": [
+      "bara",
+      "shojo_manga",
+      "dojinshi"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "romance"
+    ]
+  },
+  {
+    "id": "a5_bara",
+    "en": "Bara",
+    "zh": "壮汉耽美",
+    "aliases": [
+      "Gay manga",
+      "Bara manga"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Muscular male-male manga",
+    "era": "c.1970s-present",
+    "origin": "Japan",
+    "def_zh": "面向男同性恋读者的日本漫画类型，与纤细的 yaoi 相对，角色多为粗壮多毛的成年男性，画风厚重、强调体毛、肌肉与汗水质感。",
+    "def_en": "Japanese manga for gay male readers, contrasted with slender yaoi, peopled by burly hairy adult men and drawn with heavy emphasis on body hair, muscle and sweat-slick texture.",
+    "cues": [
+      "burly hairy male body",
+      "dense muscle shading",
+      "sweat-slick skin highlight",
+      "thick heavy ink line",
+      "mature masculine face"
+    ],
+    "refs": [
+      "Gengoroh Tagame - The Art of Tagame (2000s)",
+      "Mentaiko Itto - Priapus (2010s)",
+      "Jiraiya - bara manga (1990s)"
+    ],
+    "prompt": "bara manga, burly hairy male body, dense muscle shading, sweat slick skin, thick ink line, mature masculine face, gay romance",
+    "img_q": "bara manga illustration",
+    "wiki": "Bara (genre)",
+    "related": [
+      "yaoi",
+      "seinen_manga"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "romance"
+    ]
+  },
+  {
+    "id": "a5_dojinshi",
+    "en": "Dōjinshi",
+    "zh": "同人志",
+    "aliases": [
+      "Doujinshi",
+      "Fan comic"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Comics",
+    "sub": "Self-published fan comics",
+    "era": "c.1970s-present",
+    "origin": "Japan",
+    "def_zh": "日本由个人或同人社团自费出版、在同人展（如 Comiket）贩售的漫画志，多为对既有作品的二次创作，也有原创，装帧与印刷风格高度多样。",
+    "def_en": "Japanese self-published comics produced by individuals or circles and sold at events such as Comiket, often derivative fan works but also original, with highly varied format and printing.",
+    "cues": [
+      "small press staple binding",
+      "photocopied cover texture",
+      "dense expressive panel",
+      "hand-lettered sound effect",
+      "circle logo stamp"
+    ],
+    "refs": [
+      "Comic Market - first event (1975)",
+      "Yaoi doujinshi boom (1980s)",
+      "Touhou Project fan anthologies (2000s-)"
+    ],
+    "prompt": "doujinshi, small press staple binding, photocopied cover, dense expressive panel, hand lettered sound effect, circle stamp, fan comic",
+    "img_q": "doujinshi comic convention",
+    "wiki": "Dōjinshi",
+    "related": [
+      "indie_zine",
+      "yaoi",
+      "manga"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "self-publishing"
+    ]
+  },
+  {
+    "id": "a5_indie_zine",
+    "en": "Indie Zine",
+    "zh": "独立小志",
+    "aliases": [
+      "Zine",
+      "Fanzine"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Comics",
+    "sub": "DIY small-press publication",
+    "era": "c.1930s-present (punk boom 1970s)",
+    "origin": "USA / UK",
+    "def_zh": "低成本、自出版的小型刊物，常用复印、骑马钉与手工装订，内容涵盖漫画、诗、乐评与政治，是朋克与草根文化的重要传播形式。",
+    "def_en": "Low-cost self-published small-circulation publication, usually photocopied, stapled and hand-assembled, covering comics, poetry, music writing and politics; central to punk and grassroots culture.",
+    "cues": [
+      "photocopied high-contrast black",
+      "cut-and-paste collage",
+      "uneven hand-stapled edge",
+      "typewriter or marker lettering",
+      "cheap newsprint paper"
+    ],
+    "refs": [
+      "Sniffin' Glue - Mark Perry (1976-77)",
+      "Bikini Kill zine (1991)",
+      "Dishwasher Pete - Dishwasher (1990s)"
+    ],
+    "prompt": "indie zine, photocopied high contrast black, cut and paste collage, hand stapled edge, marker lettering, cheap newsprint, diy punk",
+    "img_q": "punk zine photocopy",
+    "wiki": "Zine",
+    "related": [
+      "underground_comix",
+      "dojinshi",
+      "risograph"
+    ],
+    "tags": [
+      "comics",
+      "diy",
+      "publishing"
+    ]
+  },
+  {
+    "id": "a5_josei_manga",
+    "en": "Josei Manga",
+    "zh": "女性漫画",
+    "aliases": [
+      "Josei manga",
+      "Ladies' comics"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Comics",
+    "sub": "Japanese women's manga",
+    "era": "c.1980s-present",
+    "origin": "Japan",
+    "def_zh": "面向成年女性读者的日本漫画类型，题材为职场、婚姻、性与自我实现，画风较少女漫画写实，情绪表达内敛、生活细节丰富。",
+    "def_en": "Japanese manga for adult women, addressing work, marriage, sex and self-realisation in a style more realistic than shōjo, with restrained emotion and dense everyday detail.",
+    "cues": [
+      "realistic adult female figure",
+      "understated facial expression",
+      "detailed domestic interior",
+      "muted natural palette",
+      "quiet slice-of-life panel"
+    ],
+    "refs": [
+      "Chica Umino - Honey and Clover (2000-06)",
+      "Ai Yazawa - Nana (2000-09)",
+      "Akiko Higashimura - Princess Jellyfish (2008-17)"
+    ],
+    "prompt": "josei manga, realistic adult woman, understated expression, detailed domestic interior, muted natural palette, quiet slice of life, mature romance",
+    "img_q": "josei manga page",
+    "wiki": "Josei manga",
+    "related": [
+      "shojo_manga",
+      "seinen_manga"
+    ],
+    "tags": [
+      "comics",
+      "japan",
+      "manga"
+    ]
+  }
+]

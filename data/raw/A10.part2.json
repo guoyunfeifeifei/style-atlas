@@ -1,0 +1,2243 @@
+[
+  {
+    "id": "a10_sweet_lolita",
+    "en": "Sweet Lolita",
+    "zh": "甜系洛丽塔",
+    "aliases": [
+      "Sweet Lolita",
+      "甘ロリ"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Japanese rococo revival",
+    "era": "c.1980s-present",
+    "origin": "Japan",
+    "def_zh": "1980年代起在日本成形的洛丽塔分支，以粉彩钟形裙、草莓与蝴蝶结印花、蕾丝围裙和圆头鞋，把洛可可的甜腻净化成无性化的少女童话。",
+    "def_en": "A Japanese Lolita branch formed in the 1980s that purifies Rococo sweetness into a desexualised girlish fairy tale through pastel bell skirts, strawberry and bow prints, lace aprons and round-toed shoes.",
+    "cues": [
+      "pastel bell skirt",
+      "strawberry print",
+      "bow headdress",
+      "lace apron",
+      "round-toe shoe",
+      "bloomers",
+      "soft curls"
+    ],
+    "refs": [
+      "Kamikaze Girls (2004) costume design",
+      "Jean-Honoré Fragonard - The Swing (1767)"
+    ],
+    "prompt": "sweet lolita, pastel bell skirt, strawberry print, bow headdress, lace apron, round toe shoes, bloomers, rococo girlish",
+    "img_q": "sweet lolita fashion",
+    "wiki": "Lolita fashion",
+    "related": [
+      "a10_gothic_lolita",
+      "a10_classic_lolita",
+      "a10_coquette"
+    ],
+    "tags": [
+      "japan",
+      "fashion",
+      "pastel"
+    ]
+  },
+  {
+    "id": "a10_gothic_lolita",
+    "en": "Gothic Lolita",
+    "zh": "哥特洛丽塔",
+    "aliases": [
+      "GothLoli",
+      "ゴスロリ"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Dark Japanese rococo",
+    "era": "c.1990s-present",
+    "origin": "Japan",
+    "def_zh": "1990年代日本成形的洛丽塔分支，以黑白配色、十字架、蝙蝠与棺材手袋替换甜系的粉彩，把维多利亚丧服转成玩偶式的死亡浪漫。",
+    "def_en": "A 1990s Japanese Lolita branch that swaps sweet pastels for black-and-white, crosses, bats and coffin bags, turning Victorian mourning dress into doll-like death romance.",
+    "cues": [
+      "black and white",
+      "cross pendant",
+      "bat print",
+      "coffin bag",
+      "lace choker",
+      "bell skirt",
+      "platform boots"
+    ],
+    "refs": [
+      "Moi-même-Moitié - brand founded by Mana (1999)",
+      "Kamikaze Girls (2004) costume design"
+    ],
+    "prompt": "gothic lolita, black and white, cross pendant, bat print, coffin bag, lace choker, bell skirt, platform boots, dark romance",
+    "img_q": "gothic lolita fashion",
+    "wiki": "Lolita fashion",
+    "related": [
+      "a10_sweet_lolita",
+      "a10_classic_lolita",
+      "a10_trad_goth"
+    ],
+    "tags": [
+      "japan",
+      "fashion",
+      "gothic"
+    ]
+  },
+  {
+    "id": "a10_classic_lolita",
+    "en": "Classic Lolita",
+    "zh": "古典洛丽塔",
+    "aliases": [
+      "Classic Lolita",
+      "クラロリ"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Muted Victorian Lolita",
+    "era": "c.1990s-present",
+    "origin": "Japan",
+    "def_zh": "洛丽塔的成熟分支，以低饱和酒红、墨绿、茶色、碎花与A字裙取代甜系的糖果色，装饰更少，轮廓更接近维多利亚日常女装。",
+    "def_en": "The mature Lolita branch, replacing candy colours with muted wine, forest green and brown florals and an A-line silhouette, with fewer ornaments and a shape closer to everyday Victorian dress.",
+    "cues": [
+      "muted wine and green",
+      "small floral print",
+      "A-line skirt",
+      "high neck blouse",
+      "cameo brooch",
+      "straw boater",
+      "leather satchel"
+    ],
+    "refs": [
+      "Innocent World - brand founded (1998)",
+      "Victorian fashion plate (1880s)"
+    ],
+    "prompt": "classic lolita, muted wine green, small floral print, A line skirt, high neck blouse, cameo brooch, straw boater, Victorian",
+    "img_q": "classic lolita fashion",
+    "wiki": "Lolita fashion",
+    "related": [
+      "a10_sweet_lolita",
+      "a10_gothic_lolita",
+      "a10_dark_academia"
+    ],
+    "tags": [
+      "japan",
+      "fashion",
+      "victorian"
+    ]
+  },
+  {
+    "id": "a10_fairy_kei",
+    "en": "Fairy Kei",
+    "zh": "妖精系",
+    "aliases": [
+      "Fairy kei",
+      "フェアリー系"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "1980s toy pastel",
+    "era": "c.1985-present",
+    "origin": "Japan / Tokyo",
+    "def_zh": "1980年代日本原宿的少女风格，从旧玩具、八〇年代卡通与马卡龙色取形，用薄纱裙、玩具项链和过大的蝴蝶结制造未完成的童年。",
+    "def_en": "A 1980s Harajuku girls' style drawing on old toys, 1980s cartoons and macaron colours, using tulle skirts, toy necklaces and oversized bows to stage an unfinished childhood.",
+    "cues": [
+      "macaron pastel",
+      "tulle skirt",
+      "toy necklace",
+      "oversized bow",
+      "cartoon print",
+      "sneakers",
+      "pastel hair"
+    ],
+    "refs": [
+      "Spank! - Harajuku shop (1980s)",
+      "Kyary Pamyu Pamyu - PonPonPon video (2011)"
+    ],
+    "prompt": "fairy kei, macaron pastels, tulle skirt, toy necklace, oversized bow, cartoon print, sneakers, pastel hair, 1980s toys",
+    "img_q": "fairy kei fashion",
+    "wiki": "Fairy kei",
+    "related": [
+      "a10_decora",
+      "a10_sweet_lolita",
+      "a10_kidcore"
+    ],
+    "tags": [
+      "japan",
+      "fashion",
+      "pastel"
+    ]
+  },
+  {
+    "id": "a10_visual_kei",
+    "en": "Visual Kei",
+    "zh": "视觉系",
+    "aliases": [
+      "Visual kei",
+      "ヴィジュアル系",
+      "V-kei"
+    ],
+    "domain": "aesthetic",
+    "kind": "movement",
+    "category": "Fashion subcultures",
+    "sub": "Japanese rock theatrics",
+    "era": "c.1982-present",
+    "origin": "Japan",
+    "def_zh": "1980年代初从日本摇滚场景成形的表演风格，乐队以雌雄同体的浓妆、夸张发型、金属与哥特服装，把音乐演出变成视觉剧场。",
+    "def_en": "A performance style formed in early-1980s Japanese rock, in which bands turn concerts into visual theatre through androgynous heavy makeup, exaggerated hair and metal or gothic costume.",
+    "cues": [
+      "androgynous makeup",
+      "exaggerated hair",
+      "gothic or metal costume",
+      "pale skin",
+      "red or black lip",
+      "platform boot",
+      "theatrical pose"
+    ],
+    "refs": [
+      "X Japan - Blue Blood (1989)",
+      "Malice Mizer - Merveilles (1998)"
+    ],
+    "prompt": "visual kei, androgynous makeup, exaggerated hair, gothic metal costume, pale skin, red lip, platform boots, theatrical rock",
+    "img_q": "visual kei band",
+    "wiki": "Visual kei",
+    "related": [
+      "a10_gothic_lolita",
+      "a10_harajuku",
+      "a10_new_romantic"
+    ],
+    "tags": [
+      "japan",
+      "music",
+      "theatrical"
+    ]
+  },
+  {
+    "id": "a10_jirai_kei",
+    "en": "Jirai Kei",
+    "zh": "地雷系",
+    "aliases": [
+      "Jirai-kei",
+      "地雷系ファッション",
+      "Landmine type"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Dark girly Japanese fashion",
+    "era": "c.2019-present",
+    "origin": "Japan / Tokyo",
+    "def_zh": "2019年前后从日本社交网络爆发的暗黑少女穿搭，以黑粉配色、心形与缎带、荷叶边短裙、厚底靴和双马尾，把「危险女友」叙事商品化为可爱坐标。",
+    "def_en": "A dark-girly Japanese look that erupted on social media around 2019, merchandising the 'dangerous girlfriend' narrative through black-pink palettes, hearts and ribbons, ruffled miniskirts, platform boots and twin tails.",
+    "cues": [
+      "black and dusty pink",
+      "heart motif",
+      "satin ribbon",
+      "ruffled miniskirt",
+      "platform boot",
+      "twin tails",
+      "cross charm"
+    ],
+    "refs": [
+      "Travas Tokyo - jirai-kei collection (2020s)",
+      "Mars Tokyo - jirai-kei lookbook (2021)"
+    ],
+    "prompt": "jirai kei, black and dusty pink, heart motif, satin ribbons, ruffled miniskirt, platform boots, twin tails, cross charm, dark girly",
+    "img_q": "jirai kei fashion",
+    "wiki": "",
+    "related": [
+      "a10_landmine_girl",
+      "a10_gothic_lolita",
+      "a10_coquette"
+    ],
+    "tags": [
+      "japan",
+      "fashion",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a10_landmine_girl",
+    "en": "Landmine Girl",
+    "zh": "地雷女风",
+    "aliases": [
+      "Landmine makeup",
+      "地雷系メイク",
+      "Jirai girl"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Japanese dark-cute persona",
+    "era": "c.2020-present",
+    "origin": "Japan / Tokyo",
+    "def_zh": "与地雷系穿搭配套的整体造型人格，以口罩、下垂眼线、眼下红晕、黑色指甲、宽大深色上衣和厚底鞋，塑造脆弱又具有威胁感的夜间少女。",
+    "def_en": "The full styling persona paired with jirai-kei dress: a face mask, downturned eyeliner, red under-eye blush, black nails, an oversized dark top and platform shoes, staging a fragile yet threatening night-town girl.",
+    "cues": [
+      "face mask",
+      "downturned eyeliner",
+      "red under-eye blush",
+      "black nails",
+      "oversized dark top",
+      "platform shoe",
+      "twin tails"
+    ],
+    "refs": [
+      "Travas Tokyo - landmine makeup lookbook (2021)",
+      "Japanese jirai-kei makeup trend (2020-2022)"
+    ],
+    "prompt": "landmine girl, face mask, downturned eyeliner, red under-eye blush, black nails, oversized dark top, platform shoes, fragile menace",
+    "img_q": "Japanese street fashion mask",
+    "wiki": "",
+    "related": [
+      "a10_jirai_kei",
+      "a10_alt_makeup",
+      "a10_gyaru_makeup"
+    ],
+    "tags": [
+      "japan",
+      "makeup",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a10_gyaru",
+    "en": "Gyaru",
+    "zh": "辣妹风",
+    "aliases": [
+      "Gal",
+      "ギャル"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Japanese Shibuya glam",
+    "era": "c.1970s-2010s",
+    "origin": "Japan / Tokyo",
+    "def_zh": "1970年代起在日本形成的女性街头风格，1990年代在涩谷达到顶峰，以漂浅发、深色底妆、白色眼线、夸张美甲和改短校服挑战乖女孩规范。",
+    "def_en": "A Japanese women's street style that began in the 1970s and peaked in 1990s Shibuya, challenging the good-girl norm with bleached hair, deep tan, white eyeliner, dramatic nails and shortened school uniforms.",
+    "cues": [
+      "bleached hair",
+      "deep tan",
+      "white eyeliner",
+      "dramatic lashes",
+      "long acrylic nails",
+      "shortened uniform",
+      "brand handbag"
+    ],
+    "refs": [
+      "Egg magazine - gyaru issues (1995-2014)",
+      "Gals! manga by Mihona Fujii (1998-2002)"
+    ],
+    "prompt": "gyaru, bleached hair, deep tan, white eyeliner, dramatic lashes, long acrylic nails, shortened uniform, Shibuya street glam",
+    "img_q": "gyaru fashion Shibuya",
+    "wiki": "Gyaru",
+    "related": [
+      "a10_kogal",
+      "a10_gyaru_makeup",
+      "a10_jirai_kei"
+    ],
+    "tags": [
+      "japan",
+      "fashion",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a10_kogal",
+    "en": "Kogal",
+    "zh": "高中辣妹",
+    "aliases": [
+      "Kogal",
+      "コギャル"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Japanese schoolgirl gyaru",
+    "era": "c.1992-2005",
+    "origin": "Japan / Tokyo",
+    "def_zh": "1990年代日本辣妹的校园分支，以改短的百褶裙、堆叠松垮袜、漂染发与晒黑的皮肤，把高中制服变成消费与身份表演的载体。",
+    "def_en": "The schoolgirl branch of 1990s Japanese gyaru, turning the high-school uniform into a vehicle for consumption and identity through shortened pleated skirts, slouched sock stacks, bleached hair and tanned skin.",
+    "cues": [
+      "short pleated skirt",
+      "slouched socks",
+      "bleached brown hair",
+      "tanned skin",
+      "school blazer",
+      "phone charm",
+      "white liner"
+    ],
+    "refs": [
+      "Egg magazine - kogal issues (1990s)",
+      "Gals! manga by Mihona Fujii (1998-2002)"
+    ],
+    "prompt": "kogal, short pleated skirt, slouched socks, bleached brown hair, tanned skin, school blazer, phone charms, 1990s Shibuya",
+    "img_q": "kogal schoolgirl fashion",
+    "wiki": "Kogal",
+    "related": [
+      "a10_gyaru",
+      "a10_jirai_kei",
+      "a10_preppy"
+    ],
+    "tags": [
+      "japan",
+      "school",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a10_e_girl",
+    "en": "E-girl",
+    "zh": "电子女孩",
+    "aliases": [
+      "Egirl",
+      "TikTok e-girl"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "TikTok bedroom styling",
+    "era": "c.2018-2021",
+    "origin": "Online / United States, Europe",
+    "def_zh": "2018年前后在TikTok成形的少女网络风格，以鼻梁与脸颊重腮红、心形贴纸、条纹长袖、链条项链与染发，混合游戏女孩与软格朗吉的符码。",
+    "def_en": "A girls' online style formed on TikTok around 2018, mixing gamer-girl and soft-grunge codes through heavy nose-and-cheek blush, heart stickers, striped long sleeves, chain necklaces and dyed hair.",
+    "cues": [
+      "heavy cheek blush",
+      "heart sticker",
+      "striped long sleeve",
+      "chain necklace",
+      "dyed hair",
+      "black eyeliner",
+      "pleated skirt"
+    ],
+    "refs": [
+      "Billie Eilish - bad guy video (2019)",
+      "Doja Cat - Say So video (2020)"
+    ],
+    "prompt": "e-girl, heavy cheek blush, heart stickers, striped long sleeve, chain necklace, dyed hair, black eyeliner, TikTok bedroom",
+    "img_q": "e-girl makeup style",
+    "wiki": "E-girl",
+    "related": [
+      "a10_alt_fashion",
+      "a10_soft_grunge",
+      "a10_scene"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a10_soft_grunge",
+    "en": "Soft Grunge",
+    "zh": "软格朗吉",
+    "aliases": [
+      "Soft grunge",
+      "Tumblr grunge"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "2010s Tumblr mood",
+    "era": "c.2011-2016",
+    "origin": "Online / Tumblr",
+    "def_zh": "2010年代初Tumblr的阴郁少女风格，以褪色黑、格子衬衫、颈圈、银色戒指和晕开的眼线，把西雅图格朗吉去政治化为一层薄薄的忧郁滤镜。",
+    "def_en": "A moody early-2010s Tumblr girls' style that depoliticises Seattle grunge into a thin filter of melancholy through faded black, flannel shirts, chokers, silver rings and smudged eyeliner.",
+    "cues": [
+      "faded black",
+      "flannel shirt",
+      "black choker",
+      "silver rings",
+      "smudged eyeliner",
+      "ripped denim",
+      "muted film grain"
+    ],
+    "refs": [
+      "Sky Ferreira - Night Time, My Time (2013)",
+      "Lana Del Rey - Ultraviolence (2014)"
+    ],
+    "prompt": "soft grunge, faded black, flannel shirt, black choker, silver rings, smudged eyeliner, ripped denim, muted film grain, Tumblr mood",
+    "img_q": "soft grunge Tumblr fashion",
+    "wiki": "",
+    "related": [
+      "a10_grunge_editorial",
+      "a10_indie_sleaze",
+      "a10_e_girl"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a10_alt_fashion",
+    "en": "Alt Fashion",
+    "zh": "另类风",
+    "aliases": [
+      "Alt",
+      "Alternative fashion"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "2020s alternative umbrella",
+    "era": "c.2018-present",
+    "origin": "Online / global",
+    "def_zh": "2020年代网络对非主流穿着的统称，把哥特、朋克、动漫与滑板元素混成黑色系层叠造型，以链条、厚底鞋、染发和图形T恤标记圈内身份。",
+    "def_en": "A 2020s online umbrella for non-mainstream dress that mixes goth, punk, anime and skate elements into black layered looks, marking insider identity with chains, platform shoes, dyed hair and graphic tees.",
+    "cues": [
+      "black layered outfit",
+      "chain accessory",
+      "platform shoe",
+      "dyed hair",
+      "graphic tee",
+      "fishnet",
+      "silver hardware"
+    ],
+    "refs": [
+      "Olivia Rodrigo - SOUR visual direction (2021)",
+      "Yungblud - 21st Century Liability (2018)"
+    ],
+    "prompt": "alt fashion, black layered outfit, chains, platform shoes, dyed hair, graphic tee, fishnet, silver hardware, alternative street",
+    "img_q": "alternative fashion black outfit",
+    "wiki": "Alternative fashion",
+    "related": [
+      "a10_e_girl",
+      "a10_emo",
+      "a10_scene"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a10_emo",
+    "en": "Emo",
+    "zh": "情绪硬核风",
+    "aliases": [
+      "Emo",
+      "Emocore"
+    ],
+    "domain": "aesthetic",
+    "kind": "movement",
+    "category": "Fashion subcultures",
+    "sub": "Mall emo style",
+    "era": "c.1985-present; peak 2004-2009",
+    "origin": "United States",
+    "def_zh": "1980年代华盛顿硬核衍生出的情绪音乐文化，2000年代大众化为黑色斜刘海、乐队T恤、紧身牛仔裤、铆钉腰带与浓重眼线的商场少年造型。",
+    "def_en": "An emotional-hardcore culture derived from 1980s Washington DC that was massified in the 2000s into a mall-teen look of black side fringe, band tees, skinny jeans, studded belts and heavy eyeliner.",
+    "cues": [
+      "black side fringe",
+      "band tee",
+      "skinny jeans",
+      "studded belt",
+      "heavy eyeliner",
+      "canvas sneaker",
+      "headphones"
+    ],
+    "refs": [
+      "My Chemical Romance - Three Cheers for Sweet Revenge (2004)",
+      "Fall Out Boy - From Under the Cork Tree (2005)"
+    ],
+    "prompt": "emo, black side fringe, band tee, skinny jeans, studded belt, heavy eyeliner, canvas sneakers, headphones, 2000s mall",
+    "img_q": "emo fashion 2000s",
+    "wiki": "Emo",
+    "related": [
+      "a10_scene",
+      "a10_soft_grunge",
+      "a10_alt_fashion"
+    ],
+    "tags": [
+      "music",
+      "fashion",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a10_scene",
+    "en": "Scene",
+    "zh": "场景风",
+    "aliases": [
+      "Scene kid",
+      "Scene fashion"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "MySpace neon maximalism",
+    "era": "c.2005-2010",
+    "origin": "United States / online",
+    "def_zh": "2005至2010年MySpace上的青少年风格，以霓虹挑染、爆炸头、浣熊眼线、格纹与卡通T恤，把emo的阴郁改成高饱和的网络表演。",
+    "def_en": "A 2005-2010 MySpace teen style that turns emo gloom into high-saturation online performance through neon highlights, teased hair, raccoon eyeliner, checkers and cartoon tees.",
+    "cues": [
+      "neon hair streaks",
+      "teased hair",
+      "raccoon eyeliner",
+      "checkered print",
+      "cartoon tee",
+      "studded bracelet",
+      "straightened fringe"
+    ],
+    "refs": [
+      "Brokencyde - BC13 (2008)",
+      "Jeffree Star - Beauty Killer (2009)"
+    ],
+    "prompt": "scene kid, neon hair streaks, teased hair, raccoon eyeliner, checkered print, cartoon tee, studded bracelets, straightened fringe, MySpace",
+    "img_q": "scene kid fashion 2000s",
+    "wiki": "Scene (subculture)",
+    "related": [
+      "a10_emo",
+      "a10_e_girl",
+      "a10_decora"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a10_trad_goth",
+    "en": "Trad Goth",
+    "zh": "传统哥特",
+    "aliases": [
+      "Trad goth",
+      "Batcave goth"
+    ],
+    "domain": "aesthetic",
+    "kind": "movement",
+    "category": "Fashion subcultures",
+    "sub": "British post-punk goth",
+    "era": "c.1979-1985",
+    "origin": "United Kingdom",
+    "def_zh": "1979年前后从英国后朋克场景成形的哥特原型，以黑色服装、蝙蝠与蜘蛛网意象、倒梳蓬发、鱼网袜和苍白妆容，建立哥特亚文化的基本词汇。",
+    "def_en": "The original goth look formed from British post-punk around 1979, establishing the subculture's basic vocabulary: black dress, bat and cobweb motifs, backcombed hair, fishnets and pale makeup.",
+    "cues": [
+      "black clothing",
+      "backcombed hair",
+      "pale skin",
+      "fishnet",
+      "bat or cobweb motif",
+      "pointed boot",
+      "red or black lip"
+    ],
+    "refs": [
+      "Siouxsie and the Banshees - Kaleidoscope (1980)",
+      "The Cure - Pornography (1982)"
+    ],
+    "prompt": "trad goth, black clothing, backcombed hair, pale skin, fishnets, bat motif, pointed boots, red lip, 1980s post punk",
+    "img_q": "goth subculture 1980s",
+    "wiki": "Goth subculture",
+    "related": [
+      "a10_romantic_goth",
+      "a10_cybergoth",
+      "a10_punk"
+    ],
+    "tags": [
+      "uk",
+      "goth",
+      "1980s"
+    ]
+  },
+  {
+    "id": "a10_cybergoth",
+    "en": "Cybergoth",
+    "zh": "赛博哥特",
+    "aliases": [
+      "Cybergoth",
+      "Cyber goth"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Industrial neon cyborg",
+    "era": "c.1990s-present",
+    "origin": "Europe / United Kingdom, Germany",
+    "def_zh": "1990年代从工业舞曲与哥特场景分出的造型，以荧光合成发辫、护目镜、防毒面具、PVC与厚底工业靴，把身体装配成霓虹义体。",
+    "def_en": "A look split from industrial dance and goth scenes in the 1990s, assembling the body into a neon cyborg with synthetic dreadfalls, goggles, gas masks, PVC and heavy industrial boots.",
+    "cues": [
+      "neon synthetic dreads",
+      "goggles",
+      "gas mask",
+      "PVC black",
+      "platform boot",
+      "glowstick",
+      "reflective stripe"
+    ],
+    "refs": [
+      "Cyberdog - London store (1994-present)",
+      "Angelspit - Krankhaus (2006)"
+    ],
+    "prompt": "cybergoth, neon synthetic dreads, goggles, gas mask, black PVC, platform boots, glowsticks, reflective stripes, industrial cyborg",
+    "img_q": "cybergoth fashion",
+    "wiki": "Cybergoth",
+    "related": [
+      "a10_trad_goth",
+      "a10_cybercore",
+      "a10_health_goth"
+    ],
+    "tags": [
+      "goth",
+      "industrial",
+      "neon"
+    ]
+  },
+  {
+    "id": "a10_romantic_goth",
+    "en": "Romantic Goth",
+    "zh": "浪漫哥特",
+    "aliases": [
+      "Romantic goth",
+      "Victorian goth"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Victorian gothic romance",
+    "era": "c.1990s-present",
+    "origin": "United Kingdom / United States",
+    "def_zh": "1990年代成形的哥特分支，以天鹅绒、蕾丝、束腰、诗人衬衫、酒红与黑玫瑰，把哥特从街头恐怖转向维多利亚式的哀愁与情欲。",
+    "def_en": "A 1990s goth branch that turns the subculture from street horror toward Victorian sorrow and eros through velvet, lace, corsets, poet shirts, wine red and black roses.",
+    "cues": [
+      "black velvet",
+      "lace cuff",
+      "corset",
+      "poet shirt",
+      "wine red",
+      "black rose",
+      "cameo"
+    ],
+    "refs": [
+      "Bram Stoker's Dracula (1992) costume design by Eiko Ishioka",
+      "The Crow (1994) costume design"
+    ],
+    "prompt": "romantic goth, black velvet, lace cuffs, corset, poet shirt, wine red, black roses, cameo, Victorian gothic romance",
+    "img_q": "romantic goth fashion",
+    "wiki": "Goth subculture",
+    "related": [
+      "a10_trad_goth",
+      "a10_gothic_lolita",
+      "a10_whimsigoth"
+    ],
+    "tags": [
+      "goth",
+      "romantic",
+      "victorian"
+    ]
+  },
+  {
+    "id": "a10_pastel_goth",
+    "en": "Pastel Goth",
+    "zh": "粉彩哥特",
+    "aliases": [
+      "Pastel goth",
+      "Creepy cute"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Kawaii darkness",
+    "era": "c.2010-present",
+    "origin": "Online / United States, Japan-influenced",
+    "def_zh": "2010年代网络上的哥特变体，把黑裙、骷髅与十字架同薰衣草、薄荷与婴儿粉并置，以可爱消解恐怖、又以恐怖污染可爱。",
+    "def_en": "A 2010s online goth variant that sets black dress, skulls and crosses beside lavender, mint and baby pink, using cuteness to disarm horror and horror to contaminate cuteness.",
+    "cues": [
+      "lavender and black",
+      "skull motif",
+      "pastel hair",
+      "creepers",
+      "cross jewelry",
+      "kawaii face",
+      "bat print"
+    ],
+    "refs": [
+      "Monster High doll line (2010-present)",
+      "Melanie Martinez - Cry Baby (2015)"
+    ],
+    "prompt": "pastel goth, lavender and black, skull motifs, pastel hair, creepers, cross jewelry, kawaii face, bat print, creepy cute",
+    "img_q": "pastel goth fashion",
+    "wiki": "Pastel Goth",
+    "related": [
+      "a10_gothic_lolita",
+      "a10_clowncore",
+      "a10_jirai_kei"
+    ],
+    "tags": [
+      "internet",
+      "goth",
+      "pastel"
+    ]
+  },
+  {
+    "id": "a10_punk",
+    "en": "Punk",
+    "zh": "朋克",
+    "aliases": [
+      "Punk rock",
+      "Punk fashion"
+    ],
+    "domain": "aesthetic",
+    "kind": "movement",
+    "category": "Fashion subcultures",
+    "sub": "1970s anti-fashion",
+    "era": "c.1976-1980",
+    "origin": "United Kingdom / United States",
+    "def_zh": "1976年前后随朋克摇滚爆发的反时尚，以安全别针、撕裂T恤、苏格兰格纹、莫西干头与廉价皮革，把战后英国的失业与愤怒穿在身上。",
+    "def_en": "An anti-fashion that erupted with punk rock around 1976, wearing postwar British unemployment and rage through safety pins, ripped tees, tartan, mohawks and cheap leather.",
+    "cues": [
+      "safety pin",
+      "ripped tee",
+      "tartan",
+      "mohawk",
+      "leather jacket",
+      "scrawled slogan",
+      "Dr. Martens boot"
+    ],
+    "refs": [
+      "Sex Pistols - Never Mind the Bollocks cover by Jamie Reid (1977)",
+      "Vivienne Westwood and Malcolm McLaren - Seditionaries (1976-1980)"
+    ],
+    "prompt": "punk, safety pins, ripped t-shirt, tartan, mohawk, leather jacket, scrawled slogan, Dr Martens boots, 1970s anti fashion",
+    "img_q": "punk fashion 1970s",
+    "wiki": "Punk fashion",
+    "related": [
+      "a10_trad_goth",
+      "a10_mod",
+      "a10_indie_sleaze"
+    ],
+    "tags": [
+      "uk",
+      "punk",
+      "1970s"
+    ]
+  },
+  {
+    "id": "a10_steampunk",
+    "en": "Steampunk",
+    "zh": "蒸汽朋克",
+    "aliases": [
+      "Steam punk",
+      "Gaslamp fantasy"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Fashion subcultures",
+    "sub": "Victorian retro-tech",
+    "era": "c.1987-present",
+    "origin": "United Kingdom / United States",
+    "def_zh": "1980年代末从科幻文学扩散到服饰的复古未来主义，以黄铜齿轮、护目镜、束腰、礼帽与蒸汽机械，把维多利亚帝国改写成手工动力的冒险舞台。",
+    "def_en": "A retro-futurism that spread from late-1980s science fiction into dress, rewriting the Victorian empire as a hand-powered adventure stage of brass gears, goggles, corsets, top hats and steam machinery.",
+    "cues": [
+      "brass gear",
+      "goggles",
+      "brown leather corset",
+      "top hat",
+      "pocket watch",
+      "steam pipe",
+      "sepia and copper"
+    ],
+    "refs": [
+      "William Gibson and Bruce Sterling - The Difference Engine (1990)",
+      "Steamboy (2004)"
+    ],
+    "prompt": "steampunk, brass gears, goggles, brown leather corset, top hat, pocket watch, steam pipes, sepia copper palette, Victorian retro tech",
+    "img_q": "steampunk costume brass goggles",
+    "wiki": "Steampunk",
+    "related": [
+      "a10_cassette_futurism",
+      "a10_dark_academia",
+      "a10_atompunk"
+    ],
+    "tags": [
+      "retro-tech",
+      "victorian",
+      "costume"
+    ]
+  },
+  {
+    "id": "a10_afrofuturism",
+    "en": "Afrofuturism",
+    "zh": "非洲未来主义",
+    "aliases": [
+      "Afro-futurism",
+      "Afrofurturism"
+    ],
+    "domain": "aesthetic",
+    "kind": "movement",
+    "category": "Fashion subcultures",
+    "sub": "Black speculative visual culture",
+    "era": "c.1950s-present",
+    "origin": "United States / African diaspora",
+    "def_zh": "1950年代以降由黑人艺术家发展的推测性美学，把古埃及、西非织物、宇宙旅行与未来科技并置，想象不被殖民逻辑限制的黑色未来。",
+    "def_en": "A speculative aesthetic developed by Black artists from the 1950s onward, placing ancient Egypt, West African textiles, space travel and future technology side by side to imagine Black futures unbound by colonial logic.",
+    "cues": [
+      "gold and indigo",
+      "Egyptian motif",
+      "cosmic helmet",
+      "dashiki textile",
+      "metallic headwrap",
+      "Afro hair sculpture",
+      "starlit background"
+    ],
+    "refs": [
+      "Sun Ra - Space Is the Place (1974)",
+      "Black Panther (2018) costume design by Ruth E. Carter"
+    ],
+    "prompt": "afrofuturism, gold and indigo, Egyptian motifs, cosmic helmet, West African textile, metallic headwrap, starlit background, Black future",
+    "img_q": "afrofuturism art",
+    "wiki": "Afrofuturism",
+    "related": [
+      "a10_desi_futurism",
+      "a10_solarpunk",
+      "a10_sapeur"
+    ],
+    "tags": [
+      "diaspora",
+      "future",
+      "fashion"
+    ]
+  },
+  {
+    "id": "a10_desi_futurism",
+    "en": "Desi Futurism",
+    "zh": "南亚未来主义",
+    "aliases": [
+      "Desi futurism",
+      "Indofuturism"
+    ],
+    "domain": "aesthetic",
+    "kind": "movement",
+    "category": "Fashion subcultures",
+    "sub": "South Asian speculative style",
+    "era": "c.2010s-present",
+    "origin": "India / South Asian diaspora",
+    "def_zh": "2010年代形成的南亚推测性美学，把莫卧儿纹样、纱丽、曼海蒂、卡车彩绘与霓虹科技叠合，构建不从西方赛博朋克借壳的印度未来。",
+    "def_en": "A 2010s South Asian speculative aesthetic that layers Mughal ornament, saris, mehndi, truck art and neon technology into an Indian future not borrowed from Western cyberpunk.",
+    "cues": [
+      "Mughal arch motif",
+      "sari drape",
+      "mehndi pattern",
+      "truck-art flourish",
+      "neon magenta and gold",
+      "bindi",
+      "ornate mirror work"
+    ],
+    "refs": [
+      "Priya's Shakti (2014)",
+      "Kalki 2898 AD (2024) production design"
+    ],
+    "prompt": "desi futurism, Mughal arch, sari drape, mehndi patterns, truck art flourishes, neon magenta and gold, bindi, mirror work, Indian future",
+    "img_q": "Indian truck art ornament",
+    "wiki": "",
+    "related": [
+      "a10_afrofuturism",
+      "a10_maximalist_fashion",
+      "a10_cybercore"
+    ],
+    "tags": [
+      "south-asia",
+      "future",
+      "fashion"
+    ]
+  },
+  {
+    "id": "a10_sapeur",
+    "en": "Sapeur",
+    "zh": "萨普尔",
+    "aliases": [
+      "La Sape",
+      "Sape",
+      "Society of Ambience-Makers"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Congolese dandyism",
+    "era": "c.1970s-present",
+    "origin": "Congo-Brazzaville / Kinshasa",
+    "def_zh": "1970年代起在刚果盆地城市成形的绅士亚文化，以高饱和西装、宽檐帽、口袋巾与礼帽，把殖民时期的西装转成后殖民尊严与表演的武器。",
+    "def_en": "A dandy subculture formed in Congolese cities from the 1970s, turning the colonial suit into a weapon of postcolonial dignity and performance through saturated tailoring, wide-brim hats, pocket squares and fedoras.",
+    "cues": [
+      "saturated suit",
+      "wide-brim hat",
+      "pocket square",
+      "polished leather shoe",
+      "patterned sock",
+      "cigar",
+      "confident pose"
+    ],
+    "refs": [
+      "Papa Wemba - La Sape style (1980s)",
+      "Baudouin Mouanda - Sapeurs photography (2000s)"
+    ],
+    "prompt": "sapeur, saturated tailored suit, wide brim hat, pocket square, polished leather shoes, patterned socks, confident pose, Congolese dandy",
+    "img_q": "sapeur La Sape fashion",
+    "wiki": "La Sape",
+    "related": [
+      "a10_afrofuturism",
+      "a10_old_money",
+      "a10_maximalist_fashion"
+    ],
+    "tags": [
+      "congo",
+      "dandy",
+      "tailoring"
+    ]
+  },
+  {
+    "id": "a10_normcore",
+    "en": "Normcore",
+    "zh": "常态核",
+    "aliases": [
+      "Normcore",
+      "Normal core"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Deliberate ordinariness",
+    "era": "c.2013-2015",
+    "origin": "United States / online",
+    "def_zh": "2013年由趋势机构K-Hole命名的反风格，以灰色卫衣、直筒牛仔裤、白色运动鞋与无标识外套，把「不想被看见」变成一种精确的姿态。",
+    "def_en": "An anti-style named by trend forecaster K-Hole in 2013, turning the wish not to be seen into a precise stance through grey sweatshirts, straight jeans, white sneakers and logo-free jackets.",
+    "cues": [
+      "heather gray",
+      "plain sweatshirt",
+      "straight jeans",
+      "white sneaker",
+      "no logo",
+      "neutral palette",
+      "relaxed fit"
+    ],
+    "refs": [
+      "K-Hole - Normcore trend report (2013)",
+      "Seinfeld (1989-1998) costume design"
+    ],
+    "prompt": "normcore, heather gray sweatshirt, straight jeans, white sneakers, no logos, neutral palette, relaxed fit, deliberately ordinary",
+    "img_q": "normcore plain gray outfit",
+    "wiki": "Normcore",
+    "related": [
+      "a10_minimalist_fashion",
+      "a10_quiet_luxury",
+      "a10_officecore"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a10_gorpcore",
+    "en": "Gorpcore",
+    "zh": "户外机能风",
+    "aliases": [
+      "Gorpcore",
+      "Gorp core"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Outdoor gear as fashion",
+    "era": "c.2017-present",
+    "origin": "Online / United States, Europe",
+    "def_zh": "2017年前后成形的穿搭，把登山抓绒、冲锋衣、羽绒服与越野跑鞋从户外功能抽离，配以都市通勤场景，以实用装备标记闲暇资本。",
+    "def_en": "A look formed around 2017 that lifts fleece, shell jackets, puffers and trail-running shoes out of outdoor function and into urban commuting, using practical gear to signal leisure capital.",
+    "cues": [
+      "fleece jacket",
+      "hardshell coat",
+      "trail sneaker",
+      "earth tone",
+      "cargo pant",
+      "beanie",
+      "technical backpack"
+    ],
+    "refs": [
+      "The North Face - Nuptse jacket (1992)",
+      "Arc'teryx - Alpha SV jacket (1998)"
+    ],
+    "prompt": "gorpcore, fleece jacket, hardshell coat, trail running shoes, earth tones, cargo pants, beanie, technical backpack, outdoor gear fashion",
+    "img_q": "hiking gear fashion",
+    "wiki": "Gorpcore",
+    "related": [
+      "a10_techwear",
+      "a10_normcore",
+      "a10_blokecore"
+    ],
+    "tags": [
+      "outdoor",
+      "fashion",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a10_blokecore",
+    "en": "Blokecore",
+    "zh": "球场风",
+    "aliases": [
+      "Blokecore",
+      "Bloke core"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Football terrace casual",
+    "era": "c.2021-present",
+    "origin": "United Kingdom / online",
+    "def_zh": "2021年从英国足球看台文化翻新的穿搭，以复古球衣、直筒牛仔裤、麂皮训练鞋与酒吧场景，把工人阶级球迷装束变成怀旧男性时尚。",
+    "def_en": "A 2021 revival of British football-terrace dress that turns working-class fan gear into nostalgic menswear through retro jerseys, straight jeans, suede trainers and the pub.",
+    "cues": [
+      "retro football jersey",
+      "straight jeans",
+      "suede trainer",
+      "terrace scarf",
+      "pint glass",
+      "collar",
+      "pub interior"
+    ],
+    "refs": [
+      "Adidas Samba (1950)",
+      "England 1990 home football kit by Umbro (1990)"
+    ],
+    "prompt": "blokecore, retro football jersey, straight jeans, suede trainers, terrace scarf, pint glass, pub interior, 1990s football casual",
+    "img_q": "football terrace fans 1990s",
+    "wiki": "Blokecore",
+    "related": [
+      "a10_gorpcore",
+      "a10_normcore",
+      "a10_hipster"
+    ],
+    "tags": [
+      "uk",
+      "football",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a10_techwear",
+    "en": "Techwear",
+    "zh": "机能风",
+    "aliases": [
+      "Tech wear",
+      "Technical streetwear"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Technical urban utility",
+    "era": "c.2010-present",
+    "origin": "Japan / Europe, online",
+    "def_zh": "2010年代成形的都市功能穿搭，以防水面料、压胶接缝、模块化织带、隐藏口袋与黑色廓形，把服装做成可穿戴的城市工具。",
+    "def_en": "A 2010s urban-utility look that turns clothing into a wearable city tool through waterproof fabrics, taped seams, modular webbing, hidden pockets and a black silhouette.",
+    "cues": [
+      "black technical fabric",
+      "taped seam",
+      "modular strap",
+      "cargo pocket",
+      "hood",
+      "neon accent",
+      "water-repellent sheen"
+    ],
+    "refs": [
+      "Acronym - J1A jacket (2000s)",
+      "Ghost in the Shell (1995)"
+    ],
+    "prompt": "techwear, black technical fabric, taped seams, modular straps, cargo pockets, hood, neon accents, water repellent sheen, urban utility",
+    "img_q": "technical streetwear black",
+    "wiki": "Techwear",
+    "related": [
+      "a10_darkwear",
+      "a10_gorpcore",
+      "a10_cyberprep"
+    ],
+    "tags": [
+      "fashion",
+      "utility",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a10_darkwear",
+    "en": "Darkwear",
+    "zh": "暗黑机能风",
+    "aliases": [
+      "Darkwear",
+      "Dark avant-garde"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Black draped avant-garde",
+    "era": "c.2005-present",
+    "origin": "Japan / Belgium / United States",
+    "def_zh": "2000年代中后期形成的全黑前卫穿搭，以垂坠层次、不对称剪裁、长袍与做旧棉麻，把机能细节压进哥特与侘寂的暗色轮廓。",
+    "def_en": "An all-black avant-garde look formed in the mid-2000s that presses utility details into a gothic, wabi-sabi silhouette of draped layers, asymmetric cuts, long coats and distressed cotton and linen.",
+    "cues": [
+      "all black",
+      "draped layer",
+      "asymmetric cut",
+      "long coat",
+      "distressed fabric",
+      "hidden strap",
+      "matte texture"
+    ],
+    "refs": [
+      "Rick Owens - Fall 2015 collection",
+      "Undercover - Scab (2003)"
+    ],
+    "prompt": "darkwear, all black, draped layers, asymmetric cut, long coat, distressed fabric, hidden straps, matte texture, gothic avant garde",
+    "img_q": "black avant garde fashion",
+    "wiki": "",
+    "related": [
+      "a10_techwear",
+      "a10_avant_garde_fashion",
+      "a10_romantic_goth"
+    ],
+    "tags": [
+      "fashion",
+      "black",
+      "avant-garde"
+    ]
+  },
+  {
+    "id": "a10_avant_garde_fashion",
+    "en": "Avant-garde Fashion",
+    "zh": "前卫时装",
+    "aliases": [
+      "Avant-garde",
+      "Experimental fashion"
+    ],
+    "domain": "aesthetic",
+    "kind": "movement",
+    "category": "Fashion subcultures",
+    "sub": "Experimental silhouette",
+    "era": "c.1920s-present",
+    "origin": "Europe / Japan",
+    "def_zh": "1920年代以降以服装为艺术实验的脉络，透过非常规材料、解构剪裁与反人体廓形，持续质问「衣服应该是什么」而非跟随季节趋势。",
+    "def_en": "A lineage of clothing-as-art experiment from the 1920s onward that questions what a garment should be through unconventional materials, deconstruction and anti-body silhouettes rather than seasonal trends.",
+    "cues": [
+      "sculptural silhouette",
+      "deconstructed seam",
+      "unconventional material",
+      "asymmetric volume",
+      "exposed structure",
+      "monochrome",
+      "runway pose"
+    ],
+    "refs": [
+      "Elsa Schiaparelli - Lobster Dress (1937)",
+      "Rei Kawakubo - Comme des Garçons Body Meets Dress (1997)"
+    ],
+    "prompt": "avant garde fashion, sculptural silhouette, deconstructed seams, unconventional material, asymmetric volume, exposed structure, monochrome, runway",
+    "img_q": "avant garde fashion runway",
+    "wiki": "Avant-garde",
+    "related": [
+      "a10_maximalist_fashion",
+      "a10_darkwear",
+      "a10_surreal_fashion_photography"
+    ],
+    "tags": [
+      "fashion",
+      "experimental",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a10_minimalist_fashion",
+    "en": "Minimalist Fashion",
+    "zh": "极简时装",
+    "aliases": [
+      "Minimalism",
+      "Minimal fashion"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "1990s clean tailoring",
+    "era": "c.1990s-present",
+    "origin": "Europe / United States",
+    "def_zh": "1990年代成熟的时装取向，以单色、精确剪裁、无装饰表面与克制层次，让面料和身体线条成为唯一内容。",
+    "def_en": "A fashion approach matured in the 1990s that makes fabric and body line the only content through monochrome, precise tailoring, undecorated surfaces and restrained layering.",
+    "cues": [
+      "monochrome",
+      "clean tailoring",
+      "no ornament",
+      "fluid drape",
+      "neutral palette",
+      "bare skin",
+      "architectural line"
+    ],
+    "refs": [
+      "Jil Sander - 1990s collections",
+      "Calvin Klein - 1994 campaign"
+    ],
+    "prompt": "minimalist fashion, monochrome, clean tailoring, no ornament, fluid drape, neutral palette, architectural line, quiet elegance",
+    "img_q": "minimalist fashion 1990s",
+    "wiki": "Minimalism (fashion)",
+    "related": [
+      "a10_quiet_luxury",
+      "a10_normcore",
+      "a10_metro_design"
+    ],
+    "tags": [
+      "fashion",
+      "minimal",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a10_maximalist_fashion",
+    "en": "Maximalist Fashion",
+    "zh": "极繁时装",
+    "aliases": [
+      "Maximalism",
+      "More is more"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Pattern and volume excess",
+    "era": "c.2010s-present",
+    "origin": "Europe / online",
+    "def_zh": "2010年代回潮的时装策略，以图案冲突、夸张体积、繁复刺绣与高饱和色层叠，拒绝极简的克制，把穿着变成视觉噪音的编排。",
+    "def_en": "A 2010s fashion strategy that refuses minimal restraint, arranging pattern clash, exaggerated volume, dense embroidery and saturated colour into wearable visual noise.",
+    "cues": [
+      "pattern clash",
+      "exaggerated volume",
+      "dense embroidery",
+      "saturated colour",
+      "layered accessory",
+      "oversized bow",
+      "ornate trim"
+    ],
+    "refs": [
+      "Gucci - Alessandro Michele debut collection (2015)",
+      "Versace - Spring 2018 tribute collection"
+    ],
+    "prompt": "maximalist fashion, pattern clash, exaggerated volume, dense embroidery, saturated colors, layered accessories, ornate trim, visual excess",
+    "img_q": "maximalist fashion runway",
+    "wiki": "Maximalism",
+    "related": [
+      "a10_avant_garde_fashion",
+      "a10_boho",
+      "a10_barbiecore"
+    ],
+    "tags": [
+      "fashion",
+      "maximal",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a10_boho",
+    "en": "Boho",
+    "zh": "波西米亚风",
+    "aliases": [
+      "Bohemian",
+      "Boho-chic"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Festival bohemian",
+    "era": "c.1960s-1970s; revived 2000s",
+    "origin": "Europe / United States",
+    "def_zh": "1960年代反文化继承的波西米亚穿着，2000年代以科切拉音乐节复兴，用流苏、钩针、长裙、绿松石与层叠印花表现游牧式自由。",
+    "def_en": "A bohemian dress inherited from 1960s counterculture and revived at 2000s Coachella, expressing nomadic freedom through fringe, crochet, maxi skirts, turquoise and layered prints.",
+    "cues": [
+      "fringe suede",
+      "crochet",
+      "maxi skirt",
+      "turquoise jewelry",
+      "floral print",
+      "wide-brim hat",
+      "layered scarf"
+    ],
+    "refs": [
+      "Ossie Clark - 1970s dresses",
+      "Woodstock festival dress (1969)"
+    ],
+    "prompt": "boho, fringe suede, crochet, maxi skirt, turquoise jewelry, floral print, wide brim hat, layered scarf, festival bohemian",
+    "img_q": "bohemian fashion 1970s",
+    "wiki": "Bohemian style",
+    "related": [
+      "a10_maximalist_fashion",
+      "a10_cottagecore",
+      "a10_coastal_cowgirl"
+    ],
+    "tags": [
+      "fashion",
+      "1960s",
+      "festival"
+    ]
+  },
+  {
+    "id": "a10_preppy",
+    "en": "Preppy",
+    "zh": "预科生风",
+    "aliases": [
+      "Preppy",
+      "Ivy League style"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Ivy League casual",
+    "era": "c.1950s-present",
+    "origin": "United States",
+    "def_zh": "1950年代美国常春藤校园衍生的穿着，以Polo衫、麻花针织、卡其裤、乐福鞋与格纹，标记一种松弛而排他的学院阶层身份。",
+    "def_en": "A dress derived from 1950s US Ivy League campuses, marking a relaxed yet exclusionary collegiate class identity through polo shirts, cable knits, chinos, loafers and plaid.",
+    "cues": [
+      "polo shirt",
+      "cable knit sweater",
+      "khaki chino",
+      "penny loafer",
+      "plaid",
+      "navy and cream",
+      "structured tote"
+    ],
+    "refs": [
+      "Take Ivy by Teruyoshi Hayashida (1965)",
+      "The Official Preppy Handbook (1980)"
+    ],
+    "prompt": "preppy, polo shirt, cable knit sweater, khaki chinos, penny loafers, plaid, navy and cream, structured tote, Ivy League",
+    "img_q": "preppy Ivy League style",
+    "wiki": "Preppy",
+    "related": [
+      "a10_old_money",
+      "a10_regencycore",
+      "a10_normcore"
+    ],
+    "tags": [
+      "usa",
+      "fashion",
+      "collegiate"
+    ]
+  },
+  {
+    "id": "a10_old_money",
+    "en": "Old Money",
+    "zh": "老钱风",
+    "aliases": [
+      "Old money aesthetic",
+      "WASP style"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Fashion subcultures",
+    "sub": "WASP heritage style",
+    "era": "c.2020-present; references 20th c.",
+    "origin": "United States / United Kingdom, online",
+    "def_zh": "2020年代网络对英美上层世家穿着的想象，以粗花呢、马术靴、珍珠、羊绒与海军蓝，把无需证明的财富编码成低调的世代延续。",
+    "def_en": "A 2020s online imagination of Anglo-American upper-class dress, coding wealth that needs no proof as generational continuity through tweed, riding boots, pearls, cashmere and navy.",
+    "cues": [
+      "tweed jacket",
+      "riding boot",
+      "pearl necklace",
+      "cashmere sweater",
+      "navy and cream",
+      "silk scarf",
+      "equestrian motif"
+    ],
+    "refs": [
+      "Ralph Lauren - 1980s campaigns",
+      "Succession (2018-2023) costume design by Michelle Matland"
+    ],
+    "prompt": "old money aesthetic, tweed jacket, riding boots, pearl necklace, cashmere sweater, navy and cream, silk scarf, equestrian, heritage",
+    "img_q": "country estate tweed style",
+    "wiki": "Old money",
+    "related": [
+      "a10_quiet_luxury",
+      "a10_preppy",
+      "a10_regencycore"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "heritage"
+    ]
+  },
+  {
+    "id": "a10_quiet_luxury",
+    "en": "Quiet Luxury",
+    "zh": "静奢风",
+    "aliases": [
+      "Quiet luxury",
+      "Stealth wealth"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Logo-free affluence",
+    "era": "c.2022-present",
+    "origin": "United States / Europe, online",
+    "def_zh": "2022年前后走红的时装话语，以无标识羊绒、中性色、精确剪裁与高级面料，把财富从品牌炫耀转为只有同类才识别的质地。",
+    "def_en": "A fashion discourse popularised around 2022 that moves wealth from brand display to texture legible only to peers, through logo-free cashmere, neutrals, precise tailoring and expensive fabric.",
+    "cues": [
+      "logo-free",
+      "cashmere texture",
+      "neutral palette",
+      "precise tailoring",
+      "understated jewelry",
+      "soft shoulder",
+      "ivory and taupe"
+    ],
+    "refs": [
+      "The Row - Spring 2023 collection",
+      "Loro Piana - 2023 campaign"
+    ],
+    "prompt": "quiet luxury, logo free, cashmere texture, neutral palette, precise tailoring, understated jewelry, soft shoulder, ivory taupe, stealth wealth",
+    "img_q": "neutral cashmere tailoring",
+    "wiki": "Quiet luxury",
+    "related": [
+      "a10_old_money",
+      "a10_minimalist_fashion",
+      "a10_normcore"
+    ],
+    "tags": [
+      "fashion",
+      "luxury",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a10_mob_wife",
+    "en": "Mob Wife",
+    "zh": "黑帮妻子风",
+    "aliases": [
+      "Mob wife aesthetic",
+      "Mob wife"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Fashion subcultures",
+    "sub": "Italian-American excess",
+    "era": "c.2024-present; references 1980s-90s",
+    "origin": "United States / online",
+    "def_zh": "2024年初爆红的网络造型，以豹纹大衣、毛皮、大金饰、红色美甲与浓烈烟熏眼，重建黑帮电影中义裔美国女性的夸张权势感。",
+    "def_en": "A viral early-2024 online look that rebuilds the overblown power of Italian-American women in gangster films through leopard coats, fur, chunky gold, red nails and heavy smoky eyes.",
+    "cues": [
+      "leopard print coat",
+      "fur trim",
+      "chunky gold jewelry",
+      "red nail",
+      "smoky eye",
+      "big hair",
+      "red lip"
+    ],
+    "refs": [
+      "The Sopranos (1999-2007) costume design",
+      "Goodfellas (1990) costume design"
+    ],
+    "prompt": "mob wife, leopard print coat, fur trim, chunky gold jewelry, red nails, smoky eyes, big hair, red lip, Italian American excess",
+    "img_q": "leopard coat gold jewelry",
+    "wiki": "",
+    "related": [
+      "a10_mcbling",
+      "a10_maximalist_fashion",
+      "a10_old_money"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a10_indie_sleaze",
+    "en": "Indie Sleaze",
+    "zh": "独立颓废风",
+    "aliases": [
+      "Indie sleaze",
+      "Indie scene"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Fashion subcultures",
+    "sub": "2000s party photography",
+    "era": "c.2006-2012",
+    "origin": "United States / United Kingdom",
+    "def_zh": "2006至2012年纽约与伦敦独立音乐场景的派对美学，以直闪照片、凌乱长发、皮夹克、乐队T恤与廉价墨镜，记录一种尚未被算法整理过的夜生活。",
+    "def_en": "The party aesthetic of New York and London indie scenes from 2006 to 2012, recording nightlife not yet organised by algorithms through direct-flash photos, messy long hair, leather jackets, band tees and cheap sunglasses.",
+    "cues": [
+      "direct flash",
+      "messy long hair",
+      "leather jacket",
+      "band tee",
+      "cheap sunglasses",
+      "American Apparel",
+      "grainy party photo"
+    ],
+    "refs": [
+      "The Cobrasnake - party photography (2000s)",
+      "American Apparel - advertising campaigns (2000s)"
+    ],
+    "prompt": "indie sleaze, direct flash, messy long hair, leather jacket, band tee, cheap sunglasses, grainy party photo, 2000s nightlife",
+    "img_q": "indie sleaze party 2000s",
+    "wiki": "Indie sleaze",
+    "related": [
+      "a10_hipster",
+      "a10_soft_grunge",
+      "a10_grunge_editorial"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a10_hipster",
+    "en": "Hipster",
+    "zh": "文青潮",
+    "aliases": [
+      "Hipster",
+      "Hipsterism"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "2000s alternative gentrification",
+    "era": "c.2005-2015",
+    "origin": "United States / United Kingdom",
+    "def_zh": "2000年代中后期城市青年风格，以紧身牛仔裤、格纹衬衫、针织帽、复古单车与手工咖啡，把反主流消费包装成一种新的品味区隔。",
+    "def_en": "A mid-2000s urban youth style that packaged counter-mainstream consumption as a new taste distinction through skinny jeans, plaid shirts, beanies, vintage bicycles and artisanal coffee.",
+    "cues": [
+      "skinny jeans",
+      "plaid shirt",
+      "knit beanie",
+      "thick beard",
+      "vintage bicycle",
+      "wayfarer glasses",
+      "fixed-gear bike"
+    ],
+    "refs": [
+      "The Hipster Handbook (2003)",
+      "Portlandia (2011-2018)"
+    ],
+    "prompt": "hipster, skinny jeans, plaid shirt, knit beanie, thick beard, vintage bicycle, wayfarer glasses, artisanal coffee, 2000s urban",
+    "img_q": "hipster style 2010s",
+    "wiki": "Hipster (contemporary subculture)",
+    "related": [
+      "a10_indie_sleaze",
+      "a10_normcore",
+      "a10_boho"
+    ],
+    "tags": [
+      "fashion",
+      "2000s",
+      "urban"
+    ]
+  },
+  {
+    "id": "a10_vsco_girl",
+    "en": "VSCO Girl",
+    "zh": "VSCO女孩",
+    "aliases": [
+      "VSCO girl",
+      "VSCOgirl"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "2019 surfer-casual",
+    "era": "c.2018-2020",
+    "origin": "United States / online",
+    "def_zh": "2018至2020年Instagram与VSCO上的加州少女造型，以宽大T恤、短裤、发圈、贝壳项链、Fjällräven背包与金属吸管，标记环保式的海滩休闲。",
+    "def_en": "A Californian girls' look on Instagram and VSCO from 2018 to 2020, marking eco-friendly beach casual through oversized tees, shorts, scrunchies, shell necklaces, Fjällräven backpacks and metal straws.",
+    "cues": [
+      "oversized tee",
+      "scrunchie",
+      "shell necklace",
+      "Fjällräven backpack",
+      "slide sandal",
+      "beach wave hair",
+      "pastel filter"
+    ],
+    "refs": [
+      "VSCO girl trend (2019)",
+      "Brandy Melville - 2010s lookbooks"
+    ],
+    "prompt": "VSCO girl, oversized tee, scrunchie, shell necklace, Fjallraven backpack, slide sandals, beach wave hair, pastel filter, surfer casual",
+    "img_q": "VSCO girl beach style",
+    "wiki": "VSCO girl",
+    "related": [
+      "a10_e_girl",
+      "a10_coastal_cowgirl",
+      "a10_clean_girl"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a10_e_boy",
+    "en": "E-boy",
+    "zh": "电子男孩",
+    "aliases": [
+      "Eboy",
+      "TikTok e-boy"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "TikTok soft-alt boys",
+    "era": "c.2019-2021",
+    "origin": "Online / United States, Europe",
+    "def_zh": "2019年前后TikTok上的少年风格，以中分帘发、链条项链、涂黑指甲、 oversized 图案T恤与滑板鞋，混合软格朗吉与游戏文化的男性柔软感。",
+    "def_en": "A boys' style on TikTok around 2019, mixing soft grunge and gaming culture into a softer masculinity through curtain hair, chain necklaces, painted black nails, oversized graphic tees and skate shoes.",
+    "cues": [
+      "curtain hair",
+      "chain necklace",
+      "black painted nails",
+      "oversized graphic tee",
+      "skate shoe",
+      "cargo pant",
+      "silver ring"
+    ],
+    "refs": [
+      "TikTok e-boy trend (2019-2021)",
+      "Yungblud - 21st Century Liability (2018)"
+    ],
+    "prompt": "e-boy, curtain hair, chain necklace, black painted nails, oversized graphic tee, skate shoes, cargo pants, silver rings, soft alt",
+    "img_q": "e-boy TikTok style",
+    "wiki": "E-boy",
+    "related": [
+      "a10_e_girl",
+      "a10_alt_fashion",
+      "a10_scene"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a10_k_pop_idol_styling",
+    "en": "K-pop Idol Styling",
+    "zh": "韩流偶像造型",
+    "aliases": [
+      "K-pop style",
+      "Idol fashion"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Korean stage styling",
+    "era": "c.1992-present",
+    "origin": "South Korea",
+    "def_zh": "1992年徐太志与孩子们以降的韩国偶像工业造型，以团队配色、舞台光泽妆、漂染发、名牌与街头混搭，把每次回归包装成可复制的视觉概念。",
+    "def_en": "South Korean idol-industry styling since Seo Taiji and Boys in 1992, packaging each comeback as a replicable visual concept through group colour coding, stage-lighting makeup, bleached hair and luxury-streetwear mixes.",
+    "cues": [
+      "coordinated group colour",
+      "stage gloss makeup",
+      "bleached hair",
+      "designer logo",
+      "dance formation",
+      "photocard framing",
+      "hair accessory"
+    ],
+    "refs": [
+      "Seo Taiji and Boys - I Know (1992)",
+      "BTS - Blood Sweat & Tears video (2016)"
+    ],
+    "prompt": "K-pop idol styling, coordinated group colors, stage gloss makeup, bleached hair, designer logos, dance formation, photocard framing, Korean pop",
+    "img_q": "K-pop stage performance",
+    "wiki": "K-pop",
+    "related": [
+      "a10_harajuku",
+      "a10_animecore",
+      "a10_acubi"
+    ],
+    "tags": [
+      "korea",
+      "music",
+      "fashion"
+    ]
+  },
+  {
+    "id": "a10_animecore",
+    "en": "Animecore",
+    "zh": "动漫核",
+    "aliases": [
+      "Anime core",
+      "Anime aesthetic"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Fashion subcultures",
+    "sub": "Anime-coded street style",
+    "era": "c.2015-present",
+    "origin": "Online / Japan-influenced",
+    "def_zh": "2010年代中后期网络上的动漫视觉穿搭，把水手领、过膝袜、猫耳、宽大印花T恤与粉彩假发从角色扮演中拆出，作为日常的身份贴纸。",
+    "def_en": "A mid-2010s online anime-coded dress that detaches sailor collars, thigh-highs, cat ears, oversized print tees and pastel wigs from cosplay and wears them as everyday identity stickers.",
+    "cues": [
+      "sailor collar",
+      "thigh-high sock",
+      "cat ear",
+      "anime print tee",
+      "pastel wig",
+      "choker",
+      "pleated skirt"
+    ],
+    "refs": [
+      "Sailor Moon (1991-1997)",
+      "Hatsune Miku (2007)"
+    ],
+    "prompt": "animecore, sailor collar, thigh high socks, cat ears, anime print tee, pastel wig, choker, pleated skirt, anime street style",
+    "img_q": "anime cosplay street fashion",
+    "wiki": "",
+    "related": [
+      "a10_harajuku",
+      "a10_kawaii",
+      "a10_k_pop_idol_styling"
+    ],
+    "tags": [
+      "internet",
+      "anime",
+      "fashion"
+    ]
+  },
+  {
+    "id": "a10_whimsigoth",
+    "en": "Whimsigoth",
+    "zh": "奇幻哥特",
+    "aliases": [
+      "Whimsigoth",
+      "Whimsical goth"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "1990s celestial witch",
+    "era": "c.1990s; revived 2020s",
+    "origin": "United States / online",
+    "def_zh": "1990年代《魔法奇缘》一代的软巫术风格，2020年代复兴，以天鹅绒长裙、月亮星辰印花、酒红与墨绿、银饰和披肩，营造温柔而神秘的居家女巫感。",
+    "def_en": "The soft-witch style of the 1990s Practical Magic generation, revived in the 2020s with velvet dresses, moon-and-star prints, burgundy and forest green, silver jewellery and shawls for a gentle, mysterious house-witch mood.",
+    "cues": [
+      "moon and star print",
+      "velvet dress",
+      "burgundy and green",
+      "silver jewelry",
+      "crochet shawl",
+      "crystal pendant",
+      "candlelight"
+    ],
+    "refs": [
+      "Stevie Nicks - Bella Donna (1981)",
+      "Practical Magic (1998)"
+    ],
+    "prompt": "whimsigoth, moon and star prints, velvet dress, burgundy and forest green, silver jewelry, crochet shawl, crystal pendant, candlelight, soft witch",
+    "img_q": "whimsigoth velvet celestial",
+    "wiki": "",
+    "related": [
+      "a10_witchcore",
+      "a10_romantic_goth",
+      "a10_dark_academia"
+    ],
+    "tags": [
+      "fashion",
+      "witchy",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a10_health_goth",
+    "en": "Health Goth",
+    "zh": "健身哥特",
+    "aliases": [
+      "Health goth",
+      "Goth gym"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Monochrome sportswear",
+    "era": "c.2013-2016",
+    "origin": "Online / United States",
+    "def_zh": "2013年前后网络上的黑色运动服风格，以压缩衣、跑步风衣、Nike标志、黑色球鞋与健身手套，把哥特的死亡意象转译成身体管理的纪律。",
+    "def_en": "A black sportswear style that emerged online around 2013, translating goth's death imagery into body-management discipline through compression wear, running shells, Nike logos, black trainers and gym gloves.",
+    "cues": [
+      "all black sportswear",
+      "compression fit",
+      "sneaker",
+      "reflective detail",
+      "gym glove",
+      "monochrome",
+      "technical fabric"
+    ],
+    "refs": [
+      "Health Goth - Tumblr (2013)",
+      "Alexander Wang x H&M collection (2014)"
+    ],
+    "prompt": "health goth, all black sportswear, compression fit, black sneakers, reflective details, gym gloves, monochrome, technical fabric, goth gym",
+    "img_q": "black sportswear fashion",
+    "wiki": "Health goth",
+    "related": [
+      "a10_cybergoth",
+      "a10_techwear",
+      "a10_gorpcore"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "sportswear"
+    ]
+  },
+  {
+    "id": "a10_new_romantic",
+    "en": "New Romantic",
+    "zh": "新浪漫主义",
+    "aliases": [
+      "New Romanticism",
+      "Blitz Kids"
+    ],
+    "domain": "aesthetic",
+    "kind": "movement",
+    "category": "Fashion subcultures",
+    "sub": "British club dandyism",
+    "era": "c.1979-1984",
+    "origin": "United Kingdom / London",
+    "def_zh": "1979年前后伦敦Blitz俱乐部的夜店运动，以历史剧戏服、荷叶边衬衫、浓妆、海盗式外套与雌雄同体发型，把朋克的破坏欲换成华丽的自我虚构。",
+    "def_en": "A London club movement around the Blitz club from 1979, swapping punk's destructiveness for ornate self-invention through historical costume, ruffled shirts, heavy makeup, pirate coats and androgynous hair.",
+    "cues": [
+      "ruffled shirt",
+      "pirate coat",
+      "heavy eye makeup",
+      "androgynous hair",
+      "sash",
+      "velvet",
+      "gold trim"
+    ],
+    "refs": [
+      "David Bowie - Ashes to Ashes video (1980)",
+      "Adam and the Ants - Kings of the Wild Frontier (1980)"
+    ],
+    "prompt": "new romantic, ruffled shirt, pirate coat, heavy eye makeup, androgynous hair, sash, velvet, gold trim, 1980s London club",
+    "img_q": "new romantic fashion 1980s",
+    "wiki": "New Romantic",
+    "related": [
+      "a10_visual_kei",
+      "a10_romantic_goth",
+      "a10_punk"
+    ],
+    "tags": [
+      "uk",
+      "fashion",
+      "1980s"
+    ]
+  },
+  {
+    "id": "a10_mod",
+    "en": "Mod",
+    "zh": "摩斯族",
+    "aliases": [
+      "Mod",
+      "Modernist"
+    ],
+    "domain": "aesthetic",
+    "kind": "movement",
+    "category": "Fashion subcultures",
+    "sub": "1960s British modernism",
+    "era": "c.1958-1966",
+    "origin": "United Kingdom / London",
+    "def_zh": "1950年代末伦敦工人阶级青年的亚文化，以定制西装、派克大衣、目标标志、短刘海与Vespa踏板车，追求洁净、精确与消费得起的现代性。",
+    "def_en": "A late-1950s London working-class youth subculture pursuing clean, precise, affordable modernity through tailored suits, parka coats, target roundels, short fringes and Vespa scooters.",
+    "cues": [
+      "tailored suit",
+      "parka coat",
+      "target roundel",
+      "short fringe",
+      "Vespa scooter",
+      "button-down collar",
+      "polished shoe"
+    ],
+    "refs": [
+      "The Who - Quadrophenia (1973)",
+      "Mary Quant - miniskirt designs (1960s)"
+    ],
+    "prompt": "mod, tailored suit, parka coat, target roundel, short fringe, Vespa scooter, button down collar, polished shoes, 1960s London",
+    "img_q": "mod fashion 1960s scooter",
+    "wiki": "Mod (subculture)",
+    "related": [
+      "a10_punk",
+      "a10_new_romantic",
+      "a10_preppy"
+    ],
+    "tags": [
+      "uk",
+      "fashion",
+      "1960s"
+    ]
+  },
+  {
+    "id": "a10_rockabilly",
+    "en": "Rockabilly",
+    "zh": "摇滚比莉",
+    "aliases": [
+      "Rockabilly",
+      "Rockabilly style"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "1950s rock and hot rod",
+    "era": "c.1954-present",
+    "origin": "United States",
+    "def_zh": "1950年代中期随摇滚乐成形的风格，以飞机头、卷边牛仔裤、白T恤、樱桃印花与红唇，混合乡村、蓝调与热棒车文化。",
+    "def_en": "A style formed with rock and roll in the mid-1950s, mixing country, blues and hot-rod culture through pompadours, cuffed jeans, white tees, cherry prints and red lips.",
+    "cues": [
+      "pompadour",
+      "cuffed jeans",
+      "white tee",
+      "cherry print",
+      "red lip",
+      "hot rod",
+      "tattoo"
+    ],
+    "refs": [
+      "Elvis Presley - Jailhouse Rock (1957)",
+      "Bettie Page - pin-up photography (1950s)"
+    ],
+    "prompt": "rockabilly, pompadour, cuffed jeans, white t-shirt, cherry print, red lip, hot rod, tattoo, 1950s rock and roll",
+    "img_q": "rockabilly fashion 1950s",
+    "wiki": "Rockabilly",
+    "related": [
+      "a10_pin_up",
+      "a10_punk",
+      "a10_trad_goth"
+    ],
+    "tags": [
+      "usa",
+      "fashion",
+      "1950s"
+    ]
+  },
+  {
+    "id": "a10_bosozoku",
+    "en": "Bosozoku",
+    "zh": "暴走族",
+    "aliases": [
+      "Bōsōzoku",
+      "Bosozoku style"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Japanese biker gang",
+    "era": "c.1970s-1990s",
+    "origin": "Japan",
+    "def_zh": "1970年代起日本摩托车帮派的造型，以刺绣横须贺夹克、特攻服、飞机头、口罩与改装排气机车，把战后反叛组织成一套可识别的制服。",
+    "def_en": "The look of Japanese biker gangs from the 1970s, organising postwar rebellion into a recognisable uniform of embroidered souvenir jackets, tokko-fuku coats, pompadours, masks and modified loud motorcycles.",
+    "cues": [
+      "embroidered jacket",
+      "tokko-fuku coat",
+      "pompadour",
+      "face mask",
+      "modified motorcycle",
+      "kanji embroidery",
+      "gang insignia"
+    ],
+    "refs": [
+      "Crows manga by Hiroshi Takahashi (1990-1998)",
+      "Bosozoku photo books (1980s)"
+    ],
+    "prompt": "bosozoku, embroidered jacket, tokko-fuku coat, pompadour, face mask, modified motorcycle, kanji embroidery, gang insignia, Japanese biker",
+    "img_q": "Japanese bosozoku biker",
+    "wiki": "Bōsōzoku",
+    "related": [
+      "a10_visual_kei",
+      "a10_gyaru",
+      "a10_punk"
+    ],
+    "tags": [
+      "japan",
+      "biker",
+      "1970s"
+    ]
+  },
+  {
+    "id": "a10_city_boy",
+    "en": "City Boy",
+    "zh": "城市男孩",
+    "aliases": [
+      "City boy",
+      "Japanese city boy"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Japanese magazine casual",
+    "era": "c.2010s-present",
+    "origin": "Japan / Tokyo",
+    "def_zh": "2010年代日本男性杂志推广的都市休闲，以宽松衬衫、卡其裤、乐福鞋、帆布托特包与干净短发，追求不费力的清洁感与适度宽松。",
+    "def_en": "Urban casual promoted by 2010s Japanese men's magazines, pursuing effortless cleanliness and moderate looseness through oversized shirts, chinos, loafers, canvas totes and neat short hair.",
+    "cues": [
+      "oversized oxford shirt",
+      "chino",
+      "loafer",
+      "canvas tote",
+      "clean short hair",
+      "navy and beige",
+      "layered cardigan"
+    ],
+    "refs": [
+      "Popeye magazine (1976-present)",
+      "Beams - lookbooks (2010s)"
+    ],
+    "prompt": "city boy, oversized oxford shirt, chinos, loafers, canvas tote, clean short hair, navy beige, layered cardigan, Tokyo magazine casual",
+    "img_q": "Japanese city boy fashion",
+    "wiki": "City Boy (fashion)",
+    "related": [
+      "a10_preppy",
+      "a10_minimalist_fashion",
+      "a10_acubi"
+    ],
+    "tags": [
+      "japan",
+      "fashion",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a10_chav",
+    "en": "Chav",
+    "zh": "查夫风",
+    "aliases": [
+      "Chav",
+      "Charva"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "British council-estate style",
+    "era": "c.2000s-present",
+    "origin": "United Kingdom",
+    "def_zh": "2000年代英国媒体命名的工人阶级青年造型，以Burberry格纹帽、运动套装、粗金链、白色运动鞋与盘发，被污名化为反社会符号。",
+    "def_en": "A working-class British youth look named by the 2000s media and stigmatised as anti-social, marked by Burberry-check caps, tracksuits, chunky gold chains, white trainers and scraped-back buns.",
+    "cues": [
+      "Burberry check",
+      "tracksuit",
+      "chunky gold chain",
+      "white trainer",
+      "scraped-back bun",
+      "hoop earring",
+      "cap"
+    ],
+    "refs": [
+      "Little Britain - Vicky Pollard (2003-2006)",
+      "The Catherine Tate Show - Lauren Cooper (2004-2007)"
+    ],
+    "prompt": "chav, Burberry check, tracksuit, chunky gold chain, white trainers, scraped back bun, hoop earrings, cap, 2000s British",
+    "img_q": "British chav style 2000s",
+    "wiki": "Chav",
+    "related": [
+      "a10_mcbling",
+      "a10_blokecore",
+      "a10_gyaru"
+    ],
+    "tags": [
+      "uk",
+      "fashion",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a10_acubi",
+    "en": "Acubi",
+    "zh": "Acubi 极简亚风",
+    "aliases": [
+      "Acubi",
+      "Acubi style"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Korean minimal grunge",
+    "era": "c.2021-present",
+    "origin": "South Korea / online",
+    "def_zh": "2021年前后从韩国网店与Pinterest成形的极简亚文化穿搭，以灰黑低腰、短上衣、层叠薄纱、做旧牛仔与冷感妆，把Y2K轮廓压成克制的日常。",
+    "def_en": "A minimal-subculture look formed around 2021 in Korean web shops and Pinterest, compressing Y2K silhouettes into restrained daily wear through grey-black low-rise, crop tops, layered sheer fabric, distressed denim and cool-toned makeup.",
+    "cues": [
+      "grey and black",
+      "low-rise",
+      "crop top",
+      "layered sheer",
+      "distressed denim",
+      "cool-toned makeup",
+      "minimal silver"
+    ],
+    "refs": [
+      "NewJeans - Attention styling (2022)",
+      "Acubi Club - Korean label (2020s)"
+    ],
+    "prompt": "acubi, grey and black, low rise, crop top, layered sheer fabric, distressed denim, cool toned makeup, minimal silver, Korean street",
+    "img_q": "Korean minimal street fashion",
+    "wiki": "",
+    "related": [
+      "a10_y2k_aesthetic",
+      "a10_techwear",
+      "a10_k_pop_idol_styling"
+    ],
+    "tags": [
+      "korea",
+      "fashion",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a10_ouji",
+    "en": "Ouji",
+    "zh": "王子系",
+    "aliases": [
+      "Ouji",
+      "Boystyle",
+      "王子系"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Fashion subcultures",
+    "sub": "Japanese prince style",
+    "era": "c.2000s-present",
+    "origin": "Japan",
+    "def_zh": "洛丽塔的男装对应支系，以短裤、过膝袜、衬衫、马甲、礼帽与燕尾元素，把女性身体装扮成洛可可宫廷少年，保留同样的玩偶式无性化。",
+    "def_en": "The menswear counterpart of Lolita, dressing the female body as a Rococo court boy through shorts, knee socks, shirts, vests, top hats and tailcoat details, preserving the same doll-like desexualisation.",
+    "cues": [
+      "knee-length shorts",
+      "knee sock",
+      "ruffled shirt",
+      "waistcoat",
+      "top hat",
+      "tailcoat",
+      "ankle boot"
+    ],
+    "refs": [
+      "Alice and the Pirates - brand (2000s)",
+      "Black Butler manga by Yana Toboso (2006-present)"
+    ],
+    "prompt": "ouji, knee shorts, knee socks, ruffled shirt, waistcoat, top hat, tailcoat, ankle boots, Japanese prince style, rococo boy",
+    "img_q": "ouji boystyle fashion",
+    "wiki": "",
+    "related": [
+      "a10_sweet_lolita",
+      "a10_gothic_lolita",
+      "a10_classic_lolita"
+    ],
+    "tags": [
+      "japan",
+      "fashion",
+      "prince"
+    ]
+  }
+]

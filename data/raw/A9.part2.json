@@ -1,0 +1,1816 @@
+[
+ {
+  "id": "a9_environment_design",
+  "en": "Environment design",
+  "zh": "环境设计",
+  "aliases": [
+   "world design",
+   "environment concept art"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "3D/CGI",
+  "sub": "Concept design",
+  "era": "1990s-present",
+  "origin": "United States / global",
+  "def_zh": "环境设计是影视与游戏前期对世界空间的概念设计，用分层景深、地标轮廓与大气透视建立可探索的地理与叙事氛围。",
+  "def_en": "Environment design is the pre-production conceptual design of world spaces for film and games, using layered depth, landmark silhouettes and atmospheric perspective to build explorable geography and mood.",
+  "cues": [
+   "layered depth planes",
+   "atmospheric perspective",
+   "landmark silhouettes",
+   "scale figures",
+   "biome colour script",
+   "path-of-travel composition"
+  ],
+  "refs": [
+   "Dylan Cole - 'Avatar' environment designs (2009)",
+   "Weta Workshop - 'The Lord of the Rings' environment design (2001)"
+  ],
+  "prompt": "environment design, layered depth planes, atmospheric perspective, landmark silhouettes, scale figures, biome colour script, path-of-travel composition",
+  "img_q": "Environment design layered depth planes reference",
+  "wiki": "",
+  "related": [
+   "a9_architectural_visualisation",
+   "a9_prop_design"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_level_art",
+  "en": "Level art",
+  "zh": "关卡美术",
+  "aliases": [
+   "level design art",
+   "game environment art"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "3D/CGI",
+  "sub": "Game art",
+  "era": "1990s-present",
+  "origin": "United States / Europe",
+  "def_zh": "关卡美术把可玩空间做成有导引的视觉场景，通过光照、地标、材质对比与道具布置控制视线、路线和战斗节奏。",
+  "def_en": "Level art turns playable space into a guided visual scene, using lighting, landmarks, material contrast and prop dressing to steer sightlines, routes and combat rhythm.",
+  "cues": [
+   "sightline composition",
+   "affordance lighting",
+   "navigational landmarks",
+   "modular kitbash",
+   "prop dressing",
+   "contrast at interactables"
+  ],
+  "refs": [
+   "Naughty Dog - 'The Last of Us' level art (2013)",
+   "Arkane Studios - 'Dishonored' (2012)"
+  ],
+  "prompt": "level art, sightline composition, affordance lighting, navigational landmarks, modular kitbash, prop dressing, contrast at interactables",
+  "img_q": "Level art sightline composition reference",
+  "wiki": "Level design",
+  "related": [
+   "a9_high_poly",
+   "a9_voxel_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_prop_design",
+  "en": "Prop design",
+  "zh": "道具设计",
+  "aliases": [
+   "prop concept",
+   "asset design"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "3D/CGI",
+  "sub": "Concept design",
+  "era": "1990s-present",
+  "origin": "United States / New Zealand",
+  "def_zh": "道具设计为角色与世界设计可触摸的物件，从武器、家具到日常小物，要求轮廓清晰、材质可信并携带 faction 与时代信息。",
+  "def_en": "Prop design creates tangible objects for characters and worlds, from weapons and furniture to everyday items, requiring clear silhouette, credible material and faction or period coding.",
+  "cues": [
+   "readable silhouette",
+   "material wear",
+   "scale reference",
+   "functional detail",
+   "faction styling",
+   "hero-prop focus"
+  ],
+  "refs": [
+   "Weta Workshop - 'The Lord of the Rings' props (2001)",
+   "CD Projekt Red - 'The Witcher 3' (2015)"
+  ],
+  "prompt": "prop design, readable silhouette, material wear, scale reference, functional detail, faction styling, hero-prop focus, high detail, cinematic composition",
+  "img_q": "Prop design readable silhouette reference",
+  "wiki": "",
+  "related": [
+   "a9_creature_design",
+   "a9_environment_design"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_technical_art",
+  "en": "Technical art",
+  "zh": "技术美术",
+  "aliases": [
+   "TA",
+   "technical artist"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Production",
+  "era": "2000s-present",
+  "origin": "United States / global",
+  "def_zh": "技术美术是连接美术与程序的角色，用着色器、绑定、工具与性能优化把视觉想法变成可运行资产，其痕迹体现在 LOD、合批与着色器特效上。",
+  "def_en": "Technical art bridges artists and programmers, turning visual ideas into runnable assets through shaders, rigging, tools and optimisation; its traces appear in LODs, batching and shader-driven effects.",
+  "cues": [
+   "LOD transitions",
+   "trim-sheet tiling",
+   "vertex-colour blending",
+   "shader-driven motion",
+   "optimised transparency",
+   "debug view overlays"
+  ],
+  "refs": [
+   "Naughty Dog - 'The Last of Us' technical art (2013)",
+   "Guerrilla Games - 'Horizon Zero Dawn' (2017)"
+  ],
+  "prompt": "technical art, LOD transitions, trim-sheet tiling, vertex-colour blending, shader-driven motion, optimised transparency, debug view overlays",
+  "img_q": "Technical art LOD transitions reference",
+  "wiki": "Video game development",
+  "related": [
+   "a9_shader_art",
+   "a9_houdini_fx"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_shader_art",
+  "en": "Shader art",
+  "zh": "着色器艺术",
+  "aliases": [
+   "fragment shader art",
+   "ShaderToy art"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "3D/CGI",
+  "sub": "Real-time graphics",
+  "era": "2000s-present",
+  "origin": "Global",
+  "def_zh": "着色器艺术直接用 GPU 片段程序生成图像，以 UV 坐标、噪声、反馈缓冲和数学函数创作，常在一张全屏四边形上呈现迷幻的实时图案。",
+  "def_en": "Shader art generates imagery directly with GPU fragment programs, composing UV coordinates, noise, feedback buffers and mathematical functions on a full-screen quad to produce real-time psychedelic patterns.",
+  "cues": [
+   "UV-space patterns",
+   "procedural noise",
+   "kaleidoscopic symmetry",
+   "feedback trails",
+   "ray-marched volumes",
+   "neon palette"
+  ],
+  "refs": [
+   "Inigo Quilez - Shadertoy shaders (2010s)",
+   "Shadertoy - community fragment shaders (2013-present)"
+  ],
+  "prompt": "shader art, UV-space patterns, procedural noise, kaleidoscopic symmetry, feedback trails, ray-marched volumes, neon palette, high detail, cinematic composition",
+  "img_q": "Shader art UV-space patterns reference",
+  "wiki": "Shader",
+  "related": [
+   "a9_stylised_3d",
+   "a9_voxel_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_raymarching",
+  "en": "Raymarching",
+  "zh": "光线步进",
+  "aliases": [
+   "ray marching",
+   "distance field raymarching"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Rendering",
+  "era": "2000s-present",
+  "origin": "Global",
+  "def_zh": "光线步进是一种不依赖多边形网格的渲染方法，沿视线以距离场步进采样，能高效描绘体积雾、无限重复与分形等传统光栅难以处理的结构。",
+  "def_en": "Raymarching renders without polygon meshes by stepping along each view ray through a distance field, efficiently depicting volumes, infinite repetition and fractals that rasterisation handles poorly.",
+  "cues": [
+   "distance-field stepping",
+   "volumetric fog",
+   "infinite repetition",
+   "soft self-shadowing",
+   "fractal structures",
+   "smooth ambient occlusion"
+  ],
+  "refs": [
+   "Inigo Quilez - Shadertoy ray-marching demos (2010s)",
+   "Shadertoy - 'Elevated' (2015)"
+  ],
+  "prompt": "raymarching, distance-field stepping, volumetric fog, infinite repetition, soft self-shadowing, fractal structures, smooth ambient occlusion, high detail, cinematic composition",
+  "img_q": "Raymarching distance-field stepping reference",
+  "wiki": "Ray marching",
+  "related": [
+   "a9_sdf",
+   "a9_voxel_art"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_sdf",
+  "en": "Signed distance field (SDF)",
+  "zh": "有向距离场",
+  "aliases": [
+   "SDF",
+   "signed distance field"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Modelling",
+  "era": "2000s-present",
+  "origin": "United States / United Kingdom",
+  "def_zh": "有向距离场用每个点到最近表面的距离描述形体，负值在内部、正值在外部，可实现平滑布尔、圆角融合与无限细节的实时形变。",
+  "def_en": "A signed distance field describes a form by the distance from every point to the nearest surface, negative inside and positive outside, enabling smooth booleans, rounded blends and infinite real-time detail.",
+  "cues": [
+   "smooth blended unions",
+   "rounded fillets",
+   "soft boolean seams",
+   "infinite repetition",
+   "procedural displacement",
+   "matte clay surface"
+  ],
+  "refs": [
+   "Inigo Quilez and Alex Evans - SDF rendering (2007)",
+   "Media Molecule - 'Dreams' (2020)"
+  ],
+  "prompt": "signed distance field (sdf), smooth blended unions, rounded fillets, soft boolean seams, infinite repetition, procedural displacement, matte clay surface",
+  "img_q": "Signed distance field SDF smooth blended unions reference",
+  "wiki": "Signed distance function",
+  "related": [
+   "a9_raymarching",
+   "a9_high_poly"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_procedural_modelling",
+  "en": "Procedural modelling",
+  "zh": "程序化建模",
+  "aliases": [
+   "procedural geometry",
+   "node-based modelling"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Modelling",
+  "era": "1990s-present",
+  "origin": "Canada / global",
+  "def_zh": "程序化建模用规则、节点图与参数生成几何，而非逐点手工塑形，适合城市、植被、地形与可无限变体的资产库。",
+  "def_en": "Procedural modelling generates geometry from rules, node graphs and parameters rather than manual point editing, suited to cities, vegetation, terrain and endlessly variable asset libraries.",
+  "cues": [
+   "node-graph repetition",
+   "rule-based scattering",
+   "parametric variation",
+   "non-destructive history",
+   "noise displacement",
+   "modular assembly"
+  ],
+  "refs": [
+   "SideFX - Houdini (1996)",
+   "Ken Perlin - procedural noise (1983)"
+  ],
+  "prompt": "procedural modelling, node-graph repetition, rule-based scattering, parametric variation, non-destructive history, noise displacement, modular assembly, high detail, cinematic composition",
+  "img_q": "Procedural modelling node-graph repetition reference",
+  "wiki": "Procedural modeling",
+  "related": [
+   "a9_generative_art",
+   "a9_high_poly"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_houdini_fx",
+  "en": "Houdini FX",
+  "zh": "Houdini特效",
+  "aliases": [
+   "Houdini simulation",
+   "SideFX FX"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Simulation",
+  "era": "1996-present",
+  "origin": "Canada",
+  "def_zh": "Houdini FX 指以 SideFX Houdini 为核心的节点式特效管线，用体素、粒子与刚体解算制作烟、火、水、破碎和群集，并以缓存支持电影级迭代。",
+  "def_en": "Houdini FX denotes the node-based effects pipeline built around SideFX Houdini, solving smoke, fire, water, destruction and crowds with voxel, particle and rigid-body systems cached for film-scale iteration.",
+  "cues": [
+   "voxel pyro plumes",
+   "RBD fracture shards",
+   "attribute-driven motion",
+   "wedged simulation variants",
+   "cached point data",
+   "procedural debris fields"
+  ],
+  "refs": [
+   "SideFX - Houdini (1996)",
+   "Framestore - 'Gravity' debris (2013)"
+  ],
+  "prompt": "houdini fx, voxel pyro plumes, RBD fracture shards, attribute-driven motion, wedged simulation variants, cached point data, procedural debris fields",
+  "img_q": "Houdini FX voxel pyro plumes reference",
+  "wiki": "Houdini (software)",
+  "related": [
+   "a9_destruction_fx",
+   "a9_technical_art"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_fluid_sim",
+  "en": "Fluid simulation",
+  "zh": "流体模拟",
+  "aliases": [
+   "water simulation",
+   "CFD simulation"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Simulation",
+  "era": "1990s-present",
+  "origin": "United States / global",
+  "def_zh": "流体模拟用网格或粒子求解纳维-斯托克斯方程，生成水、烟与黏性液体的运动，电影中常与泡沫、飞沫和折射渲染结合。",
+  "def_en": "Fluid simulation solves Navier-Stokes equations on grids or particles to generate water, smoke and viscous liquid motion, usually combined with foam, spray and refractive rendering in film.",
+  "cues": [
+   "turbulent vortices",
+   "foam lines",
+   "particle spray",
+   "refractive surface",
+   "viscosity",
+   "surface tension"
+  ],
+  "refs": [
+   "Scanline VFX - '2012' water (2009)",
+   "Weta Digital - 'The Hobbit' water (2012)"
+  ],
+  "prompt": "fluid simulation, turbulent vortices, foam lines, particle spray, refractive surface, viscosity, surface tension, high detail, cinematic composition",
+  "img_q": "Fluid simulation turbulent vortices reference",
+  "wiki": "Fluid simulation",
+  "related": [
+   "a9_cloth_sim",
+   "a9_hard_surface_modelling"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_cloth_sim",
+  "en": "Cloth simulation",
+  "zh": "布料模拟",
+  "aliases": [
+   "cloth FX",
+   "garment simulation"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Simulation",
+  "era": "1990s-present",
+  "origin": "United States / global",
+  "def_zh": "布料模拟用质点弹簧或有限元解算织物在重力、风与碰撞下的褶皱，为角色服装、旗帜和披风提供可信的垂坠与运动。",
+  "def_en": "Cloth simulation solves fabric under gravity, wind and collision using mass-spring or finite-element methods, giving character garments, flags and capes credible drape and motion.",
+  "cues": [
+   "gravity drapes",
+   "collision wrinkles",
+   "seam tension",
+   "wind ripple",
+   "layered garments",
+   "fabric weight variation"
+  ],
+  "refs": [
+   "Industrial Light & Magic - 'Pirates of the Caribbean' cloth (2003)",
+   "Marvel Studios - 'Doctor Strange' cloak (2016)"
+  ],
+  "prompt": "cloth simulation, gravity drapes, collision wrinkles, seam tension, wind ripple, layered garments, fabric weight variation",
+  "img_q": "Cloth simulation gravity drapes reference",
+  "wiki": "Cloth modeling",
+  "related": [
+   "a9_fluid_sim",
+   "a9_hair_fur"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_hair_fur",
+  "en": "Hair and fur",
+  "zh": "毛发",
+  "aliases": [
+   "hair simulation",
+   "fur grooming"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Simulation",
+  "era": "1990s-present",
+  "origin": "United States / New Zealand",
+  "def_zh": "毛发系统以引导线、密度贴图与物理解算生成数百万根发丝或绒毛，控制走向、成簇、湿润与碰撞，是写实角色与生物的关键细节。",
+  "def_en": "Hair and fur systems generate millions of strands or fibres from guide curves, density maps and physics, controlling flow, clumping, wetness and collision as a key detail of realistic characters and creatures.",
+  "cues": [
+   "layered guard hairs",
+   "clumped locks",
+   "rim-lit fuzz",
+   "groom flow",
+   "wet matting",
+   "collision frizz"
+  ],
+  "refs": [
+   "Pixar - 'Monsters, Inc.' Sulley fur (2001)",
+   "Weta Digital - 'Planet of the Apes' (2011)"
+  ],
+  "prompt": "hair and fur, layered guard hairs, clumped locks, rim-lit fuzz, groom flow, wet matting, collision frizz",
+  "img_q": "Hair and fur layered guard hairs reference",
+  "wiki": "Hair simulation",
+  "related": [
+   "a9_cloth_sim",
+   "a9_character_cg"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_crowd_sim",
+  "en": "Crowd simulation",
+  "zh": "群集模拟",
+  "aliases": [
+   "crowd FX",
+   "agent simulation"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Simulation",
+  "era": "1990s-present",
+  "origin": "New Zealand / United States",
+  "def_zh": "群集模拟用代理角色与行为规则生成大规模人群，控制行走路径、避让、战斗与恐慌，并通过服装与动作变体避免复制感。",
+  "def_en": "Crowd simulation uses agent characters and behaviour rules to populate large scenes, controlling paths, avoidance, combat and panic while varying costume and motion to avoid visible duplication.",
+  "cues": [
+   "repeated agents",
+   "gait variation",
+   "density waves",
+   "flocking lanes",
+   "silhouette variety",
+   "LOD crowd layers"
+  ],
+  "refs": [
+   "Weta Digital - 'The Lord of the Rings' crowd systems (2002)",
+   "Massive Software - 'The Lord of the Rings' (2001)"
+  ],
+  "prompt": "crowd simulation, repeated agents, gait variation, density waves, flocking lanes, silhouette variety, LOD crowd layers",
+  "img_q": "Crowd simulation repeated agents reference",
+  "wiki": "Crowd simulation",
+  "related": [
+   "a9_cloth_sim",
+   "a9_houdini_fx"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_cel_shading",
+  "en": "Cel shading",
+  "zh": "卡通渲染",
+  "aliases": [
+   "toon shading",
+   "cell shading"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "3D/CGI",
+  "sub": "Rendering",
+  "era": "1990s-present",
+  "origin": "Japan / United States",
+  "def_zh": "卡通渲染把连续光照压缩成两三档硬边色阶并叠加描边，使三维模型呈现二维动画的平涂与墨线感，常见于动漫改编游戏。",
+  "def_en": "Cel shading quantises continuous lighting into two or three hard colour bands and adds outlines, making 3D models read like flat 2D animation with ink lines; common in anime-adapted games.",
+  "cues": [
+   "hard two-tone light ramp",
+   "ink outlines",
+   "flat base colour",
+   "stepped specular",
+   "comic hatching",
+   "rim-light band"
+  ],
+  "refs": [
+   "Sega - 'Jet Set Radio' (2000)",
+   "Arc System Works - 'Guilty Gear Xrd' (2014)",
+   "Nintendo - 'The Legend of Zelda: Breath of the Wild' (2017)"
+  ],
+  "prompt": "cel shading, hard two-tone light ramp, ink outlines, flat base colour, stepped specular, comic hatching, rim-light band",
+  "img_q": "Cel shading hard two-tone light ramp reference",
+  "wiki": "Cel shading",
+  "related": [
+   "a9_photoreal_cgi",
+   "a9_stylised_3d"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_practical_effects",
+  "en": "Practical effects",
+  "zh": "实体特效",
+  "aliases": [
+   "practical FX",
+   "in-camera effects"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "On-set",
+  "era": "1900s-present",
+  "origin": "United States / Europe",
+  "def_zh": "实体特效是在摄影机前用真实材料、机械装置与化学效果制造画面，从梅里爱的舞台机关到温斯顿的电子动画，强调可触摸的物理真实。",
+  "def_en": "Practical effects create images in front of the camera with real materials, mechanical rigs and chemical effects, from Melies's stage tricks to Winston's animatronics, valuing tangible physical reality.",
+  "cues": [
+   "real fire and smoke",
+   "on-set debris",
+   "animatronic seams",
+   "forced perspective",
+   "wire rigs",
+   "optical-printer artefacts"
+  ],
+  "refs": [
+   "Georges Melies - 'A Trip to the Moon' (1902)",
+   "Stan Winston Studio - 'Jurassic Park' animatronics (1993)",
+   "Douglas Trumbull - '2001: A Space Odyssey' (1968)"
+  ],
+  "prompt": "practical effects, real fire and smoke, on-set debris, animatronic seams, forced perspective, wire rigs, optical-printer artefacts",
+  "img_q": "Practical effects real fire and smoke reference",
+  "wiki": "Practical effect",
+  "related": [
+   "a9_miniature_effect",
+   "a9_set_extension"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_miniature_effect",
+  "en": "Miniature effect",
+  "zh": "模型特效",
+  "aliases": [
+   "miniature photography",
+   "scale model VFX"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "On-set",
+  "era": "1900s-present",
+  "origin": "United States / United Kingdom",
+  "def_zh": "模型特效用缩小布景、载具或城市配合高速摄影与运动控制拍摄，再与真人合成，以浅景深、微缩光源和重复曝光伪造巨大尺度。",
+  "def_en": "Miniature effects photograph reduced sets, vehicles or cities with high-speed cameras and motion control, then composite them with actors; shallow depth of field, tiny practical lights and repeat exposures fake enormous scale.",
+  "cues": [
+   "shallow depth of field",
+   "tiny practical lights",
+   "forced perspective",
+   "painted backdrop",
+   "motion-control repetition",
+   "scale surface texture"
+  ],
+  "refs": [
+   "Industrial Light & Magic - 'Star Wars' Death Star trench (1977)",
+   "Douglas Trumbull - 'Blade Runner' city miniatures (1982)"
+  ],
+  "prompt": "miniature effect, shallow depth of field, tiny practical lights, forced perspective, painted backdrop, motion-control repetition, scale surface texture",
+  "img_q": "Miniature effect shallow depth of field reference",
+  "wiki": "Miniature effect",
+  "related": [
+   "a9_practical_effects",
+   "a9_matte_painting"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_stop_motion_vfx",
+  "en": "Stop-motion VFX",
+  "zh": "定格特效",
+  "aliases": [
+   "replacement animation",
+   "go-motion"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Animation",
+  "era": "1900s-present",
+  "origin": "United States / United Kingdom",
+  "def_zh": "定格特效逐帧移动实体木偶或模型并与真人底片合成，1920年代起用于怪兽片，哈里豪森与 ILM 的 go-motion 是其电影化高峰。",
+  "def_en": "Stop-motion VFX animates physical puppets or models frame by frame and composites them into live-action plates; used for monster films from the 1920s, it peaked cinematically with Harryhausen and ILM's go-motion.",
+  "cues": [
+   "replacement puppet seams",
+   "hand-posed frames",
+   "miniature set",
+   "matte composite",
+   "slight frame boil",
+   "tactile fabric texture"
+  ],
+  "refs": [
+   "Ray Harryhausen - 'Jason and the Argonauts' (1963)",
+   "Phil Tippett - 'The Empire Strikes Back' go-motion (1980)",
+   "Laika - 'Coraline' (2009)"
+  ],
+  "prompt": "stop-motion vfx, replacement puppet seams, hand-posed frames, miniature set, matte composite, slight frame boil, tactile fabric texture",
+  "img_q": "Stop-motion VFX replacement puppet seams reference",
+  "wiki": "Stop motion",
+  "related": [
+   "a9_miniature_effect",
+   "a9_practical_effects"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_green_screen",
+  "en": "Green screen",
+  "zh": "绿幕",
+  "aliases": [
+   "chroma key",
+   "bluescreen"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Production",
+  "era": "1930s-present",
+  "origin": "United States / United Kingdom",
+  "def_zh": "绿幕是在演员背后铺设高饱和单色背景，后期用色度键抠除并替换场景，是虚拟制作与特效合成最基础的分离技术。",
+  "def_en": "Green screen places actors against a saturated single-colour backdrop that is chroma-keyed out and replaced later, the most basic separation technique of compositing and virtual production.",
+  "cues": [
+   "uniform chroma backdrop",
+   "spill suppression",
+   "matte edge fringing",
+   "tracked camera",
+   "separate lighting",
+   "missing set context"
+  ],
+  "refs": [
+   "Kerry Conran - 'Sky Captain and the World of Tomorrow' (2004)",
+   "Robert Rodriguez - 'Sin City' (2005)",
+   "Marvel Studios - 'The Avengers' (2012)"
+  ],
+  "prompt": "green screen, uniform chroma backdrop, spill suppression, matte edge fringing, tracked camera, separate lighting, missing set context",
+  "img_q": "Green screen uniform chroma backdrop reference",
+  "wiki": "Chroma key",
+  "related": [
+   "a9_in_camera_vfx",
+   "a9_virtual_production"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_compositing",
+  "en": "Compositing",
+  "zh": "合成",
+  "aliases": [
+   "digital compositing",
+   "layer compositing"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Post-production",
+  "era": "1980s-present",
+  "origin": "United States / global",
+  "def_zh": "合成把实拍、CG、遮罩与绘景叠成同一镜头，通过匹配颗粒、边缘光、景深与色彩，让分离的元素看起来共享同一物理空间。",
+  "def_en": "Compositing stacks live action, CG, mattes and painted elements into one shot, matching grain, edge light, depth of field and colour so separated elements appear to share a physical space.",
+  "cues": [
+   "layer stack",
+   "matched film grain",
+   "light wrap",
+   "edge integration",
+   "depth haze",
+   "final grade"
+  ],
+  "refs": [
+   "Industrial Light & Magic - 'Young Sherlock Holmes' (1985)",
+   "Weta Digital - 'The Lord of the Rings' (2001)"
+  ],
+  "prompt": "compositing, layer stack, matched film grain, light wrap, edge integration, depth haze, final grade, high detail, cinematic composition",
+  "img_q": "Compositing layer stack reference",
+  "wiki": "Compositing",
+  "related": [
+   "a9_set_extension",
+   "a9_matte_painting"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_motion_capture",
+  "en": "Motion capture",
+  "zh": "动作捕捉",
+  "aliases": [
+   "mocap",
+   "performance motion capture"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Production",
+  "era": "1990s-present",
+  "origin": "United States / New Zealand",
+  "def_zh": "动作捕捉用标记点或惯性传感器记录演员身体运动，并重定向到数字角色，关键是保留重心、重量与关节极限。",
+  "def_en": "Motion capture records an actor's body movement with markers or inertial sensors and retargets it to a digital character, preserving centre of gravity, weight and joint limits.",
+  "cues": [
+   "reflective markers",
+   "retargeted skeleton",
+   "corrected foot contact",
+   "exaggerated weight shift",
+   "clean silhouette",
+   "secondary jiggle"
+  ],
+  "refs": [
+   "Robert Zemeckis - 'The Polar Express' (2004)",
+   "James Cameron - 'Avatar' (2009)"
+  ],
+  "prompt": "motion capture, reflective markers, retargeted skeleton, corrected foot contact, exaggerated weight shift, clean silhouette, secondary jiggle",
+  "img_q": "Motion capture reflective markers reference",
+  "wiki": "Motion capture",
+  "related": [
+   "a9_performance_capture",
+   "a9_cg_creatures"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_performance_capture",
+  "en": "Performance capture",
+  "zh": "表演捕捉",
+  "aliases": [
+   "facial capture",
+   "volumetric capture"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Production",
+  "era": "2000s-present",
+  "origin": "New Zealand / United States",
+  "def_zh": "表演捕捉同时记录身体、面部与声音，把演员的细微表情迁移到数字角色，与纯身体动作捕捉的区别在于保留表演的微观层面。",
+  "def_en": "Performance capture records body, face and voice together, transferring an actor's micro-expressions onto a digital character; unlike body-only mocap, it preserves the microscopic layer of performance.",
+  "cues": [
+   "facial micro-expression",
+   "eye tracking",
+   "precise lip sync",
+   "skin strain",
+   "simultaneous body and face",
+   "actor likeness"
+  ],
+  "refs": [
+   "New Line Cinema - 'The Lord of the Rings' Gollum (2002)",
+   "James Cameron - 'Avatar' (2009)",
+   "Naughty Dog - 'Uncharted 4' (2016)"
+  ],
+  "prompt": "performance capture, facial micro-expression, eye tracking, precise lip sync, skin strain, simultaneous body and face, actor likeness",
+  "img_q": "Performance capture facial micro-expression reference",
+  "wiki": "Performance capture",
+  "related": [
+   "a9_digital_double",
+   "a9_digital_de_aging"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_digital_de_aging",
+  "en": "Digital de-aging",
+  "zh": "数字减龄",
+  "aliases": [
+   "de-aging",
+   "youthification"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Post-production",
+  "era": "2000s-present",
+  "origin": "United States",
+  "def_zh": "数字减龄用面部替换、纹理重建与光照匹配让演员在银幕上回到年轻样貌，难点是保持原表演的同时消除塑料感与年龄纹理冲突。",
+  "def_en": "Digital de-aging uses face replacement, texture reconstruction and lighting matching to make an actor appear younger on screen, balancing preservation of performance against waxy or mismatched age texture.",
+  "cues": [
+   "rejuvenated skin texture",
+   "preserved performance",
+   "slightly waxy complexion",
+   "mismatched lighting",
+   "younger hairline",
+   "eye-area smoothing"
+  ],
+  "refs": [
+   "Marvel Studios - 'Captain America: Civil War' young Tony Stark (2016)",
+   "Lucasfilm - 'Rogue One' Tarkin (2016)",
+   "Martin Scorsese - 'The Irishman' (2019)"
+  ],
+  "prompt": "digital de-aging, rejuvenated skin texture, preserved performance, slightly waxy complexion, mismatched lighting, younger hairline, eye-area smoothing",
+  "img_q": "Digital de-aging rejuvenated skin texture reference",
+  "wiki": "De-aging",
+  "related": [
+   "a9_performance_capture",
+   "a9_digital_double"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_digital_double",
+  "en": "Digital double",
+  "zh": "数字替身",
+  "aliases": [
+   "CG double",
+   "digital stand-in"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Character",
+  "era": "1990s-present",
+  "origin": "United States / New Zealand",
+  "def_zh": "数字替身是替代演员的写实CG人物，用于危险动作、无法拍摄的镜头或已故演员的延续，要求 likeness、皮肤光照与运动捕捉高度匹配。",
+  "def_en": "A digital double is a realistic CG stand-in for an actor, used for dangerous action, impossible shots or continuation of deceased performers, requiring close matching of likeness, skin lighting and motion capture.",
+  "cues": [
+   "actor likeness",
+   "matched skin shading",
+   "motion-captured movement",
+   "seamless face replacement",
+   "identical costume detail",
+   "slightly uncanny stillness"
+  ],
+  "refs": [
+   "The Wachowskis - 'The Matrix Reloaded' Agent Smith clones (2003)",
+   "David Fincher - 'The Social Network' Winklevoss twins (2010)",
+   "Lucasfilm - 'Rogue One' Tarkin (2016)"
+  ],
+  "prompt": "digital double, actor likeness, matched skin shading, motion-captured movement, seamless face replacement, identical costume detail, slightly uncanny stillness",
+  "img_q": "Digital double actor likeness reference",
+  "wiki": "Digital double",
+  "related": [
+   "a9_performance_capture",
+   "a9_cg_creatures"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_set_extension",
+  "en": "Set extension",
+  "zh": "场景延伸",
+  "aliases": [
+   "set extension",
+   "matte extension"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Post-production",
+  "era": "1990s-present",
+  "origin": "United States / global",
+  "def_zh": "场景延伸在实拍布景之外接出CG建筑、街道或地貌，用匹配透视、光照和大气把有限片场扩展成无限世界。",
+  "def_en": "Set extension continues a practical set with CG architecture, streets or terrain, matching perspective, lighting and atmosphere to expand a limited stage into an unlimited world.",
+  "cues": [
+   "CG architecture beyond set",
+   "matched perspective",
+   "atmospheric depth",
+   "roto edges",
+   "practical lighting continuity",
+   "sky replacement"
+  ],
+  "refs": [
+   "Ridley Scott - 'Gladiator' Colosseum extension (2000)",
+   "Peter Jackson - 'The Lord of the Rings' Minas Tirith (2003)"
+  ],
+  "prompt": "set extension, CG architecture beyond set, matched perspective, atmospheric depth, roto edges, practical lighting continuity, sky replacement",
+  "img_q": "Set extension CG architecture beyond set reference",
+  "wiki": "Set extension",
+  "related": [
+   "a9_in_camera_vfx",
+   "a9_practical_effects"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_matte_painting",
+  "en": "Matte painting",
+  "zh": "绘景",
+  "aliases": [
+   "digital matte painting",
+   "glass shot"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Background",
+  "era": "1900s-present",
+  "origin": "United States / Europe",
+  "def_zh": "绘景是在玻璃、画布或数字画布上绘制远景，再与实拍合成；数字时代转为照片拼接与三维投影，用静态画面营造史诗空间。",
+  "def_en": "Matte painting renders distant scenery on glass, canvas or a digital canvas for compositing with live action; in the digital era it became photo collage and 3D projection, creating epic space from a still image.",
+  "cues": [
+   "painted cloudscapes",
+   "glass-shot compositing",
+   "forced depth",
+   "soft brush blending",
+   "epic scale",
+   "static camera"
+  ],
+  "refs": [
+   "Peter Ellenshaw - 'Mary Poppins' (1964)",
+   "Albert Whitlock - 'The Birds' (1963)",
+   "Dylan Cole - 'Avatar' matte paintings (2009)"
+  ],
+  "prompt": "matte painting, painted cloudscapes, glass-shot compositing, forced depth, soft brush blending, epic scale, static camera",
+  "img_q": "Matte painting painted cloudscapes reference",
+  "wiki": "Matte painting",
+  "related": [
+   "a9_miniature_effect",
+   "a9_digital_painting"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_particle_fx",
+  "en": "Particle FX",
+  "zh": "粒子特效",
+  "aliases": [
+   "particle system",
+   "particle simulation"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Simulation",
+  "era": "1980s-present",
+  "origin": "United States / global",
+  "def_zh": "粒子特效用大量小点或精灵模拟烟尘、火花、雨雪与魔法，通过发射器、力场和生命周期控制密度与运动。",
+  "def_en": "Particle FX uses masses of points or sprites to simulate dust, sparks, rain, snow and magic, controlling density and motion through emitters, force fields and lifetimes.",
+  "cues": [
+   "sprite particles",
+   "motion trails",
+   "ember sparks",
+   "dust motes",
+   "additive glow",
+   "turbulent swirl"
+  ],
+  "refs": [
+   "SideFX - Houdini particle tools (1990s)",
+   "Weta Digital - 'The Lord of the Rings' (2001)"
+  ],
+  "prompt": "particle fx, sprite particles, motion trails, ember sparks, dust motes, additive glow, turbulent swirl, high detail, cinematic composition",
+  "img_q": "Particle FX sprite particles reference",
+  "wiki": "Particle system",
+  "related": [
+   "a9_destruction_fx",
+   "a9_explosion_fx"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_destruction_fx",
+  "en": "Destruction FX",
+  "zh": "破坏特效",
+  "aliases": [
+   "RBD destruction",
+   "fracture simulation"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Simulation",
+  "era": "2000s-present",
+  "origin": "United States / New Zealand",
+  "def_zh": "破坏特效用刚体解算与预断裂把建筑、载具和地面打碎，控制裂缝传播、碎片碰撞与二次坍塌，追求重量与结构逻辑。",
+  "def_en": "Destruction FX uses rigid-body solving and pre-fracturing to break buildings, vehicles and ground, controlling crack propagation, shard collision and secondary collapse for credible weight and structure.",
+  "cues": [
+   "fracture shards",
+   "structural collapse",
+   "dust plumes",
+   "secondary debris",
+   "impact cracks",
+   "settling rubble"
+  ],
+  "refs": [
+   "Framestore - 'Gravity' debris (2013)",
+   "Weta Digital - 'The Lord of the Rings' (2002)"
+  ],
+  "prompt": "destruction fx, fracture shards, structural collapse, dust plumes, secondary debris, impact cracks, settling rubble, high detail, cinematic composition",
+  "img_q": "Destruction FX fracture shards reference",
+  "wiki": "",
+  "related": [
+   "a9_houdini_fx",
+   "a9_particle_fx"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_explosion_fx",
+  "en": "Explosion FX",
+  "zh": "爆炸特效",
+  "aliases": [
+   "pyro FX",
+   "explosion simulation"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Simulation",
+  "era": "1970s-present",
+  "origin": "United States / global",
+  "def_zh": "爆炸特效用流体与燃烧解算生成火球、冲击波和黑烟，配合镜头光晕与碎片层，制造从核心白光到橙黑烟云的时序。",
+  "def_en": "Explosion FX uses fluid and combustion solvers to generate fireballs, shockwaves and black smoke, layered with lens flares and debris to stage a sequence from white-hot core to orange-black cloud.",
+  "cues": [
+   "fireball core",
+   "shockwave ring",
+   "black smoke",
+   "ember shower",
+   "orange-to-black gradient",
+   "flash bloom"
+  ],
+  "refs": [
+   "Industrial Light & Magic - 'Star Wars' (1977)",
+   "DNEG - 'Blade Runner 2049' (2017)"
+  ],
+  "prompt": "explosion fx, fireball core, shockwave ring, black smoke, ember shower, orange-to-black gradient, flash bloom, high detail, cinematic composition",
+  "img_q": "Explosion FX fireball core reference",
+  "wiki": "Explosion",
+  "related": [
+   "a9_particle_fx",
+   "a9_destruction_fx"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_weather_fx",
+  "en": "Weather FX",
+  "zh": "天气特效",
+  "aliases": [
+   "weather simulation",
+   "storm FX"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Simulation",
+  "era": "1990s-present",
+  "origin": "United States / global",
+  "def_zh": "天气特效用粒子、流体与体积渲染制造雨、雪、雾、风暴和雷电，并与湿面材质、风力与角色互动同步。",
+  "def_en": "Weather FX combines particles, fluids and volumetric rendering to create rain, snow, fog, storms and lightning, synchronised with wet materials, wind and character interaction.",
+  "cues": [
+   "rain sheets",
+   "volumetric fog",
+   "wind-driven snow",
+   "lightning strobe",
+   "wet reflective surfaces",
+   "storm cloud banks"
+  ],
+  "refs": [
+   "Warner Bros. - 'The Perfect Storm' (2000)",
+   "Roland Emmerich - 'The Day After Tomorrow' (2004)"
+  ],
+  "prompt": "weather fx, rain sheets, volumetric fog, wind-driven snow, lightning strobe, wet reflective surfaces, storm cloud banks",
+  "img_q": "Weather FX rain sheets reference",
+  "wiki": "",
+  "related": [
+   "a9_particle_fx",
+   "a9_destruction_fx"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_cg_creatures",
+  "en": "CG creatures",
+  "zh": "CG生物",
+  "aliases": [
+   "digital creature",
+   "CG monster"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Character",
+  "era": "1990s-present",
+  "origin": "United States / New Zealand",
+  "def_zh": "CG生物是用三维动画与解算制作的非人角色，需让肌肉滑动、皮肤湿润、毛发与地面接触共同作用，才能与真人同框时不显贴片。",
+  "def_en": "CG creatures are non-human characters built with 3D animation and simulation, where muscle sliding, wet skin, fur and ground contact must work together to avoid pasted-on compositing beside actors.",
+  "cues": [
+   "muscle sliding",
+   "wet skin specular",
+   "eye moisture",
+   "fur or scale detail",
+   "weight shift",
+   "actor interaction"
+  ],
+  "refs": [
+   "Industrial Light & Magic - 'Jurassic Park' (1993)",
+   "Weta Digital - 'King Kong' (2005)",
+   "Framestore - 'Paddington' (2014)"
+  ],
+  "prompt": "cg creatures, muscle sliding, wet skin specular, eye moisture, fur or scale detail, weight shift, actor interaction",
+  "img_q": "CG creatures muscle sliding reference",
+  "wiki": "Computer-generated imagery",
+  "related": [
+   "a9_digital_double",
+   "a9_character_cg"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_virtual_production",
+  "en": "Virtual production",
+  "zh": "虚拟制片",
+  "aliases": [
+   "VP",
+   "virtual filmmaking"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Production",
+  "era": "2010s-present",
+  "origin": "United States / United Kingdom",
+  "def_zh": "虚拟制片把实时引擎、摄影机追踪与LED背景结合，让最终视效在拍摄现场即被看到和捕捉，改变后期前置的工作流。",
+  "def_en": "Virtual production combines real-time engines, camera tracking and LED backgrounds so final-looking VFX are visible and captured on set, moving post-production decisions into the shoot.",
+  "cues": [
+   "LED background plates",
+   "real-time camera tracking",
+   "in-camera final pixels",
+   "parallax",
+   "interactive lighting",
+   "foreground set pieces"
+  ],
+  "refs": [
+   "James Cameron - 'Avatar' (2009)",
+   "Jon Favreau - 'The Mandalorian' (2019)"
+  ],
+  "prompt": "virtual production, LED background plates, real-time camera tracking, in-camera final pixels, parallax, interactive lighting, foreground set pieces",
+  "img_q": "Virtual production LED background plates reference",
+  "wiki": "Virtual production",
+  "related": [
+   "a9_in_camera_vfx",
+   "a9_green_screen"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_led_volume",
+  "en": "LED volume",
+  "zh": "LED虚拟影棚",
+  "aliases": [
+   "LED stage",
+   "StageCraft"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "VFX",
+  "sub": "Production",
+  "era": "2019-present",
+  "origin": "United States",
+  "def_zh": "LED 虚拟影棚由环绕式LED墙、天花板屏与实时渲染组成，摄影机移动时背景产生正确视差，并给演员和道具投上环境光。",
+  "def_en": "An LED volume is a wraparound LED wall with ceiling panels and real-time rendering; as the camera moves, the background shows correct parallax and casts environmental light on actors and props.",
+  "cues": [
+   "wraparound LED wall",
+   "moire grid texture",
+   "live parallax",
+   "colour spill",
+   "ceiling LED panels",
+   "tracked camera"
+  ],
+  "refs": [
+   "Industrial Light & Magic - StageCraft (2019)",
+   "Jon Favreau - 'The Mandalorian' (2019)"
+  ],
+  "prompt": "led volume, wraparound LED wall, moire grid texture, live parallax, colour spill, ceiling LED panels, tracked camera",
+  "img_q": "LED volume wraparound LED wall reference",
+  "wiki": "LED stage",
+  "related": [
+   "a9_green_screen",
+   "a9_virtual_production"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_in_camera_vfx",
+  "en": "In-camera VFX",
+  "zh": "机内视效",
+  "aliases": [
+   "ICVFX",
+   "in-camera effects"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Production",
+  "era": "2010s-present",
+  "origin": "United States",
+  "def_zh": "机内视效指在拍摄时直接让摄影机捕捉到最终背景与光照，而非绿幕后期替换，依赖实时引擎、追踪与LED或投影系统。",
+  "def_en": "In-camera VFX captures final background and lighting directly in the camera rather than replacing green screen later, relying on real-time engines, tracking and LED or projection systems.",
+  "cues": [
+   "final pixels on set",
+   "projection spill",
+   "practical parallax",
+   "no green screen",
+   "interactive lighting",
+   "foreground set extension"
+  ],
+  "refs": [
+   "Stanley Kubrick - '2001: A Space Odyssey' front projection (1968)",
+   "Joseph Kosinski - 'Oblivion' rear projection (2013)",
+   "Jon Favreau - 'The Mandalorian' (2019)"
+  ],
+  "prompt": "in-camera vfx, final pixels on set, projection spill, practical parallax, no green screen, interactive lighting, foreground set extension",
+  "img_q": "In-camera VFX final pixels on set reference",
+  "wiki": "In-camera effect",
+  "related": [
+   "a9_virtual_production",
+   "a9_green_screen"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_bullet_time",
+  "en": "Bullet time",
+  "zh": "子弹时间",
+  "aliases": [
+   "time slice",
+   "frozen moment"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "VFX",
+  "sub": "Cinematography",
+  "era": "1990s-present",
+  "origin": "United States",
+  "def_zh": "子弹时间用环绕排列的相机阵列或CG重建，在动作瞬间冻结时间并让视点绕主体旋转，常配合速度渐变与数字擦除支架。",
+  "def_en": "Bullet time freezes an action moment and orbits the viewpoint around the subject using camera arrays or CG reconstruction, often with speed ramps and digital rig removal.",
+  "cues": [
+   "frozen action arc",
+   "camera-array orbit",
+   "suspended debris",
+   "speed ramping",
+   "clean-plate stitching",
+   "360-degree parallax"
+  ],
+  "refs": [
+   "The Wachowskis - 'The Matrix' (1999)",
+   "Zack Snyder - '300' (2006)"
+  ],
+  "prompt": "bullet time, frozen action arc, camera-array orbit, suspended debris, speed ramping, clean-plate stitching, 360-degree parallax",
+  "img_q": "Bullet time frozen action arc reference",
+  "wiki": "Bullet time",
+  "related": [
+   "a9_virtual_production",
+   "a9_led_volume"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "vfx"
+  ]
+ },
+ {
+  "id": "a9_real_time_cinematics",
+  "en": "Real-time cinematics",
+  "zh": "实时过场",
+  "aliases": [
+   "in-engine cutscene",
+   "real-time cutscene"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Real-time & immersive",
+  "sub": "Game graphics",
+  "era": "2000s-present",
+  "origin": "United States / Japan",
+  "def_zh": "实时过场是用游戏引擎在玩家硬件上即时渲染的剧情动画，镜头、光照与角色资产与玩法共享，避免预渲染视频的割裂与容量。",
+  "def_en": "Real-time cinematics are story sequences rendered live in the game engine on player hardware, sharing cameras, lighting and character assets with gameplay to avoid pre-rendered seams and file size.",
+  "cues": [
+   "in-engine camera",
+   "game-asset characters",
+   "dynamic lighting",
+   "filmic post effects",
+   "seamless gameplay transition",
+   "slightly soft anti-aliasing"
+  ],
+  "refs": [
+   "Blur Studio - 'Star Wars: The Old Republic' cinematics (2011)",
+   "CD Projekt Red - 'Cyberpunk 2077' (2020)"
+  ],
+  "prompt": "real-time cinematics, in-engine camera, game-asset characters, dynamic lighting, filmic post effects, seamless gameplay transition, slightly soft anti-aliasing",
+  "img_q": "Real-time cinematics in-engine camera reference",
+  "wiki": "Cutscene",
+  "related": [
+   "a9_game_engine_render",
+   "a9_unreal_engine_look"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_game_engine_render",
+  "en": "Game engine render",
+  "zh": "游戏引擎渲染",
+  "aliases": [
+   "engine render",
+   "real-time game render"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "Real-time & immersive",
+  "sub": "Game graphics",
+  "era": "1990s-present",
+  "origin": "United States / global",
+  "def_zh": "游戏引擎渲染是硬件实时的光栅化或混合光追画面，依赖LOD、屏幕空间特效与抗锯齿，在性能预算内维持可玩的帧率与视觉稳定。",
+  "def_en": "Game engine rendering is hardware real-time rasterisation or hybrid ray tracing, relying on LODs, screen-space effects and anti-aliasing to hold playable frame rates and visual stability inside a performance budget.",
+  "cues": [
+   "real-time raster",
+   "TAA softness",
+   "LOD transitions",
+   "screen-space reflections",
+   "60fps motion",
+   "sharp geometric edges"
+  ],
+  "refs": [
+   "Epic Games - 'Fortnite' (2017)",
+   "Unity Technologies - 'Adam' (2016)"
+  ],
+  "prompt": "game engine render, real-time raster, TAA softness, LOD transitions, screen-space reflections, 60fps motion, sharp geometric edges",
+  "img_q": "Game engine render real-time raster reference",
+  "wiki": "Game engine",
+  "related": [
+   "a9_eevee_render",
+   "a9_real_time_cinematics"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_unreal_engine_look",
+  "en": "Unreal Engine look",
+  "zh": "虚幻引擎质感",
+  "aliases": [
+   "UE5 look",
+   "Unreal aesthetic"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "Real-time & immersive",
+  "sub": "Game graphics",
+  "era": "2010s-present",
+  "origin": "United States",
+  "def_zh": "虚幻引擎质感指 UE4/UE5 作品常见的视觉签名：高密度几何、Lumen 全局光、强泛光、TAA 软化与电影化后处理，介于写实与广告感之间。",
+  "def_en": "The Unreal Engine look is the visual signature of UE4/UE5 work: dense geometry, Lumen global illumination, strong bloom, TAA softness and cinematic post, sitting between realism and advertising polish.",
+  "cues": [
+   "Nanite-level density",
+   "Lumen light bounce",
+   "aggressive bloom",
+   "TAA softness",
+   "PBR sheen",
+   "cinematic post grading"
+  ],
+  "refs": [
+   "Epic Games - 'Lumen in the Land of Nanite' (2020)",
+   "Epic Games - 'The Matrix Awakens' (2021)"
+  ],
+  "prompt": "unreal engine look, Nanite-level density, Lumen light bounce, aggressive bloom, TAA softness, PBR sheen, cinematic post grading",
+  "img_q": "Unreal Engine look Nanite-level density reference",
+  "wiki": "Unreal Engine 5",
+  "related": [
+   "a9_game_engine_render",
+   "a9_real_time_cinematics"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_unity_look",
+  "en": "Unity look",
+  "zh": "Unity质感",
+  "aliases": [
+   "Unity render",
+   "Unity aesthetic"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "Real-time & immersive",
+  "sub": "Game graphics",
+  "era": "2000s-present",
+  "origin": "Denmark / global",
+  "def_zh": "Unity 质感指 Unity 引擎作品的常见面貌：HDRP/URP 的灵活管线、烘焙光照、风格化着色器与独立游戏式的材质混搭，范围比单一写实更宽。",
+  "def_en": "The Unity look covers the varied appearance of Unity projects: flexible HDRP/URP pipelines, baked lighting, stylised shaders and indie-style material mixing, broader than a single realism target.",
+  "cues": [
+   "HDRP specular",
+   "baked lightmaps",
+   "stylised shader variety",
+   "clean edge AA",
+   "mobile-friendly flatness",
+   "eclectic material mix"
+  ],
+  "refs": [
+   "Unity Technologies - 'Adam' (2016)",
+   "Unity Technologies - 'Enemies' (2018)"
+  ],
+  "prompt": "unity look, HDRP specular, baked lightmaps, stylised shader variety, clean edge AA, mobile-friendly flatness, eclectic material mix",
+  "img_q": "Unity look HDRP specular reference",
+  "wiki": "Unity (game engine)",
+  "related": [
+   "a9_unreal_engine_look",
+   "a9_stylised_3d"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_blender_render",
+  "en": "Blender render",
+  "zh": "Blender渲染",
+  "aliases": [
+   "Blender look",
+   "open-source 3D render"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "Real-time & immersive",
+  "sub": "Rendering",
+  "era": "2000s-present",
+  "origin": "Netherlands / global",
+  "def_zh": "Blender 渲染指用开源套件产出的图像，常见 AgX/Filmic 色调映射、去噪全局光与轻量棚灯，形成亲和、略偏插画的三维质感。",
+  "def_en": "Blender render denotes imagery produced in the open-source suite, often with AgX/Filmic tone mapping, denoised global illumination and simple studio lighting, giving an approachable, slightly illustrative 3D feel.",
+  "cues": [
+   "AgX tone mapping",
+   "denoised GI",
+   "simple studio light",
+   "soft shadows",
+   "slightly illustrative materials",
+   "open-source plugin look"
+  ],
+  "refs": [
+   "Blender Foundation - 'Big Buck Bunny' (2008)",
+   "Blender Foundation - 'Sprite Fright' (2021)"
+  ],
+  "prompt": "blender render, AgX tone mapping, denoised GI, simple studio light, soft shadows, slightly illustrative materials, open-source plugin look",
+  "img_q": "Blender render AgX tone mapping reference",
+  "wiki": "Blender (software)",
+  "related": [
+   "a9_eevee_render",
+   "a9_cycles_render"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_octane_render",
+  "en": "Octane render",
+  "zh": "Octane渲染",
+  "aliases": [
+   "OctaneRender",
+   "GPU spectral render"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "Real-time & immersive",
+  "sub": "Rendering",
+  "era": "2010-present",
+  "origin": "New Zealand / United States",
+  "def_zh": "Octane 是 GPU 无偏路径追踪器，其图像以光谱玻璃、强烈泛光、干净反射和商业产品级光泽为特征，2010年代成为动态图形与广告渲染的主力。",
+  "def_en": "Octane is a GPU unbiased path tracer whose images feature spectral glass, strong bloom, clean reflections and commercial product gloss; it became a mainstay of 2010s motion graphics and advertising rendering.",
+  "cues": [
+   "spectral glass",
+   "strong bloom",
+   "clean glossy reflections",
+   "high contrast",
+   "photoreal product sheen",
+   "GPU-speed iterations"
+  ],
+  "refs": [
+   "OTOY - Octane Render (2010)",
+   "Beeple - Octane render studies (2010s)"
+  ],
+  "prompt": "octane render, spectral glass, strong bloom, clean glossy reflections, high contrast, photoreal product sheen, GPU-speed iterations",
+  "img_q": "Octane render spectral glass reference",
+  "wiki": "Octane Render",
+  "related": [
+   "a9_eevee_render",
+   "a9_cycles_render"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_ray_tracing",
+  "en": "Ray tracing",
+  "zh": "光线追踪",
+  "aliases": [
+   "raytracing",
+   "recursive ray tracing"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Real-time & immersive",
+  "sub": "Rendering",
+  "era": "1970s-present",
+  "origin": "United States",
+  "def_zh": "光线追踪从相机发射光线并递归追踪反射、折射与阴影，能精确呈现镜面与透明材质；2018年后 GPU 实时光追进入游戏。",
+  "def_en": "Ray tracing casts rays from the camera and recursively follows reflection, refraction and shadow paths, accurately rendering mirrors and transparent materials; GPU real-time ray tracing entered games after 2018.",
+  "cues": [
+   "accurate mirror reflections",
+   "refraction",
+   "hard shadow rays",
+   "denoised grain",
+   "contact reflections",
+   "crisp specular highlights"
+  ],
+  "refs": [
+   "Turner Whitted - recursive ray tracing (1979)",
+   "NVIDIA - RTX real-time ray tracing (2018)"
+  ],
+  "prompt": "ray tracing, accurate mirror reflections, refraction, hard shadow rays, denoised grain, contact reflections, crisp specular highlights",
+  "img_q": "Ray tracing accurate mirror reflections reference",
+  "wiki": "Ray tracing (graphics)",
+  "related": [
+   "a9_product_visualisation",
+   "a9_blender_render"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_path_tracing",
+  "en": "Path tracing",
+  "zh": "路径追踪",
+  "aliases": [
+   "Monte Carlo rendering",
+   "unbiased rendering"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Real-time & immersive",
+  "sub": "Rendering",
+  "era": "1980s-present",
+  "origin": "United States / Denmark",
+  "def_zh": "路径追踪用蒙特卡洛方法随机采样光线路径，无偏地求解全局光照，画面以柔和焦散、自然色溢和可收敛的噪点为特征。",
+  "def_en": "Path tracing solves global illumination by Monte Carlo sampling of random light paths, producing unbiased soft caustics, natural colour bleed and convergent noise.",
+  "cues": [
+   "Monte Carlo noise",
+   "soft caustics",
+   "global light bounce",
+   "natural colour bleed",
+   "physically soft shadows",
+   "progressive refinement"
+  ],
+  "refs": [
+   "James Kajiya - path tracing (1986)",
+   "Blender Foundation - Cycles (2011)"
+  ],
+  "prompt": "path tracing, Monte Carlo noise, soft caustics, global light bounce, natural colour bleed, physically soft shadows, progressive refinement",
+  "img_q": "Path tracing Monte Carlo noise reference",
+  "wiki": "Path tracing",
+  "related": [
+   "a9_global_illumination",
+   "a9_blender_render"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_global_illumination",
+  "en": "Global illumination",
+  "zh": "全局光照",
+  "aliases": [
+   "GI",
+   "indirect lighting"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Real-time & immersive",
+  "sub": "Lighting",
+  "era": "1980s-present",
+  "origin": "United States / global",
+  "def_zh": "全局光照计算光线在表面间多次反弹后的间接照明，使暗部获得环境色与柔和填充，是写实渲染与实时引擎的核心光照概念。",
+  "def_en": "Global illumination computes indirect light after multiple surface bounces, giving shadows environmental colour and soft fill; it is a core lighting concept in photoreal rendering and real-time engines.",
+  "cues": [
+   "colour bleeding",
+   "bounced fill light",
+   "soft contact shadows",
+   "indirect warmth",
+   "brightened corners",
+   "physically plausible falloff"
+  ],
+  "refs": [
+   "Cornell University - Cornell box (1984)",
+   "Epic Games - Lumen (2020)"
+  ],
+  "prompt": "global illumination, colour bleeding, bounced fill light, soft contact shadows, indirect warmth, brightened corners, physically plausible falloff",
+  "img_q": "Global illumination colour bleeding reference",
+  "wiki": "Global illumination",
+  "related": [
+   "a9_path_tracing",
+   "a9_ambient_occlusion"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "real-time-immersive"
+  ]
+ },
+ {
+  "id": "a9_ambient_occlusion",
+  "en": "Ambient occlusion",
+  "zh": "环境光遮蔽",
+  "aliases": [
+   "AO",
+   "SSAO"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Real-time & immersive",
+  "sub": "Lighting",
+  "era": "1990s-present",
+  "origin": "United States",
+  "def_zh": "环境光遮蔽近似计算表面被周围几何遮挡的环境光，只在缝隙、角落与接触处加深阴影，常作为渲染通道叠加以增强体积与脏迹。",
+  "def_en": "Ambient occlusion approximates how nearby geometry blocks ambient light, darkening only crevices, corners and contact points; it is often multiplied as a render pass to strengthen volume and grime.",
+  "cues": [
+   "darkened crevices",
+   "contact shadows",
+   "dirt accumulation",
+   "corner shading",
+   "no directional shadow",
+   "subtle grey pass"
+  ],
+  "refs": [
+   "Crytek - 'Crysis' SSAO (2007)",
+   "Pixar - 'Ratatouille' (2007)"
+  ],
+  "prompt": "ambient occlusion, darkened crevices, contact shadows, dirt accumulation, corner shading, no directional shadow, subtle grey pass",
+  "img_q": "Ambient occlusion darkened crevices reference",
+  "wiki": "Ambient occlusion",
+  "related": [
+   "a9_global_illumination",
+   "a9_ray_tracing"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "real-time-immersive"
+  ]
+ }
+]

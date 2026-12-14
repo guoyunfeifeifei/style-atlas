@@ -1,0 +1,1848 @@
+[
+  {
+    "id": "a8_swiss_type",
+    "en": "Swiss Type Design",
+    "zh": "瑞士字体设计",
+    "aliases": [
+      "Swiss type",
+      "Neue Haas Grotesk tradition"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Neutral Swiss typeface design",
+    "era": "1950s-present",
+    "origin": "Switzerland",
+    "def_zh": "1950年代瑞士字体设计的类型学，以高字面、水平切端、封闭字腔与精密字距构成中性排版系统，并由Univers等家族化字重扩展。",
+    "def_en": "Swiss typeface tradition from the 1950s, building neutral typesetting systems from high x-height, horizontal terminals, closed apertures and precise fitting, extended through multi-weight families such as Univers.",
+    "cues": [
+      "high x-height",
+      "horizontal terminals",
+      "closed apertures",
+      "uniform widths",
+      "precise tight fitting",
+      "multi-weight family system"
+    ],
+    "refs": [
+      "Max Miedinger - Neue Haas Grotesk (1957)",
+      "Adrian Frutiger - Univers (1957)",
+      "Hans Eduard Meier - Syntax (1968)"
+    ],
+    "prompt": "swiss typeface design, high x-height, horizontal terminals, closed apertures, uniform widths, tight fitting, weight family",
+    "img_q": "Swiss typeface Helvetica specimen",
+    "wiki": "International Typographic Style",
+    "related": [
+      "international_typographic_style",
+      "neo_grotesque"
+    ],
+    "tags": [
+      "typography",
+      "swiss",
+      "neutral"
+    ]
+  },
+  {
+    "id": "a8_japanese_typography",
+    "en": "Japanese Typography",
+    "zh": "日文排版",
+    "aliases": [
+      "Nihon no taipogurafi",
+      "Wayo"
+    ],
+    "domain": "design",
+    "kind": "tradition",
+    "category": "Typography",
+    "sub": "Mixed-script typography",
+    "era": "7th century-present",
+    "origin": "Japan",
+    "def_zh": "以汉字、平假名、片假名混排为核心的排版传统，可纵横向排、字距紧实，明朝体与哥特体构成书籍与海报的两极语气。",
+    "def_en": "Japanese typesetting tradition built on mixed kanji, hiragana and katakana, set vertically or horizontally with tight spacing, mincho and gothic faces forming the two poles of book and poster voice.",
+    "cues": [
+      "mixed kanji kana setting",
+      "vertical text columns",
+      "tight even spacing",
+      "mincho high-contrast serif",
+      "gothic monoline sans",
+      "ruby gloss text",
+      "generous margin"
+    ],
+    "refs": [
+      "Ikko Tanaka - Nihon Buyo poster series (1981)",
+      "Yusaku Kamekura - Tokyo 1964 poster (1964)",
+      "Morisawa - phototype typeface catalogue (1970s)"
+    ],
+    "prompt": "japanese typography, mixed kanji kana, vertical columns, tight spacing, mincho serif, gothic sans, generous margin",
+    "img_q": "Japanese typography poster kanji",
+    "wiki": "Japanese typography",
+    "related": [
+      "chinese_seal_script",
+      "swiss_type"
+    ],
+    "tags": [
+      "typography",
+      "japanese",
+      "vertical"
+    ]
+  },
+  {
+    "id": "a8_chinese_seal_script",
+    "en": "Chinese Seal Script",
+    "zh": "篆书",
+    "aliases": [
+      "Zhuanshu",
+      "Small Seal Script",
+      "Xiaozhuan"
+    ],
+    "domain": "design",
+    "kind": "tradition",
+    "category": "Typography",
+    "sub": "Ancient Chinese script",
+    "era": "221 BCE-present",
+    "origin": "China",
+    "def_zh": "秦代统一文字后定型的篆书体系，笔画粗细均匀、圆转对称、字形纵长，后世用于印章、碑额与金石书法。",
+    "def_en": "Chinese script standardised under the Qin in 221 BCE, with even rounded strokes, symmetrical vertical forms and elongated proportions, later used for seals, stele heads and epigraphy.",
+    "cues": [
+      "even rounded stroke",
+      "symmetrical vertical form",
+      "elongated rectangle",
+      "curved enclosing lines",
+      "no sharp terminals",
+      "carved stone texture"
+    ],
+    "refs": [
+      "Li Si - Yishan Stele (219 BCE)",
+      "Wu Changshuo - seal script calligraphy (early 20th century)",
+      "Qin dynasty - Mount Yi Stele (219 BCE)"
+    ],
+    "prompt": "chinese seal script, even rounded strokes, symmetrical vertical forms, elongated characters, curved lines, carved stone texture",
+    "img_q": "Chinese seal script calligraphy",
+    "wiki": "Seal script",
+    "related": [
+      "clerical_script",
+      "regular_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "chinese",
+      "ancient"
+    ]
+  },
+  {
+    "id": "a8_clerical_script",
+    "en": "Chinese Clerical Script",
+    "zh": "隶书",
+    "aliases": [
+      "Lishu",
+      "Han clerical"
+    ],
+    "domain": "design",
+    "kind": "tradition",
+    "category": "Typography",
+    "sub": "Han dynasty script",
+    "era": "2nd century BCE-3rd century CE",
+    "origin": "China",
+    "def_zh": "汉代通行的官方书体，把篆书圆转压扁为横向波势，横画末端上扬如燕尾，形成扁平宽展、左右分张的结构。",
+    "def_en": "Han-dynasty official script that flattened seal-script curves into horizontal waves, with flared swallow-tail stroke ends and a wide, laterally spread structure.",
+    "cues": [
+      "flattened wide characters",
+      "silkworm-head swallow-tail stroke",
+      "horizontal wave",
+      "spread lateral strokes",
+      "visible brush pressure",
+      "stone rubbing texture"
+    ],
+    "refs": [
+      "Cao Quan Stele (185 CE)",
+      "Shimen Song inscription (148 CE)",
+      "Yi Ying Stele (153 CE)"
+    ],
+    "prompt": "chinese clerical script, flattened wide characters, swallow-tail strokes, horizontal waves, brush pressure, stone rubbing, silkworm-head swallow-tail stroke",
+    "img_q": "Chinese clerical script stele rubbing",
+    "wiki": "Clerical script",
+    "related": [
+      "chinese_seal_script",
+      "regular_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "chinese",
+      "han"
+    ]
+  },
+  {
+    "id": "a8_regular_script",
+    "en": "Chinese Regular Script",
+    "zh": "楷书",
+    "aliases": [
+      "Kaishu",
+      "Standard script"
+    ],
+    "domain": "design",
+    "kind": "tradition",
+    "category": "Typography",
+    "sub": "Standard Chinese script",
+    "era": "4th century-present",
+    "origin": "China",
+    "def_zh": "魏晋至唐代成熟的规范书体，笔画起收清晰、横平竖直、结构方正，是印刷与教育的标准字形基础。",
+    "def_en": "Chinese standard script matured from the Wei-Jin period to the Tang, with clearly defined stroke starts and stops, level horizontals and square upright structures, the basis of print and education.",
+    "cues": [
+      "clear stroke start and stop",
+      "level horizontal",
+      "square upright frame",
+      "balanced internal space",
+      "tapered brush tip",
+      "carved stele clarity"
+    ],
+    "refs": [
+      "Ouyang Xun - Jiucheng Palace Stele (632)",
+      "Yan Zhenqing - Duobao Pagoda Stele (752)",
+      "Liu Gongquan - Xuanmi Pagoda Stele (841)"
+    ],
+    "prompt": "chinese regular script, clear stroke ends, level horizontals, square structure, balanced spacing, brush tip, stele clarity",
+    "img_q": "Chinese regular script calligraphy",
+    "wiki": "Regular script",
+    "related": [
+      "clerical_script",
+      "chinese_seal_script"
+    ],
+    "tags": [
+      "calligraphy",
+      "chinese",
+      "standard"
+    ]
+  },
+  {
+    "id": "a8_arabic_calligraphy",
+    "en": "Arabic Calligraphy",
+    "zh": "阿拉伯书法",
+    "aliases": [
+      "Khatt",
+      "Naskh",
+      "Thuluth"
+    ],
+    "domain": "design",
+    "kind": "tradition",
+    "category": "Typography",
+    "sub": "Islamic calligraphic art",
+    "era": "7th century-present",
+    "origin": "Arab world / Islamic world",
+    "def_zh": "以阿拉伯字母连写为基础的书法体系，依比例圆规确定字母尺度，发展出纳斯基、苏卢斯、迪瓦尼等书体，兼具经文载体与建筑装饰功能。",
+    "def_en": "Calligraphic system built on connected Arabic letters, proportioned by geometric modules into styles such as Naskh, Thuluth and Diwani, serving both scripture and architectural ornament.",
+    "cues": [
+      "connected cursive letters",
+      "horizontal baseline",
+      "geometric letter proportions",
+      "stacked diacritics",
+      "interlaced ascending strokes",
+      "dense ornamental fill"
+    ],
+    "refs": [
+      "Ibn al-Bawwab - Quran manuscript (1001)",
+      "Yaqut al-Musta'simi - Quran manuscript (13th century)",
+      "Süleymaniye Mosque - tile calligraphy (1550s)"
+    ],
+    "prompt": "arabic calligraphy, connected cursive letters, horizontal baseline, geometric proportions, stacked diacritics, interlaced strokes, ornamental fill",
+    "img_q": "Arabic calligraphy Quran page",
+    "wiki": "Arabic calligraphy",
+    "related": [
+      "devanagari",
+      "blackletter"
+    ],
+    "tags": [
+      "calligraphy",
+      "islamic",
+      "script"
+    ]
+  },
+  {
+    "id": "a8_devanagari",
+    "en": "Devanagari",
+    "zh": "天城文",
+    "aliases": [
+      "Nagari",
+      "Devanagari script"
+    ],
+    "domain": "design",
+    "kind": "tradition",
+    "category": "Typography",
+    "sub": "South Asian script",
+    "era": "7th century-present",
+    "origin": "India / Nepal",
+    "def_zh": "用于印地语、梵语等南亚语言的文字体系，字母顶部由连续横线相连，元音以附标环绕，辅音簇以连字压缩，排印呈悬垂基线。",
+    "def_en": "South Asian script used for Hindi, Sanskrit and others, with letters joined by a continuous headstroke, vowel signs attached around consonants and conjuncts compressed beneath a hanging baseline.",
+    "cues": [
+      "continuous top headstroke",
+      "hanging baseline",
+      "attached vowel matras",
+      "conjunct consonant clusters",
+      "angular vertical stems",
+      "round bowl forms"
+    ],
+    "refs": [
+      "D. Udaya Kumar - Indian rupee sign (2010)",
+      "Murty Classical Library - Devanagari editions (2015-present)"
+    ],
+    "prompt": "devanagari typography, continuous headstroke, hanging baseline, attached vowel signs, conjunct clusters, angular stems, continuous top headstroke",
+    "img_q": "Devanagari script specimen",
+    "wiki": "Devanagari",
+    "related": [
+      "arabic_calligraphy",
+      "japanese_typography"
+    ],
+    "tags": [
+      "calligraphy",
+      "indian",
+      "script"
+    ]
+  },
+  {
+    "id": "a8_pixel_type",
+    "en": "Pixel Type",
+    "zh": "像素字体",
+    "aliases": [
+      "Bitmap font",
+      "Screen font"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Raster display type",
+    "era": "1970s-present",
+    "origin": "United States / Japan",
+    "def_zh": "为低分辨率屏幕与游戏机设计的点阵字体，字形由方形像素网格构成，边缘呈阶梯锯齿，受制于8×8或16×16字模。",
+    "def_en": "Type designed for low-resolution screens and consoles, built from square pixel grids with stair-stepped edges constrained by 8x8 or 16x16 character cells.",
+    "cues": [
+      "square pixel grid",
+      "stair-step diagonal",
+      "no anti-aliasing",
+      "fixed character cell",
+      "blocky counters",
+      "limited pixel height"
+    ],
+    "refs": [
+      "Susan Kare - Chicago typeface (1984)",
+      "Namco - Pac-Man arcade font (1980)",
+      "IBM - CGA 8x8 font (1981)"
+    ],
+    "prompt": "pixel font, square pixel grid, stair-step diagonal, no anti-aliasing, fixed character cell, blocky counters, limited pixel height",
+    "img_q": "Pixel bitmap typeface specimen",
+    "wiki": "Pixel font",
+    "related": [
+      "monospace",
+      "display_type"
+    ],
+    "tags": [
+      "retro",
+      "digital",
+      "8-bit"
+    ]
+  },
+  {
+    "id": "a8_display_type",
+    "en": "Display Type",
+    "zh": "展示字体",
+    "aliases": [
+      "Headline type",
+      "Titling face"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Large-format headline type",
+    "era": "19th century-present",
+    "origin": "Europe / United States",
+    "def_zh": "专为标题、海报与包装设计的大字号字体类别，字重夸张、字距紧凑、细节服从远距识别，可高度风格化。",
+    "def_en": "Type class made for headlines, posters and packaging, with exaggerated weight, tight spacing and details subordinated to distance legibility, open to strong stylisation.",
+    "cues": [
+      "heavy stroke weight",
+      "tight letterspacing",
+      "high contrast or reversed contrast",
+      "condensed width",
+      "ornamental detail",
+      "poster-scale presence"
+    ],
+    "refs": [
+      "Vincent Figgins - Fat Face (1820s)",
+      "Cassandre - Bifur (1929)",
+      "Tobias Frere-Jones - Gotham (2000)"
+    ],
+    "prompt": "display typeface, heavy weight, tight spacing, condensed width, high contrast, ornamental detail, poster scale, heavy stroke weight",
+    "img_q": "Display typeface poster specimen",
+    "wiki": "Display type",
+    "related": [
+      "victorian_display",
+      "wood_type"
+    ],
+    "tags": [
+      "typography",
+      "headline",
+      "poster"
+    ]
+  },
+  {
+    "id": "a8_variable_type",
+    "en": "Variable Type",
+    "zh": "可变字体",
+    "aliases": [
+      "Variable font",
+      "OpenType variable"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Typography",
+    "sub": "Parametric type technology",
+    "era": "2016-present",
+    "origin": "United States / Europe",
+    "def_zh": "2016年随OpenType 1.8推出的字体技术，单一文件内含连续变化的设计轴，可在字重、字宽、倾斜间无级插值。",
+    "def_en": "Font technology shipped with OpenType 1.8 in 2016, storing continuous design axes in one file so weight, width and slant interpolate without discrete cuts.",
+    "cues": [
+      "continuous weight axis",
+      "width axis interpolation",
+      "single-file family",
+      "animated axis morph",
+      "no discrete cuts",
+      "responsive type scale"
+    ],
+    "refs": [
+      "Apple - SF Pro variable font (2016)",
+      "Google - Roboto Flex (2021)",
+      "David Jonathan Ross - Fit (2017)"
+    ],
+    "prompt": "variable font, continuous weight axis, width interpolation, animated morph, responsive type scale, width axis interpolation",
+    "img_q": "Variable font axis specimen",
+    "wiki": "Variable font",
+    "related": [
+      "display_type",
+      "kinetic_typography"
+    ],
+    "tags": [
+      "typography",
+      "technology",
+      "responsive"
+    ]
+  },
+  {
+    "id": "a8_kinetic_typography",
+    "en": "Kinetic Typography",
+    "zh": "动态字体",
+    "aliases": [
+      "Motion typography",
+      "Animated type"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Typography",
+    "sub": "Moving type",
+    "era": "1950s-present",
+    "origin": "United States / Europe",
+    "def_zh": "让文字在时间中运动的排版方法，通过位移、缩放、遮罩与节奏把字形变成叙事，常见于片头、广告与界面。",
+    "def_en": "Typographic method that sets letterforms in motion through displacement, scaling, masking and rhythm, turning type into narrative in titles, advertising and interfaces.",
+    "cues": [
+      "time-based letter movement",
+      "masked reveal",
+      "rhythmic scale change",
+      "type on path",
+      "parallax layers",
+      "sync with sound"
+    ],
+    "refs": [
+      "Saul Bass - Vertigo title sequence (1958)",
+      "Maurice Binder - James Bond gun barrel titles (1962)",
+      "Kyle Cooper - Se7en title sequence (1995)"
+    ],
+    "prompt": "kinetic typography, moving letters, masked reveal, rhythmic scale, type on path, parallax layers, sound sync",
+    "img_q": "Kinetic typography motion title",
+    "wiki": "Kinetic typography",
+    "related": [
+      "display_type",
+      "concrete_poetry"
+    ],
+    "tags": [
+      "motion",
+      "titles",
+      "type"
+    ]
+  },
+  {
+    "id": "a8_concrete_poetry",
+    "en": "Concrete Poetry",
+    "zh": "具体诗",
+    "aliases": [
+      "Concrete poesie",
+      "Poesia concreta"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Typography",
+    "sub": "Visual poetry",
+    "era": "1950s-1970s",
+    "origin": "Brazil / Switzerland / Germany",
+    "def_zh": "1950年代兴起的诗歌与图形实验，把词语从语法序列解放为空间布局，用字号、留白与排布让文字本身成为图像。",
+    "def_en": "Poetic and graphic experiment from the 1950s that freed words from syntax into spatial layout, using size, white space and arrangement so the text becomes the image.",
+    "cues": [
+      "words arranged as shape",
+      "spatial syntax",
+      "typographic scale contrast",
+      "white space as pause",
+      "repeated letter motif",
+      "page as composition"
+    ],
+    "refs": [
+      "Noigandres group - concrete poetry (1950s)",
+      "Eugen Gomringer - 'silencio' (1954)",
+      "Décio Pignatari - 'beba coca cola' (1957)"
+    ],
+    "prompt": "concrete poetry, words arranged as shape, spatial syntax, typographic scale, white space, repeated letters, page composition",
+    "img_q": "Concrete poetry typographic page",
+    "wiki": "Concrete poetry",
+    "related": [
+      "kinetic_typography",
+      "display_type"
+    ],
+    "tags": [
+      "poetry",
+      "typography",
+      "avant-garde"
+    ]
+  },
+  {
+    "id": "a8_letraset",
+    "en": "Letraset",
+    "zh": "莱特拉塞转印字",
+    "aliases": [
+      "Dry transfer lettering",
+      "Rub-down type"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Typography",
+    "sub": "Dry-transfer lettering",
+    "era": "1961-1990s",
+    "origin": "United Kingdom",
+    "def_zh": "1961年Letraset公司商业化的干式转印字系统，把字母刮压到纸面，使非专业者也能量产准确定制的标题排版。",
+    "def_en": "Dry-transfer lettering commercialised by Letraset in 1961, rubbed from a carrier sheet onto paper so non-specialists could produce accurate custom headline setting.",
+    "cues": [
+      "rub-down letter edge",
+      "consistent baseline",
+      "sheet-aligned spacing",
+      "scanned photocopy grain",
+      "slight adhesive sheen",
+      "hand-placed irregularity"
+    ],
+    "refs": [
+      "Letraset - catalogue type sheets (1960s-70s)",
+      "Alan Kitching - letterpress and Letraset work (1980s)",
+      "Emigre - early desktop type (1985)"
+    ],
+    "prompt": "letraset dry transfer lettering, rub-down edges, consistent baseline, photocopy grain, hand-placed type, adhesive sheen, rub-down letter edge",
+    "img_q": "Letraset dry transfer lettering sheet",
+    "wiki": "Letraset",
+    "related": [
+      "script_type",
+      "zine"
+    ],
+    "tags": [
+      "typography",
+      "analog",
+      "DIY"
+    ]
+  },
+  {
+    "id": "a8_wood_type",
+    "en": "Wood Type",
+    "zh": "木活字",
+    "aliases": [
+      "Woodletter",
+      "End-grain type"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Typography",
+    "sub": "Large-scale relief type",
+    "era": "1828-present",
+    "origin": "United States",
+    "def_zh": "1828年威尔斯在美国改良木活字生产后兴起的海报字工艺，以端面硬木雕刻出超大字号，可套色、可雕刻装饰，服务马戏与广告。",
+    "def_en": "Poster-letter craft that grew after Darius Wells improved American wood-type manufacture in 1828, routing oversized faces from end-grain hardwood for chromatic, ornamental circus and advertising printing.",
+    "cues": [
+      "oversized slab letterform",
+      "end-grain wood texture",
+      "chromatic registration",
+      "ornate Tuscan serif",
+      "router-cut edge",
+      "ink squash on paper"
+    ],
+    "refs": [
+      "Darius Wells - wood type production (1828)",
+      "William H. Page - chromatic wood type (1860s)",
+      "Hatch Show Print - wood-type posters (1879-present)"
+    ],
+    "prompt": "wood type letterpress, oversized slab letters, wood grain texture, chromatic registration, ornate serifs, router-cut edges",
+    "img_q": "Wood type letterpress poster",
+    "wiki": "Wood type",
+    "related": [
+      "victorian_display",
+      "letterpress"
+    ],
+    "tags": [
+      "print",
+      "19th-century",
+      "poster"
+    ]
+  },
+  {
+    "id": "a8_victorian_display",
+    "en": "Victorian Display Type",
+    "zh": "维多利亚展示字体",
+    "aliases": [
+      "Tuscan",
+      "Fat Face",
+      "Circus type"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Ornamental 19th-century type",
+    "era": "1830s-1890s",
+    "origin": "United Kingdom / United States",
+    "def_zh": "19世纪商业印刷繁荣期的展示字体群，混合托斯卡纳分叉衬线、超粗肥面、立体阴影与花饰，用于马戏、铁路与商品广告。",
+    "def_en": "Family of 19th-century commercial display faces mixing Tuscan bifurcated serifs, fat faces, three-dimensional shadows and ornament for circus, railway and goods advertising.",
+    "cues": [
+      "bifurcated Tuscan serif",
+      "extreme fat face",
+      "inline and shadow layer",
+      "curlicue ornament",
+      "condensed or expanded width",
+      "chromatic overprint"
+    ],
+    "refs": [
+      "Vincent Figgins - Fat Face types (1820s)",
+      "William H. Page - Tuscan and ornamental types (1860s)",
+      "P. T. Barnum - circus posters (1870s)"
+    ],
+    "prompt": "victorian display type, bifurcated Tuscan serifs, fat face, inline shadow, curlicue ornament, chromatic overprint, inline and shadow layer",
+    "img_q": "Victorian circus type specimen",
+    "wiki": "Display type",
+    "related": [
+      "wood_type",
+      "slab_serif"
+    ],
+    "tags": [
+      "typography",
+      "19th-century",
+      "ornament"
+    ]
+  },
+  {
+    "id": "a8_art_nouveau_type",
+    "en": "Art Nouveau Type",
+    "zh": "新艺术字体",
+    "aliases": [
+      "Jugendstil type",
+      "Secession lettering"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Organic decorative lettering",
+    "era": "1890s-1910s",
+    "origin": "Belgium / France / Austria",
+    "def_zh": "1890年代新艺术运动中的字体与海报字设计，字母以鞭形曲线、花茎与不对称连笔构成，常与图形缠绕为一体。",
+    "def_en": "Lettering of the 1890s Art Nouveau, forming letters from whiplash curves, plant stems and asymmetric joins, often entwined with illustration as a single graphic.",
+    "cues": [
+      "whiplash curved stems",
+      "organic stem terminals",
+      "asymmetric letter body",
+      "illustration merged with type",
+      "decorative ligature",
+      "flat poster colour"
+    ],
+    "refs": [
+      "Alphonse Mucha - 'Job' cigarette papers poster (1896)",
+      "Henry van de Velde - book lettering (1890s)",
+      "Aurora typeface (1900s)"
+    ],
+    "prompt": "art nouveau lettering, whiplash curved stems, organic terminals, asymmetric letters, illustration merged with type, flat colour",
+    "img_q": "Art Nouveau poster lettering",
+    "wiki": "Art Nouveau",
+    "related": [
+      "art_nouveau",
+      "victorian_display"
+    ],
+    "tags": [
+      "typography",
+      "decorative",
+      "1900s"
+    ]
+  },
+  {
+    "id": "a8_swiss_poster",
+    "en": "Swiss Poster",
+    "zh": "瑞士海报",
+    "aliases": [
+      "Swiss style poster",
+      "Swiss cultural poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Swiss cultural poster",
+    "era": "1950s-1970s",
+    "origin": "Switzerland",
+    "def_zh": "1950至70年代瑞士剧院、音乐与电影委托海报，以胶印、摄影剪裁、单一对象与强烈字体对比在纸上建立克制的视觉冲击。",
+    "def_en": "Swiss theatre, music and film posters of the 1950s-70s using offset lithography, cropped photography, a single object and stark type contrast for restrained visual impact.",
+    "cues": [
+      "single isolated object",
+      "photographic negative space",
+      "bold diagonal type",
+      "restricted two-colour print",
+      "matte offset ink",
+      "asymmetric white field"
+    ],
+    "refs": [
+      "Armin Hofmann - Giselle poster (1959)",
+      "Niklaus Troxler - jazz posters (1980s)",
+      "Ralph Schraivogel - film posters (1990s)"
+    ],
+    "prompt": "swiss poster, single isolated object, photographic negative space, bold diagonal type, two-colour offset, asymmetric white field",
+    "img_q": "Swiss style theatre poster",
+    "wiki": "International Typographic Style",
+    "related": [
+      "international_typographic_style",
+      "swiss_type"
+    ],
+    "tags": [
+      "poster",
+      "swiss",
+      "modernist"
+    ]
+  },
+  {
+    "id": "a8_polish_poster",
+    "en": "Polish Poster",
+    "zh": "波兰海报",
+    "aliases": [
+      "Cyrk poster",
+      "Polish circus poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "State-commissioned poster",
+    "era": "1950s-1980s",
+    "origin": "Poland",
+    "def_zh": "波兰国营印刷与电影、马戏委托下的海报类型，画师以粉笔般平涂、手写字与动物拟人隐喻替代写实宣传，形成独特的作者海报市场。",
+    "def_en": "Poster type produced under Polish state printing and circus/film commissions, where painters replaced realistic publicity with chalky flat colour, hand lettering and animal metaphor, creating an authorial poster market.",
+    "cues": [
+      "chalky flat ink",
+      "hand-painted lettering",
+      "animal metaphor",
+      "muted ochre and teal",
+      "loose expressive contour",
+      "visible paper grain"
+    ],
+    "refs": [
+      "Waldemar Świerzy - circus posters (1960s)",
+      "Jan Młodożeniec - Cyrk posters (1970s)",
+      "Hubert Hilscher - Cyrk posters (1960s)"
+    ],
+    "prompt": "polish circus poster, chalky flat ink, hand-painted lettering, animal metaphor, muted ochre teal, loose contour, paper grain",
+    "img_q": "Polish Cyrk circus poster",
+    "wiki": "Polish School of Posters",
+    "related": [
+      "polish_poster_school",
+      "screenprint"
+    ],
+    "tags": [
+      "poster",
+      "polish",
+      "circus"
+    ]
+  },
+  {
+    "id": "a8_soviet_propaganda",
+    "en": "Soviet Propaganda Poster",
+    "zh": "苏联宣传海报",
+    "aliases": [
+      "Soviet political poster",
+      "Agitprop poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "State propaganda print",
+    "era": "1917-1953",
+    "origin": "Soviet Union",
+    "def_zh": "布尔什维克政权下的政治宣传印刷，以红黑套色、英雄化工人士兵、口号式短句与强烈透视把政策转化为即时行动号召。",
+    "def_en": "Political print under Bolshevik rule, converting policy into immediate calls to action through red-and-black two-colour printing, heroic workers and soldiers, short slogans and forced perspective.",
+    "cues": [
+      "red black two-colour",
+      "heroic low-angle figure",
+      "bold condensed slogan",
+      "ray or banner motif",
+      "dramatic diagonal",
+      "coarse lithographic grain"
+    ],
+    "refs": [
+      "Dmitry Moor - Have You Volunteered? (1920)",
+      "Irakli Toidze - The Motherland Calls (1941)",
+      "Viktor Deni - political posters (1920s)"
+    ],
+    "prompt": "soviet propaganda poster, red black two-colour, heroic low-angle worker, bold condensed slogan, banner motif, lithographic grain",
+    "img_q": "Soviet propaganda poster worker",
+    "wiki": "Soviet propaganda",
+    "related": [
+      "constructivism",
+      "chinese_propaganda"
+    ],
+    "tags": [
+      "poster",
+      "propaganda",
+      "soviet"
+    ]
+  },
+  {
+    "id": "a8_chinese_propaganda",
+    "en": "Chinese Propaganda Poster",
+    "zh": "中国宣传画",
+    "aliases": [
+      "Chinese political poster",
+      "Nianhua style poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Socialist realist poster",
+    "era": "1949-1980s",
+    "origin": "China",
+    "def_zh": "1949年后结合年画传统与社会主义现实主义的宣传画，以红金主色、健康饱满的笑脸、集体劳动场景与手写标语动员群众。",
+    "def_en": "Post-1949 Chinese propaganda posters blending New Year print tradition with socialist realism, mobilising through red-and-gold palettes, healthy smiling faces, collective labour and hand-lettered slogans.",
+    "cues": [
+      "red and gold dominant",
+      "rosy healthy faces",
+      "gouache smooth modelling",
+      "collective crowd composition",
+      "hand-painted slogan",
+      "optimistic upward gaze"
+    ],
+    "refs": [
+      "Liu Chunhua - Chairman Mao Goes to Anyuan (1967)",
+      "Ha Qiongwen - We Must Liberate Taiwan (1950s)"
+    ],
+    "prompt": "chinese propaganda poster, red gold palette, rosy faces, gouache modelling, collective crowd, hand-painted slogan, optimistic gaze",
+    "img_q": "Chinese propaganda poster 1960s",
+    "wiki": "Chinese propaganda",
+    "related": [
+      "soviet_propaganda",
+      "chinese_seal_script"
+    ],
+    "tags": [
+      "poster",
+      "propaganda",
+      "chinese"
+    ]
+  },
+  {
+    "id": "a8_cuban_film_poster",
+    "en": "Cuban Film Poster",
+    "zh": "古巴电影海报",
+    "aliases": [
+      "ICAIC film poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Revolutionary cinema poster",
+    "era": "1960s-1970s",
+    "origin": "Cuba",
+    "def_zh": "古巴电影机构ICAIC委托的胶片海报，把剧照、手绘剪影与粗网屏套色压成强烈平面，标题手写张扬， credits 竖排成边栏。",
+    "def_en": "Film posters commissioned by Cuba's ICAIC, compressing stills, drawn silhouettes and coarse screen halftones into flat forceful planes, with flamboyant hand-lettered titles and credits stacked in a side column.",
+    "cues": [
+      "coarse screen halftone",
+      "flat saturated colour",
+      "hand-lettered title",
+      "vertical credit column",
+      "drawn silhouette over photo",
+      "rough ink edge"
+    ],
+    "refs": [
+      "Eduardo Muñoz Bachs - ICAIC film posters (1960s)",
+      "René Azcuy - ICAIC film poster (1960s)"
+    ],
+    "prompt": "cuban film poster, coarse halftone, flat saturated colour, hand-lettered title, vertical credits, silhouette over photo, rough ink edge",
+    "img_q": "Cuban ICAIC cinema poster",
+    "wiki": "Cinema of Cuba",
+    "related": [
+      "cuban_poster",
+      "screenprint"
+    ],
+    "tags": [
+      "poster",
+      "cuban",
+      "cinema"
+    ]
+  },
+  {
+    "id": "a8_psychedelic_concert_poster",
+    "en": "Psychedelic Concert Poster",
+    "zh": "迷幻摇滚海报",
+    "aliases": [
+      "Fillmore poster",
+      "Ballroom handbill"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Rock concert handbill",
+    "era": "1966-1971",
+    "origin": "United States",
+    "def_zh": "旧金山Fillmore与Avalon舞厅的摇滚演出传单，用分色渐变、黑光荧光墨与扭曲手写体把演出信息压进万花筒图案。",
+    "def_en": "Rock handbills for San Francisco's Fillmore and Avalon ballrooms, pressing concert details into kaleidoscopic pattern through split-fountain gradients, black-light inks and warped hand lettering.",
+    "cues": [
+      "split-fountain rainbow",
+      "black-light fluorescent ink",
+      "warped hand lettering",
+      "symmetrical mandala",
+      "dense border ornament",
+      "small footer credits"
+    ],
+    "refs": [
+      "Wes Wilson - Grateful Dead Fillmore handbill (1966)",
+      "Victor Moscoso - Chambers Brothers poster (1967)",
+      "Rick Griffin - Aoxomoxoa poster (1969)"
+    ],
+    "prompt": "psychedelic concert handbill, split-fountain rainbow, fluorescent ink, warped hand lettering, mandala symmetry, dense border, footer credits",
+    "img_q": "Psychedelic Fillmore concert poster",
+    "wiki": "Psychedelic art",
+    "related": [
+      "psychedelic_60s",
+      "gig_poster"
+    ],
+    "tags": [
+      "poster",
+      "1960s",
+      "music"
+    ]
+  },
+  {
+    "id": "a8_gig_poster",
+    "en": "Gig Poster",
+    "zh": "演出海报",
+    "aliases": [
+      "Band poster",
+      "Tour poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Screenprinted music poster",
+    "era": "1990s-present",
+    "origin": "United States / Europe",
+    "def_zh": "1990年代复兴的独立丝网演出海报，由插画师为单场演出限量印制，常见18×24英寸、手写演出信息与亚文化图像。",
+    "def_en": "Independent screenprinted gig poster revived in the 1990s, illustrated per show in limited editions, typically 18x24 inches with hand-lettered details and subcultural imagery.",
+    "cues": [
+      "limited screenprint edition",
+      "illustrated central figure",
+      "hand-drawn show lettering",
+      "high-contrast flat inks",
+      "edition number and signature",
+      "subcultural iconography"
+    ],
+    "refs": [
+      "Frank Kozik - concert posters (1990s)",
+      "Hatch Show Print - letterpress gig posters (2000s)",
+      "Methane Studios - screenprinted tour posters (2010s)"
+    ],
+    "prompt": "gig poster, limited screenprint, illustrated central figure, hand-drawn show lettering, flat inks, edition number, subcultural imagery",
+    "img_q": "Screenprinted gig poster illustration",
+    "wiki": "Gig poster",
+    "related": [
+      "screenprint",
+      "psychedelic_concert_poster"
+    ],
+    "tags": [
+      "poster",
+      "music",
+      "screenprint"
+    ]
+  },
+  {
+    "id": "a8_wpa_poster",
+    "en": "WPA Poster",
+    "zh": "美国公共事业振兴署海报",
+    "aliases": [
+      "Federal Art Project poster",
+      "WPA Federal Art Project"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "New Deal public poster",
+    "era": "1935-1943",
+    "origin": "United States",
+    "def_zh": "罗斯福新政时期联邦艺术计划的海报，以丝网平涂、有限色板、简化几何人物宣传公共卫生、公园与公共文化项目。",
+    "def_en": "Posters of the US Federal Art Project under the New Deal, using flat silkscreen colour, limited palettes and simplified geometric figures to publicise health, parks and public culture.",
+    "cues": [
+      "flat silkscreen colour",
+      "limited three-colour palette",
+      "simplified geometric figure",
+      "bold sans headline",
+      "public-service subject",
+      "visible paper texture"
+    ],
+    "refs": [
+      "WPA Federal Art Project - Work Pays America (1937)",
+      "WPA - See America poster series (1930s)",
+      "Federal Theatre Project - posters (1936)"
+    ],
+    "prompt": "WPA poster, flat silkscreen colour, limited palette, simplified geometric figures, bold sans headline, public-service subject",
+    "img_q": "WPA Federal Art Project poster",
+    "wiki": "Work Projects Administration",
+    "related": [
+      "plakatstil",
+      "soviet_propaganda"
+    ],
+    "tags": [
+      "poster",
+      "new-deal",
+      "american"
+    ]
+  },
+  {
+    "id": "a8_travel_poster",
+    "en": "Travel Poster",
+    "zh": "旅游海报",
+    "aliases": [
+      "Railway poster",
+      "Airline poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Destination advertising poster",
+    "era": "1920s-1960s",
+    "origin": "Europe / United States",
+    "def_zh": "20世纪初中期的铁路与航空旅游广告，以石版或胶印把目的地简化为高饱和地标、天空与装饰字体，制造度假想象。",
+    "def_en": "Railway and airline tourism advertising of the early-to-mid 20th century, reducing destinations to saturated landmarks, skies and decorative lettering through lithography or offset.",
+    "cues": [
+      "saturated sky gradient",
+      "simplified landmark silhouette",
+      "decorative destination lettering",
+      "sunlit idealized view",
+      "flat travel-brochure colour",
+      "strong horizon line"
+    ],
+    "refs": [
+      "Cassandre - Étoile du Nord poster (1927)",
+      "Roger Broders - Monte Carlo poster (1928)",
+      "David Klein - TWA posters (1960s)"
+    ],
+    "prompt": "travel poster, saturated sky, simplified landmark, decorative destination lettering, idealized sunlight, flat colour, strong horizon",
+    "img_q": "Vintage travel poster destination",
+    "wiki": "Travel poster",
+    "related": [
+      "art_deco",
+      "swiss_poster"
+    ],
+    "tags": [
+      "poster",
+      "travel",
+      "advertising"
+    ]
+  },
+  {
+    "id": "a8_war_bond_poster",
+    "en": "War Bond Poster",
+    "zh": "战争债券海报",
+    "aliases": [
+      "Liberty bond poster",
+      "Home front poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Wartime fundraising poster",
+    "era": "1914-1945",
+    "origin": "United States / Europe",
+    "def_zh": "两次世界大战的国债与战争公债宣传，以直接注视、国旗色、命令式大字与家庭/儿童意象把购买行为转化为爱国义务。",
+    "def_en": "First and Second World War bond drives that turned purchase into patriotic duty through direct gaze, flag colour, imperative headline and family or child imagery.",
+    "cues": [
+      "direct eye contact",
+      "flag red white blue",
+      "imperative headline",
+      "pointing gesture",
+      "family or child appeal",
+      "flat poster lithography"
+    ],
+    "refs": [
+      "James Montgomery Flagg - I Want You (1917)",
+      "J. Howard Miller - We Can Do It! (1943)",
+      "Abram Games - war posters (1940s)"
+    ],
+    "prompt": "war bond poster, direct gaze, flag colours, imperative headline, pointing gesture, family appeal, flat lithography",
+    "img_q": "World War bond poster",
+    "wiki": "War bond",
+    "related": [
+      "soviet_propaganda",
+      "wpa_poster"
+    ],
+    "tags": [
+      "poster",
+      "war",
+      "propaganda"
+    ]
+  },
+  {
+    "id": "a8_film_poster",
+    "en": "Film Poster",
+    "zh": "电影海报",
+    "aliases": [
+      "Movie one-sheet",
+      "Cinema poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Cinema advertising poster",
+    "era": "1910s-present",
+    "origin": "United States / Europe",
+    "def_zh": "影院发行用的一页式电影广告，把明星面孔、关键场景与片名手写体拼成蒙太奇，底部排列制作人员与分级信息。",
+    "def_en": "Single-sheet cinema advertising that montages star faces, key scenes and hand-lettered titles, with production credits and certification stacked along the bottom.",
+    "cues": [
+      "painted star portrait",
+      "montage of key scenes",
+      "hand-lettered title",
+      "billing block footer",
+      "dramatic key light",
+      "genre colour code"
+    ],
+    "refs": [
+      "Saul Bass - Anatomy of a Murder poster (1959)",
+      "Metro-Goldwyn-Mayer - Ben-Hur poster (1959)",
+      "Drew Struzan - Star Wars Special Edition poster (1997)"
+    ],
+    "prompt": "film poster, painted star portrait, scene montage, hand-lettered title, billing block, dramatic key light, genre colour code",
+    "img_q": "Classic Hollywood film poster",
+    "wiki": "Film poster",
+    "related": [
+      "exploitation_poster",
+      "album_sleeve"
+    ],
+    "tags": [
+      "poster",
+      "cinema",
+      "advertising"
+    ]
+  },
+  {
+    "id": "a8_exploitation_poster",
+    "en": "Exploitation Poster",
+    "zh": "剥削电影海报",
+    "aliases": [
+      "Grindhouse poster",
+      "B-movie poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Lurid cinema advertising",
+    "era": "1960s-1980s",
+    "origin": "United States",
+    "def_zh": "低成本类型片与磨坊影院的促销海报，以夸张手绘暴力和性暗示、耸动标语与荧光撞色在街角争夺注意力。",
+    "def_en": "Promotion for low-budget genre films and grindhouse cinemas, competing for street attention with exaggerated painted violence and sexuality, sensational taglines and fluorescent clashes.",
+    "cues": [
+      "exaggerated painted figure",
+      "sensational tagline",
+      "fluorescent clash",
+      "distorted hand lettering",
+      "grainy offset print",
+      "collage of shock scenes"
+    ],
+    "refs": [
+      "American International Pictures - The Trip poster (1967)",
+      "American International Pictures - I Was a Teenage Werewolf poster (1957)",
+      "Troma - The Toxic Avenger poster (1984)"
+    ],
+    "prompt": "exploitation movie poster, exaggerated painted figure, sensational tagline, fluorescent clash, distorted lettering, shock scene collage",
+    "img_q": "Grindhouse exploitation movie poster",
+    "wiki": "Exploitation film",
+    "related": [
+      "film_poster",
+      "punk"
+    ],
+    "tags": [
+      "poster",
+      "cinema",
+      "lurid"
+    ]
+  },
+  {
+    "id": "a8_japanese_graphic_design",
+    "en": "Japanese Graphic Design",
+    "zh": "日本平面设计",
+    "aliases": [
+      "Post-war Japanese graphics"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Post-war graphic synthesis",
+    "era": "1950s-1980s",
+    "origin": "Japan",
+    "def_zh": "战后日本平面设计把浮世绘平面性、书法笔势、摄影裁切与国际主义网格并置，形成既极简又装饰的独特海报语言。",
+    "def_en": "Post-war Japanese graphic design juxtaposing ukiyo-e flatness, calligraphic gesture, photographic cropping and International Style grids into a poster language both minimal and decorative.",
+    "cues": [
+      "flat ukiyo-e colour field",
+      "calligraphic brush mark",
+      "extreme photographic crop",
+      "asymmetric empty space",
+      "vermilion and sumi black",
+      "fine ornamental line"
+    ],
+    "refs": [
+      "Yusaku Kamekura - Tokyo 1964 poster (1964)",
+      "Ikko Tanaka - Nihon Buyo poster series (1981)",
+      "Shigeo Fukuda - Victory 1945 poster (1975)"
+    ],
+    "prompt": "japanese graphic design, flat colour field, calligraphic brush mark, extreme photo crop, asymmetric space, vermilion sumi black, fine ornament",
+    "img_q": "Japanese graphic design poster",
+    "wiki": "Japanese graphic design",
+    "related": [
+      "international_typographic_style",
+      "japanese_typography"
+    ],
+    "tags": [
+      "poster",
+      "japanese",
+      "modern"
+    ]
+  },
+  {
+    "id": "a8_magazine_cover",
+    "en": "Magazine Cover",
+    "zh": "杂志封面",
+    "aliases": [
+      "Newsstand cover"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Periodical cover design",
+    "era": "1890s-present",
+    "origin": "United States / Europe",
+    "def_zh": "期刊零售封面的设计格式，以刊头、主图、封面导读与条形码构成层级，用单期视觉制造新闻性与收藏欲。",
+    "def_en": "Retail periodical cover format built from masthead, dominant image, cover lines and barcode, using a single issue's visual to signal newsworthiness and collectability.",
+    "cues": [
+      "dominant single image",
+      "fixed masthead position",
+      "cover lines around image",
+      "issue date and barcode",
+      "seasonal colour scheme",
+      "provocative crop"
+    ],
+    "refs": [
+      "George Lois - Esquire covers (1962-1972)",
+      "Alexander Liberman - Vogue art direction (1940s-60s)",
+      "Wired - covers (1990s)"
+    ],
+    "prompt": "magazine cover design, dominant single image, fixed masthead, cover lines, issue date, barcode, seasonal colour",
+    "img_q": "Vintage magazine cover design",
+    "wiki": "Magazine cover",
+    "related": [
+      "book_cover",
+      "editorial_grid"
+    ],
+    "tags": [
+      "editorial",
+      "periodical",
+      "print"
+    ]
+  },
+  {
+    "id": "a8_book_cover",
+    "en": "Book Cover",
+    "zh": "书籍封面",
+    "aliases": [
+      "Book jacket",
+      "Dust jacket"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Book jacket design",
+    "era": "19th century-present",
+    "origin": "Europe / United States",
+    "def_zh": "书籍护封与封面的设计格式，在前封、书脊与封底三面组织书名、作者、出版社与图像，兼顾货架识别与内容暗示。",
+    "def_en": "Book jacket format organising title, author, publisher and image across front, spine and back, balancing shelf recognition with a hint of content.",
+    "cues": [
+      "title author hierarchy",
+      "spine continuity",
+      "series colophon",
+      "single suggestive image",
+      "matte paper stock",
+      "front-back-wrap composition"
+    ],
+    "refs": [
+      "Jan Tschichold - Penguin book covers (1946-49)",
+      "Penguin Books - Marber grid (1961)",
+      "Chip Kidd - Jurassic Park cover (1990)"
+    ],
+    "prompt": "book cover design, title author hierarchy, spine continuity, series colophon, single image, matte stock, wrap composition",
+    "img_q": "Vintage book cover design",
+    "wiki": "Book cover",
+    "related": [
+      "magazine_cover",
+      "editorial_grid"
+    ],
+    "tags": [
+      "publishing",
+      "graphic",
+      "print"
+    ]
+  },
+  {
+    "id": "a8_album_sleeve",
+    "en": "Album Sleeve",
+    "zh": "唱片封套",
+    "aliases": [
+      "LP sleeve",
+      "Record cover"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Record packaging",
+    "era": "1950s-present",
+    "origin": "United States / Europe",
+    "def_zh": "12英寸黑胶唱片的方形封套设计，以整幅图像、乐队标识与背轨目把音乐身份物化，可展开为双开或折叠套。",
+    "def_en": "Square 12-inch LP packaging that materialises musical identity through full-bleed imagery, band mark and back-cover tracklist, often unfolding into gatefold sleeves.",
+    "cues": [
+      "square format",
+      "full-bleed artwork",
+      "spine text",
+      "back tracklist",
+      "gatefold spread",
+      "label centre hole",
+      "matte or gloss board"
+    ],
+    "refs": [
+      "Alex Steinweiss - Columbia LP covers (1940s)",
+      "Hipgnosis - Pink Floyd The Dark Side of the Moon (1973)",
+      "Peter Saville - Joy Division Unknown Pleasures (1979)"
+    ],
+    "prompt": "album sleeve design, square format, full-bleed artwork, spine text, back tracklist, gatefold, record label, label centre hole",
+    "img_q": "Vinyl album sleeve design",
+    "wiki": "Album cover",
+    "related": [
+      "film_poster",
+      "screenprint"
+    ],
+    "tags": [
+      "music",
+      "packaging",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a8_zine",
+    "en": "Zine",
+    "zh": "独立小志",
+    "aliases": [
+      "Fanzine",
+      "Riot grrrl zine"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Self-published pamphlet",
+    "era": "1970s-present",
+    "origin": "United Kingdom / United States",
+    "def_zh": "1970年代朋克以来自行编辑、复印、装订的小型出版物，以剪贴排版、手写标题与低质量复印保留强烈的个人与社群语气。",
+    "def_en": "Self-edited, photocopied and stapled pamphlet publishing since 1970s punk, preserving a strong personal and community voice through cut-and-paste layout, handwritten titles and poor copy quality.",
+    "cues": [
+      "photocopy contrast",
+      "cut-and-paste layout",
+      "handwritten headline",
+      "staple binding",
+      "uneven margins",
+      "toner streaks"
+    ],
+    "refs": [
+      "Sniffin' Glue - punk zine (1976-77)",
+      "Kathleen Hanna - Girl Power zine (1991)",
+      "Factsheet Five - zine reviews (1982-1998)"
+    ],
+    "prompt": "zine layout, photocopy contrast, cut-and-paste, handwritten headline, staple binding, uneven margins, toner streaks, DIY punk publication, xeroxed pages",
+    "img_q": "Punk zine photocopy layout",
+    "wiki": "Zine",
+    "related": [
+      "punk",
+      "risograph_print"
+    ],
+    "tags": [
+      "DIY",
+      "publishing",
+      "subculture"
+    ]
+  },
+  {
+    "id": "a8_risograph_print",
+    "en": "Risograph Print",
+    "zh": "孔版印刷",
+    "aliases": [
+      "Riso print",
+      "Digital duplicator print"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Poster & print",
+    "sub": "Spot-colour stencil duplicating",
+    "era": "1980s-present",
+    "origin": "Japan",
+    "def_zh": "1980年代日本开发的数字孔版印刷，以大豆油墨逐色套印，产生粗网点、错位与有限专色叠加的独特质感。",
+    "def_en": "Digital stencil duplicating developed in 1980s Japan, laying down soy inks one spot colour at a time to produce coarse halftone, misregistration and translucent overprint.",
+    "cues": [
+      "coarse halftone dot",
+      "spot colour overprint",
+      "visible misregistration",
+      "soy ink translucency",
+      "limited two or three colours",
+      "paper show-through"
+    ],
+    "refs": [
+      "Riso Kagaku - Risograph duplicator (1980s)",
+      "Issue Press - risograph books (2010s)",
+      "Risotto Studio - risograph editions (2010s)"
+    ],
+    "prompt": "risograph print, coarse halftone, spot colour overprint, misregistration, soy ink translucency, two-colour limited palette, limited two or three colours",
+    "img_q": "Risograph two-colour print",
+    "wiki": "Risograph",
+    "related": [
+      "screenprint",
+      "zine"
+    ],
+    "tags": [
+      "print",
+      "indie",
+      "texture"
+    ]
+  },
+  {
+    "id": "a8_screenprint",
+    "en": "Screenprint",
+    "zh": "丝网印刷",
+    "aliases": [
+      "Silkscreen",
+      "Serigraphy"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Poster & print",
+    "sub": "Stencil screen printing",
+    "era": "1900s-present",
+    "origin": "United States / Europe",
+    "def_zh": "以感光乳剂制版、刮板将油墨压过网孔的印刷技术，能产生厚实平涂、粗网点和专色叠印，广泛用于海报与版画。",
+    "def_en": "Printing technique using photo-emulsion stencils and a squeegee to force ink through mesh, yielding thick flat colour, coarse halftone and spot-colour overprint for posters and prints.",
+    "cues": [
+      "thick opaque ink",
+      "flat colour field",
+      "coarse halftone",
+      "sharp stencil edge",
+      "spot colour overprint",
+      "squeegee texture"
+    ],
+    "refs": [
+      "Andy Warhol - Marilyn Diptych (1962)",
+      "Corita Kent - Power Up print (1965)",
+      "Shepard Fairey - Hope poster (2008)"
+    ],
+    "prompt": "screenprint, thick opaque ink, flat colour field, coarse halftone, sharp stencil edge, spot overprint, squeegee texture",
+    "img_q": "Screenprint poster ink texture",
+    "wiki": "Screen printing",
+    "related": [
+      "risograph_print",
+      "letterpress"
+    ],
+    "tags": [
+      "print",
+      "technique",
+      "poster"
+    ]
+  },
+  {
+    "id": "a8_letterpress",
+    "en": "Letterpress",
+    "zh": "活版印刷",
+    "aliases": [
+      "Relief printing",
+      "Movable type printing"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Poster & print",
+    "sub": "Relief type printing",
+    "era": "1450s-present",
+    "origin": "Germany / Europe",
+    "def_zh": "以凸起金属或木活字上墨压印的印刷方式，字面压入纸张形成轻微凹痕，墨色厚实并保留活字的机械边缘。",
+    "def_en": "Relief printing from inked metal or wood type pressed into paper, leaving a shallow deboss, dense ink and the mechanical edge of movable type.",
+    "cues": [
+      "debossed impression",
+      "ink squash at edge",
+      "visible type serration",
+      "thick cotton paper",
+      "letterpress bite",
+      "uneven ink coverage"
+    ],
+    "refs": [
+      "Johannes Gutenberg - 42-line Bible (1455)",
+      "William Morris - Kelmscott Press Chaucer (1896)",
+      "Hatch Show Print - country music posters (1950s)"
+    ],
+    "prompt": "letterpress printing, debossed impression, ink squash, serrated type edge, cotton paper, uneven ink, mechanical bite",
+    "img_q": "Letterpress type impression",
+    "wiki": "Letterpress printing",
+    "related": [
+      "wood_type",
+      "foil_stamp"
+    ],
+    "tags": [
+      "print",
+      "relief",
+      "craft"
+    ]
+  },
+  {
+    "id": "a8_foil_stamp",
+    "en": "Foil Stamp",
+    "zh": "烫金",
+    "aliases": [
+      "Hot foil stamping",
+      "Foil blocking"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Poster & print",
+    "sub": "Metallic hot-foil finishing",
+    "era": "19th century-present",
+    "origin": "Europe / United States",
+    "def_zh": "用加热金属版把金属箔压印到纸面的后道工艺，形成镜面金属字或图形，边缘常带轻微压凹和光晕。",
+    "def_en": "Finishing process that presses heated metal foil onto paper with a hot die, producing mirror-metallic lettering or graphics with a slight deboss and halo at the edge.",
+    "cues": [
+      "mirror metallic surface",
+      "specular highlight",
+      "sharp debossed edge",
+      "gold or silver film",
+      "contrast against matte stock",
+      "fine detail retention"
+    ],
+    "refs": [
+      "Gold-tooled bookbindings (18th century)",
+      "Penguin Classics - Clothbound foil covers (2008-present)",
+      "Folio Society - foil-stamped editions (2000s)"
+    ],
+    "prompt": "foil stamp, mirror metallic gold, specular highlight, debossed edge, matte paper contrast, fine detail, mirror metallic surface",
+    "img_q": "Gold foil stamped book cover",
+    "wiki": "Foil stamping",
+    "related": [
+      "emboss",
+      "letterpress"
+    ],
+    "tags": [
+      "print",
+      "finishing",
+      "luxury"
+    ]
+  },
+  {
+    "id": "a8_emboss",
+    "en": "Emboss",
+    "zh": "压凹凸",
+    "aliases": [
+      "Blind emboss",
+      "Deboss"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Poster & print",
+    "sub": "Relief paper finishing",
+    "era": "19th century-present",
+    "origin": "Europe / United States",
+    "def_zh": "用阴阳浮雕版在纸面压出无墨的凸起或凹陷图形，依靠纸张纤维变形与侧光阴影形成低调触觉层次。",
+    "def_en": "Finishing technique pressing paper between male and female dies to raise or sink an uninked image, relying on fibre deformation and raking shadow for tactile subtlety.",
+    "cues": [
+      "uninked raised relief",
+      "soft fibre shadow",
+      "blind deboss",
+      "paper thickness distortion",
+      "raking-light highlight",
+      "minimal colour"
+    ],
+    "refs": [
+      "Blind-tooled bookbindings (16th century)",
+      "Crane & Co. - embossed stationery (2000s)",
+      "G . F. Smith - blind-embossed papers (2000s)"
+    ],
+    "prompt": "blind emboss, uninked raised relief, soft fibre shadow, deboss, paper distortion, raking light, minimal colour",
+    "img_q": "Blind embossed paper texture",
+    "wiki": "Paper embossing",
+    "related": [
+      "foil_stamp",
+      "die_cut"
+    ],
+    "tags": [
+      "print",
+      "paper",
+      "finishing"
+    ]
+  },
+  {
+    "id": "a8_die_cut",
+    "en": "Die-cut",
+    "zh": "模切",
+    "aliases": [
+      "Steel-rule die cutting",
+      "Diecut"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Poster & print",
+    "sub": "Shape-cut paper finishing",
+    "era": "19th century-present",
+    "origin": "United States / Europe",
+    "def_zh": "用钢线模具冲压纸张形成异形边缘、镂空窗口或可撕结构，让平面印刷获得三维揭示与触觉路径。",
+    "def_en": "Steel-rule die cutting that stamps paper into shaped edges, cut-out windows or tear structures, giving flat print a three-dimensional reveal and tactile route.",
+    "cues": [
+      "custom silhouette edge",
+      "cut-out window",
+      "peel-back reveal",
+      "layered shaped pages",
+      "visible die score",
+      "clean compressed cut edge"
+    ],
+    "refs": [
+      "McSweeney's Quarterly Concern - die-cut issues (2000s)",
+      "Chip Kidd - die-cut book covers (2000s)",
+      "Apple - iPod packaging (2001)"
+    ],
+    "prompt": "die-cut design, custom silhouette, cut-out window, peel-back reveal, layered pages, score line, compressed edge, layered shaped pages",
+    "img_q": "Die-cut book cover design",
+    "wiki": "Die cutting",
+    "related": [
+      "emboss",
+      "book_cover"
+    ],
+    "tags": [
+      "print",
+      "paper",
+      "finishing"
+    ]
+  },
+  {
+    "id": "a8_olympic_poster",
+    "en": "Olympic Poster",
+    "zh": "奥运海报",
+    "aliases": [
+      "Olympic Games poster",
+      "Host city poster"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Games identity poster",
+    "era": "1912-present",
+    "origin": "International",
+    "def_zh": "每届奥运会官方视觉宣传海报，把主办城市、五环标志、运动项目与当届图形系统压缩为一张国家形象广告。",
+    "def_en": "Official poster for each Olympic Games, compressing host city, rings, sport and that edition's graphic system into a single national image advertisement.",
+    "cues": [
+      "five-ring emblem",
+      "host city typography",
+      "sport pictogram",
+      "national colour coding",
+      "heroic athlete silhouette",
+      "official emblem lockup"
+    ],
+    "refs": [
+      "Yusaku Kamekura - Tokyo 1964 poster (1964)",
+      "Otl Aicher - Munich 1972 posters (1972)",
+      "Lance Wyman - Mexico 1968 identity (1968)"
+    ],
+    "prompt": "olympic poster, five-ring emblem, host city type, sport pictogram, national colours, athlete silhouette, official lockup",
+    "img_q": "Olympic Games official poster",
+    "wiki": "Olympic poster",
+    "related": [
+      "japanese_graphic_design",
+      "swiss_poster"
+    ],
+    "tags": [
+      "poster",
+      "sport",
+      "identity"
+    ]
+  },
+  {
+    "id": "a8_rosta_windows",
+    "en": "ROSTA Windows",
+    "zh": "罗斯塔之窗",
+    "aliases": [
+      "Okna ROSTA",
+      "Rosta satirical windows"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Poster & print",
+    "sub": "Revolutionary stencil poster",
+    "era": "1920-1921",
+    "origin": "Soviet Union",
+    "def_zh": "苏俄内战时期罗斯塔通讯社的橱窗宣传画，用手工镂印模板分格绘制时事漫画与短诗，快速张贴于空置店铺。",
+    "def_en": "Civil-war-era ROSTA telegraph agency window posters, hand-stencilled in sequential panels with topical cartoons and short verse, pasted into empty shopfronts for rapid distribution.",
+    "cues": [
+      "hand-stencilled panel",
+      "sequential comic strip",
+      "two or three flat colours",
+      "crude satirical caricature",
+      "hand-lettered verse",
+      "rough paste-up edge"
+    ],
+    "refs": [
+      "Vladimir Mayakovsky - ROSTA Windows (1920-21)",
+      "Mikhail Cheremnykh - ROSTA Windows (1920)"
+    ],
+    "prompt": "ROSTA window poster, hand-stencilled panels, sequential comic, flat two-colour, satirical caricature, hand-lettered verse, paste-up edge",
+    "img_q": "ROSTA Windows Soviet poster",
+    "wiki": "Russian Telegraph Agency",
+    "related": [
+      "soviet_propaganda",
+      "constructivism"
+    ],
+    "tags": [
+      "poster",
+      "soviet",
+      "satire"
+    ]
+  },
+  {
+    "id": "a8_corporate_identity",
+    "en": "Corporate Identity",
+    "zh": "企业识别系统",
+    "aliases": [
+      "Corporate identity system",
+      "CIS"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Systematic brand identity",
+    "era": "1950s-present",
+    "origin": "United States / Europe",
+    "def_zh": "1950年代成熟的企业视觉系统方法，把标志、标准字、色彩、版式与应用规范编成手册，跨车辆、文具与建筑重复同一识别。",
+    "def_en": "Corporate visual-system method matured in the 1950s, codifying mark, typeface, colour, layout and applications into a manual repeated across vehicles, stationery and buildings.",
+    "cues": [
+      "fixed logo lockup",
+      "standard colour chip",
+      "gridded stationery",
+      "fleet livery repeat",
+      "identity manual spread",
+      "monolithic mark"
+    ],
+    "refs": [
+      "Paul Rand - IBM visual identity (1956)",
+      "Lester Beall - International Paper identity (1960)",
+      "Chermayeff & Geismar - Chase Manhattan identity (1960)"
+    ],
+    "prompt": "corporate identity system, logo lockup, standard colour, stationery grid, fleet livery, identity manual, monolithic mark",
+    "img_q": "Corporate identity manual design",
+    "wiki": "Corporate identity",
+    "related": [
+      "logo_monogram",
+      "brand_guideline"
+    ],
+    "tags": [
+      "branding",
+      "system",
+      "corporate"
+    ]
+  },
+  {
+    "id": "a8_logo_monogram",
+    "en": "Logo Monogram",
+    "zh": "字母组合标志",
+    "aliases": [
+      "Monogram",
+      "Letter mark"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Interlaced initial mark",
+    "era": "4th century-present",
+    "origin": "Europe / Global",
+    "def_zh": "以一个或数个首字母交织成单一图形的标志类型，从基督教凯乐符号、行会印记到现代企业字标，强调可缩写的识别密度。",
+    "def_en": "Mark type formed by interlacing one or more initials into a single figure, from the Chi-Rho and guild marks to modern corporate monograms, prized for dense recognisable compression.",
+    "cues": [
+      "interlaced initials",
+      "single contained silhouette",
+      "symmetrical construction",
+      "negative-space counter",
+      "geometric frame",
+      "embossed or engraved finish"
+    ],
+    "refs": [
+      "Chi-Rho Christogram (4th century)",
+      "Albrecht Dürer - AD monogram (1498)",
+      "Paul Rand - Westinghouse logo (1960)"
+    ],
+    "prompt": "monogram logo, interlaced initials, single silhouette, symmetrical construction, negative space, geometric frame, engraved finish, single contained silhouette",
+    "img_q": "Monogram logo design",
+    "wiki": "Monogram",
+    "related": [
+      "wordmark",
+      "abstract_mark"
+    ],
+    "tags": [
+      "branding",
+      "letters",
+      "mark"
+    ]
+  },
+  {
+    "id": "a8_wordmark",
+    "en": "Wordmark",
+    "zh": "标准字标志",
+    "aliases": [
+      "Logotype",
+      "Lettering mark"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Typographic brand mark",
+    "era": "19th century-present",
+    "origin": "United States / Europe",
+    "def_zh": "只以品牌名称的定制字体或手写字母构成的标志，通过字距、连笔与字形改动把名称本身变成可注册的图形资产。",
+    "def_en": "Brand mark made solely from the name set in custom or hand-lettered type, turning the name into a registrable graphic asset through spacing, joins and letterform edits.",
+    "cues": [
+      "custom letterforms",
+      "distinctive ligature",
+      "tight unified spacing",
+      "single baseline",
+      "name-only composition",
+      "reproducible one-colour"
+    ],
+    "refs": [
+      "Coca-Cola - Spencerian logotype (1886)",
+      "Paul Rand - IBM wordmark (1956)",
+      "Landor - FedEx wordmark (1994)"
+    ],
+    "prompt": "wordmark logo, custom letterforms, distinctive ligature, tight spacing, single baseline, name-only, one-colour, tight unified spacing",
+    "img_q": "Wordmark logotype design",
+    "wiki": "Wordmark",
+    "related": [
+      "logo_monogram",
+      "script_type"
+    ],
+    "tags": [
+      "branding",
+      "type",
+      "identity"
+    ]
+  }
+]

@@ -1,0 +1,2153 @@
+[
+  {
+    "id": "a10_high_fashion_editorial",
+    "en": "High-fashion Editorial",
+    "zh": "高级时装大片",
+    "aliases": [
+      "Fashion editorial",
+      "Vogue editorial"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Magazine fashion story",
+    "era": "c.1910s-present",
+    "origin": "France / United States / Italy",
+    "def_zh": "由时尚杂志委托、以当季高级服装为核心的叙事摄影，通常由编辑、造型师与摄影师共同构建场景、姿态与灯光，让衣服成为角色而非商品。",
+    "def_en": "Commissioned magazine photography built around seasonal high fashion, in which editor, stylist and photographer construct set, pose and light so that clothes become characters rather than merchandise.",
+    "cues": [
+      "couture garment",
+      "studio strobe",
+      "painted backdrop",
+      "directional pose",
+      "dramatic shadow",
+      "surreal prop",
+      "spread crop"
+    ],
+    "refs": [
+      "Richard Avedon - Dovima with Elephants (1955)",
+      "Irving Penn - Vogue fashion editorials (1940s-50s)"
+    ],
+    "prompt": "high fashion editorial, couture garment, studio strobe, painted backdrop, directional pose, dramatic shadow, surreal prop, magazine spread",
+    "img_q": "vintage Vogue fashion editorial",
+    "wiki": "Fashion photography",
+    "related": [
+      "a10_beauty_editorial",
+      "a10_surreal_fashion_photography",
+      "a10_luxury_campaign"
+    ],
+    "tags": [
+      "fashion",
+      "magazine",
+      "studio"
+    ]
+  },
+  {
+    "id": "a10_beauty_editorial",
+    "en": "Beauty Editorial",
+    "zh": "美妆大片",
+    "aliases": [
+      "Beauty shoot",
+      "Cosmetics editorial"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Skin and makeup close-up",
+    "era": "c.1930s-present",
+    "origin": "United States / France",
+    "def_zh": "以脸、皮肤与妆容为主体的杂志或品牌摄影，用极近裁切、无缝背景与精确布光，把毛孔、唇纹与眼影质地放大成抽象地形。",
+    "def_en": "Magazine or brand photography centred on face, skin and makeup, using extreme crops, seamless backgrounds and precise lighting to magnify pores, lip lines and eyeshadow texture into abstract terrain.",
+    "cues": [
+      "extreme close-up",
+      "dewy skin",
+      "graphic eyeshadow",
+      "seamless backdrop",
+      "beauty dish light",
+      "glossy lip",
+      "sharp catchlight"
+    ],
+    "refs": [
+      "Serge Lutens - Shiseido campaigns (1980s)",
+      "Steven Meisel - Vogue Italia beauty covers (2000s)"
+    ],
+    "prompt": "beauty editorial, extreme close up, dewy skin, graphic eyeshadow, seamless backdrop, beauty dish, glossy lips, catchlight, macro texture",
+    "img_q": "beauty makeup close up",
+    "wiki": "Beauty photography",
+    "related": [
+      "a10_editorial_makeup",
+      "a10_clean_girl",
+      "a10_high_fashion_editorial"
+    ],
+    "tags": [
+      "beauty",
+      "magazine",
+      "close-up"
+    ]
+  },
+  {
+    "id": "a10_grunge_editorial",
+    "en": "Grunge Editorial",
+    "zh": "格朗吉大片",
+    "aliases": [
+      "Grunge fashion story",
+      "Heroin chic"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "1990s anti-glamour",
+    "era": "c.1990-1996",
+    "origin": "United States / United Kingdom",
+    "def_zh": "1990年代初时尚杂志对西雅图格朗吉的挪用，以未洗头发、晕开眼线、法兰绒、暗色室内与直闪，把邋遢包装成高级时装的反叛。",
+    "def_en": "Early-1990s fashion magazines' appropriation of Seattle grunge, packaging messiness as couture rebellion through unwashed hair, smudged liner, flannel, dark interiors and direct flash.",
+    "cues": [
+      "unwashed hair",
+      "smudged eyeliner",
+      "flannel shirt",
+      "dark interior",
+      "direct flash",
+      "pale skin",
+      "doc martens"
+    ],
+    "refs": [
+      "Steven Meisel - 'Grunge' editorial, Vogue (1992)",
+      "Corinne Day - Kate Moss for The Face (1990)"
+    ],
+    "prompt": "grunge editorial, unwashed hair, smudged eyeliner, flannel shirt, dark interior, direct flash, pale skin, Dr Martens, 1990s anti glamour",
+    "img_q": "1990s grunge fashion editorial",
+    "wiki": "Grunge fashion",
+    "related": [
+      "a10_soft_grunge",
+      "a10_indie_sleaze",
+      "a10_high_fashion_editorial"
+    ],
+    "tags": [
+      "1990s",
+      "fashion",
+      "anti-glamour"
+    ]
+  },
+  {
+    "id": "a10_surreal_fashion_photography",
+    "en": "Surreal Fashion Photography",
+    "zh": "超现实时装摄影",
+    "aliases": [
+      "Surreal fashion",
+      "Fantastic fashion"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Dream-logic couture",
+    "era": "c.1930s-present",
+    "origin": "France / United Kingdom",
+    "def_zh": "把高级服装放入不可能场景的摄影类型，以比例错置、漂浮身体、动物头套与手绘布景，让时装服从梦的逻辑而非街道逻辑。",
+    "def_en": "A photography type that places high fashion in impossible scenes, subjecting clothing to dream logic rather than street logic through shifted scale, floating bodies, animal masks and painted sets.",
+    "cues": [
+      "impossible scale",
+      "floating body",
+      "painted set",
+      "animal mask",
+      "theatrical colour",
+      "hard studio light",
+      "couture silhouette"
+    ],
+    "refs": [
+      "Erwin Blumenfeld - fashion photographs (1940s-1950s)",
+      "Tim Walker - Vogue shoots (2000s)"
+    ],
+    "prompt": "surreal fashion photography, impossible scale, floating body, painted set, animal mask, theatrical color, hard studio light, couture dream",
+    "img_q": "surreal fashion photography",
+    "wiki": "Surrealism",
+    "related": [
+      "a10_high_fashion_editorial",
+      "a10_avant_garde_fashion",
+      "a10_camp"
+    ],
+    "tags": [
+      "fashion",
+      "surreal",
+      "editorial"
+    ]
+  },
+  {
+    "id": "a10_camp",
+    "en": "Camp",
+    "zh": "坎普",
+    "aliases": [
+      "Camp style",
+      "Camp sensibility"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Editorial & campaign",
+    "sub": "Theatrical artifice",
+    "era": "1964 (named); long history",
+    "origin": "Europe / United States",
+    "def_zh": "苏珊·桑塔格1964年系统化的品味范畴，以过度、做作、戏剧化与真诚的失败为标志，把人工痕迹本身当作美感来源。",
+    "def_en": "A taste category systematised by Susan Sontag in 1964, marked by excess, artifice, theatricality and sincere failure, treating the trace of artificiality itself as the source of beauty.",
+    "cues": [
+      "theatrical excess",
+      "visible artifice",
+      "sequin and feather",
+      "ironic nostalgia",
+      "exaggerated pose",
+      "saturated colour",
+      "deliberate bad taste"
+    ],
+    "refs": [
+      "Susan Sontag - Notes on 'Camp' (1964)",
+      "The Metropolitan Museum of Art - Camp: Notes on Fashion (2019)"
+    ],
+    "prompt": "camp, theatrical excess, visible artifice, sequins and feathers, ironic nostalgia, exaggerated pose, saturated color, deliberate bad taste",
+    "img_q": "camp fashion theatrical",
+    "wiki": "Camp (style)",
+    "related": [
+      "a10_drag",
+      "a10_barbiecore",
+      "a10_surreal_fashion_photography"
+    ],
+    "tags": [
+      "aesthetic",
+      "theatre",
+      "queer"
+    ]
+  },
+  {
+    "id": "a10_drag",
+    "en": "Drag",
+    "zh": "变装",
+    "aliases": [
+      "Drag performance",
+      "Drag queen"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Gender performance",
+    "era": "c.19th century-present",
+    "origin": "United States / United Kingdom",
+    "def_zh": "以夸张化性别符号为核心的表演艺术，通过假发、垫胸、束腰、舞台妆与口型表演，把「女性气质」拆解成可组装、可讽刺的服装技术。",
+    "def_en": "A performance art centred on exaggerated gender signs, dissecting 'femininity' into assemblable, satirical costume technique through wigs, padding, corsetry, stage makeup and lip-sync.",
+    "cues": [
+      "sculpted wig",
+      "heavy stage makeup",
+      "padded silhouette",
+      "sequin gown",
+      "long false lash",
+      "bold contour",
+      "performance spotlight"
+    ],
+    "refs": [
+      "Paris Is Burning (1990)",
+      "RuPaul's Drag Race (2009-present)"
+    ],
+    "prompt": "drag performance, sculpted wig, heavy stage makeup, padded silhouette, sequin gown, long lashes, bold contour, spotlight, gender play",
+    "img_q": "drag queen performance",
+    "wiki": "Drag (entertainment)",
+    "related": [
+      "a10_camp",
+      "a10_clown_makeup",
+      "a10_editorial_makeup"
+    ],
+    "tags": [
+      "performance",
+      "queer",
+      "makeup"
+    ]
+  },
+  {
+    "id": "a10_boudoir_photography",
+    "en": "Boudoir Photography",
+    "zh": "私房摄影",
+    "aliases": [
+      "Boudoir",
+      "Intimate portraiture"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Intimate interior portraiture",
+    "era": "c.1920s-present",
+    "origin": "France / United States",
+    "def_zh": "在卧室或私密室内拍摄的亲密人像，以蕾丝、丝绸床单、窗光与半遮姿态，把脆弱和情欲控制在被摄者授权的边界内。",
+    "def_en": "Intimate portraiture made in a bedroom or private interior, using lace, silk sheets, window light and partial concealment to hold vulnerability and eros within the sitter's consent.",
+    "cues": [
+      "window light",
+      "silk sheet",
+      "lace lingerie",
+      "soft focus",
+      "warm shadow",
+      "private room",
+      "partial concealment"
+    ],
+    "refs": [
+      "Bettie Page - lingerie photographs (1950s)",
+      "Helmut Newton - boudoir photographs (1970s)"
+    ],
+    "prompt": "boudoir photography, window light, silk sheets, lace lingerie, soft focus, warm shadows, private bedroom, intimate portraiture",
+    "img_q": "vintage boudoir portrait",
+    "wiki": "Boudoir photography",
+    "related": [
+      "a10_pin_up",
+      "a10_beauty_editorial",
+      "a10_lifestyle_photography"
+    ],
+    "tags": [
+      "portrait",
+      "intimate",
+      "interior"
+    ]
+  },
+  {
+    "id": "a10_pin_up",
+    "en": "Pin-up",
+    "zh": "海报女郎",
+    "aliases": [
+      "Pin-up art",
+      "Cheesecake"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Mid-century illustrated glamour",
+    "era": "c.1930s-1950s",
+    "origin": "United States",
+    "def_zh": "1930至1950年代流行于杂志、军中队报与日历的女性图像，以夸张曲线、俏皮姿势、红唇卷发与明快插画或摄影，把性感处理成可张贴的玩笑。",
+    "def_en": "Women's imagery circulated in 1930s-50s magazines, barracks papers and calendars, turning sexiness into a pin-up joke through exaggerated curves, playful pose, red lips, curls and bright illustration or photography.",
+    "cues": [
+      "hourglass pose",
+      "red lip",
+      "victory roll hair",
+      "high heel",
+      "playful wink",
+      "saturated primary colour",
+      "calendar border"
+    ],
+    "refs": [
+      "Alberto Vargas - pin-up illustrations (1940s)",
+      "Bettie Page - pin-up photography (1950s)"
+    ],
+    "prompt": "pin up, hourglass pose, red lips, victory rolls, high heels, playful wink, saturated primary colors, calendar border, mid century glamour",
+    "img_q": "vintage pin up illustration",
+    "wiki": "Pin-up model",
+    "related": [
+      "a10_rockabilly",
+      "a10_boudoir_photography",
+      "a10_mcbling"
+    ],
+    "tags": [
+      "usa",
+      "illustration",
+      "1950s"
+    ]
+  },
+  {
+    "id": "a10_swimwear_editorial",
+    "en": "Swimwear Editorial",
+    "zh": "泳装大片",
+    "aliases": [
+      "Swimsuit editorial",
+      "Beach fashion shoot"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Sunlit body and water",
+    "era": "c.1940s-present",
+    "origin": "United States / Brazil",
+    "def_zh": "以泳装与度假场景为核心的商业摄影，用水面反光、湿发、沙滩与高对比日光，把身体、织物和自然环境压成同一块饱和色面。",
+    "def_en": "Commercial photography centred on swimwear and resort settings, using water reflection, wet hair, sand and hard sunlight to compress body, fabric and landscape into one saturated colour field.",
+    "cues": [
+      "wet hair",
+      "turquoise water",
+      "sand texture",
+      "hard sun",
+      "high-cut swimsuit",
+      "water droplet",
+      "reflective highlight"
+    ],
+    "refs": [
+      "Slim Aarons - poolside photography (1970s)",
+      "Sports Illustrated Swimsuit Issue (1964-present)"
+    ],
+    "prompt": "swimwear editorial, wet hair, turquoise water, sand texture, hard sunlight, high cut swimsuit, water droplets, reflective highlights, resort",
+    "img_q": "vintage swimsuit fashion",
+    "wiki": "Swimwear",
+    "related": [
+      "a10_mermaidcore",
+      "a10_coastal_cowgirl",
+      "a10_luxury_campaign"
+    ],
+    "tags": [
+      "fashion",
+      "beach",
+      "summer"
+    ]
+  },
+  {
+    "id": "a10_streetwear_lookbook",
+    "en": "Streetwear Lookbook",
+    "zh": "街头品牌型录",
+    "aliases": [
+      "Lookbook",
+      "Streetwear editorial"
+    ],
+    "domain": "aesthetic",
+    "kind": "format",
+    "category": "Editorial & campaign",
+    "sub": "Brand lookbook",
+    "era": "c.1980s-present",
+    "origin": "United States / Japan",
+    "def_zh": "街头品牌按季发布的造型目录，以真实街景、业余模特、闪光灯与整身构图，让服装回到滑板、球场与便利店的生活尺度。",
+    "def_en": "A seasonal brand catalogue of streetwear looks, using real streets, amateur models, flash and full-body framing to return clothing to the scale of skate, court and convenience store.",
+    "cues": [
+      "full-body framing",
+      "concrete wall",
+      "direct flash",
+      "logo hoodie",
+      "sneaker close-up",
+      "candid stance",
+      "urban backdrop"
+    ],
+    "refs": [
+      "Stüssy - lookbooks (1980s-1990s)",
+      "Supreme - lookbooks (1990s-2000s)"
+    ],
+    "prompt": "streetwear lookbook, full body framing, concrete wall, direct flash, logo hoodie, sneaker detail, candid stance, urban backdrop, brand catalog",
+    "img_q": "streetwear lookbook",
+    "wiki": "Streetwear",
+    "related": [
+      "a10_gorpcore",
+      "a10_blokecore",
+      "a10_high_fashion_editorial"
+    ],
+    "tags": [
+      "fashion",
+      "street",
+      "catalog"
+    ]
+  },
+  {
+    "id": "a10_luxury_campaign",
+    "en": "Luxury Campaign",
+    "zh": "奢侈品广告",
+    "aliases": [
+      "Luxury advertising",
+      "Maison campaign"
+    ],
+    "domain": "aesthetic",
+    "kind": "format",
+    "category": "Editorial & campaign",
+    "sub": "Brand world-building",
+    "era": "c.1950s-present",
+    "origin": "France / Italy",
+    "def_zh": "奢侈品牌围绕单一季概念制作的高预算广告，以电影级场景、明星或超模、克制配色与品牌符号，把商品转化为可向往的生活方式入口。",
+    "def_en": "A high-budget advertisement built around a seasonal concept, using cinematic sets, celebrity or supermodel presence, restrained colour and brand symbols to turn product into an aspirational lifestyle portal.",
+    "cues": [
+      "cinematic set",
+      "brand monogram",
+      "restrained palette",
+      "supermodel pose",
+      "architectural backdrop",
+      "soft expensive light",
+      "product hero"
+    ],
+    "refs": [
+      "Chanel No. 5 - The Film by Baz Luhrmann (2004)",
+      "Gucci - Alessandro Michele campaigns (2015-2019)"
+    ],
+    "prompt": "luxury campaign, cinematic set, brand monogram, restrained palette, supermodel pose, architectural backdrop, soft expensive light, product hero",
+    "img_q": "luxury fashion campaign",
+    "wiki": "Fashion advertising",
+    "related": [
+      "a10_perfume_campaign",
+      "a10_high_fashion_editorial",
+      "a10_quiet_luxury"
+    ],
+    "tags": [
+      "advertising",
+      "luxury",
+      "brand"
+    ]
+  },
+  {
+    "id": "a10_perfume_campaign",
+    "en": "Perfume Campaign",
+    "zh": "香水广告",
+    "aliases": [
+      "Fragrance campaign",
+      "Perfume advertising"
+    ],
+    "domain": "aesthetic",
+    "kind": "format",
+    "category": "Editorial & campaign",
+    "sub": "Scent as atmosphere",
+    "era": "c.1920s-present",
+    "origin": "France / United States",
+    "def_zh": "香水广告因无法拍摄气味，转而用雾、肌肤、丝绸、金色液体与遥远建筑制造氛围，让瓶身成为欲望与记忆的替代物。",
+    "def_en": "Because scent cannot be photographed, perfume advertising substitutes atmosphere through mist, skin, silk, golden liquid and distant architecture, making the bottle a stand-in for desire and memory.",
+    "cues": [
+      "glass bottle",
+      "golden liquid",
+      "bare skin",
+      "mist",
+      "silk drape",
+      "night city",
+      "sensual close-up"
+    ],
+    "refs": [
+      "Chanel No. 5 - The Film by Baz Luhrmann (2004)",
+      "Dior J'adore - campaign films (2010s)"
+    ],
+    "prompt": "perfume campaign, glass bottle, golden liquid, bare skin, mist, silk drape, night city, sensual close up, fragrance atmosphere",
+    "img_q": "perfume bottle advertisement",
+    "wiki": "Perfume",
+    "related": [
+      "a10_luxury_campaign",
+      "a10_beauty_editorial",
+      "a10_jewellery_still_life"
+    ],
+    "tags": [
+      "advertising",
+      "fragrance",
+      "luxury"
+    ]
+  },
+  {
+    "id": "a10_jewellery_still_life",
+    "en": "Jewellery Still Life",
+    "zh": "珠宝静物",
+    "aliases": [
+      "Jewelry still life",
+      "Gem photography"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Macro gem light",
+    "era": "c.1900s-present",
+    "origin": "France / United States",
+    "def_zh": "以珠宝为主体的静物摄影，靠黑色天鹅绒、单点硬光与微距镜头放大切面火彩，让金属和宝石在极小尺度上产生建筑般的结构。",
+    "def_en": "Still-life photography of jewellery that uses black velvet, a single hard light and macro lenses to magnify facet fire, giving metal and stone an architectural structure at tiny scale.",
+    "cues": [
+      "black velvet",
+      "macro facet",
+      "single hard light",
+      "sparkle",
+      "polished gold",
+      "reflection",
+      "shallow depth"
+    ],
+    "refs": [
+      "Irving Penn - jewellery still lifes (1970s)",
+      "Cartier - archive catalogue photography (1930s)"
+    ],
+    "prompt": "jewellery still life, black velvet, macro facets, single hard light, sparkle, polished gold, reflection, shallow depth, gem photography",
+    "img_q": "jewellery still life diamonds",
+    "wiki": "Jewellery photography",
+    "related": [
+      "a10_product_hero_shot",
+      "a10_perfume_campaign",
+      "a10_cosmetics_flat_lay"
+    ],
+    "tags": [
+      "still-life",
+      "luxury",
+      "macro"
+    ]
+  },
+  {
+    "id": "a10_cosmetics_flat_lay",
+    "en": "Cosmetics Flat Lay",
+    "zh": "美妆平铺",
+    "aliases": [
+      "Flat lay",
+      "Beauty flatlay"
+    ],
+    "domain": "aesthetic",
+    "kind": "format",
+    "category": "Editorial & campaign",
+    "sub": "Top-down product arrangement",
+    "era": "c.2010s-present",
+    "origin": "Online / United States, South Korea",
+    "def_zh": "从正上方俯拍的美妆产品编排，把瓶罐、粉盘、刷具、花瓣与色块按网格或对角线摆成可收藏的平面，强调质地与色彩多过使用场景。",
+    "def_en": "A top-down arrangement of beauty products in which bottles, palettes, brushes, petals and colour swatches are laid on a grid or diagonal, emphasising texture and colour over use.",
+    "cues": [
+      "overhead view",
+      "grid arrangement",
+      "product cluster",
+      "texture swatch",
+      "pastel background",
+      "hard shadow",
+      "fresh flower"
+    ],
+    "refs": [
+      "Glossier - product photography (2010s)",
+      "Sephora - campaign flat lays (2010s)"
+    ],
+    "prompt": "cosmetics flat lay, overhead view, grid arrangement, product cluster, texture swatches, pastel background, hard shadow, fresh flowers, beauty",
+    "img_q": "cosmetics flat lay",
+    "wiki": "Flat lay",
+    "related": [
+      "a10_product_hero_shot",
+      "a10_beauty_editorial",
+      "a10_amazon_listing_image"
+    ],
+    "tags": [
+      "product",
+      "beauty",
+      "top-down"
+    ]
+  },
+  {
+    "id": "a10_food_editorial",
+    "en": "Food Editorial",
+    "zh": "美食大片",
+    "aliases": [
+      "Food photography",
+      "Culinary editorial"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Styled cuisine",
+    "era": "c.1930s-present",
+    "origin": "United States / France",
+    "def_zh": "为杂志或食谱拍摄的食物图像，以45度或正俯视角、受控蒸汽、酱汁光泽与手工道具，把一道菜组织成季节、地域与阶级的叙事。",
+    "def_en": "Food imagery made for magazines or cookbooks, using 45-degree or overhead angles, controlled steam, sauce gloss and handmade props to organise a dish into a story of season, region and class.",
+    "cues": [
+      "45-degree angle",
+      "steam",
+      "sauce gloss",
+      "rustic prop",
+      "linen napkin",
+      "natural side light",
+      "shallow depth"
+    ],
+    "refs": [
+      "Irving Penn - food photographs (1940s-1950s)",
+      "Bon Appétit - editorial food photography (1956-present)"
+    ],
+    "prompt": "food editorial, forty five degree angle, steam, sauce gloss, rustic props, linen napkin, natural side light, shallow depth, styled dish",
+    "img_q": "food editorial photography",
+    "wiki": "Food photography",
+    "related": [
+      "a10_lifestyle_photography",
+      "a10_travel_editorial",
+      "a10_cosmetics_flat_lay"
+    ],
+    "tags": [
+      "food",
+      "editorial",
+      "still-life"
+    ]
+  },
+  {
+    "id": "a10_travel_editorial",
+    "en": "Travel Editorial",
+    "zh": "旅行大片",
+    "aliases": [
+      "Travel photography",
+      "Destination editorial"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Destination narrative",
+    "era": "c.1920s-present",
+    "origin": "United States / United Kingdom",
+    "def_zh": "杂志旅行报道中的图像，以广角地景、地方色彩、人物点景与「到达瞬间」构图，把地点包装成可消费的异域或可重返的乡愁。",
+    "def_en": "Magazine travel imagery that packages a place as consumable exoticism or returnable nostalgia through wide landscapes, local colour, small figures and the composition of the moment of arrival.",
+    "cues": [
+      "wide landscape",
+      "local colour",
+      "small human figure",
+      "arrival framing",
+      "golden hour",
+      "market detail",
+      "horizon line"
+    ],
+    "refs": [
+      "Condé Nast Traveler (1987-present)",
+      "National Geographic - travel photography (20th century)"
+    ],
+    "prompt": "travel editorial, wide landscape, local color, small human figure, arrival framing, golden hour, market detail, horizon line, destination",
+    "img_q": "travel destination landscape",
+    "wiki": "Travel photography",
+    "related": [
+      "a10_lifestyle_photography",
+      "a10_food_editorial",
+      "a10_coastal_grandmother"
+    ],
+    "tags": [
+      "travel",
+      "editorial",
+      "landscape"
+    ]
+  },
+  {
+    "id": "a10_interior_editorial",
+    "en": "Interior Editorial",
+    "zh": "室内大片",
+    "aliases": [
+      "Architectural Digest style",
+      "Interiors editorial"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Styled architecture",
+    "era": "c.1920s-present",
+    "origin": "United States",
+    "def_zh": "建筑与室内杂志的拍摄类型，以广角、自然窗光、对称构图与精心摆放的物件，把居住空间呈现为可模仿的品味整体。",
+    "def_en": "The photography of architecture and interiors magazines, presenting a lived space as an imitable whole through wide angles, natural window light, symmetry and carefully placed objects.",
+    "cues": [
+      "wide interior",
+      "window light",
+      "symmetry",
+      "styled object",
+      "neutral palette",
+      "architectural line",
+      "fresh flowers"
+    ],
+    "refs": [
+      "Architectural Digest (1920-present)",
+      "Julius Shulman - Case Study House photographs (1940s-1960s)"
+    ],
+    "prompt": "interior editorial, wide interior, window light, symmetry, styled objects, neutral palette, architectural lines, fresh flowers, magazine interiors",
+    "img_q": "modern interior design editorial",
+    "wiki": "Interior design",
+    "related": [
+      "a10_quiet_luxury",
+      "a10_lifestyle_photography",
+      "a10_coastal_grandmother"
+    ],
+    "tags": [
+      "interior",
+      "architecture",
+      "editorial"
+    ]
+  },
+  {
+    "id": "a10_lifestyle_photography",
+    "en": "Lifestyle Photography",
+    "zh": "生活方式摄影",
+    "aliases": [
+      "Lifestyle",
+      "Aspirational lifestyle"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Candid everyday aspiration",
+    "era": "c.1970s-present",
+    "origin": "United States / Europe",
+    "def_zh": "商业与编辑混合的图像类型，以自然光、抓拍姿态、居家或户外日常场景，把品牌产品藏进一种看似未经安排的中产生活。",
+    "def_en": "A hybrid commercial-editorial image type that hides branded product inside seemingly unarranged middle-class life through natural light, candid gesture and domestic or outdoor everyday settings.",
+    "cues": [
+      "natural light",
+      "candid gesture",
+      "domestic scene",
+      "neutral clothing",
+      "shallow depth",
+      "warm grain",
+      "product in use"
+    ],
+    "refs": [
+      "Kinfolk magazine (2011-present)",
+      "Cereal magazine (2012-present)"
+    ],
+    "prompt": "lifestyle photography, natural light, candid gesture, domestic scene, neutral clothing, shallow depth, warm grain, product in use, aspirational everyday",
+    "img_q": "lifestyle photography home",
+    "wiki": "Lifestyle photography",
+    "related": [
+      "a10_interior_editorial",
+      "a10_food_editorial",
+      "a10_stock_photography"
+    ],
+    "tags": [
+      "lifestyle",
+      "commercial",
+      "natural-light"
+    ]
+  },
+  {
+    "id": "a10_product_hero_shot",
+    "en": "Product Hero Shot",
+    "zh": "产品主图",
+    "aliases": [
+      "Hero shot",
+      "Product photography"
+    ],
+    "domain": "aesthetic",
+    "kind": "format",
+    "category": "Editorial & campaign",
+    "sub": "Studio product elevation",
+    "era": "c.1950s-present",
+    "origin": "United States / Europe",
+    "def_zh": "以单品为绝对中心的商业摄影，用无缝背景、轮廓光、反射台与极简道具消除环境，让产品像雕塑一样被单独审视。",
+    "def_en": "Commercial photography with a single product as absolute centre, eliminating environment through seamless background, rim light, reflective surface and minimal props so the object is examined like sculpture.",
+    "cues": [
+      "seamless background",
+      "rim light",
+      "reflection",
+      "centred composition",
+      "macro detail",
+      "soft shadow",
+      "single object"
+    ],
+    "refs": [
+      "Apple - product photography (2000s)",
+      "Braun - product catalogue photography (1960s)"
+    ],
+    "prompt": "product hero shot, seamless background, rim light, reflection, centered composition, macro detail, soft shadow, single object, studio catalog",
+    "img_q": "studio product photography",
+    "wiki": "Product photography",
+    "related": [
+      "a10_jewellery_still_life",
+      "a10_amazon_listing_image",
+      "a10_cosmetics_flat_lay"
+    ],
+    "tags": [
+      "product",
+      "studio",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a10_amazon_listing_image",
+    "en": "Amazon Listing Image",
+    "zh": "亚马逊商品图",
+    "aliases": [
+      "Marketplace listing",
+      "E-commerce product image"
+    ],
+    "domain": "aesthetic",
+    "kind": "format",
+    "category": "Editorial & campaign",
+    "sub": "Marketplace compliance image",
+    "era": "c.2000s-present",
+    "origin": "United States / online",
+    "def_zh": "为电商搜索页优化的商品图规范，通常为纯白背景、产品占画面八成、正面与细节多图，并以信息图层标注尺寸、卖点与对比。",
+    "def_en": "A product-image convention optimised for e-commerce search pages: pure white background, product filling most of the frame, front and detail variants, with infographic overlays for size, benefit and comparison.",
+    "cues": [
+      "pure white background",
+      "centred product",
+      "square crop",
+      "infographic overlay",
+      "multi-angle inset",
+      "hard even light",
+      "size annotation"
+    ],
+    "refs": [
+      "Amazon - product image requirements (2000s-present)",
+      "Alibaba.com - product listings (1999-present)"
+    ],
+    "prompt": "Amazon listing image, pure white background, centered product, square crop, infographic overlay, multi angle inset, even light, size annotation",
+    "img_q": "ecommerce product photo white",
+    "wiki": "E-commerce",
+    "related": [
+      "a10_product_hero_shot",
+      "a10_dropshipping_ad",
+      "a10_cosmetics_flat_lay"
+    ],
+    "tags": [
+      "commerce",
+      "product",
+      "marketplace"
+    ]
+  },
+  {
+    "id": "a10_dropshipping_ad",
+    "en": "Dropshipping Ad",
+    "zh": "铺货广告",
+    "aliases": [
+      "Dropship ad",
+      "Direct-response ad"
+    ],
+    "domain": "aesthetic",
+    "kind": "format",
+    "category": "Editorial & campaign",
+    "sub": "Direct-response composite",
+    "era": "c.2015-present",
+    "origin": "Online / China, United States",
+    "def_zh": "社交媒体信息流中的低成本直销广告，以产品抠图、红色箭头、前后对比、倒计时与夸张文案拼贴，在0.5秒内制造问题与解药。",
+    "def_en": "A low-cost direct-response ad for social feeds that collages cut-out product, red arrows, before-and-after, countdown and hyperbolic copy to stage a problem and cure within half a second.",
+    "cues": [
+      "cut-out product",
+      "red arrow",
+      "before and after",
+      "countdown badge",
+      "yellow headline",
+      "busy collage",
+      "urgency sticker"
+    ],
+    "refs": [
+      "Facebook - sponsored post ad formats (2010s)",
+      "AliExpress - product advertising (2010s)"
+    ],
+    "prompt": "dropshipping ad, cut out product, red arrow, before and after, countdown badge, yellow headline, busy collage, urgency sticker, direct response",
+    "img_q": "online shopping advertisement",
+    "wiki": "Dropshipping",
+    "related": [
+      "a10_amazon_listing_image",
+      "a10_tiktok_ad",
+      "a10_infomercial"
+    ],
+    "tags": [
+      "advertising",
+      "commerce",
+      "social"
+    ]
+  },
+  {
+    "id": "a10_infomercial",
+    "en": "Infomercial",
+    "zh": "电视购物广告",
+    "aliases": [
+      "Infomercial",
+      "Direct response television"
+    ],
+    "domain": "aesthetic",
+    "kind": "format",
+    "category": "Editorial & campaign",
+    "sub": "Long-form TV demonstration",
+    "era": "c.1980s-2000s",
+    "origin": "United States",
+    "def_zh": "1980年代美国兴起的半小时电视直销节目，以主持人演示、问题重现、分屏对比、满意用户证言与「现在就拨打」字幕，把购买压缩成即时行动。",
+    "def_en": "A half-hour US direct-response television format that arose in the 1980s, compressing purchase into immediate action through host demonstration, problem re-enactment, split-screen comparison, testimonials and a call-now overlay.",
+    "cues": [
+      "studio demo",
+      "split screen",
+      "before and after",
+      "testimonial face",
+      "phone number overlay",
+      "bright set",
+      "stage applause"
+    ],
+    "refs": [
+      "Ronco - Veg-O-Matic advertisement (1963)",
+      "Ginsu Knife infomercial (1978)"
+    ],
+    "prompt": "infomercial, studio demonstration, split screen, before and after, testimonial faces, phone number overlay, bright set, call now, TV shopping",
+    "img_q": "1980s television advertisement",
+    "wiki": "Infomercial",
+    "related": [
+      "a10_dropshipping_ad",
+      "a10_tiktok_ad",
+      "a10_product_hero_shot"
+    ],
+    "tags": [
+      "television",
+      "advertising",
+      "1980s"
+    ]
+  },
+  {
+    "id": "a10_tiktok_ad",
+    "en": "TikTok Ad",
+    "zh": "TikTok 广告",
+    "aliases": [
+      "UGC ad",
+      "Short-form video ad"
+    ],
+    "domain": "aesthetic",
+    "kind": "format",
+    "category": "Editorial & campaign",
+    "sub": "Vertical short-form commerce",
+    "era": "c.2019-present",
+    "origin": "China / United States",
+    "def_zh": "为竖屏短视频信息流制作的广告，以手持自拍、前三秒钩子、大字幕、快速剪辑与「像用户不像品牌」的粗糙感，伪装成原生内容。",
+    "def_en": "An ad made for vertical short-video feeds, disguising itself as native content through handheld selfie, a three-second hook, large captions, fast cuts and a roughness that reads user-made rather than branded.",
+    "cues": [
+      "vertical 9:16",
+      "handheld selfie",
+      "large caption",
+      "fast cut",
+      "ring light",
+      "product demo",
+      "native interface"
+    ],
+    "refs": [
+      "TikTok - TopView ad format (2019-present)",
+      "Ocean Spray - 'Dreams' TikTok campaign (2020)"
+    ],
+    "prompt": "TikTok ad, vertical 9:16, handheld selfie, large captions, fast cuts, ring light, product demo, native interface, UGC style",
+    "img_q": "smartphone vertical video",
+    "wiki": "TikTok",
+    "related": [
+      "a10_dropshipping_ad",
+      "a10_streetwear_lookbook",
+      "a10_vsco_girl"
+    ],
+    "tags": [
+      "social",
+      "advertising",
+      "vertical"
+    ]
+  },
+  {
+    "id": "a10_stock_photography",
+    "en": "Stock Photography",
+    "zh": "图库摄影",
+    "aliases": [
+      "Stock photo",
+      "Microstock"
+    ],
+    "domain": "aesthetic",
+    "kind": "genre",
+    "category": "Editorial & campaign",
+    "sub": "Generic licensable image",
+    "era": "c.1920s-present; digital 1990s",
+    "origin": "United States / Europe",
+    "def_zh": "为广泛授权而拍摄的通用图像，以多元微笑团队、白背景握手、空白广告牌与可裁剪构图，刻意留出任何品牌都能填入的意义空位。",
+    "def_en": "Generic imagery made for broad licensing, using diverse smiling teams, white-background handshakes, blank billboards and crop-friendly composition to leave a semantic slot any brand can fill.",
+    "cues": [
+      "diverse smiling group",
+      "white background",
+      "handshake",
+      "blank sign",
+      "copy space",
+      "even soft light",
+      "generic office"
+    ],
+    "refs": [
+      "Getty Images (1995-present)",
+      "Corbis - stock library (1989-2016)"
+    ],
+    "prompt": "stock photography, diverse smiling team, white background, handshake, blank sign, copy space, even soft light, generic office, licensable image",
+    "img_q": "business team stock photo",
+    "wiki": "Stock photography",
+    "related": [
+      "a10_lifestyle_photography",
+      "a10_corpcore",
+      "a10_amazon_listing_image"
+    ],
+    "tags": [
+      "commercial",
+      "generic",
+      "photography"
+    ]
+  },
+  {
+    "id": "a10_mail_order_catalogue",
+    "en": "Mail-order Catalogue",
+    "zh": "邮购目录",
+    "aliases": [
+      "Mail order catalog",
+      "Sears catalogue"
+    ],
+    "domain": "aesthetic",
+    "kind": "format",
+    "category": "Editorial & campaign",
+    "sub": "Printed retail grid",
+    "era": "c.1880s-1990s",
+    "origin": "United States / Europe",
+    "def_zh": "十九世纪末至二十世纪末的印刷零售目录，以密集网格、编号、线描或彩色石印模特与价格排版，让偏远地区家庭通过纸张购买城市商品。",
+    "def_en": "A printed retail catalogue from the late nineteenth to late twentieth century, whose dense grid, item numbers, line or chromolithograph models and prices let rural households buy city goods through paper.",
+    "cues": [
+      "dense product grid",
+      "item number",
+      "chromolithograph model",
+      "price column",
+      "catalogue page",
+      "studio cut-out",
+      "serif header"
+    ],
+    "refs": [
+      "Sears Roebuck catalogue (1888-1993)",
+      "J.C. Penney catalogue (1960s-2000s)"
+    ],
+    "prompt": "mail order catalogue, dense product grid, item numbers, chromolithograph model, price column, catalogue page, studio cut out, serif header, vintage retail",
+    "img_q": "vintage mail order catalogue",
+    "wiki": "Mail order",
+    "related": [
+      "a10_amazon_listing_image",
+      "a10_product_hero_shot",
+      "a10_preppy"
+    ],
+    "tags": [
+      "print",
+      "retail",
+      "catalog"
+    ]
+  },
+  {
+    "id": "a10_synthwave_grid",
+    "en": "Synthwave Grid",
+    "zh": "合成器网格",
+    "aliases": [
+      "Neon grid",
+      "Retrowave grid"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Print/web microgenres",
+    "sub": "Perspective neon plane",
+    "era": "c.2005-present",
+    "origin": "Online / United States",
+    "def_zh": "合成器浪潮的核心平面母题：以单点透视把发光青紫网格铺向地平线，上方压一枚条纹落日，制造无限加速的八十年代数字公路。",
+    "def_en": "The core graphic motif of synthwave: a glowing cyan-magenta grid in one-point perspective running to the horizon, capped by a striped sun to produce an infinitely accelerating 1980s digital highway.",
+    "cues": [
+      "one-point perspective grid",
+      "glowing cyan lines",
+      "striped sun",
+      "magenta horizon",
+      "black sky",
+      "chrome highlight",
+      "vanishing point"
+    ],
+    "refs": [
+      "Tron (1982) visual effects",
+      "Kavinsky - OutRun album art (2013)"
+    ],
+    "prompt": "synthwave grid, one point perspective, glowing cyan lines, striped sun, magenta horizon, black sky, chrome highlight, vanishing point, neon highway",
+    "img_q": "synthwave neon grid",
+    "wiki": "Synthwave",
+    "related": [
+      "a10_synthwave",
+      "a10_retrowave",
+      "a10_outrun"
+    ],
+    "tags": [
+      "graphic",
+      "neon",
+      "1980s"
+    ]
+  },
+  {
+    "id": "a10_chrome_y2k",
+    "en": "Chrome Y2K",
+    "zh": "千禧铬字",
+    "aliases": [
+      "Chrome type",
+      "Y2K chrome"
+    ],
+    "domain": "aesthetic",
+    "kind": "style",
+    "category": "Print/web microgenres",
+    "sub": "Liquid metal typography",
+    "era": "c.1997-2003",
+    "origin": "United States / Japan",
+    "def_zh": "千禧年前后的镀铬字体与界面风格，以液化金属渐变、强烈高光、蓝色环境反射与气泡状字怀，表现对光滑科技表面的集体迷恋。",
+    "def_en": "Chrome lettering and interfaces from around 1997-2003, expressing a collective fixation on smooth tech surfaces through liquid-metal gradients, hard highlights, blue environmental reflection and bubbly counters.",
+    "cues": [
+      "liquid metal gradient",
+      "hard white highlight",
+      "blue reflection",
+      "bubble letterform",
+      "lens flare",
+      "black background",
+      "bevel edge"
+    ],
+    "refs": [
+      "Apple iMac G3 industrial design (1998)",
+      "Sega Dreamcast console design (1998)"
+    ],
+    "prompt": "chrome Y2K, liquid metal gradient, hard white highlight, blue reflection, bubble letterforms, lens flare, black background, bevel edge, millennium",
+    "img_q": "Y2K chrome typography",
+    "wiki": "Y2K aesthetic",
+    "related": [
+      "a10_y2k_aesthetic",
+      "a10_chrome_nails",
+      "a10_cyber_y2k"
+    ],
+    "tags": [
+      "graphic",
+      "chrome",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a10_cyber_y2k",
+    "en": "Cyber Y2K",
+    "zh": "赛博千禧",
+    "aliases": [
+      "Cyber Y2K",
+      "Matrix Y2K"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Print/web microgenres",
+    "sub": "Millennium cyber graphics",
+    "era": "c.1997-2003; revived 2020s",
+    "origin": "United States / Japan",
+    "def_zh": "千禧年赛博想象的视觉分支，以矩阵绿代码、蓝色电路、银色机械、反光墨镜与原始3D界面，混合网络恐惧与科技权力。",
+    "def_en": "The cyber branch of millennium visuals, mixing network dread with technological power through Matrix-green code, blue circuits, silver machinery, reflective shades and primitive 3D interfaces.",
+    "cues": [
+      "matrix green code",
+      "blue circuit trace",
+      "silver machinery",
+      "reflective sunglasses",
+      "primitive 3D",
+      "black leather",
+      "glitch"
+    ],
+    "refs": [
+      "Hackers (1995)",
+      "The Matrix (1999)"
+    ],
+    "prompt": "cyber Y2K, matrix green code, blue circuits, silver machinery, reflective sunglasses, primitive 3D, black leather, glitch, millennium cyber",
+    "img_q": "cyberpunk 1990s interface",
+    "wiki": "Cyberpunk",
+    "related": [
+      "a10_cybercore",
+      "a10_y2k_aesthetic",
+      "a10_chrome_y2k"
+    ],
+    "tags": [
+      "graphic",
+      "cyber",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a10_fairy_grunge",
+    "en": "Fairy Grunge",
+    "zh": "仙女格朗吉",
+    "aliases": [
+      "Fairy grunge",
+      "Fairygrunge"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Print/web microgenres",
+    "sub": "Muddy woodland grunge",
+    "era": "c.2021-present",
+    "origin": "Online / global",
+    "def_zh": "2021年前后成形的网络风格，把仙女核的翅膀与蕾丝放进格朗吉的脏污滤镜，以泥土色、破洞针织、银饰与林地闪光制造腐叶下的精灵。",
+    "def_en": "A style formed online around 2021 that puts fairycore wings and lace through a grunge dirt filter, using mud tones, laddered knits, silver and woodland glitter for a sprite under rotting leaves.",
+    "cues": [
+      "muddy earth tone",
+      "laddered knit",
+      "fairy wing",
+      "silver ring",
+      "smudged eye",
+      "forest floor",
+      "flash photo"
+    ],
+    "refs": [
+      "Hole - Live Through This (1994)",
+      "The Craft (1996) costume design"
+    ],
+    "prompt": "fairy grunge, muddy earth tones, laddered knit, fairy wings, silver rings, smudged eyes, forest floor, direct flash, woodland grunge",
+    "img_q": "fairy grunge forest fashion",
+    "wiki": "",
+    "related": [
+      "a10_fairycore",
+      "a10_soft_grunge",
+      "a10_goblincore"
+    ],
+    "tags": [
+      "internet",
+      "fashion",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a10_dark_academia",
+    "en": "Dark Academia",
+    "zh": "暗黑学院",
+    "aliases": [
+      "Dark academia",
+      "Darkacademia"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Print/web microgenres",
+    "sub": "Gothic scholarly nostalgia",
+    "era": "c.2019-present",
+    "origin": "Online / Tumblr",
+    "def_zh": "2019年前后Tumblr成形的学院怀旧，以粗花呢、牛津鞋、旧书、烛光、哥特建筑与秋雨，把人文教育浪漫化为一种带死亡气味的精英忧郁。",
+    "def_en": "A scholarly nostalgia formed on Tumblr around 2019, romanticising humanities education into an elite melancholy with a smell of death through tweed, oxfords, old books, candlelight, gothic architecture and autumn rain.",
+    "cues": [
+      "tweed blazer",
+      "oxford shoe",
+      "old book",
+      "candlelight",
+      "gothic arch",
+      "autumn rain",
+      "sepia and black"
+    ],
+    "refs": [
+      "Donna Tartt - The Secret History (1992)",
+      "Dead Poets Society (1989)"
+    ],
+    "prompt": "dark academia, tweed blazer, oxford shoes, old books, candlelight, gothic arches, autumn rain, sepia and black, scholarly melancholy",
+    "img_q": "dark academia library books",
+    "wiki": "Dark academia",
+    "related": [
+      "a10_light_academia",
+      "a10_chaotic_academia",
+      "a10_romantic_academia"
+    ],
+    "tags": [
+      "internet",
+      "academia",
+      "autumn"
+    ]
+  },
+  {
+    "id": "a10_light_academia",
+    "en": "Light Academia",
+    "zh": "光明学院",
+    "aliases": [
+      "Light academia",
+      "Lightacademia"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Print/web microgenres",
+    "sub": "Sunlit scholarly optimism",
+    "era": "c.2020-present",
+    "origin": "Online / Tumblr",
+    "def_zh": "暗黑学院的明亮对应物，以奶油色针织、亚麻、阳光书房、白纸与古典音乐，保留学院装束却移除哥特阴影与死亡暗示。",
+    "def_en": "The bright counterpart of dark academia, keeping the scholarly wardrobe while removing gothic shadow and deathly implication through cream knits, linen, sunlit studies, white paper and classical music.",
+    "cues": [
+      "cream knit",
+      "linen shirt",
+      "sunlit desk",
+      "white paper",
+      "golden wood",
+      "open window",
+      "soft warm light"
+    ],
+    "refs": [
+      "A Room with a View (1985)",
+      "Maurice (1987)"
+    ],
+    "prompt": "light academia, cream knit, linen shirt, sunlit desk, white paper, golden wood, open window, soft warm light, scholarly optimism",
+    "img_q": "sunlit study books",
+    "wiki": "Light academia",
+    "related": [
+      "a10_dark_academia",
+      "a10_romantic_academia",
+      "a10_old_money"
+    ],
+    "tags": [
+      "internet",
+      "academia",
+      "sunlight"
+    ]
+  },
+  {
+    "id": "a10_chaotic_academia",
+    "en": "Chaotic Academia",
+    "zh": "混沌学院",
+    "aliases": [
+      "Chaotic academia",
+      "Messy academia"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Print/web microgenres",
+    "sub": "Disordered scholarly life",
+    "era": "c.2020-present",
+    "origin": "Online / Tumblr",
+    "def_zh": "学院美学的失控版本，以写满批注的书页、咖啡渍、散落纸张、失眠眼圈与过载书桌，承认知识生产伴随混乱、焦虑与自我消耗。",
+    "def_en": "The out-of-control version of academia, admitting that knowledge production brings mess, anxiety and self-depletion through annotated pages, coffee stains, scattered paper, sleepless eyes and overloaded desks.",
+    "cues": [
+      "annotated page",
+      "coffee stain",
+      "scattered paper",
+      "sleepless eyes",
+      "overloaded desk",
+      "crumpled note",
+      "cold morning light"
+    ],
+    "refs": [
+      "Kill Your Darlings (2013)",
+      "Sylvia Plath - The Bell Jar (1963)"
+    ],
+    "prompt": "chaotic academia, annotated pages, coffee stains, scattered paper, sleepless eyes, overloaded desk, crumpled notes, cold morning light, messy study",
+    "img_q": "messy desk books papers",
+    "wiki": "",
+    "related": [
+      "a10_dark_academia",
+      "a10_light_academia",
+      "a10_romantic_academia"
+    ],
+    "tags": [
+      "internet",
+      "academia",
+      "messy"
+    ]
+  },
+  {
+    "id": "a10_romantic_academia",
+    "en": "Romantic Academia",
+    "zh": "浪漫学院",
+    "aliases": [
+      "Romantic academia",
+      "Poetic academia"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Print/web microgenres",
+    "sub": "Poetic scholarly romance",
+    "era": "c.2020-present",
+    "origin": "Online / Tumblr",
+    "def_zh": "学院美学的抒情分支，以手写诗稿、干玫瑰、蕾丝领、烛台与雨天窗景，把阅读与写作呈现为一种十九世纪式的爱情准备。",
+    "def_en": "The lyrical branch of academia that presents reading and writing as a nineteenth-century preparation for love through handwritten verse, dried roses, lace collars, candlesticks and rain-streaked windows.",
+    "cues": [
+      "handwritten verse",
+      "dried rose",
+      "lace collar",
+      "candlestick",
+      "rainy window",
+      "wax seal",
+      "deep red"
+    ],
+    "refs": [
+      "Bright Star (2009)",
+      "Thomas Phillips - portrait of Lord Byron (1813)"
+    ],
+    "prompt": "romantic academia, handwritten verse, dried roses, lace collar, candlestick, rainy window, wax seal, deep red, poetic scholarly romance",
+    "img_q": "romantic poetry manuscript roses",
+    "wiki": "",
+    "related": [
+      "a10_dark_academia",
+      "a10_light_academia",
+      "a10_coquette"
+    ],
+    "tags": [
+      "internet",
+      "academia",
+      "romantic"
+    ]
+  },
+  {
+    "id": "a10_coastal_grandmother",
+    "en": "Coastal Grandmother",
+    "zh": "海岸祖母",
+    "aliases": [
+      "Coastal grandmother",
+      "Coastal grandma"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Print/web microgenres",
+    "sub": "Nancy Meyers beach house",
+    "era": "c.2022-present",
+    "origin": "United States / online",
+    "def_zh": "2022年走红的生活方式美学，以奶油亚麻、宽檐帽、绣球花、白厨房与海景窗，重建一种有钱、有闲、有佣人却装作随意的海滨中老年优雅。",
+    "def_en": "A lifestyle aesthetic popularised in 2022 that rebuilds a wealthy, leisured, staffed yet apparently casual seaside middle-age elegance through cream linen, wide hats, hydrangeas, white kitchens and ocean windows.",
+    "cues": [
+      "cream linen",
+      "wide-brim hat",
+      "hydrangea",
+      "white kitchen",
+      "ocean window",
+      "wicker basket",
+      "soft sea light"
+    ],
+    "refs": [
+      "Something's Gotta Give (2003) set design",
+      "Nancy Meyers - The Holiday (2006)"
+    ],
+    "prompt": "coastal grandmother, cream linen, wide brim hat, hydrangeas, white kitchen, ocean window, wicker basket, soft sea light, beach house",
+    "img_q": "coastal beach house interior",
+    "wiki": "Coastal grandmother",
+    "related": [
+      "a10_grandmacore",
+      "a10_quiet_luxury",
+      "a10_interior_editorial"
+    ],
+    "tags": [
+      "internet",
+      "coastal",
+      "lifestyle"
+    ]
+  },
+  {
+    "id": "a10_coastal_cowgirl",
+    "en": "Coastal Cowgirl",
+    "zh": "海岸牛仔女",
+    "aliases": [
+      "Coastal cowgirl",
+      "Beach cowgirl"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Print/web microgenres",
+    "sub": "Surf-and-saddle",
+    "era": "c.2023-present",
+    "origin": "United States / online",
+    "def_zh": "2023年兴起的混搭美学，把牛仔靴、草帽、流苏与做旧皮具带到海滩，用盐湿头发和比基尼叠穿制造「骑马到海边」的虚构自由。",
+    "def_en": "A 2023 mash-up aesthetic that brings cowboy boots, straw hats, fringe and distressed leather to the beach, using salt-damp hair and bikini layering to invent the freedom of riding to the shore.",
+    "cues": [
+      "cowboy boot",
+      "straw hat",
+      "fringe jacket",
+      "denim cut-off",
+      "turquoise",
+      "salt hair",
+      "beach sunset"
+    ],
+    "refs": [
+      "Urban Cowboy (1980) costume design",
+      "Daisy Jones & The Six (2023) costume design"
+    ],
+    "prompt": "coastal cowgirl, cowboy boots, straw hat, fringe jacket, denim cut offs, turquoise, salt hair, beach sunset, surf and saddle",
+    "img_q": "cowboy boots beach",
+    "wiki": "",
+    "related": [
+      "a10_boho",
+      "a10_mermaidcore",
+      "a10_vsco_girl"
+    ],
+    "tags": [
+      "internet",
+      "coastal",
+      "western"
+    ]
+  },
+  {
+    "id": "a10_tomato_girl",
+    "en": "Tomato Girl",
+    "zh": "番茄女孩",
+    "aliases": [
+      "Tomato girl",
+      "Tomato girl summer"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Print/web microgenres",
+    "sub": "Mediterranean summer",
+    "era": "c.2023-present",
+    "origin": "Online / TikTok",
+    "def_zh": "2023年TikTok上的地中海夏日美学，以番茄红、柠檬黄、白亚麻、草编篮与户外餐桌，把南欧慢生活压缩成高饱和的度假静物。",
+    "def_en": "A Mediterranean summer aesthetic from 2023 TikTok that compresses southern European slow living into a saturated holiday still life of tomato red, lemon yellow, white linen, straw baskets and outdoor tables.",
+    "cues": [
+      "tomato red",
+      "lemon yellow",
+      "white linen",
+      "straw basket",
+      "outdoor table",
+      "sun-bleached wall",
+      "fresh basil"
+    ],
+    "refs": [
+      "Call Me by Your Name (2017)",
+      "The Talented Mr. Ripley (1999)"
+    ],
+    "prompt": "tomato girl, tomato red, lemon yellow, white linen, straw basket, outdoor table, sun bleached wall, fresh basil, Mediterranean summer",
+    "img_q": "Mediterranean summer tomatoes",
+    "wiki": "",
+    "related": [
+      "a10_coastal_cowgirl",
+      "a10_food_editorial",
+      "a10_boho"
+    ],
+    "tags": [
+      "internet",
+      "summer",
+      "food"
+    ]
+  },
+  {
+    "id": "a10_clean_girl",
+    "en": "Clean Girl",
+    "zh": "干净女孩",
+    "aliases": [
+      "Clean girl aesthetic",
+      "Clean girl makeup"
+    ],
+    "domain": "aesthetic",
+    "kind": "aesthetic",
+    "category": "Print/web microgenres",
+    "sub": "Minimal polished grooming",
+    "era": "c.2022-present",
+    "origin": "Online / TikTok",
+    "def_zh": "2022年TikTok流行的极简修饰美学，以贴头皮发髻、金耳环、水光肌、裸色指甲与中性运动装，把「看起来没化妆」变成需要大量劳动的外观。",
+    "def_en": "A minimal grooming aesthetic popular on 2022 TikTok that turns 'looks like no makeup' into labour-intensive appearance through a slick bun, gold hoops, dewy skin, nude nails and neutral activewear.",
+    "cues": [
+      "slick bun",
+      "gold hoop",
+      "dewy skin",
+      "nude nail",
+      "neutral activewear",
+      "glossy lip",
+      "clean brow"
+    ],
+    "refs": [
+      "Glossier - skincare campaigns (2010s)",
+      "Rhode - launch campaign (2022)"
+    ],
+    "prompt": "clean girl, slick bun, gold hoops, dewy skin, nude nails, neutral activewear, glossy lips, clean brows, minimal grooming",
+    "img_q": "clean girl slick bun",
+    "wiki": "Clean girl aesthetic",
+    "related": [
+      "a10_korean_glass_skin",
+      "a10_latte_makeup",
+      "a10_quiet_luxury"
+    ],
+    "tags": [
+      "internet",
+      "beauty",
+      "minimal"
+    ]
+  },
+  {
+    "id": "a10_latte_makeup",
+    "en": "Latte Makeup",
+    "zh": "拿铁妆",
+    "aliases": [
+      "Latte makeup",
+      "Brown monochrome makeup"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Warm brown monochrome",
+    "era": "c.2023-present",
+    "origin": "Online / TikTok",
+    "def_zh": "2023年流行的暖棕单色妆容，以拿铁色眼影、古铜修容、焦糖唇与奶油肌，把面部处理成一杯有层次的咖啡而非彩色画布。",
+    "def_en": "A warm-brown monochrome makeup popular in 2023 that treats the face as a layered coffee rather than a colour canvas, using latte eyeshadow, bronzer, caramel lip and creamy skin.",
+    "cues": [
+      "warm brown monochrome",
+      "bronze cheek",
+      "caramel lip",
+      "creamy skin",
+      "soft brown liner",
+      "gold highlight",
+      "matte texture"
+    ],
+    "refs": [
+      "Chanel - Les Beiges campaigns (2010s)",
+      "Hailey Bieber - latte makeup look (2023)"
+    ],
+    "prompt": "latte makeup, warm brown monochrome, bronze cheeks, caramel lips, creamy skin, soft brown liner, gold highlight, matte texture, coffee tones",
+    "img_q": "brown monochrome makeup",
+    "wiki": "",
+    "related": [
+      "a10_strawberry_makeup",
+      "a10_clean_girl",
+      "a10_korean_glass_skin"
+    ],
+    "tags": [
+      "beauty",
+      "makeup",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a10_strawberry_makeup",
+    "en": "Strawberry Makeup",
+    "zh": "草莓妆",
+    "aliases": [
+      "Strawberry makeup",
+      "Strawberry girl"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Pink flushed gloss",
+    "era": "c.2024-present",
+    "origin": "Online / TikTok",
+    "def_zh": "2024年流行的粉红果汁妆，以鼻梁和双颊的莓粉腮红、果冻唇、点状雀斑与高光，制造刚吃完草莓般的湿润血气。",
+    "def_en": "A pink juice makeup popular in 2024 that produces the wet blood-rush of just-eaten strawberries through berry blush across nose and cheeks, jelly lips, dotted freckles and highlight.",
+    "cues": [
+      "berry pink blush",
+      "nose blush",
+      "glossy jelly lip",
+      "dotted freckle",
+      "dewy highlight",
+      "soft pink eye",
+      "fresh skin"
+    ],
+    "refs": [
+      "Lana Del Rey - Lust for Life era styling (2017)",
+      "Hailey Bieber - strawberry makeup look (2024)"
+    ],
+    "prompt": "strawberry makeup, berry pink blush, nose blush, glossy jelly lips, dotted freckles, dewy highlight, soft pink eyes, fresh skin, juicy",
+    "img_q": "pink blush makeup",
+    "wiki": "",
+    "related": [
+      "a10_latte_makeup",
+      "a10_coquette",
+      "a10_clean_girl"
+    ],
+    "tags": [
+      "beauty",
+      "makeup",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a10_douyin_makeup",
+    "en": "Douyin Makeup",
+    "zh": "抖音妆",
+    "aliases": [
+      "Douyin makeup",
+      "Chinese social media makeup"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Chinese short-video beauty",
+    "era": "c.2020-present",
+    "origin": "China / Douyin",
+    "def_zh": "中国短视频平台培育的妆容，以平直眉、卧蚕、下垂眼线、眼下腮红、细闪眼影与玻璃唇，追求镜头前放大双眼的娃娃感。",
+    "def_en": "A makeup cultivated on Chinese short-video platforms, pursuing a camera-magnified doll-eyed look through straight brows, aegyo-sal, downturned liner, under-eye blush, fine glitter and glass lips.",
+    "cues": [
+      "straight brow",
+      "aegyo-sal highlight",
+      "downturned liner",
+      "under-eye blush",
+      "fine glitter",
+      "glass lip",
+      "porcelain skin"
+    ],
+    "refs": [
+      "Douyin beauty creators - 'Douyin makeup' tutorials (2020-present)",
+      "Chinese New Year gala stage makeup (2020s)"
+    ],
+    "prompt": "douyin makeup, straight brows, aegyo sal, downturned liner, under eye blush, fine glitter, glass lips, porcelain skin, Chinese beauty",
+    "img_q": "Chinese makeup style",
+    "wiki": "",
+    "related": [
+      "a10_korean_glass_skin",
+      "a10_strawberry_makeup",
+      "a10_gyaru_makeup"
+    ],
+    "tags": [
+      "china",
+      "beauty",
+      "makeup"
+    ]
+  },
+  {
+    "id": "a10_korean_glass_skin",
+    "en": "Korean Glass Skin",
+    "zh": "韩式水光肌",
+    "aliases": [
+      "Glass skin",
+      "K-beauty glass skin"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Layered dewy skincare",
+    "era": "c.2010s-present",
+    "origin": "South Korea",
+    "def_zh": "2010年代韩国美妆产业推广的底妆理想，以多层保湿、精华按压与高光提亮，让皮肤在镜头下呈现无孔、半透明、如玻璃般的反光。",
+    "def_en": "A base-makeup ideal promoted by the 2010s South Korean beauty industry, using layered hydration, pressed essence and highlight so skin reads poreless, translucent and glass-reflective on camera.",
+    "cues": [
+      "dewy reflect",
+      "poreless texture",
+      "layered essence",
+      "soft highlight",
+      "peach undertone",
+      "minimal base",
+      "wet cheek"
+    ],
+    "refs": [
+      "Soko Glam - K-beauty retail (2012-present)",
+      "Korean beauty 'glass skin' trend (2017)"
+    ],
+    "prompt": "Korean glass skin, dewy reflection, poreless texture, layered essence, soft highlight, peach undertone, minimal base, wet cheek, K beauty",
+    "img_q": "Korean glass skin makeup",
+    "wiki": "Glass skin",
+    "related": [
+      "a10_clean_girl",
+      "a10_douyin_makeup",
+      "a10_beauty_editorial"
+    ],
+    "tags": [
+      "korea",
+      "beauty",
+      "skincare"
+    ]
+  },
+  {
+    "id": "a10_gyaru_makeup",
+    "en": "Gyaru Makeup",
+    "zh": "辣妹妆",
+    "aliases": [
+      "Gyaru makeup",
+      "Gal makeup"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Japanese Shibuya face",
+    "era": "c.1990s-2010s",
+    "origin": "Japan",
+    "def_zh": "1990年代日本辣妹的妆容系统，以深色底妆、白色下眼线、夸张假睫毛、鼻梁高光条与浅色唇，刻意偏离「自然」的日式审美。",
+    "def_en": "The makeup system of 1990s Japanese gyaru, deliberately departing from 'natural' Japanese beauty through deep tan base, white lower liner, exaggerated lashes, a nose highlight stripe and pale lips.",
+    "cues": [
+      "deep tan base",
+      "white lower liner",
+      "exaggerated lashes",
+      "nose highlight stripe",
+      "pale lip",
+      "thin brow",
+      "glossy cheek"
+    ],
+    "refs": [
+      "Egg magazine - gyaru makeup (1995-2014)",
+      "Tsubasa Masuwaka - gyaru modeling (2000s)"
+    ],
+    "prompt": "gyaru makeup, deep tan base, white lower liner, exaggerated lashes, nose highlight stripe, pale lips, thin brows, glossy cheeks, Shibuya",
+    "img_q": "gyaru makeup 2000s",
+    "wiki": "Gyaru",
+    "related": [
+      "a10_gyaru",
+      "a10_kogal",
+      "a10_landmine_girl"
+    ],
+    "tags": [
+      "japan",
+      "beauty",
+      "makeup"
+    ]
+  },
+  {
+    "id": "a10_alt_makeup",
+    "en": "Alt Makeup",
+    "zh": "另类妆",
+    "aliases": [
+      "Alt makeup",
+      "Alternative makeup"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Graphic dark alternative",
+    "era": "c.2018-present",
+    "origin": "Online / global",
+    "def_zh": "2020年代网络另类社群的妆容总称，以漂白眉、黑色图形眼线、浓重腮红、唇钉与不对称色块，把面部变成可拆卸的身份徽章。",
+    "def_en": "An umbrella for 2020s online alternative makeup that turns the face into a detachable identity badge through bleached brows, black graphic liner, heavy blush, lip piercings and asymmetric colour blocks.",
+    "cues": [
+      "bleached brow",
+      "black graphic liner",
+      "heavy blush",
+      "lip piercing",
+      "asymmetric colour",
+      "matte skin",
+      "dark lip"
+    ],
+    "refs": [
+      "Euphoria makeup by Donni Davy (2019-2022)",
+      "Alex Box - makeup art (2000s)"
+    ],
+    "prompt": "alt makeup, bleached brows, black graphic liner, heavy blush, lip piercing, asymmetric color, matte skin, dark lips, alternative beauty",
+    "img_q": "alternative makeup graphic liner",
+    "wiki": "",
+    "related": [
+      "a10_e_girl",
+      "a10_landmine_girl",
+      "a10_editorial_makeup"
+    ],
+    "tags": [
+      "internet",
+      "beauty",
+      "alternative"
+    ]
+  },
+  {
+    "id": "a10_clown_makeup",
+    "en": "Clown Makeup",
+    "zh": "小丑妆",
+    "aliases": [
+      "Clown makeup",
+      "Auguste makeup"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Circus face paint",
+    "era": "c.19th century-present",
+    "origin": "Europe / United States",
+    "def_zh": "马戏团小丑的面部绘制技术，以白色底妆覆盖五官、红鼻与夸张唇形重画表情，让脸在远距离观众眼中成为可读的情绪符号。",
+    "def_en": "The circus clown's face-painting technique, covering features with white base and repainting expression through red nose and enlarged mouth so the face becomes a legible emotional sign at distance.",
+    "cues": [
+      "white base",
+      "red nose",
+      "exaggerated mouth",
+      "arched brow",
+      "tear drop",
+      "rouge cheek",
+      "powder finish"
+    ],
+    "refs": [
+      "Commedia dell'arte - Arlecchino (16th century)",
+      "Federico Fellini - I Clowns (1970)"
+    ],
+    "prompt": "clown makeup, white base, red nose, exaggerated mouth, arched brows, teardrop, rouge cheeks, powder finish, circus face paint",
+    "img_q": "clown makeup face",
+    "wiki": "Clown",
+    "related": [
+      "a10_clowncore",
+      "a10_special_effects_makeup",
+      "a10_drag"
+    ],
+    "tags": [
+      "circus",
+      "makeup",
+      "performance"
+    ]
+  },
+  {
+    "id": "a10_special_effects_makeup",
+    "en": "Special Effects Makeup",
+    "zh": "特效妆",
+    "aliases": [
+      "SFX makeup",
+      "Prosthetic makeup"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Cinematic body illusion",
+    "era": "c.1930s-present",
+    "origin": "United States / Europe",
+    "def_zh": "电影与电视用的假体化妆技术，以硅胶、乳胶、假血与上色伪造伤口、衰老、异形与烧伤，追求在镜头运动和特写下仍可信的生理细节。",
+    "def_en": "Prosthetic makeup for film and television that forges wounds, ageing, aliens and burns with silicone, latex, fake blood and paint, pursuing physiological detail credible under camera movement and close-up.",
+    "cues": [
+      "silicone prosthetic",
+      "fake blood",
+      "wound texture",
+      "blended edge",
+      "wet highlight",
+      "discoloured skin",
+      "cinematic close-up"
+    ],
+    "refs": [
+      "Dick Smith - The Exorcist makeup (1973)",
+      "Tom Savini - Dawn of the Dead effects (1978)"
+    ],
+    "prompt": "special effects makeup, silicone prosthetic, fake blood, wound texture, blended edges, wet highlight, discolored skin, cinematic close up, horror",
+    "img_q": "special effects makeup wound",
+    "wiki": "Special make-up effects",
+    "related": [
+      "a10_clown_makeup",
+      "a10_editorial_makeup",
+      "a10_devilcore"
+    ],
+    "tags": [
+      "film",
+      "makeup",
+      "horror"
+    ]
+  },
+  {
+    "id": "a10_editorial_makeup",
+    "en": "Editorial Makeup",
+    "zh": "编辑妆",
+    "aliases": [
+      "Editorial makeup",
+      "Runway makeup"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Conceptual face design",
+    "era": "c.1960s-present",
+    "origin": "France / United Kingdom, United States",
+    "def_zh": "为杂志大片或 runway 设计的观念妆容，以几何色块、贴钻、金属箔、漂眉与不对称结构，把脸当作平面设计或雕塑而不是美化对象。",
+    "def_en": "Conceptual makeup designed for magazine stories or runways, treating the face as graphic design or sculpture rather than an object of beautification through geometric colour blocks, rhinestones, metal foil, bleached brows and asymmetry.",
+    "cues": [
+      "geometric colour block",
+      "rhinestone applique",
+      "metal foil",
+      "bleached brow",
+      "asymmetric shape",
+      "graphic line",
+      "sculptural gloss"
+    ],
+    "refs": [
+      "Pat McGrath - Maison Margiela Artisanal makeup (2010s)",
+      "Isamaya Ffrench - Byredo makeup (2020s)"
+    ],
+    "prompt": "editorial makeup, geometric color blocks, rhinestone applique, metal foil, bleached brows, asymmetric shapes, graphic lines, sculptural gloss, runway",
+    "img_q": "editorial avant garde makeup",
+    "wiki": "Make-up artist",
+    "related": [
+      "a10_beauty_editorial",
+      "a10_alt_makeup",
+      "a10_drag"
+    ],
+    "tags": [
+      "fashion",
+      "makeup",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "a10_nail_art",
+    "en": "Nail Art",
+    "zh": "美甲艺术",
+    "aliases": [
+      "Nail art",
+      "Manicure art"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Miniature nail painting",
+    "era": "c.20th century-present",
+    "origin": "United States / Europe, Japan",
+    "def_zh": "在指甲这一微型画布上进行的装饰技术，以甲油、贴片、手绘、浮雕与镶钻，把美容护理转为可佩戴的微型图像与身份标记。",
+    "def_en": "A decorative technique practiced on the nail as miniature canvas, turning grooming into wearable micro-imagery and identity marking through polish, decals, hand painting, relief and rhinestones.",
+    "cues": [
+      "miniature painting",
+      "gloss top coat",
+      "rhinestone",
+      "hand-painted motif",
+      "sculpted relief",
+      "almond shape",
+      "colour blocking"
+    ],
+    "refs": [
+      "Revlon - nail enamel advertisements (1930s-1950s)",
+      "Nail Up! magazine (1990s-present)"
+    ],
+    "prompt": "nail art, miniature painting, gloss top coat, rhinestones, hand painted motifs, sculpted relief, almond shape, color blocking, manicure",
+    "img_q": "nail art manicure",
+    "wiki": "Nail art",
+    "related": [
+      "a10_y2k_nails",
+      "a10_chrome_nails",
+      "a10_cosmetics_flat_lay"
+    ],
+    "tags": [
+      "beauty",
+      "craft",
+      "miniature"
+    ]
+  },
+  {
+    "id": "a10_y2k_nails",
+    "en": "Y2K Nails",
+    "zh": "千禧美甲",
+    "aliases": [
+      "Y2K nails",
+      "2000s nails"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Millennium nail excess",
+    "era": "c.1998-2005",
+    "origin": "United States",
+    "def_zh": "千禧年前后的美甲风格，以超长方甲、法式白边、水钻、空气喷绘、蝴蝶与火焰图案，配合低腰牛仔裤与翻盖手机构成整体造型。",
+    "def_en": "Nail styling from around 1998-2005 that paired low-rise denim and flip phones with extra-long square tips, French whites, rhinestones, airbrush, butterflies and flames.",
+    "cues": [
+      "long square tip",
+      "French white",
+      "rhinestone",
+      "airbrush flame",
+      "butterfly motif",
+      "glossy pink",
+      "pierced nail"
+    ],
+    "refs": [
+      "Destiny's Child - Bootylicious video (2001)",
+      "Lil' Kim - nail styling (2000s)"
+    ],
+    "prompt": "Y2K nails, long square tips, French white, rhinestones, airbrush flames, butterfly motifs, glossy pink, pierced nails, 2000s manicure",
+    "img_q": "Y2K long acrylic nails",
+    "wiki": "",
+    "related": [
+      "a10_nail_art",
+      "a10_chrome_nails",
+      "a10_mcbling"
+    ],
+    "tags": [
+      "beauty",
+      "nails",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a10_chrome_nails",
+    "en": "Chrome Nails",
+    "zh": "镜面美甲",
+    "aliases": [
+      "Chrome nails",
+      "Mirror nails",
+      "Glazed donut nails"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Metallic powder finish",
+    "era": "c.2016-present",
+    "origin": "United States / South Korea",
+    "def_zh": "以镜面粉或金属箔覆盖甲面的技术，靠极细金属颗粒反射环境光，产生液态汞般的无缝表面，常与裸色底和长杏仁形搭配。",
+    "def_en": "A technique that coats the nail in mirror powder or metal foil, whose ultrafine particles reflect ambient light into a seamless mercury-like surface, often over nude base and long almond shape.",
+    "cues": [
+      "mirror metal finish",
+      "seamless reflection",
+      "nude base",
+      "almond shape",
+      "liquid mercury",
+      "cool highlight",
+      "gloss top coat"
+    ],
+    "refs": [
+      "Hailey Bieber - glazed donut nails (2022)",
+      "Chanel - Le Vernis metallic shades (2010s)"
+    ],
+    "prompt": "chrome nails, mirror metal finish, seamless reflection, nude base, almond shape, liquid mercury, cool highlight, gloss top coat, metallic",
+    "img_q": "chrome mirror nails",
+    "wiki": "",
+    "related": [
+      "a10_nail_art",
+      "a10_y2k_nails",
+      "a10_chrome_y2k"
+    ],
+    "tags": [
+      "beauty",
+      "nails",
+      "metallic"
+    ]
+  },
+  {
+    "id": "a10_graphic_liner",
+    "en": "Graphic Liner",
+    "zh": "几何眼线",
+    "aliases": [
+      "Graphic eyeliner",
+      "Floating liner"
+    ],
+    "domain": "aesthetic",
+    "kind": "technique",
+    "category": "Print/web microgenres",
+    "sub": "Drawn eyeliner geometry",
+    "era": "c.2010s-present",
+    "origin": "Online / global",
+    "def_zh": "把眼线从睫毛根部解放出来的妆容技术，以漂浮线、负空间切口、几何延长与高饱和色块，在眼周绘制独立于眼形的图形。",
+    "def_en": "A makeup technique that liberates eyeliner from the lash line, drawing shapes independent of the eye through floating lines, negative-space cuts, geometric extensions and saturated colour blocks.",
+    "cues": [
+      "floating line",
+      "negative space",
+      "geometric extension",
+      "saturated colour",
+      "sharp point",
+      "double wing",
+      "bare lid"
+    ],
+    "refs": [
+      "Euphoria makeup by Donni Davy (2019-2022)",
+      "Pat McGrath - graphic liner looks (2010s)"
+    ],
+    "prompt": "graphic liner, floating eyeliner, negative space, geometric extension, saturated color, sharp point, double wing, bare lid, editorial eye",
+    "img_q": "graphic eyeliner makeup",
+    "wiki": "Eyeliner",
+    "related": [
+      "a10_editorial_makeup",
+      "a10_alt_makeup",
+      "a10_douyin_makeup"
+    ],
+    "tags": [
+      "beauty",
+      "makeup",
+      "graphic"
+    ]
+  }
+]

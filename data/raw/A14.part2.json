@@ -1,0 +1,1043 @@
+[
+ {
+  "id": "af2_harlem_renaissance",
+  "en": "Harlem Renaissance",
+  "zh": "哈莱姆文艺复兴",
+  "aliases": [
+   "New Negro Movement"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "era": "1920s-1930s",
+  "origin": "Harlem, New York",
+  "def_zh": "1920年代非裔美国人的文化运动，视觉艺术以肖像、版画与壁画重建黑人主体性，融合非洲母题与装饰艺术语汇。",
+  "def_en": "The 1920s African American cultural movement whose visual art rebuilt Black subjectivity through portraiture, printmaking and murals, fusing African motifs with Art Deco vocabulary.",
+  "cues": [
+   "dignified frontal portraiture",
+   "african motif geometry",
+   "deco stylisation",
+   "warm earth palette",
+   "graphic woodcut line",
+   "urban interior setting"
+  ],
+  "refs": [
+   "Aaron Douglas - Aspects of Negro Life (1934)",
+   "Winold Reiss - Harlem portraits (1925)"
+  ],
+  "prompt": "harlem renaissance art, dignified portraiture, african motif geometry, art deco stylisation, warm earth palette, graphic line",
+  "img_q": "Harlem Renaissance painting",
+  "wiki": "Harlem Renaissance",
+  "related": [
+   "art_deco",
+   "mexican_muralism"
+  ],
+  "tags": [
+   "modern",
+   "african-american",
+   "1920s"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_nigerian_modernism",
+  "en": "Nigerian Modernism",
+  "zh": "尼日利亚现代主义",
+  "aliases": [
+   "Zaria Art Society",
+   "Natural Synthesis"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "era": "1950s-1970s",
+  "origin": "Nigeria",
+  "def_zh": "独立前后尼日利亚艺术家以「自然综合」为口号，把伊费、贝宁传统形式与欧洲现代主义技法结合，形成本土现代绘画与雕塑。",
+  "def_en": "Around independence Nigerian artists pursued natural synthesis, combining Ife and Benin formal traditions with European modernist technique into a local modern painting and sculpture.",
+  "cues": [
+   "carved wood relief",
+   "bold outlined figures",
+   "earth and indigo palette",
+   "traditional motif overlay",
+   "poster-flat colour",
+   "sculptural frontality"
+  ],
+  "refs": [
+   "Bruce Onobrakpeya - Shrine series (1960s)",
+   "Uche Okeke - charcoal drawings (1960s)"
+  ],
+  "prompt": "nigerian modernism, bold outlined figures, carved relief texture, earth indigo palette, traditional motif overlay, flat colour",
+  "img_q": "Nigerian modernism art",
+  "wiki": "Nigerian art",
+  "related": [
+   "ife_art",
+   "benin_bronze"
+  ],
+  "tags": [
+   "africa",
+   "modern",
+   "postcolonial"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_happening",
+  "en": "Happening",
+  "zh": "偶发艺术",
+  "aliases": [
+   "Event art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Postwar art",
+  "era": "late 1950s-1960s",
+  "origin": "United States / Japan",
+  "def_zh": "无固定剧本、观众参与其中的现场艺术事件，以临时环境、集体行动与偶然并置取代剧场叙事。",
+  "def_en": "Unscripted live art events with audience participation, replacing theatrical narrative with temporary environments, collective action and chance juxtaposition.",
+  "cues": [
+   "improvised environment",
+   "audience participation",
+   "found props",
+   "documentary snapshot",
+   "no proscenium",
+   "ephemeral staging"
+  ],
+  "refs": [
+   "Allan Kaprow - 18 Happenings in 6 Parts (1959)",
+   "Yoko Ono - Cut Piece (1964)"
+  ],
+  "prompt": "happening performance, improvised environment, audience participation, found props, documentary snapshot, ephemeral staging",
+  "img_q": "happening performance art",
+  "wiki": "Happening",
+  "related": [
+   "performance_art",
+   "fluxus"
+  ],
+  "tags": [
+   "postwar",
+   "performance",
+   "participatory"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_african_comics",
+  "en": "African Comics",
+  "zh": "非洲漫画",
+  "aliases": [
+   "Bande dessinee africaine"
+  ],
+  "domain": "design",
+  "kind": "genre",
+  "category": "Comics",
+  "era": "1930s-present",
+  "origin": "Africa",
+  "def_zh": "非洲各地以报纸连载、小册与法语 bande dessinee 形式发展的漫画传统，题材涵盖民间传说、都市讽刺与政治评论。",
+  "def_en": "Comic traditions across Africa in newspaper strips, pamphlets and francophone bande dessinee, covering folklore, urban satire and political comment.",
+  "cues": [
+   "bold contour line",
+   "speech-balloon lettering",
+   "satirical caricature",
+   "flat local colour",
+   "newspaper strip grid",
+   "urban street setting"
+  ],
+  "refs": [
+   "Zapiro - editorial cartoons (1990s-)",
+   "Marguerite Abouet - Aya de Yopougon (2005)"
+  ],
+  "prompt": "african comic art, bold contour line, speech balloons, satirical caricature, flat local colour, newspaper strip grid",
+  "img_q": "African comic art",
+  "wiki": "African comics",
+  "related": [
+   "bande_dessinee",
+   "editorial_cartoon"
+  ],
+  "tags": [
+   "africa",
+   "comics",
+   "satire"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_indian_comics",
+  "en": "Indian Comics",
+  "zh": "印度漫画",
+  "aliases": [
+   "Chitrakatha"
+  ],
+  "domain": "design",
+  "kind": "genre",
+  "category": "Comics",
+  "era": "1960s-present",
+  "origin": "India",
+  "def_zh": "以 Amar Chitra Katha 为标志的印度漫画传统，用半写实线描与浓艳平涂讲述史诗、神话与历史，版式密集。",
+  "def_en": "The Indian comic tradition exemplified by Amar Chitra Katha: semi-realistic line drawing with saturated flat colour narrating epic, myth and history in dense page layouts.",
+  "cues": [
+   "semi-realistic ink line",
+   "saturated flat colour",
+   "dense panel grid",
+   "ornate costume detail",
+   "mythological iconography",
+   "caption-heavy layout"
+  ],
+  "refs": [
+   "Amar Chitra Katha - Krishna (1970s)",
+   "Pran - Chacha Chaudhary (1971-)"
+  ],
+  "prompt": "indian comic art, semi-realistic ink line, saturated flat colour, dense panels, ornate costume, mythological iconography",
+  "img_q": "Indian comic art",
+  "wiki": "Amar Chitra Katha",
+  "related": [
+   "rajput_painting",
+   "manga"
+  ],
+  "tags": [
+   "south-asia",
+   "comics",
+   "mythology"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_latin_comics",
+  "en": "Latin American Comics",
+  "zh": "拉美漫画",
+  "aliases": [
+   "Historieta latinoamericana"
+  ],
+  "domain": "design",
+  "kind": "genre",
+  "category": "Comics",
+  "era": "1930s-present",
+  "origin": "Latin America",
+  "def_zh": "从墨西哥 historieta、阿根廷与巴西连环画发展出的漫画传统，混合通俗剧、政治讽刺与实验图形小说。",
+  "def_en": "Comic traditions from Mexican historieta to Argentine and Brazilian strips, mixing melodrama, political satire and experimental graphic novels.",
+  "cues": [
+   "melodramatic close-up",
+   "heavy ink shadow",
+   "speech-balloon hand lettering",
+   "saturated newsprint colour",
+   "political caricature",
+   "vertical page rhythm"
+  ],
+  "refs": [
+   "Hector Oesterheld - El Eternauta (1957)",
+   "Quino - Mafalda (1964-73)"
+  ],
+  "prompt": "latin american comic art, heavy ink shadow, melodramatic close-up, hand lettering, newsprint colour, political caricature",
+  "img_q": "Latin American comic art",
+  "wiki": "Latin American comics",
+  "related": [
+   "bande_dessinee",
+   "editorial_cartoon"
+  ],
+  "tags": [
+   "latin-america",
+   "comics",
+   "politics"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_arab_comics",
+  "en": "Arab Comics",
+  "zh": "阿拉伯漫画",
+  "aliases": [
+   "Comics in the Arab world"
+  ],
+  "domain": "design",
+  "kind": "genre",
+  "category": "Comics",
+  "era": "1950s-present",
+  "origin": "Middle East / North Africa",
+  "def_zh": "阿拉伯世界的漫画与图像小说，从埃及儿童杂志到黎巴嫩与海湾的独立出版，常以手绘线描处理战争、迁徙与日常。",
+  "def_en": "Comics and graphic novels of the Arab world, from Egyptian children's magazines to Lebanese and Gulf independent publishing, often drawing war, migration and daily life in hand-inked line.",
+  "cues": [
+   "hand-inked contour",
+   "restrained duotone",
+   "arabic lettering integration",
+   "vertical scroll composition",
+   "documentary framing",
+   "textured paper ground"
+  ],
+  "refs": [
+   "Magdy El Shafee - Metro (2008)",
+   "Lena Merhej - Muhawalat (2016)"
+  ],
+  "prompt": "arab comic art, hand-inked contour, restrained duotone, arabic lettering, documentary framing, textured paper",
+  "img_q": "Arab comic art",
+  "wiki": "Arab comics",
+  "related": [
+   "graphic_novel",
+   "arabic_calligraphy"
+  ],
+  "tags": [
+   "middle-east",
+   "comics",
+   "independent"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_filipino_komiks",
+  "en": "Filipino Komiks",
+  "zh": "菲律宾连环画",
+  "aliases": [
+   "Komiks"
+  ],
+  "domain": "design",
+  "kind": "genre",
+  "category": "Comics",
+  "era": "1920s-1980s",
+  "origin": "Philippines",
+  "def_zh": "菲律宾他加禄语通俗漫画杂志的传统，以浓重阴影、夸张表情与连载情节在战后黄金期达到高峰。",
+  "def_en": "The Tagalog komiks magazine tradition, peaking in the postwar golden age with heavy shadow, exaggerated expression and serial melodrama.",
+  "cues": [
+   "heavy brush shadow",
+   "exaggerated facial expression",
+   "dense speech balloons",
+   "melodramatic composition",
+   "halftone newsprint",
+   "serial cover banner"
+  ],
+  "refs": [
+   "Mars Ravelo - Darna (1950)",
+   "Francisco Coching - El Indio (1950s)"
+  ],
+  "prompt": "filipino komiks art, heavy brush shadow, exaggerated expression, dense balloons, halftone newsprint, melodrama",
+  "img_q": "Filipino komiks",
+  "wiki": "Komiks",
+  "related": [
+   "latin_comics",
+   "manga"
+  ],
+  "tags": [
+   "southeast-asia",
+   "comics",
+   "newsprint"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_korean_game",
+  "en": "Korean Game Art",
+  "zh": "韩国游戏美术",
+  "aliases": [
+   "K-game art"
+  ],
+  "domain": "game",
+  "kind": "style",
+  "category": "National game art",
+  "era": "1990s-present",
+  "origin": "South Korea",
+  "def_zh": "韩国网络游戏与手游的美术体系：高精度半写实角色、华丽装备发光、UI 密集且对称，强调可读性与付费展示。",
+  "def_en": "The art system of Korean online and mobile games: high-detail semi-realistic characters, glowing ornate gear and dense symmetrical UI tuned for readability and monetised display.",
+  "cues": [
+   "semi-realistic character render",
+   "glowing equipment trim",
+   "ornate symmetrical costume",
+   "dense HUD panels",
+   "cool blue-purple lighting",
+   "polished specular highlights"
+  ],
+  "refs": [
+   "NCSOFT - Lineage II (2003)",
+   "Smilegate - Lost Ark (2019)"
+  ],
+  "prompt": "korean mmo game art, semi-realistic character, glowing ornate gear, dense symmetrical UI, cool blue lighting, polished highlights",
+  "img_q": "korean mmo character art",
+  "wiki": "Video games in South Korea",
+  "related": [
+   "game_mmo",
+   "game_stylised_pbr"
+  ],
+  "tags": [
+   "korea",
+   "mmo",
+   "commercial"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_chinese_game",
+  "en": "Chinese Game Art",
+  "zh": "中国游戏美术",
+  "aliases": [
+   "Guofeng game art"
+  ],
+  "domain": "game",
+  "kind": "style",
+  "category": "National game art",
+  "era": "2000s-present",
+  "origin": "China",
+  "def_zh": "中国游戏美术的两条主线：国风仙侠的飘带、云雾与青绿山水，以及二次元手游的高饱和赛璐璐；共同点是强角色中心与长衫大袖的动势。",
+  "def_en": "Two strands of Chinese game art: guofeng xianxia with ribbons, mist and blue-green landscape, and saturated cel-shaded anime mobile games, both character-centred with flowing sleeve motion.",
+  "cues": [
+   "flowing ribbon drapery",
+   "mist-layered landscape",
+   "cel-shaded anime face",
+   "jade and vermilion palette",
+   "ornate hair ornament",
+   "dynamic sleeve silhouette"
+  ],
+  "refs": [
+   "miHoYo - Genshin Impact (2020)",
+   "Softstar - Chinese Paladin (1995-)"
+  ],
+  "prompt": "chinese guofeng game art, flowing ribbons, mist landscape, cel-shaded face, jade vermilion palette, ornate ornament",
+  "img_q": "chinese guofeng game art",
+  "wiki": "Video games in China",
+  "related": [
+   "game_cel_shaded",
+   "shanshui"
+  ],
+  "tags": [
+   "china",
+   "xianxia",
+   "mobile"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_african_design",
+  "en": "African Graphic Design",
+  "zh": "非洲平面设计",
+  "aliases": [
+   "Contemporary African graphic design"
+  ],
+  "domain": "design",
+  "kind": "style",
+  "category": "Regional design",
+  "era": "1960s-present",
+  "origin": "Africa",
+  "def_zh": "非洲独立后成长起来的平面设计实践，把民族纹样、蜡染色彩与瑞士网格、手绘字体结合，服务于文化机构与音乐产业。",
+  "def_en": "Post-independence graphic design across Africa, combining national pattern, wax-print colour and hand-lettering with Swiss grids for cultural institutions and the music industry.",
+  "cues": [
+   "wax-print colour blocking",
+   "hand-painted lettering",
+   "pattern-derived grid",
+   "bold complementary pairs",
+   "high-contrast poster type",
+   "adinkra and kente motifs"
+  ],
+  "refs": [
+   "Cheri Samba - poster commissions (1980s)",
+   "Studio Mangrove - Lagos design (2010s)"
+  ],
+  "prompt": "african graphic design poster, wax-print colour blocking, hand-painted lettering, pattern grid, bold complementary colour",
+  "img_q": "african graphic design poster",
+  "wiki": "Graphic design in Africa",
+  "related": [
+   "kente",
+   "adinkra"
+  ],
+  "tags": [
+   "africa",
+   "design",
+   "postcolonial"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_korean_design",
+  "en": "Korean Graphic Design",
+  "zh": "韩国平面设计",
+  "aliases": [
+   "Hangul typography"
+  ],
+  "domain": "design",
+  "kind": "style",
+  "category": "Regional design",
+  "era": "1990s-present",
+  "origin": "South Korea",
+  "def_zh": "以谚文结构为出发点的当代韩国平面设计：紧凑字距、方块化模块、留白克制与实验性排版并重，常见于文化与时尚领域。",
+  "def_en": "Contemporary Korean graphic design grounded in Hangul structure: tight tracking, blocky modules, restrained white space and experimental typesetting, common in culture and fashion.",
+  "cues": [
+   "hangul block modules",
+   "tight letterspacing",
+   "generous negative space",
+   "monochrome with one accent",
+   "grid-locked layout",
+   "editorial minimalism"
+  ],
+  "refs": [
+   "Ahn Sang-soo - Ahn Graphics (1985-)",
+   "Studio fnt - Seoul (2010s)"
+  ],
+  "prompt": "korean graphic design, hangul block modules, tight tracking, negative space, monochrome accent, editorial grid",
+  "img_q": "korean graphic design",
+  "wiki": "Korean graphic design",
+  "related": [
+   "swiss_style",
+   "typography"
+  ],
+  "tags": [
+   "korea",
+   "typography",
+   "editorial"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_thai_design",
+  "en": "Thai Graphic Design",
+  "zh": "泰国平面设计",
+  "aliases": [
+   "Thai contemporary design"
+  ],
+  "domain": "design",
+  "kind": "style",
+  "category": "Regional design",
+  "era": "1990s-present",
+  "origin": "Thailand",
+  "def_zh": "泰国当代平面设计以手绘插画、密集装饰与鲜亮色彩混合国际排版语言，常见于独立杂志、唱片与广告。",
+  "def_en": "Thai contemporary graphic design mixes hand-drawn illustration, dense ornament and bright colour with international typographic language in indie magazines, records and advertising.",
+  "cues": [
+   "hand-drawn illustration",
+   "dense ornamental fill",
+   "bright tropical colour",
+   "playful type mixing",
+   "collage layering",
+   "screenprint texture"
+  ],
+  "refs": [
+   "Tycoon Studio - Bangkok (2010s)",
+   "SOI Publishing (2010s)"
+  ],
+  "prompt": "thai graphic design, hand-drawn illustration, dense ornament, bright tropical colour, playful type mixing, screenprint texture",
+  "img_q": "thai graphic design poster",
+  "wiki": "Thai graphic design",
+  "related": [
+   "risograph",
+   "editorial_design"
+  ],
+  "tags": [
+   "thailand",
+   "design",
+   "independent"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_onggi",
+  "en": "Onggi",
+  "zh": "韩国瓮器",
+  "aliases": [
+   "Korean onggi"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Ceramics and glass",
+  "era": "Neolithic-present",
+  "origin": "Korea",
+  "def_zh": "韩国以含铁黏土手拉坯、低温烧成的发酵容器，器形饱满、釉面粗粝呈褐绿，是韩式生活美学的核心器物。",
+  "def_en": "Korean ferrous-clay fermentation vessels thrown and fired at low temperature: full-bodied forms with rough brown-green glaze, central to Korean domestic aesthetics.",
+  "cues": [
+   "full swelling belly",
+   "rough iron-flecked glaze",
+   "brown-green surface",
+   "wide open mouth",
+   "hand-thrown asymmetry",
+   "matte porous texture"
+  ],
+  "refs": [
+   "Onggi jar, Jeju (19th c.)",
+   "Korean onggi storage set"
+  ],
+  "prompt": "korean onggi jar, swelling form, rough iron glaze, brown green surface, hand-thrown asymmetry, matte porous",
+  "img_q": "onggi korean pottery",
+  "wiki": "Onggi",
+  "related": [
+   "raku",
+   "celadon"
+  ],
+  "tags": [
+   "korea",
+   "ceramic",
+   "domestic"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_andean_textile",
+  "en": "Andean Textile",
+  "zh": "安第斯织物",
+  "aliases": [
+   "Andean weaving"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Textile traditions",
+  "era": "500 BCE-present",
+  "origin": "Peru / Bolivia",
+  "def_zh": "前哥伦布至今的安第斯织造传统，以完全包裹身体的编织、阶梯菱形与强烈互补色构成。",
+  "def_en": "Andean weaving from pre-Columbian times to the present: full-wrap construction, stepped-diamond motifs and strong complementary colour.",
+  "cues": [
+   "stepped diamond motif",
+   "warp-faced weave",
+   "strong complementary bands",
+   "interlocking figure rows",
+   "bright dye saturation",
+   "complete selvedge wrapping"
+  ],
+  "refs": [
+   "Paracas mantle (c.200 BCE-200 CE)",
+   "Bolivian jalq'a weaving"
+  ],
+  "prompt": "andean textile, stepped diamond motifs, warp-faced weave, complementary colour bands, interlocking figures",
+  "img_q": "Andean textile weaving",
+  "wiki": "Andean textiles",
+  "related": [
+   "paracas_textile",
+   "inca_textile"
+  ],
+  "tags": [
+   "andes",
+   "textile",
+   "geometric"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_tatreez",
+  "en": "Tatreez",
+  "zh": "巴勒斯坦刺绣",
+  "aliases": [
+   "Palestinian embroidery"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Textile traditions",
+  "era": "19th century-present",
+  "origin": "Palestine",
+  "def_zh": "巴勒斯坦女性在衣裙 thob 上以十字绣满绣几何母题，纹样按地区与村庄编码，红与黑在米白布上最为典型。",
+  "def_en": "Palestinian cross-stitch covering dress panels with geometric motifs coded by region and village, most typically red and black on cream ground.",
+  "cues": [
+   "dense cross-stitch fill",
+   "geometric medallion repeat",
+   "red and black on cream",
+   "banded chest panel",
+   "regional motif coding",
+   "counted-thread precision"
+  ],
+  "refs": [
+   "Ramallah thob (early 20th c.)",
+   "Gaza tatreez panel"
+  ],
+  "prompt": "palestinian tatreez embroidery, dense cross-stitch, geometric medallions, red black on cream, banded chest panel",
+  "img_q": "palestinian tatreez embroidery",
+  "wiki": "Tatreez",
+  "related": [
+   "suzani",
+   "kantha"
+  ],
+  "tags": [
+   "palestine",
+   "embroidery",
+   "identity"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_bandhani",
+  "en": "Bandhani",
+  "zh": "印度扎染",
+  "aliases": [
+   "Bandhej"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Textile traditions",
+  "era": "medieval-present",
+  "origin": "Gujarat / Rajasthan, India",
+  "def_zh": "以手指捏起布面用线扎结后染色的印度防染工艺，形成细密的白点与晕圈，常连续排列成菱形与花卉。",
+  "def_en": "Indian resist dyeing by pinching cloth and binding it with thread before dyeing, producing tiny white dots with halos, arranged in diamonds and florals.",
+  "cues": [
+   "tiny tied dots",
+   "halo rings around dots",
+   "diamond dot grid",
+   "saturated magenta and yellow",
+   "crinkled texture",
+   "layered colour overlaps"
+  ],
+  "refs": [
+   "Gujarati bandhani odhani (19th c.)",
+   "Rajasthani pagri cloth"
+  ],
+  "prompt": "bandhani textile, tiny tied dots, halo rings, diamond grid, saturated magenta yellow, crinkled texture",
+  "img_q": "bandhani tie dye textile",
+  "wiki": "Bandhani",
+  "related": [
+   "shibori",
+   "ikat"
+  ],
+  "tags": [
+   "india",
+   "resist-dye",
+   "dots"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_oaxaca_rug",
+  "en": "Oaxacan Rug",
+  "zh": "瓦哈卡地毯",
+  "aliases": [
+   "Teotitlan rug"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Textile traditions",
+  "era": "20th century-present",
+  "origin": "Oaxaca, Mexico",
+  "def_zh": "墨西哥特奥蒂特兰萨波特克织工以天然染料与手工织机制作的地毯，纹样取自萨波特克几何、米斯特克代码与纳瓦霍式菱形。",
+  "def_en": "Zapotec rugs from Teotitlan del Valle woven on handlooms with natural dyes, drawing on Zapotec geometry, Mixtec codex forms and Navajo-style diamonds.",
+  "cues": [
+   "zapotec step-fret motif",
+   "natural indigo and cochineal",
+   "diamond central medallion",
+   "handspun wool texture",
+   "symmetrical border",
+   "earth red and charcoal"
+  ],
+  "refs": [
+   "Teotitlan del Valle rug (1970s)",
+   "Zapotec diamond rug"
+  ],
+  "prompt": "oaxacan zapotec rug, step-fret motif, natural indigo cochineal, diamond medallion, handspun wool",
+  "img_q": "oaxacan zapotec rug",
+  "wiki": "Zapotec rug",
+  "related": [
+   "navajo_sand_painting",
+   "andean_textile"
+  ],
+  "tags": [
+   "mexico",
+   "textile",
+   "natural-dye"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_shamate",
+  "en": "Shamate",
+  "zh": "杀马特",
+  "aliases": [
+   "Shamate"
+  ],
+  "domain": "aesthetic",
+  "kind": "aesthetic",
+  "category": "Chinese internet subcultures",
+  "era": "2005-2015",
+  "origin": "China (Guangdong)",
+  "def_zh": "中国2000年代末兴起的打工青年亚文化，以夸张的彩色挑染爆炸头、浓黑眼线、铆钉与廉价亮片服装为标志，被视为乡土赛博的视觉原型。",
+  "def_en": "A Chinese working-class youth subculture of the late 2000s: exaggerated multicoloured spiked hair, heavy black eyeliner, studs and cheap sequinned clothing, now read as a rural-cyber archetype.",
+  "cues": [
+   "multicolour spiked hair",
+   "heavy black eyeliner",
+   "studs and chains",
+   "saturated cheap fabric",
+   "low-resolution selfie",
+   "frontal flash portrait"
+  ],
+  "refs": [
+   "Shamate self-portraits (2010s)",
+   "Chinese internet meme archive"
+  ],
+  "prompt": "shamate subculture portrait, multicoloured spiked hair, heavy black eyeliner, studs, saturated clothing, frontal flash, low-res selfie",
+  "img_q": "shamate subculture",
+  "wiki": "Shamate",
+  "related": [
+   "feizhuliu",
+   "y2k"
+  ],
+  "tags": [
+   "china",
+   "subculture",
+   "2000s"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_feizhuliu",
+  "en": "Feizhuliu",
+  "zh": "非主流",
+  "aliases": [
+   "Non-mainstream"
+  ],
+  "domain": "aesthetic",
+  "kind": "aesthetic",
+  "category": "Chinese internet subcultures",
+  "era": "2004-2012",
+  "origin": "China",
+  "def_zh": "中国早期社交网络（QQ空间）上的自拍美学：低角度仰拍、厚重刘海遮眼、磨皮高对比、火星文与伤感装饰边框。",
+  "def_en": "The early Chinese social-web self-portrait aesthetic: low-angle shots, heavy fringe over the eyes, smoothed high-contrast skin, stylised captions and melancholy decorative frames.",
+  "cues": [
+   "low-angle selfie",
+   "heavy side-swept fringe",
+   "smoothed high-contrast skin",
+   "decorative text frame",
+   "desaturated blue tint",
+   "sparkle overlays"
+  ],
+  "refs": [
+   "QQ Zone feizhuliu portraits (2008)",
+   "Chinese web archive"
+  ],
+  "prompt": "feizhuliu self-portrait, low angle, heavy fringe, smoothed skin, blue tint, sparkle overlay, decorative frame",
+  "img_q": "feizhuliu portrait",
+  "wiki": "Feizhuliu",
+  "related": [
+   "shamate",
+   "y2k"
+  ],
+  "tags": [
+   "china",
+   "selfie",
+   "2000s"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_y3k",
+  "en": "Y3K",
+  "zh": "Y3K 美学",
+  "aliases": [
+   "Y3K aesthetic"
+  ],
+  "domain": "aesthetic",
+  "kind": "aesthetic",
+  "category": "Internet aesthetics",
+  "era": "2023-present",
+  "origin": "Global",
+  "def_zh": "2020年代中期对3000年的想象式美学：液态铬金属、全息渐变、紧身未来感剪裁与AI渲染质感，比Y2K更冷更光洁。",
+  "def_en": "A mid-2020s imagining of the year 3000: liquid chrome, holographic gradients, skin-tight futuristic tailoring and AI-render sheen, colder and glossier than Y2K.",
+  "cues": [
+   "liquid chrome surfaces",
+   "holographic gradient",
+   "skin-tight futuristic cut",
+   "cool silver and ice blue",
+   "AI-render gloss",
+   "sharp metallic reflections"
+  ],
+  "refs": [
+   "Y3K fashion editorials (2024)",
+   "TikTok Y3K makeup trend"
+  ],
+  "prompt": "y3k aesthetic, liquid chrome, holographic gradient, ice blue silver, futuristic bodysuit, glossy ai render",
+  "img_q": "y3k chrome futuristic",
+  "wiki": "Y3K (aesthetic)",
+  "related": [
+   "cyber_y2k",
+   "frutiger_aero"
+  ],
+  "tags": [
+   "2020s",
+   "futurism",
+   "chrome"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_corecore",
+  "en": "Corecore",
+  "zh": "核心核",
+  "aliases": [
+   "Corecore edit"
+  ],
+  "domain": "aesthetic",
+  "kind": "format",
+  "category": "Internet aesthetics",
+  "era": "2022-present",
+  "origin": "Global",
+  "def_zh": "以大量无关影像碎片快速剪辑、叠加语音采样与字幕的短视频格式，用拼贴的荒诞感表达倦怠与意义漂移。",
+  "def_en": "A short-video format of rapid montage from unrelated footage, layered with voice samples and captions, using collage absurdity to voice exhaustion and drifting meaning.",
+  "cues": [
+   "rapid clip collage",
+   "mismatched footage",
+   "overlaid caption text",
+   "lo-fi compression",
+   "abrupt cut rhythm",
+   "melancholic audio sample"
+  ],
+  "refs": [
+   "corecore TikTok compilations (2023)",
+   "Tumblr corecore edits"
+  ],
+  "prompt": "corecore video edit, rapid clip collage, mismatched footage, overlaid captions, lo-fi compression, abrupt cuts",
+  "img_q": "corecore edit",
+  "wiki": "Corecore",
+  "related": [
+   "weirdcore",
+   "liminal_space"
+  ],
+  "tags": [
+   "2020s",
+   "video",
+   "collage"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_office_siren",
+  "en": "Office Siren",
+  "zh": "职场海妖",
+  "aliases": [
+   "Office siren aesthetic"
+  ],
+  "domain": "aesthetic",
+  "kind": "aesthetic",
+  "category": "Fashion microtrends",
+  "era": "2023-present",
+  "origin": "Global",
+  "def_zh": "把1990年代职场女性形象（窄框眼镜、铅笔裙、丝袜、盘发）重新性化为冷感时尚的微趋势，配以冷调闪光灯摄影。",
+  "def_en": "A microtrend restyling the 1990s office woman, narrow rectangular glasses, pencil skirt, sheer tights and slick updo, into coolly erotic fashion shot with cold flash.",
+  "cues": [
+   "narrow rectangular glasses",
+   "pencil skirt silhouette",
+   "sheer black tights",
+   "slicked-back updo",
+   "cold frontal flash",
+   "grey and black palette"
+  ],
+  "refs": [
+   "Office siren editorial (2024)",
+   "Miu Miu office styling (2023)"
+  ],
+  "prompt": "office siren fashion, narrow rectangular glasses, pencil skirt, sheer tights, slick updo, cold flash, grey palette",
+  "img_q": "office siren fashion",
+  "wiki": "Office siren",
+  "related": [
+   "old_money",
+   "quiet_luxury"
+  ],
+  "tags": [
+   "2020s",
+   "fashion",
+   "editorial"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_douyin",
+  "en": "Douyin Aesthetic",
+  "zh": "抖音美学",
+  "aliases": [
+   "Douyin makeup"
+  ],
+  "domain": "aesthetic",
+  "kind": "aesthetic",
+  "category": "Platform aesthetics",
+  "era": "2018-present",
+  "origin": "China",
+  "def_zh": "中国短视频平台的视觉语法：强美颜磨皮、补光灯高光、竖屏构图、字幕贴纸与快速变装转场，追求即时抓眼。",
+  "def_en": "The visual grammar of Chinese short-video platforms: aggressive beauty smoothing, ring-light highlights, vertical framing, caption stickers and fast outfit-transition edits built for instant grab.",
+  "cues": [
+   "vertical 9:16 framing",
+   "ring-light catchlights",
+   "smoothed skin",
+   "caption sticker overlay",
+   "fast transition cut",
+   "high saturation warm tone"
+  ],
+  "refs": [
+   "Douyin makeup tutorials (2020s)",
+   "Chinese short-video trend"
+  ],
+  "prompt": "douyin aesthetic, vertical framing, ring light catchlights, smoothed skin, caption stickers, fast transitions",
+  "img_q": "douyin makeup aesthetic",
+  "wiki": "Douyin",
+  "related": [
+   "xiaohongshu",
+   "k_beauty"
+  ],
+  "tags": [
+   "china",
+   "platform",
+   "vertical"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_xiaohongshu",
+  "en": "Xiaohongshu Aesthetic",
+  "zh": "小红书美学",
+  "aliases": [
+   "RED aesthetic"
+  ],
+  "domain": "aesthetic",
+  "kind": "aesthetic",
+  "category": "Platform aesthetics",
+  "era": "2018-present",
+  "origin": "China",
+  "def_zh": "以「生活分享」为核心的图片风格：自然光、米白与奶油色调、平铺静物、手写体标注与克制留白，介于杂志与日常之间。",
+  "def_en": "A life-sharing image style centred on natural light, cream and off-white tones, flat-lay still life, handwritten labels and restrained white space, between magazine and everyday.",
+  "cues": [
+   "cream and off-white palette",
+   "soft window light",
+   "flat-lay still life",
+   "handwritten annotation",
+   "generous white space",
+   "muted film simulation"
+  ],
+  "refs": [
+   "Xiaohongshu lifestyle posts (2020s)",
+   "Chinese cafe flat-lay photography"
+  ],
+  "prompt": "xiaohongshu aesthetic, cream palette, soft window light, flat lay, handwritten annotation, white space, muted film",
+  "img_q": "xiaohongshu flat lay",
+  "wiki": "Xiaohongshu",
+  "related": [
+   "clean_girl",
+   "vsco"
+  ],
+  "tags": [
+   "china",
+   "lifestyle",
+   "platform"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_photocard",
+  "en": "Photocard Aesthetic",
+  "zh": "小卡美学",
+  "aliases": [
+   "K-pop photocard"
+  ],
+  "domain": "aesthetic",
+  "kind": "format",
+  "category": "Platform aesthetics",
+  "era": "2010s-present",
+  "origin": "South Korea",
+  "def_zh": "韩国偶像专辑随机附赠的竖版小卡摄影：面部特写、柔光棚拍、粉彩背景与手绘装饰，形成可收藏、可交换的图像体系。",
+  "def_en": "The vertical collectible photocards included with K-pop albums: tight face close-ups, soft studio light, pastel backdrops and hand-drawn decoration, forming a tradeable image system.",
+  "cues": [
+   "tight face close-up",
+   "soft studio key light",
+   "pastel seamless backdrop",
+   "hand-drawn sticker overlay",
+   "glossy print finish",
+   "vertical card ratio"
+  ],
+  "refs": [
+   "K-pop album photocard (2018-)",
+   "SM Entertainment photocard sets"
+  ],
+  "prompt": "kpop photocard, tight face close-up, soft studio light, pastel backdrop, sticker overlay, glossy print, vertical ratio",
+  "img_q": "kpop photocard",
+  "wiki": "Photocard",
+  "related": [
+   "kpop_idol",
+   "douyin"
+  ],
+  "tags": [
+   "korea",
+   "collectible",
+   "portrait"
+  ],
+  "sub": ""
+ }
+]

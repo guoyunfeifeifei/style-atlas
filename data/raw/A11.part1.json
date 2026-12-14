@@ -1,0 +1,1929 @@
+[
+  {
+    "id": "a11_megalithic_architecture",
+    "en": "Megalithic Architecture",
+    "zh": "巨石建筑",
+    "aliases": [
+      "Megalithism",
+      "Mégalithes"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Prehistoric monumental stone",
+    "era": "c.4500–1200 BCE",
+    "origin": "Atlantic Europe / Mediterranean",
+    "def_zh": "新石器时代至青铜时代的大西洋沿岸巨石营造传统，以整块立石、叠梁与干砌叠涩石室构成墓葬和仪式围圈，轴线常对准至日。",
+    "def_en": "Neolithic–Bronze Age Atlantic tradition of raising huge unhewn stones into orthostats, lintels and dry-stone corbelled chambers for tombs and ritual enclosures, often aligned to solstitial sunrise.",
+    "cues": [
+      "rough upright orthostats",
+      "massive horizontal lintels",
+      "corbelled dry-stone chamber",
+      "turf-covered earthen mound",
+      "weathered grey granite",
+      "solstice-aligned axis"
+    ],
+    "refs": [
+      "Stonehenge, Wiltshire (c.3000–2000 BCE)",
+      "Newgrange passage tomb, Ireland (c.3200 BCE)",
+      "Dolmen de Bagneux, France (Neolithic)"
+    ],
+    "prompt": "megalithic monument, rough standing stones, massive lintels, dry-stone chamber, turf mound, weathered granite, overcast Atlantic light",
+    "img_q": "Stonehenge megalithic stone circle",
+    "wiki": "Megalith",
+    "related": [
+      "pueblo_architecture",
+      "inca_architecture"
+    ],
+    "tags": [
+      "prehistoric",
+      "stone",
+      "monumental"
+    ]
+  },
+  {
+    "id": "a11_ancient_egyptian_architecture",
+    "en": "Ancient Egyptian Architecture",
+    "zh": "古埃及建筑",
+    "aliases": [
+      "Pharaonic architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Monumental stone temple tradition",
+    "era": "c.3000–30 BCE",
+    "origin": "Nile Valley, Egypt",
+    "def_zh": "尼罗河流域延续三千年的纪念性石构传统，以斜面墙、纸莎草与莲花柱头、密集列柱大厅和单一仪式轴线，把神庙做成宇宙秩序的缩影。",
+    "def_en": "Three-millennium stone tradition along the Nile, using battered walls, papyrus and lotus capitals, dense hypostyle halls and one processional axis to model cosmic order.",
+    "cues": [
+      "battered sloping walls",
+      "cavetto cornice with uraeus",
+      "papyrus-bundle capitals",
+      "dense hypostyle columns",
+      "sunken relief carving",
+      "ochre sandstone with painted pigment"
+    ],
+    "refs": [
+      "Great Temple of Amun, Karnak (c.1550–300 BCE)",
+      "Temple of Horus, Edfu (237–57 BCE)",
+      "Great Pyramid of Giza (c.2560 BCE)"
+    ],
+    "prompt": "ancient Egyptian temple, battered sandstone walls, cavetto cornice, papyrus capitals, hypostyle hall, sunken hieroglyph relief, ochre and turquoise pigment",
+    "img_q": "Karnak temple hypostyle hall columns",
+    "wiki": "Ancient Egyptian architecture",
+    "related": [
+      "mesopotamian_architecture",
+      "egyptian_revival_architecture",
+      "mauryan_architecture"
+    ],
+    "tags": [
+      "stone",
+      "monumental",
+      "antiquity"
+    ]
+  },
+  {
+    "id": "a11_mesopotamian_architecture",
+    "en": "Mesopotamian Architecture",
+    "zh": "美索不达米亚建筑",
+    "aliases": [
+      "Sumerian architecture",
+      "Babylonian architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Mud-brick riverine tradition",
+    "era": "c.3500–539 BCE",
+    "origin": "Tigris–Euphrates valley, Iraq",
+    "def_zh": "两河流域以日晒砖和沥青为结构材料的建筑传统，用扶壁、阶梯塔庙与琉璃砖饰面，在缺石的冲积平原上制造权力景观。",
+    "def_en": "Mud-brick building of the Tigris–Euphrates plain, using buttressed walls, stepped ziggurats and glazed brick facing to create monumentality without stone.",
+    "cues": [
+      "monolithic mud-brick mass",
+      "pilaster buttresses",
+      "stepped ziggurat terraces",
+      "lapis-blue glazed brick",
+      "vaulted arched gate",
+      "bitumen waterproofing"
+    ],
+    "refs": [
+      "Great Ziggurat of Ur (c.2100 BCE)",
+      "Ishtar Gate, Babylon (c.575 BCE)",
+      "Palace of Sargon II, Khorsabad (c.710 BCE)"
+    ],
+    "prompt": "Mesopotamian ziggurat, mud-brick mass, buttressed walls, blue glazed brick, arched gate, bitumen bands, dusty ochre light",
+    "img_q": "Great Ziggurat of Ur",
+    "wiki": "Architecture of Mesopotamia",
+    "related": [
+      "ancient_egyptian_architecture",
+      "achaemenid_architecture"
+    ],
+    "tags": [
+      "mud-brick",
+      "antiquity",
+      "monumental"
+    ]
+  },
+  {
+    "id": "a11_minoan_architecture",
+    "en": "Minoan Architecture",
+    "zh": "米诺斯建筑",
+    "aliases": [
+      "Aegean palace architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Bronze Age Aegean palace",
+    "era": "c.1900–1350 BCE",
+    "origin": "Crete, Aegean",
+    "def_zh": "克里特青铜时代的宫殿建筑，以石砌基座、上小下大的木柱、可开合的门廊隔断和采光天井组织出迷宫般的多房间平面，墙面满绘壁画。",
+    "def_en": "Bronze Age Cretan palace building with ashlar socles, downward-tapering wooden columns, pier-and-door partitions and light wells producing a labyrinthine plan, walls covered in fresco.",
+    "cues": [
+      "downward-tapering red columns",
+      "pier-and-door polythyron",
+      "open light well",
+      "flat roof with parapet",
+      "gypsum dado and fresco frieze",
+      "ashlar limestone base"
+    ],
+    "refs": [
+      "Palace of Knossos, Crete (c.1900–1350 BCE)",
+      "Akrotiri frescoes, Thera (c.1600 BCE)"
+    ],
+    "prompt": "Minoan palace, tapering red columns, open light well, fresco frieze, ashlar stone, flat roof, warm Aegean light",
+    "img_q": "Knossos palace Minoan fresco",
+    "wiki": "Minoan civilization",
+    "related": [
+      "mycenaean_architecture",
+      "ancient_egyptian_architecture"
+    ],
+    "tags": [
+      "bronze-age",
+      "aegean",
+      "palace"
+    ]
+  },
+  {
+    "id": "a11_mycenaean_architecture",
+    "en": "Mycenaean Architecture",
+    "zh": "迈锡尼建筑",
+    "aliases": [
+      "Helladic citadel architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Bronze Age citadel and tholos",
+    "era": "c.1600–1100 BCE",
+    "origin": "Peloponnese, Greece",
+    "def_zh": "伯罗奔尼撒青铜时代的城堡建筑，以巨大独石墙、叠涩穹顶圆墓和带中央火塘的 megaton 式正厅，表现军事化的王权。",
+    "def_en": "Bronze Age citadel architecture of the Peloponnese, defined by Cyclopean walls, corbelled tholos tombs and a megaron hall with central hearth, expressing militarised kingship.",
+    "cues": [
+      "Cyclopean limestone blocks",
+      "corbelled bee-hive vault",
+      "relieving triangle over lintel",
+      "megaron with four columns",
+      "central circular hearth",
+      "heraldic lion relief"
+    ],
+    "refs": [
+      "Lion Gate, Mycenae (c.1250 BCE)",
+      "Treasury of Atreus, Mycenae (c.1300 BCE)",
+      "Palace of Nestor, Pylos (c.1300 BCE)"
+    ],
+    "prompt": "Mycenaean citadel, Cyclopean stone walls, corbelled tholos, lion relief, megaron hearth, dry bronze-age Peloponnesian light",
+    "img_q": "Lion Gate Mycenae",
+    "wiki": "Mycenaean Greece",
+    "related": [
+      "minoan_architecture",
+      "greek_revival_architecture"
+    ],
+    "tags": [
+      "bronze-age",
+      "fortification",
+      "stone"
+    ]
+  },
+  {
+    "id": "a11_etruscan_architecture",
+    "en": "Etruscan Architecture",
+    "zh": "伊特鲁里亚建筑",
+    "aliases": [
+      "Tuscan architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Italic temple and tomb building",
+    "era": "c.700–200 BCE",
+    "origin": "Etruria, central Italy",
+    "def_zh": "意大利中部伊特鲁里亚人的建筑传统，木构与土坯神殿置于石台基上，深前廊配粗壮塔斯干柱，墓葬则覆土成圆丘，内部彩绘。",
+    "def_en": "Etruscan building tradition of central Italy: timber-and-mudbrick temples on stone podia with deep porches and Tuscan columns, and painted chamber tombs under earthen tumuli.",
+    "cues": [
+      "Tuscan column with round echinus",
+      "deep front portico",
+      "stone podium steps",
+      "terracotta antefixes",
+      "tumulus mound tomb",
+      "painted tomb chamber"
+    ],
+    "refs": [
+      "Banditaccia necropolis, Cerveteri (7th–5th c. BCE)",
+      "Temple of Jupiter Optimus Maximus, Rome (509 BCE)",
+      "Porta Marzia, Perugia (3rd c. BCE)"
+    ],
+    "prompt": "Etruscan temple, Tuscan columns, deep portico, stone podium, terracotta antefixes, painted tomb interior, warm tufa stone",
+    "img_q": "Banditaccia Cerveteri tumulus tomb",
+    "wiki": "Etruscan architecture",
+    "related": [
+      "roman_architecture",
+      "doric_order"
+    ],
+    "tags": [
+      "italic",
+      "antiquity",
+      "temple"
+    ]
+  },
+  {
+    "id": "a11_doric_order",
+    "en": "Doric Order",
+    "zh": "多立克柱式",
+    "aliases": [
+      "Doric style",
+      "Dorique"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Ancient & classical architecture",
+    "sub": "Greek architectural order",
+    "era": "c.700–300 BCE",
+    "origin": "Peloponnese and Magna Graecia",
+    "def_zh": "古希腊最早的石构柱式，柱身无柱础、带凹槽与收分，柱头为朴素圆盘，檐部由三陇板与间板交替构成，整体厚重而少装饰。",
+    "def_en": "Earliest Greek stone order: a baseless fluted shaft with entasis, plain echinus capital, and a frieze of alternating triglyphs and metopes, heavy and ornamentally restrained.",
+    "cues": [
+      "baseless fluted shaft",
+      "plain echinus capital",
+      "triglyph and metope frieze",
+      "subtle entasis",
+      "no base moulding",
+      "ochre limestone or white marble"
+    ],
+    "refs": [
+      "Parthenon, Athens (447–432 BCE)",
+      "Temple of Hera, Paestum (c.550 BCE)"
+    ],
+    "prompt": "Doric Greek temple, fluted baseless columns, plain capitals, triglyph frieze, marble pediment, strong shadow, Mediterranean light",
+    "img_q": "Parthenon Doric columns",
+    "wiki": "Doric order",
+    "related": [
+      "ionic_order",
+      "corinthian_order",
+      "greek_revival_architecture"
+    ],
+    "tags": [
+      "greek",
+      "order",
+      "classical"
+    ]
+  },
+  {
+    "id": "a11_ionic_order",
+    "en": "Ionic Order",
+    "zh": "爱奥尼柱式",
+    "aliases": [
+      "Ionic style",
+      "Ionique"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Ancient & classical architecture",
+    "sub": "Greek architectural order",
+    "era": "c.600–300 BCE",
+    "origin": "Ionia, Asia Minor / Aegean",
+    "def_zh": "起源于小亚细亚希腊城邦的柱式，柱身修长并立于多层柱础之上，柱头为双涡卷，檐部为连续浮雕饰带。",
+    "def_en": "Greek order from Ionia: a slender shaft on a moulded base, a capital of two spiral volutes, and a continuous sculpted frieze instead of triglyphs.",
+    "cues": [
+      "paired volute capital",
+      "moulded column base",
+      "slender fluted shaft",
+      "continuous figural frieze",
+      "dentil cornice",
+      "delicate carved detail"
+    ],
+    "refs": [
+      "Erechtheion, Athens (421–406 BCE)",
+      "Temple of Artemis, Ephesus (c.550 BCE)"
+    ],
+    "prompt": "Ionic Greek temple, volute capitals, slender fluted columns, continuous frieze, carved marble detail, soft Aegean light",
+    "img_q": "Erechtheion Ionic volute capital",
+    "wiki": "Ionic order",
+    "related": [
+      "doric_order",
+      "corinthian_order",
+      "renaissance_architecture"
+    ],
+    "tags": [
+      "greek",
+      "order",
+      "classical"
+    ]
+  },
+  {
+    "id": "a11_corinthian_order",
+    "en": "Corinthian Order",
+    "zh": "科林斯柱式",
+    "aliases": [
+      "Corinthian style",
+      "Corinthien"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Ancient & classical architecture",
+    "sub": "Greek and Roman architectural order",
+    "era": "c.400 BCE–400 CE",
+    "origin": "Greece / Roman Empire",
+    "def_zh": "古希腊晚期成形、罗马广泛采用的华丽柱式，钟形柱头环列两层茛苕叶与卷涡，比例修长，常用于神庙与纪念建筑。",
+    "def_en": "Ornate order developed in late Greece and standardised by Rome, its bell-shaped capital ringed by two tiers of acanthus leaves and volutes, used for temples and monuments.",
+    "cues": [
+      "acanthus-leaf capital",
+      "bell-shaped kalathos",
+      "two tiers of carved leaves",
+      "slender fluted shaft",
+      "richly carved entablature",
+      "white marble with deep shadow"
+    ],
+    "refs": [
+      "Temple of Olympian Zeus, Athens (174 BCE–132 CE)",
+      "Maison Carrée, Nîmes (c.2 CE)"
+    ],
+    "prompt": "Corinthian capital, acanthus leaves, carved volutes, slender fluted columns, marble temple, deep shadows, classical grandeur",
+    "img_q": "Corinthian capital acanthus leaves",
+    "wiki": "Corinthian order",
+    "related": [
+      "ionic_order",
+      "roman_architecture",
+      "neoclassical_architecture"
+    ],
+    "tags": [
+      "greek",
+      "roman",
+      "order"
+    ]
+  },
+  {
+    "id": "a11_roman_architecture",
+    "en": "Roman Architecture",
+    "zh": "古罗马建筑",
+    "aliases": [
+      "Roman imperial architecture"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Ancient & classical architecture",
+    "sub": "Imperial engineering tradition",
+    "era": "c.200 BCE–400 CE",
+    "origin": "Italy / Mediterranean empire",
+    "def_zh": "以混凝土、拱券和穹顶为核心的帝国建筑体系，能覆盖大跨度内部空间，并以砖石饰面、科林斯柱式和马赛克塑造公共纪念性。",
+    "def_en": "Imperial building system built on concrete, arches and vaults, spanning large interiors and dressing them with brick facing, Corinthian orders and mosaic floors.",
+    "cues": [
+      "semicircular arch",
+      "coffered concrete dome with oculus",
+      "brick facing with stone bands",
+      "barrel and groin vaults",
+      "mosaic floor",
+      "Tuscan or Composite pilasters"
+    ],
+    "refs": [
+      "Pantheon, Rome (c.113–125 CE)",
+      "Colosseum, Rome (70–80 CE)",
+      "Pont du Gard, France (1st c. CE)"
+    ],
+    "prompt": "Roman architecture, coffered concrete dome, oculus light shaft, brick arcade, Corinthian pilasters, mosaic floor, warm travertine",
+    "img_q": "Pantheon Rome interior dome",
+    "wiki": "Ancient Roman architecture",
+    "related": [
+      "etruscan_architecture",
+      "byzantine_architecture",
+      "neoclassical_architecture"
+    ],
+    "tags": [
+      "roman",
+      "engineering",
+      "classical"
+    ]
+  },
+  {
+    "id": "a11_byzantine_architecture",
+    "en": "Byzantine Architecture",
+    "zh": "拜占庭建筑",
+    "aliases": [
+      "Eastern Roman architecture"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Ancient & classical architecture",
+    "sub": "Eastern Christian domed architecture",
+    "era": "c.330–1453",
+    "origin": "Constantinople / Eastern Mediterranean",
+    "def_zh": "东罗马帝国的基督教建筑体系，用帆拱把圆穹顶架在方形平面上，内部满铺金底马赛克与彩色大理石，外部为条带砖石。",
+    "def_en": "Eastern Roman Christian architecture that sets a circular dome on a square through pendentives, lining interiors with gold-ground mosaic and marble revetment and exteriors with banded brick.",
+    "cues": [
+      "central dome on pendentives",
+      "Greek-cross plan",
+      "gold-ground mosaic",
+      "polished marble revetment",
+      "banded brick and stone arches",
+      "small clerestory windows"
+    ],
+    "refs": [
+      "Hagia Sophia, Istanbul (532–537)",
+      "San Vitale, Ravenna (547)",
+      "Hosios Loukas, Greece (11th c.)"
+    ],
+    "prompt": "Byzantine church, central dome on pendentives, gold mosaic, marble revetment, banded brick arches, dim mystical light",
+    "img_q": "Hagia Sophia dome interior",
+    "wiki": "Byzantine architecture",
+    "related": [
+      "roman_architecture",
+      "moorish_architecture",
+      "neo_byzantine_architecture"
+    ],
+    "tags": [
+      "byzantine",
+      "dome",
+      "mosaic"
+    ]
+  },
+  {
+    "id": "a11_achaemenid_architecture",
+    "en": "Achaemenid Architecture",
+    "zh": "阿契美尼德建筑",
+    "aliases": [
+      "Persepolitan architecture",
+      "Achaemenid Persian architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Achaemenid Persian imperial",
+    "era": "c.550–330 BCE",
+    "origin": "Fars, Iran",
+    "def_zh": "波斯第一帝国的宫殿建筑，在人工石台上以高大凹槽柱、双牛柱头和多柱厅 apadana 构成仪典空间，墙面与台阶布满朝贡行列浮雕。",
+    "def_en": "Palace architecture of the first Persian empire: raised stone terraces, tall fluted columns with double-bull capitals, apadana hypostyles and relief friezes of tribute processions.",
+    "cues": [
+      "raised stone platform terrace",
+      "fluted columns with double-bull capitals",
+      "apadana hypostyle hall",
+      "processional relief friezes",
+      "lamassu gate figures",
+      "glazed brick panels"
+    ],
+    "refs": [
+      "Apadana of Persepolis (c.515 BCE)",
+      "Gate of All Nations, Persepolis (c.485 BCE)",
+      "Tomb of Cyrus, Pasargadae (c.530 BCE)"
+    ],
+    "prompt": "Persepolis palace, tall fluted columns, bull capitals, apadana hall, tribute relief frieze, lamassu gate, honey-coloured stone",
+    "img_q": "Persepolis Apadana columns",
+    "wiki": "Achaemenid architecture",
+    "related": [
+      "mesopotamian_architecture",
+      "timurid_architecture"
+    ],
+    "tags": [
+      "persian",
+      "imperial",
+      "stone"
+    ]
+  },
+  {
+    "id": "a11_mauryan_architecture",
+    "en": "Mauryan Architecture",
+    "zh": "孔雀王朝建筑",
+    "aliases": [
+      "Ashokan architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Early Indian imperial stone",
+    "era": "c.322–185 BCE",
+    "origin": "Magadha, Indian subcontinent",
+    "def_zh": "印度首个大一统王朝的建筑，以高度磨光的独石柱、倒莲柱头与覆钵式窣堵坡为核心，用抛光砂岩承载佛教法令与象征。",
+    "def_en": "Architecture of India's first unified empire: mirror-polished monolithic pillars with inverted-lotus capitals and hemispherical stupas, carrying Buddhist edicts in polished sandstone.",
+    "cues": [
+      "monolithic polished sandstone pillar",
+      "inverted-lotus bell capital",
+      "addorsed lion capital",
+      "hemispherical stupa dome",
+      "harmika and chatra parasol",
+      "sandstone railing"
+    ],
+    "refs": [
+      "Lion Capital, Sarnath (c.250 BCE)",
+      "Great Stupa, Sanchi (3rd c. BCE)",
+      "Ashokan pillar at Vaishali (c.250 BCE)"
+    ],
+    "prompt": "Mauryan polished stone pillar, lotus capital, lion capital, stupa dome, sandstone railing, warm Indian sunlight, ancient Buddhist site",
+    "img_q": "Lion Capital of Ashoka Sarnath",
+    "wiki": "Mauryan art",
+    "related": [
+      "indian_rock_cut_architecture",
+      "ancient_egyptian_architecture"
+    ],
+    "tags": [
+      "indian",
+      "buddhist",
+      "stone"
+    ]
+  },
+  {
+    "id": "a11_indian_rock_cut_architecture",
+    "en": "Indian Rock-Cut Architecture",
+    "zh": "印度岩凿建筑",
+    "aliases": [
+      "Cave temple architecture"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Ancient & classical architecture",
+    "sub": "Monolithic excavation",
+    "era": "c.200 BCE–1200 CE",
+    "origin": "Deccan and western India",
+    "def_zh": "直接从整块山岩向内开凿的寺庙传统，以马蹄形 chaitya 拱窗、八角柱列和僧房窟构成，不用砌筑，只做减法。",
+    "def_en": "Indian tradition of carving temples inward from living rock, using horseshoe-shaped chaitya arches, octagonal colonnades and monks' viharas, pure subtraction without masonry.",
+    "cues": [
+      "monolithic excavated volume",
+      "horseshoe chaitya window",
+      "octagonal rock-cut columns",
+      "vihara cell rows",
+      "unpolished living rock",
+      "deep interior shadow"
+    ],
+    "refs": [
+      "Chaitya Hall, Ajanta Cave 19 (5th c.)",
+      "Kailasa Temple, Ellora (8th c.)",
+      "Pancha Rathas, Mamallapuram (7th c.)"
+    ],
+    "prompt": "Indian rock-cut cave temple, horseshoe chaitya arch, octagonal columns, carved monolithic façade, dark interior, warm basalt",
+    "img_q": "Ajanta Cave 19 chaitya hall",
+    "wiki": "Indian rock-cut architecture",
+    "related": [
+      "mauryan_architecture",
+      "indian_rock_cut_architecture"
+    ],
+    "tags": [
+      "indian",
+      "rock-cut",
+      "temple"
+    ]
+  },
+  {
+    "id": "a11_chinese_timber_frame_architecture",
+    "en": "Chinese Timber-Frame Architecture",
+    "zh": "中国古典木构建筑",
+    "aliases": [
+      "Dougong architecture",
+      "Yingzao Fashi timber system"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "East Asian post-and-beam system",
+    "era": "c.1000 BCE–1900 CE",
+    "origin": "China",
+    "def_zh": "以抬梁式木构架和斗拱承托大屋顶的中国建筑体系，出檐深远、屋脊微凹、以中轴院落组织群体，色彩与等级由瓦色和彩画决定。",
+    "def_en": "Chinese post-and-beam system in which dougong bracket sets carry a deep, concave tiled roof, buildings are grouped on an axial courtyard sequence, and rank is coded in tile and paint colour.",
+    "cues": [
+      "dougong bracket clusters",
+      "concave roof with upturned eaves",
+      "yellow glazed tiles",
+      "red lacquered columns",
+      "axial courtyard sequence",
+      "painted beams and purlins"
+    ],
+    "refs": [
+      "Hall of Supreme Harmony, Forbidden City (1420, rebuilt 1695)",
+      "Nanchan Temple, Wutai (782)",
+      "Yingxian Wooden Pagoda (1056)"
+    ],
+    "prompt": "Chinese temple hall, dougong brackets, sweeping tiled roof, red lacquered columns, courtyard axis, painted beams, misty light",
+    "img_q": "Forbidden City Hall of Supreme Harmony",
+    "wiki": "Chinese architecture",
+    "related": [
+      "japanese_zen_garden",
+      "chinese_classical_garden"
+    ],
+    "tags": [
+      "chinese",
+      "timber",
+      "roof"
+    ]
+  },
+  {
+    "id": "a11_maya_architecture",
+    "en": "Maya Architecture",
+    "zh": "玛雅建筑",
+    "aliases": [
+      "Mesoamerican Maya architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Mesoamerican Maya",
+    "era": "c.300–1500 CE",
+    "origin": "Yucatán, Guatemala, Belize, Honduras",
+    "def_zh": "玛雅城邦的石构建筑，以叠涩拱、阶梯金字塔、屋顶冠饰和灰泥浮雕为特征，表面原覆红彩，与历法和球赛空间紧密结合。",
+    "def_en": "Maya city-state architecture of corbelled vaults, stepped pyramids, roof combs and stucco relief, once painted red and tied to calendrical ritual and ballcourt space.",
+    "cues": [
+      "corbelled vault",
+      "stepped pyramid with stair",
+      "roof comb silhouette",
+      "stucco mask and glyph band",
+      "red-painted limestone",
+      "ballcourt alley"
+    ],
+    "refs": [
+      "Temple I, Tikal, Guatemala (c.730)",
+      "El Castillo, Chichén Itzá (9th–12th c.)",
+      "Palace of the Governor, Uxmal (c.900)"
+    ],
+    "prompt": "Maya pyramid, stepped limestone terraces, corbelled vault, roof comb, stucco glyph frieze, red pigment, jungle haze",
+    "img_q": "Tikal Temple I Maya pyramid",
+    "wiki": "Maya architecture",
+    "related": [
+      "teotihuacan_architecture",
+      "aztec_architecture"
+    ],
+    "tags": [
+      "maya",
+      "mesoamerican",
+      "stone"
+    ]
+  },
+  {
+    "id": "a11_teotihuacan_architecture",
+    "en": "Teotihuacan Architecture",
+    "zh": "特奥蒂瓦坎建筑",
+    "aliases": [
+      "Talud-tablero architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Classic Mesoamerican metropolis",
+    "era": "c.100–550 CE",
+    "origin": "Valley of Mexico",
+    "def_zh": "墨西哥高原古典期大都会的建筑，以「斜面—镶板」交替的 talud-tablero 立面、笔直仪式大道和几何化金字塔台基为标志。",
+    "def_en": "Architecture of the Classic-period metropolis in highland Mexico, marked by talud-tablero slope-and-panel facades, a straight ceremonial avenue and geometric pyramidal platforms.",
+    "cues": [
+      "talud-tablero slope and panel",
+      "straight ceremonial avenue",
+      "geometric stepped platform",
+      "red stucco floor",
+      "feathered-serpent stone heads",
+      "austere unornamented massing"
+    ],
+    "refs": [
+      "Pyramid of the Sun (c.100–200 CE)",
+      "Temple of the Feathered Serpent (c.200 CE)",
+      "Avenue of the Dead (c.150–250 CE)"
+    ],
+    "prompt": "Teotihuacan pyramid, talud-tablero terraces, straight avenue, red stucco, volcanic stone, harsh highland sun, austere geometry",
+    "img_q": "Pyramid of the Sun Teotihuacan",
+    "wiki": "Teotihuacan",
+    "related": [
+      "aztec_architecture",
+      "maya_architecture"
+    ],
+    "tags": [
+      "mesoamerican",
+      "urban",
+      "pyramid"
+    ]
+  },
+  {
+    "id": "a11_aztec_architecture",
+    "en": "Aztec Architecture",
+    "zh": "阿兹特克建筑",
+    "aliases": [
+      "Mexica architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Postclassic Mesoamerican",
+    "era": "c.1325–1521",
+    "origin": "Valley of Mexico, Tenochtitlan",
+    "def_zh": "墨西哥后古典期墨西卡人的建筑，双阶梯金字塔同时供奉雨神与战神，正立面用 talud-tablero，祭坛与骷髅架以红蓝灰泥强化献祭意象。",
+    "def_en": "Postclassic Mexica architecture whose twin-stair pyramid served two deities, with talud-tablero facades and red-and-blue stucco altars and skull racks heightening sacrificial imagery.",
+    "cues": [
+      "twin-staircase pyramid",
+      "talud-tablero facade",
+      "skull rack tzompantli",
+      "red and blue stucco",
+      "round temple of Ehecatl",
+      "causeway axis"
+    ],
+    "refs": [
+      "Templo Mayor, Tenochtitlan (1325–1521)",
+      "Huei Tzompantli, Tenochtitlan (c.1480s)"
+    ],
+    "prompt": "Aztec temple pyramid, twin staircases, talud-tablero terraces, red stucco, skull rack, causeway, volcanic stone, dramatic sun",
+    "img_q": "Templo Mayor Mexico City",
+    "wiki": "Aztec architecture",
+    "related": [
+      "teotihuacan_architecture",
+      "maya_architecture"
+    ],
+    "tags": [
+      "aztec",
+      "mesoamerican",
+      "ritual"
+    ]
+  },
+  {
+    "id": "a11_inca_architecture",
+    "en": "Inca Architecture",
+    "zh": "印加建筑",
+    "aliases": [
+      "Incan architecture",
+      "Tahuantinsuyu architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "Andean imperial stonework",
+    "era": "c.1438–1533",
+    "origin": "Andean Peru",
+    "def_zh": "安第斯印加帝国的建筑，以无灰浆的多边形精石砌体、梯形门窗壁龛和茅草双坡顶为特征，石缝严合到刀片难入。",
+    "def_en": "Andean imperial building with mortarless polygonal ashlar, trapezoidal doorways and niches, and thatched gable roofs, joints fitted so tightly a blade cannot enter.",
+    "cues": [
+      "mortarless polygonal ashlar",
+      "trapezoidal doorway and niche",
+      "cushion-dressed stone blocks",
+      "thatch gable roof",
+      "agricultural terracing",
+      "gold-sheathed interior"
+    ],
+    "refs": [
+      "Sacsayhuamán, Cusco (15th c.)",
+      "Machu Picchu (c.1450)",
+      "Qorikancha, Cusco (15th c.)"
+    ],
+    "prompt": "ancient Inca stonework, polygonal ashlar blocks, trapezoidal doorway, thatched roof, terraced slope, Andean mountain light",
+    "img_q": "Sacsayhuaman Inca stone walls",
+    "wiki": "Incan architecture",
+    "related": [
+      "pueblo_architecture",
+      "megalithic_architecture"
+    ],
+    "tags": [
+      "andean",
+      "stone",
+      "imperial"
+    ]
+  },
+  {
+    "id": "a11_pueblo_architecture",
+    "en": "Pueblo Architecture",
+    "zh": "普韦布洛建筑",
+    "aliases": [
+      "Adobe Pueblo architecture",
+      "Ancestral Puebloan architecture"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Ancient & classical architecture",
+    "sub": "US Southwest earthen architecture",
+    "era": "c.850–present",
+    "origin": "Colorado Plateau / New Mexico",
+    "def_zh": "美国西南部普韦布洛人的土坯建筑，多层退台体量、外露木梁与可移动梯子构成防御性聚落，圆形 kiva 为仪式核心。",
+    "def_en": "Earthen architecture of the US Southwest Pueblo peoples: terraced multi-storey adobe masses, projecting vigas and movable ladders forming defensive villages around a circular kiva.",
+    "cues": [
+      "adobe mud plaster",
+      "terraced stepped massing",
+      "projecting wooden vigas",
+      "circular kiva",
+      "roof ladders",
+      "earth-brown palette"
+    ],
+    "refs": [
+      "Pueblo Bonito, Chaco Canyon (c.850–1150)",
+      "Taos Pueblo, New Mexico (c.1000–1450)",
+      "Acoma Pueblo (12th c.)"
+    ],
+    "prompt": "Pueblo adobe village, terraced mud walls, wooden vigas, roof ladders, kiva, desert earth tones, clear Southwest light",
+    "img_q": "Taos Pueblo adobe",
+    "wiki": "Pueblo",
+    "related": [
+      "inca_architecture"
+    ],
+    "tags": [
+      "adobe",
+      "vernacular",
+      "southwest"
+    ]
+  },
+  {
+    "id": "a11_romanesque_architecture",
+    "en": "Romanesque Architecture",
+    "zh": "罗曼式建筑",
+    "aliases": [
+      "Norman architecture",
+      "Romanesque"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Western European medieval",
+    "era": "c.1000–1150",
+    "origin": "France, Germany, Italy, England",
+    "def_zh": "11至12世纪西欧的教堂建筑，以厚墙、小窗、圆拱、筒拱与束柱构成沉重石体，山花与柱头布满教导性雕刻。",
+    "def_en": "Eleventh- to twelfth-century western European church architecture of thick walls, small windows, round arches and barrel vaults, its tympana and capitals filled with didactic carving.",
+    "cues": [
+      "round arch",
+      "thick masonry wall",
+      "small deep-set window",
+      "barrel and groin vault",
+      "cushion capital",
+      "sculpted tympanum"
+    ],
+    "refs": [
+      "Durham Cathedral (1093–1133)",
+      "Sainte-Foy, Conques (c.1050–1120)",
+      "Speyer Cathedral (1030–1106)"
+    ],
+    "prompt": "Romanesque church, round arches, thick stone walls, small windows, carved tympanum, barrel vault, dim interior",
+    "img_q": "Conques Sainte-Foy tympanum",
+    "wiki": "Romanesque architecture",
+    "related": [
+      "gothic_architecture",
+      "richardsonian_romanesque"
+    ],
+    "tags": [
+      "medieval",
+      "stone",
+      "church"
+    ]
+  },
+  {
+    "id": "a11_gothic_architecture",
+    "en": "Gothic Architecture",
+    "zh": "哥特式建筑",
+    "aliases": [
+      "French Gothic",
+      "Opus francigenum"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "High medieval French cathedral",
+    "era": "c.1140–1500",
+    "origin": "Île-de-France",
+    "def_zh": "12世纪起源法国北部的教堂体系，用尖券、肋拱与飞扶壁把石构重量外移，使墙体化为彩窗，垂直感与彩色光线成为核心。",
+    "def_en": "Cathedral system originating in twelfth-century northern France that used pointed arches, rib vaults and flying buttresses to move load outward, dissolving walls into stained glass and vertical light.",
+    "cues": [
+      "pointed arch",
+      "rib vault",
+      "flying buttress",
+      "rose window",
+      "stained glass",
+      "crocket and pinnacle"
+    ],
+    "refs": [
+      "Chartres Cathedral (1194–1220)",
+      "Amiens Cathedral (1220–1269)",
+      "Sainte-Chapelle, Paris (1248)"
+    ],
+    "prompt": "Gothic cathedral, pointed arches, rib vaults, flying buttresses, rose window, stained glass, towering verticality, cool stone",
+    "img_q": "Chartres Cathedral stained glass",
+    "wiki": "Gothic architecture",
+    "related": [
+      "romanesque_architecture",
+      "italian_gothic_architecture",
+      "gothic_revival_architecture"
+    ],
+    "tags": [
+      "medieval",
+      "cathedral",
+      "light"
+    ]
+  },
+  {
+    "id": "a11_english_perpendicular_gothic",
+    "en": "English Perpendicular Gothic",
+    "zh": "英国垂直哥特",
+    "aliases": [
+      "Perpendicular style",
+      "Third Pointed"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Late English Gothic",
+    "era": "c.1330–1550",
+    "origin": "England",
+    "def_zh": "英国晚期哥特的地方变体，窗花格变成贯穿全高的垂直竖棂网格，配扇形拱顶与四心券，视觉上强调平坦的垂直网格而非法式纵深。",
+    "def_en": "Late English Gothic variant whose tracery becomes a full-height grid of vertical mullions, paired with fan vaults and four-centred arches, stressing flat vertical lattice over French depth.",
+    "cues": [
+      "full-height vertical mullion grid",
+      "fan vault",
+      "four-centred arch",
+      "flat traceried facade",
+      "clerestory window wall",
+      "pale limestone"
+    ],
+    "refs": [
+      "King's College Chapel, Cambridge (1446–1515)",
+      "Gloucester Cathedral choir (1330s)",
+      "Henry VII Lady Chapel, Westminster (1503–1512)"
+    ],
+    "prompt": "Perpendicular Gothic chapel, vertical mullion grid, fan vault, tall windows, pale limestone, cool diffused light",
+    "img_q": "King's College Chapel fan vault",
+    "wiki": "Perpendicular Gothic",
+    "related": [
+      "gothic_architecture",
+      "tudor_architecture"
+    ],
+    "tags": [
+      "english",
+      "gothic",
+      "tracery"
+    ]
+  },
+  {
+    "id": "a11_italian_gothic_architecture",
+    "en": "Italian Gothic Architecture",
+    "zh": "意大利哥特建筑",
+    "aliases": [
+      "Gotico italiano"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Italian medieval variant",
+    "era": "c.1200–1450",
+    "origin": "Italy",
+    "def_zh": "意大利对哥特的改造：保留圆拱与平立面，以彩色大理石几何镶板、玫瑰窗和壁画覆盖墙面，结构上少用飞扶壁。",
+    "def_en": "Italian adaptation of Gothic that keeps round arches and flat facades, clads walls in polychrome marble geometry, rose windows and fresco, and largely avoids flying buttresses.",
+    "cues": [
+      "polychrome marble facade",
+      "flat screen wall",
+      "rose window",
+      "painted fresco interior",
+      "brick and stone banding",
+      "cusped ogee arch"
+    ],
+    "refs": [
+      "Orvieto Cathedral (1290–1591)",
+      "Siena Cathedral (1215–1348)",
+      "Doge's Palace, Venice (14th–15th c.)"
+    ],
+    "prompt": "Italian Gothic cathedral, polychrome marble facade, rose window, fresco interior, brick banding, flat wall, warm Italian light",
+    "img_q": "Orvieto Cathedral facade",
+    "wiki": "Italian Gothic architecture",
+    "related": [
+      "gothic_architecture",
+      "renaissance_architecture"
+    ],
+    "tags": [
+      "italian",
+      "gothic",
+      "marble"
+    ]
+  },
+  {
+    "id": "a11_moorish_architecture",
+    "en": "Moorish Architecture",
+    "zh": "摩尔式建筑",
+    "aliases": [
+      "Hispano-Moorish architecture",
+      "Andalusian architecture"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Western Islamic (al-Andalus)",
+    "era": "c.711–1492",
+    "origin": "Iberia / North Africa",
+    "def_zh": "伊比利亚与北非的伊斯兰建筑，以马蹄券、红白相间拱石、穆克纳斯钟乳拱、几何瓷砖与阿拉伯式灰泥雕花营造内院水景。",
+    "def_en": "Western Islamic architecture of Iberia and the Maghreb, using horseshoe arches, red-and-white voussoirs, muqarnas vaults, zellige tile and arabesque stucco around courtyard water.",
+    "cues": [
+      "horseshoe arch",
+      "alternating red and white voussoirs",
+      "muqarnas vault",
+      "geometric zellige tile",
+      "arabesque stucco",
+      "courtyard reflecting pool"
+    ],
+    "refs": [
+      "Great Mosque of Córdoba (785–987)",
+      "Alhambra, Granada (13th–14th c.)",
+      "Giralda, Seville (1184–1198)"
+    ],
+    "prompt": "Moorish palace courtyard, horseshoe arches, red and white voussoirs, muqarnas, zellige tile, arabesque stucco, reflecting pool",
+    "img_q": "Alhambra Court of the Lions",
+    "wiki": "Moorish architecture",
+    "related": [
+      "ottoman_architecture",
+      "mughal_architecture",
+      "persian_paradise_garden"
+    ],
+    "tags": [
+      "islamic",
+      "iberian",
+      "ornament"
+    ]
+  },
+  {
+    "id": "a11_timurid_architecture",
+    "en": "Timurid Architecture",
+    "zh": "帖木儿建筑",
+    "aliases": [
+      "Timurid style",
+      "Samarkand architecture"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Central Asian Islamic",
+    "era": "c.1370–1507",
+    "origin": "Transoxiana / Iran",
+    "def_zh": "帖木儿帝国在中亚的都城建筑，以高耸的尖拱门廊、肋状瓜形穹顶和整面青绿钴蓝琉璃砖拼花为标志，规模空前。",
+    "def_en": "Central Asian imperial style of the Timurids, marked by towering pointed portals, ribbed melon domes and entire facades of turquoise-and-cobalt glazed tile mosaic.",
+    "cues": [
+      "ribbed melon dome",
+      "turquoise and cobalt tile mosaic",
+      "monumental pointed pishtaq",
+      "floral tile arabesque",
+      "brick and glaze banding",
+      "axial madrasa courtyard"
+    ],
+    "refs": [
+      "Gur-e-Amir, Samarkand (1403–1404)",
+      "Bibi Khanym Mosque, Samarkand (1399–1404)",
+      "Shah-i-Zinda necropolis (11th–15th c.)"
+    ],
+    "prompt": "Timurid mausoleum, ribbed turquoise dome, cobalt tile mosaic, tall pishtaq portal, Central Asian courtyard, brilliant sun",
+    "img_q": "Gur-e-Amir Samarkand dome",
+    "wiki": "Timurid architecture",
+    "related": [
+      "mughal_architecture",
+      "persian_paradise_garden"
+    ],
+    "tags": [
+      "central-asian",
+      "islamic",
+      "tile"
+    ]
+  },
+  {
+    "id": "a11_mughal_architecture",
+    "en": "Mughal Architecture",
+    "zh": "莫卧儿建筑",
+    "aliases": [
+      "Mughal style",
+      "Indo-Islamic imperial"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "South Asian Islamic imperial",
+    "era": "c.1526–1858",
+    "origin": "Indian subcontinent",
+    "def_zh": "南亚莫卧儿帝国的建筑，融合波斯与印度传统，以洋葱穹顶、小亭 chhatri、红砂岩配白石镶嵌和严格的中轴花园为特征。",
+    "def_en": "South Asian imperial style blending Persian and Indian traditions: onion domes, chhatri kiosks, red sandstone inlaid with white marble, and strict garden axes.",
+    "cues": [
+      "onion dome",
+      "chhatri kiosk",
+      "pietra dura inlay",
+      "red sandstone and white marble",
+      "jali pierced screen",
+      "charbagh axis"
+    ],
+    "refs": [
+      "Taj Mahal, Agra (1632–1653)",
+      "Humayun's Tomb, Delhi (1565–1572)",
+      "Fatehpur Sikri (1571–1585)"
+    ],
+    "prompt": "Mughal tomb, onion dome, chhatri kiosks, red sandstone, white marble inlay, jali screens, formal garden axis, hazy light",
+    "img_q": "Taj Mahal Agra",
+    "wiki": "Mughal architecture",
+    "related": [
+      "timurid_architecture",
+      "mughal_charbagh",
+      "ottoman_architecture"
+    ],
+    "tags": [
+      "mughal",
+      "islamic",
+      "garden"
+    ]
+  },
+  {
+    "id": "a11_ottoman_architecture",
+    "en": "Ottoman Architecture",
+    "zh": "奥斯曼建筑",
+    "aliases": [
+      "Turkish Ottoman architecture"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Anatolian-Balkan Islamic",
+    "era": "c.1300–1922",
+    "origin": "Anatolia / Balkans",
+    "def_zh": "奥斯曼帝国的清真寺体系，用中央大穹顶与层层半穹顶覆盖宽阔祈祷厅，外配细长铅笔形宣礼塔和铅皮屋面。",
+    "def_en": "Ottoman mosque system in which a great central dome is buttressed by cascading semi-domes over a wide prayer hall, flanked by pencil minarets and clad in lead.",
+    "cues": [
+      "central dome with semi-dome cascade",
+      "pencil minaret",
+      "lead-covered dome",
+      "pendentive transition",
+      "Iznik blue tile",
+      "marble portal"
+    ],
+    "refs": [
+      "Süleymaniye Mosque, Istanbul (1550–1557)",
+      "Selimiye Mosque, Edirne (1568–1575)",
+      "Blue Mosque, Istanbul (1609–1617)"
+    ],
+    "prompt": "Ottoman mosque, central dome, cascading semi-domes, pencil minarets, lead roof, Iznik tiles, silhouetted against dusk",
+    "img_q": "Suleymaniye Mosque Istanbul",
+    "wiki": "Ottoman architecture",
+    "related": [
+      "byzantine_architecture",
+      "moorish_architecture"
+    ],
+    "tags": [
+      "ottoman",
+      "islamic",
+      "dome"
+    ]
+  },
+  {
+    "id": "a11_renaissance_architecture",
+    "en": "Renaissance Architecture",
+    "zh": "文艺复兴建筑",
+    "aliases": [
+      "Quattrocento architecture",
+      "High Renaissance architecture"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Italian and European classical revival",
+    "era": "c.1420–1600",
+    "origin": "Florence / Rome / Europe",
+    "def_zh": "15世纪意大利重新征用古典语汇的建筑运动，以对称、比例、圆拱、壁柱与穹顶重建理性空间，并借助透视法组织城市。",
+    "def_en": "Fifteenth-century Italian movement reviving classical vocabulary — symmetry, proportion, round arches, pilasters and domes — to rebuild rational space and perspectival urban order.",
+    "cues": [
+      "symmetrical central axis",
+      "round arch on pilaster",
+      "rusticated stone base",
+      "cornice with dentils",
+      "dome on drum",
+      "coffered ceiling"
+    ],
+    "refs": [
+      "Ospedale degli Innocenti, Florence (1419–1445)",
+      "Palazzo Medici Riccardi, Florence (1444–1484)",
+      "Château de Chambord (1519–1547)"
+    ],
+    "prompt": "Renaissance palace, symmetrical facade, rusticated stone, round arches, pilasters, cornice, central courtyard, clear Italian light",
+    "img_q": "Palazzo Medici Riccardi Florence",
+    "wiki": "Renaissance architecture",
+    "related": [
+      "palladian_architecture",
+      "baroque_architecture",
+      "neoclassical_architecture"
+    ],
+    "tags": [
+      "renaissance",
+      "classical",
+      "italy"
+    ]
+  },
+  {
+    "id": "a11_palladian_architecture",
+    "en": "Palladian Architecture",
+    "zh": "帕拉第奥式建筑",
+    "aliases": [
+      "Palladianism",
+      "Palladian style"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Venetian classical revival",
+    "era": "c.1530–1800",
+    "origin": "Veneto, Italy / England",
+    "def_zh": "源自帕拉第奥著作的古典别墅样式，以神庙式门廊、严格对称的平面、中央圆厅和乡野景观中的独立体量为特征。",
+    "def_en": "Classical villa manner derived from Palladio's treatises: temple-front porticoes, strict bilateral symmetry, a central domed hall and a freestanding block set in landscape.",
+    "cues": [
+      "temple-front portico",
+      "pediment",
+      "Venetian window",
+      "symmetrical piano nobile",
+      "central domed hall",
+      "pale stucco or stone"
+    ],
+    "refs": [
+      "Villa La Rotonda, Vicenza (1567–1592)",
+      "Queen's House, Greenwich (1616–1635)",
+      "Chiswick House, London (1725–1729)"
+    ],
+    "prompt": "Palladian villa, temple portico, pediment, symmetrical facade, Venetian windows, pale stone, parkland setting, soft daylight",
+    "img_q": "Villa La Rotonda Vicenza",
+    "wiki": "Palladian architecture",
+    "related": [
+      "renaissance_architecture",
+      "neoclassical_architecture"
+    ],
+    "tags": [
+      "classical",
+      "villa",
+      "symmetry"
+    ]
+  },
+  {
+    "id": "a11_tudor_architecture",
+    "en": "Tudor Architecture",
+    "zh": "都铎建筑",
+    "aliases": [
+      "Tudor style",
+      "Early English Renaissance"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "English transitional",
+    "era": "c.1485–1603",
+    "origin": "England and Wales",
+    "def_zh": "英国从晚期哥特向文艺复兴过渡的建筑，半木构与砖砌并用，陡坡屋顶、凸窗、菱形烟囱和深色木饰面板构成阴翳的室内。",
+    "def_en": "English transition from late Gothic to Renaissance, mixing half-timber and brick with steep roofs, oriel windows, clustered chimneys and dark linenfold panelling.",
+    "cues": [
+      "half-timbered framing",
+      "steep pitched gable",
+      "oriel window",
+      "brick diaper pattern",
+      "clustered brick chimney",
+      "linenfold panelling"
+    ],
+    "refs": [
+      "Hampton Court Palace, Tudor ranges (1515–1540)",
+      "Little Moreton Hall, Cheshire (c.1504–1610)",
+      "Compton Wynyates, Warwickshire (c.1481–1520)"
+    ],
+    "prompt": "Tudor manor, half-timbered facade, steep gables, oriel windows, tall brick chimneys, leaded glass, overcast English light",
+    "img_q": "Little Moreton Hall half-timbered",
+    "wiki": "Tudor architecture",
+    "related": [
+      "english_perpendicular_gothic",
+      "elizabethan_architecture"
+    ],
+    "tags": [
+      "english",
+      "tudor",
+      "vernacular"
+    ]
+  },
+  {
+    "id": "a11_elizabethan_architecture",
+    "en": "Elizabethan Architecture",
+    "zh": "伊丽莎白式建筑",
+    "aliases": [
+      "Prodigy house style"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "English late Renaissance",
+    "era": "c.1558–1603",
+    "origin": "England",
+    "def_zh": "英国伊丽莎白时期的豪宅样式，以 E 形或 H 形平面、整面竖棂大窗、带饰带雕的烟囱群和炫耀性长廊展示财富。",
+    "def_en": "English Elizabethan prodigy-house style with E- or H-shaped plans, walls of tall mullioned-and-transomed windows, strapwork chimneys and ostentatious long galleries.",
+    "cues": [
+      "E- or H-shaped plan",
+      "tall mullioned-and-transomed windows",
+      "strapwork ornament",
+      "tall chimney stacks",
+      "long gallery",
+      "Flemish painted glass"
+    ],
+    "refs": [
+      "Hardwick Hall, Derbyshire (1590–1597)",
+      "Burghley House, Stamford (1555–1587)",
+      "Longleat House, Wiltshire (1568–1580)"
+    ],
+    "prompt": "Elizabethan prodigy house, grid of tall windows, strapwork, tall chimneys, symmetrical E-plan, grey stone, dramatic sky",
+    "img_q": "Hardwick Hall Elizabethan",
+    "wiki": "Elizabethan architecture",
+    "related": [
+      "tudor_architecture",
+      "renaissance_architecture"
+    ],
+    "tags": [
+      "english",
+      "renaissance",
+      "manor"
+    ]
+  },
+  {
+    "id": "a11_plateresque",
+    "en": "Plateresque",
+    "zh": "银匠式建筑",
+    "aliases": [
+      "Plateresco",
+      "Spanish Plateresque"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Spanish early Renaissance",
+    "era": "c.1480–1560",
+    "origin": "Castile, Spain",
+    "def_zh": "西班牙早期文艺复兴的装饰风格，把哥特、文艺复兴与伊斯兰母题熔成如银器錾刻般细密满铺的石雕，覆盖整片立面。",
+    "def_en": "Spanish early Renaissance manner that fuses Gothic, Renaissance and Islamic motifs into dense silversmith-like stone carving spread across an entire facade.",
+    "cues": [
+      "lace-like carved stone surface",
+      "grotesque and candelabra ornament",
+      "heraldic shields",
+      "round arch",
+      "flat wall with shallow relief",
+      "golden sandstone"
+    ],
+    "refs": [
+      "University of Salamanca facade (1529–1533)",
+      "Casa de las Conchas, Salamanca (1493–1517)",
+      "Capilla Real, Granada (1505–1517)"
+    ],
+    "prompt": "Plateresque facade, dense silver-like stone carving, grotesque ornament, heraldic shield, round arch, golden sandstone, sharp sun",
+    "img_q": "University of Salamanca facade",
+    "wiki": "Plateresque",
+    "related": [
+      "manueline",
+      "renaissance_architecture",
+      "baroque_architecture"
+    ],
+    "tags": [
+      "spanish",
+      "ornament",
+      "renaissance"
+    ]
+  },
+  {
+    "id": "a11_manueline",
+    "en": "Manueline",
+    "zh": "曼努埃尔式建筑",
+    "aliases": [
+      "Portuguese late Gothic",
+      "Manuelino"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Portuguese late Gothic",
+    "era": "c.1490–1540",
+    "origin": "Portugal",
+    "def_zh": "葡萄牙晚期哥特的民族变体，以航海绳索、珊瑚、海藻与浑天仪等大航海符号包裹门窗口，石灰岩雕成缠绕的缆索柱。",
+    "def_en": "Portuguese late Gothic variant wrapping portals in maritime motifs — cables, coral, seaweed, armillary spheres — with columns carved as twisted ship's rope.",
+    "cues": [
+      "twisted rope columns",
+      "armillary sphere motif",
+      "coral and seaweed carving",
+      "scalloped arch",
+      "golden limestone",
+      "nautical iconography"
+    ],
+    "refs": [
+      "Jerónimos Monastery, Lisbon (1501–1601)",
+      "Belém Tower, Lisbon (1514–1520)",
+      "Convento de Cristo, Tomar (12th–16th c.)"
+    ],
+    "prompt": "Manueline monastery, twisted rope columns, armillary sphere, coral carving, scalloped arch, golden limestone, Atlantic light",
+    "img_q": "Jeronimos Monastery Lisbon",
+    "wiki": "Manueline",
+    "related": [
+      "plateresque",
+      "gothic_architecture"
+    ],
+    "tags": [
+      "portuguese",
+      "gothic",
+      "maritime"
+    ]
+  },
+  {
+    "id": "a11_baroque_architecture",
+    "en": "Baroque Architecture",
+    "zh": "巴洛克建筑",
+    "aliases": [
+      "Barocco",
+      "Seicento architecture"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "European theatrical classicism",
+    "era": "c.1600–1750",
+    "origin": "Rome / Europe / Latin America",
+    "def_zh": "17世纪罗马兴起的建筑运动，用曲面外墙、断裂山花、椭圆平面与强烈明暗把古典语汇戏剧化，服务于反宗教改革与国家权力。",
+    "def_en": "Seventeenth-century movement born in Rome that dramatised classical vocabulary with curved facades, broken pediments, oval plans and strong chiaroscuro for church and state power.",
+    "cues": [
+      "curved or concave facade",
+      "broken pediment",
+      "oval plan",
+      "dome and lantern",
+      "gilded stucco",
+      "dramatic chiaroscuro"
+    ],
+    "refs": [
+      "St Peter's Basilica facade, Rome (1607–1614)",
+      "San Carlo alle Quattro Fontane, Rome (1638–1646)",
+      "Hall of Mirrors, Versailles (1678–1684)"
+    ],
+    "prompt": "Baroque palace, curved facade, broken pediment, oval dome, gilded stucco, dramatic light and shadow, theatrical grandeur",
+    "img_q": "San Carlo alle Quattro Fontane facade",
+    "wiki": "Baroque architecture",
+    "related": [
+      "rococo",
+      "renaissance_architecture",
+      "neoclassical_architecture"
+    ],
+    "tags": [
+      "baroque",
+      "theatrical",
+      "europe"
+    ]
+  },
+  {
+    "id": "a11_rococo",
+    "en": "Rococo",
+    "zh": "洛可可",
+    "aliases": [
+      "Rocaille",
+      "Late Baroque"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "French and Central European interior style",
+    "era": "c.1720–1780",
+    "origin": "France / Bavaria / Austria",
+    "def_zh": "18世纪法国宫廷衍生的室内风格，以不对称 C 形与 S 形卷草、贝壳状 rocaille、粉彩色调、镀金护壁板和镜面营造轻盈私密的沙龙。",
+    "def_en": "Eighteenth-century interior manner of the French court: asymmetric C- and S-scrolls, shell-like rocaille, pastel tones, gilded boiserie and mirrors creating intimate, weightless salons.",
+    "cues": [
+      "asymmetric C- and S-scroll",
+      "rocaille shellwork",
+      "pastel mint and pink",
+      "gilded boiserie",
+      "mirror panels",
+      "pale stucco ornament"
+    ],
+    "refs": [
+      "Hôtel de Soubise, Paris (1735–1740)",
+      "Amalienburg, Munich (1734–1739)",
+      "Wieskirche, Bavaria (1745–1754)"
+    ],
+    "prompt": "Rococo salon, asymmetric scrollwork, shell ornament, pastel pink and mint, gilded boiserie, mirrors, soft candlelight",
+    "img_q": "Amalienburg Rococo hall",
+    "wiki": "Rococo",
+    "related": [
+      "baroque_architecture",
+      "maximalist_interior"
+    ],
+    "tags": [
+      "rococo",
+      "interior",
+      "ornament"
+    ]
+  },
+  {
+    "id": "a11_neoclassical_architecture",
+    "en": "Neoclassical Architecture",
+    "zh": "新古典主义建筑",
+    "aliases": [
+      "Neoclassicism",
+      "Classical Revival"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Medieval, Islamic & Renaissance architecture",
+    "sub": "Enlightenment classical revival",
+    "era": "c.1750–1850",
+    "origin": "Europe / North America",
+    "def_zh": "启蒙时代对希腊罗马原型的考古式回归，以平整石面、简洁柱廊、浅穹顶和克制装饰取代巴洛克的动势，表达理性与公民德性。",
+    "def_en": "Enlightenment return to archaeologically studied Greek and Roman models, replacing Baroque movement with smooth ashlar, restrained colonnades, shallow domes and civic rationality.",
+    "cues": [
+      "temple-front colonnade",
+      "smooth ashlar wall",
+      "shallow dome",
+      "restrained ornament",
+      "pale stone",
+      "bilateral symmetry"
+    ],
+    "refs": [
+      "Panthéon, Paris (1758–1790)",
+      "Brandenburg Gate, Berlin (1788–1791)",
+      "Monticello, Virginia (1768–1809)"
+    ],
+    "prompt": "Neoclassical building, temple colonnade, smooth stone, shallow dome, restrained detail, symmetrical block, cool clear light",
+    "img_q": "Panthéon Paris neoclassical",
+    "wiki": "Neoclassical architecture",
+    "related": [
+      "greek_revival_architecture",
+      "renaissance_architecture",
+      "beaux_arts_architecture"
+    ],
+    "tags": [
+      "neoclassical",
+      "classical",
+      "enlightenment"
+    ]
+  },
+  {
+    "id": "a11_greek_revival_architecture",
+    "en": "Greek Revival Architecture",
+    "zh": "希腊复兴建筑",
+    "aliases": [
+      "Greek Revival",
+      "Neo-Greek"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "19th & early 20th century architecture",
+    "sub": "Nineteenth-century classical revival",
+    "era": "c.1800–1860",
+    "origin": "Britain / United States / Germany",
+    "def_zh": "19世纪上半叶把希腊神庙正面直接套用到银行、教堂与住宅的复兴样式，以白色灰泥、细长多立克柱和低三角山花为标志。",
+    "def_en": "Nineteenth-century revival applying the Greek temple front directly to banks, churches and houses, marked by white stucco, attenuated Doric columns and a low pediment.",
+    "cues": [
+      "Doric temple portico",
+      "white stucco or marble",
+      "attenuated columns",
+      "low pediment",
+      "anthemion ornament",
+      "civic block behind portico"
+    ],
+    "refs": [
+      "British Museum, London (1823–1852)",
+      "Second Bank of the United States, Philadelphia (1818–1824)",
+      "Walhalla, Bavaria (1830–1842)"
+    ],
+    "prompt": "Greek Revival building, white temple portico, Doric columns, low pediment, stucco, civic grandeur, crisp daylight",
+    "img_q": "British Museum Greek Revival facade",
+    "wiki": "Greek Revival architecture",
+    "related": [
+      "neoclassical_architecture",
+      "doric_order"
+    ],
+    "tags": [
+      "revival",
+      "classical",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a11_gothic_revival_architecture",
+    "en": "Gothic Revival Architecture",
+    "zh": "哥特复兴建筑",
+    "aliases": [
+      "Neo-Gothic",
+      "Victorian Gothic"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "Romantic medieval revival",
+    "era": "c.1740–1900",
+    "origin": "Britain / Europe / North America",
+    "def_zh": "18至19世纪以中世纪教堂为模范的建筑运动，用尖券、石雕花格与陡坡屋顶唤起宗教与民族想象，后期结合铁构件与新工艺。",
+    "def_en": "Romantic movement reviving medieval church forms — pointed arches, stone tracery, steep gables — for religious and national imagining, later fused with iron structure.",
+    "cues": [
+      "pointed arch",
+      "stone tracery",
+      "steep gable",
+      "polychrome brick",
+      "iron ridge cresting",
+      "picturesque asymmetry"
+    ],
+    "refs": [
+      "Palace of Westminster, London (1840–1876)",
+      "Sainte-Clotilde, Paris (1846–1857)",
+      "Trinity Church, New York (1839–1846)"
+    ],
+    "prompt": "Gothic Revival church, pointed arches, stone tracery, steep gable, polychrome brick, iron cresting, moody sky",
+    "img_q": "Palace of Westminster Gothic Revival",
+    "wiki": "Gothic Revival architecture",
+    "related": [
+      "gothic_architecture",
+      "victorian_architecture",
+      "arts_and_crafts_movement"
+    ],
+    "tags": [
+      "revival",
+      "gothic",
+      "romantic"
+    ]
+  },
+  {
+    "id": "a11_victorian_architecture",
+    "en": "Victorian Architecture",
+    "zh": "维多利亚式建筑",
+    "aliases": [
+      "High Victorian",
+      "Victorian eclectic"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "19th & early 20th century architecture",
+    "sub": "British imperial eclecticism",
+    "era": "c.1837–1901",
+    "origin": "United Kingdom / British Empire",
+    "def_zh": "维多利亚女王时期的多源折衷建筑，把古典、哥特与异域母题并置，以凸窗、彩色砖带、机器雕刻装饰和玻璃温室表现工业财富。",
+    "def_en": "Eclectic British imperial manner of Queen Victoria's reign, juxtaposing classical, Gothic and exotic motifs with bay windows, polychrome brick, machine-carved ornament and glasshouses.",
+    "cues": [
+      "projecting bay window",
+      "polychrome brick banding",
+      "mass-produced ornament",
+      "glass conservatory",
+      "steep slate roof",
+      "sash windows"
+    ],
+    "refs": [
+      "Royal Albert Hall, London (1867–1871)",
+      "Keble College, Oxford (1870–1887)"
+    ],
+    "prompt": "Victorian townhouse, bay windows, polychrome brick, steep slate roof, mass-produced trim, conservatory, smoky city light",
+    "img_q": "Keble College Oxford polychrome brick",
+    "wiki": "Victorian architecture",
+    "related": [
+      "gothic_revival_architecture",
+      "second_empire_architecture"
+    ],
+    "tags": [
+      "victorian",
+      "eclectic",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a11_second_empire_architecture",
+    "en": "Second Empire Architecture",
+    "zh": "第二帝国式建筑",
+    "aliases": [
+      "Second Empire style",
+      "Mansard style"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "19th & early 20th century architecture",
+    "sub": "French imperial revival",
+    "era": "c.1852–1885",
+    "origin": "France / United States",
+    "def_zh": "法兰西第二帝国时期流行的样式，核心是双坡折线芒萨尔屋顶、老虎窗、厚重檐口与对称石立面，被广泛用于市政厅和酒店。",
+    "def_en": "Style of France's Second Empire, centred on the double-pitched mansard roof with dormers, heavy cornice and symmetrical stone facade, exported to city halls and hotels.",
+    "cues": [
+      "mansard roof",
+      "dormer windows",
+      "heavy bracketed cornice",
+      "stone quoins",
+      "pavilion roof massing",
+      "symmetrical facade"
+    ],
+    "refs": [
+      "Palais du Louvre, Pavillon Richelieu (1852–1857)",
+      "Philadelphia City Hall (1871–1901)",
+      "Old Executive Office Building, Washington (1871–1888)"
+    ],
+    "prompt": "Second Empire building, mansard roof, dormers, heavy cornice, stone quoins, symmetrical facade, grey Parisian light",
+    "img_q": "Philadelphia City Hall mansard",
+    "wiki": "Second Empire architecture",
+    "related": [
+      "victorian_architecture",
+      "beaux_arts_architecture"
+    ],
+    "tags": [
+      "french",
+      "mansard",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a11_richardsonian_romanesque",
+    "en": "Richardsonian Romanesque",
+    "zh": "理查森罗曼式",
+    "aliases": [
+      "Richardsonian",
+      "Romanesque Revival (US)"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "19th & early 20th century architecture",
+    "sub": "American Romanesque revival",
+    "era": "c.1870–1900",
+    "origin": "United States",
+    "def_zh": "美国建筑师理查森开创的厚重罗曼式复兴，以粗凿深红砂岩、宽圆叙利亚拱、短粗墩柱和强烈体量感塑造公共建筑。",
+    "def_en": "American Romanesque revival pioneered by H. H. Richardson, using rock-faced red sandstone, broad Syrian arches, squat clustered columns and massive sculptural mass for civic buildings.",
+    "cues": [
+      "rock-faced red sandstone",
+      "Syrian arch",
+      "squat clustered columns",
+      "deep window reveals",
+      "foliate carving",
+      "massive rusticated base"
+    ],
+    "refs": [
+      "Trinity Church, Boston (1872–1877)",
+      "Allegheny County Courthouse, Pittsburgh (1884–1888)",
+      "Marshall Field Wholesale Store, Chicago (1885–1887, demolished)"
+    ],
+    "prompt": "Richardsonian Romanesque building, rough red sandstone, Syrian arch, squat columns, deep shadows, heavy rustication, autumn light",
+    "img_q": "Trinity Church Boston Richardsonian",
+    "wiki": "Richardsonian Romanesque",
+    "related": [
+      "romanesque_architecture",
+      "victorian_architecture"
+    ],
+    "tags": [
+      "american",
+      "romanesque",
+      "revival"
+    ]
+  },
+  {
+    "id": "a11_egyptian_revival_architecture",
+    "en": "Egyptian Revival Architecture",
+    "zh": "埃及复兴建筑",
+    "aliases": [
+      "Egyptomania",
+      "Neo-Egyptian"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "19th & early 20th century architecture",
+    "sub": "Nineteenth-century Egyptomania",
+    "era": "c.1800–1930",
+    "origin": "Europe / United States",
+    "def_zh": "拿破仑远征后欧洲与美国的埃及风潮，把金字塔、方尖碑、斜面墙、莲花柱与带翼日轮直接移植到陵墓、监狱和剧院。",
+    "def_en": "European and American Egyptomania after Napoleon's expedition, transplanting pyramids, obelisks, battered walls, lotus capitals and winged sun disks onto tombs, prisons and theatres.",
+    "cues": [
+      "pylon gate",
+      "battered wall",
+      "obelisk",
+      "lotus or papyrus capital",
+      "winged sun disk",
+      "hieroglyph band"
+    ],
+    "refs": [
+      "Egyptian Building, Richmond, Virginia (1845)",
+      "Washington Monument (1848–1884)",
+      "Luxor Obelisk, Place de la Concorde (1836)"
+    ],
+    "prompt": "Egyptian Revival building, pylon gate, battered walls, obelisk, lotus columns, winged sun disk, sand-coloured stone, hard light",
+    "img_q": "Egyptian Building Richmond Virginia",
+    "wiki": "Egyptian Revival architecture",
+    "related": [
+      "ancient_egyptian_architecture",
+      "neoclassical_architecture"
+    ],
+    "tags": [
+      "revival",
+      "egyptian",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a11_neo_byzantine_architecture",
+    "en": "Neo-Byzantine Architecture",
+    "zh": "新拜占庭建筑",
+    "aliases": [
+      "Byzantine Revival"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "19th & early 20th century architecture",
+    "sub": "Nineteenth-century Byzantine revival",
+    "era": "c.1840–1914",
+    "origin": "Europe / Russian Empire",
+    "def_zh": "19世纪对拜占庭圆穹与马赛克的复兴，常见中央穹顶、半圆拱、红白条纹砖石和金色马赛克，被用于教堂与纪念性建筑。",
+    "def_en": "Nineteenth-century revival of Byzantine domes and mosaics, combining central domes, round arches, striped brick-and-stone and gold mosaic in churches and monuments.",
+    "cues": [
+      "central dome",
+      "round arch",
+      "striped brick and stone",
+      "gold mosaic interior",
+      "arcaded gallery",
+      "onion dome"
+    ],
+    "refs": [
+      "Westminster Cathedral, London (1895–1903)",
+      "Alexander Nevsky Cathedral, Sofia (1882–1912)",
+      "Sacré-Cœur, Paris (1875–1914)"
+    ],
+    "prompt": "Neo-Byzantine church, central dome, round arches, striped brick, gold mosaic, arcaded gallery, warm evening light",
+    "img_q": "Westminster Cathedral interior",
+    "wiki": "Neo-Byzantine architecture",
+    "related": [
+      "byzantine_architecture",
+      "gothic_revival_architecture"
+    ],
+    "tags": [
+      "revival",
+      "byzantine",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a11_arts_and_crafts_movement",
+    "en": "Arts and Crafts Movement",
+    "zh": "工艺美术运动",
+    "aliases": [
+      "Arts and Crafts",
+      "Craftsman style"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "British reform movement",
+    "era": "c.1860–1920",
+    "origin": "Britain / United States",
+    "def_zh": "莫里斯与拉斯金影响下的建筑与设计改革运动，反对机器装饰，主张手工艺、诚实材料与地方性，形成低矮、横向、带深檐的住宅。",
+    "def_en": "Reform movement led by Morris and Ruskin, opposing machine ornament in favour of handicraft, honest materials and localness, producing low, horizontal houses with deep eaves.",
+    "cues": [
+      "hand-made brick",
+      "roughcast render",
+      "deep overhanging eaves",
+      "inglenook fireplace",
+      "oak joinery",
+      "Morris-style wallpaper"
+    ],
+    "refs": [
+      "Red House, London (1859–1860)",
+      "Gamble House, Pasadena (1908–1909)",
+      "Broadleys, Lake Windermere (1898)"
+    ],
+    "prompt": "Arts and Crafts house, handmade brick, roughcast walls, deep eaves, leaded windows, oak joinery, garden setting, soft English light",
+    "img_q": "Red House William Morris Bexleyheath",
+    "wiki": "Arts and Crafts movement",
+    "related": [
+      "gothic_revival_architecture",
+      "art_nouveau_architecture",
+      "cottage_garden"
+    ],
+    "tags": [
+      "reform",
+      "craft",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a11_art_nouveau_architecture",
+    "en": "Art Nouveau Architecture",
+    "zh": "新艺术建筑",
+    "aliases": [
+      "Jugendstil",
+      "Stile Liberty",
+      "Modern Style"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "Decorative modernism",
+    "era": "c.1890–1910",
+    "origin": "Belgium / France / Europe",
+    "def_zh": "19世纪末欧洲的反历史主义运动，用鞭形曲线、植物铁艺、彩色玻璃与釉面砖把建筑整体做成一件流动的装饰品。",
+    "def_en": "Fin-de-siècle European movement against historicism, shaping the whole building as a flowing ornament of whiplash curves, botanical ironwork, stained glass and glazed tile.",
+    "cues": [
+      "whiplash curve",
+      "botanical wrought iron",
+      "glazed ceramic tile",
+      "asymmetric facade",
+      "sinuous window arch",
+      "stained glass"
+    ],
+    "refs": [
+      "Tassel House, Brussels (1893)",
+      "Casa Batlló, Barcelona (1904–1906)",
+      "Castel Béranger, Paris (1898)"
+    ],
+    "prompt": "Art Nouveau building, whiplash curves, botanical ironwork, glazed tile, asymmetric facade, stained glass, ornamental flow",
+    "img_q": "Casa Batllo Barcelona facade",
+    "wiki": "Art Nouveau",
+    "related": [
+      "arts_and_crafts_movement",
+      "vienna_secession",
+      "art_deco"
+    ],
+    "tags": [
+      "nouveau",
+      "ornament",
+      "1900s"
+    ]
+  }
+]

@@ -1,0 +1,1469 @@
+[
+  {
+    "id": "a6_cel_animation",
+    "en": "Cel Animation",
+    "zh": "赛璐珞动画",
+    "aliases": [
+      "cel-uloid animation",
+      "cell animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Hand-drawn production pipeline",
+    "era": "1910s-2000s (dominant 1930s-1990s)",
+    "origin": "United States / Japan / Europe",
+    "def_zh": "20世纪主流动画工艺：把角色画在透明赛璐珞片上、叠在固定背景前逐格拍摄，让静止背景与活动角色分层，大幅减少重绘工作量。",
+    "def_en": "The dominant 20th-century animation pipeline in which characters are painted on transparent celluloid sheets and photographed frame by frame over a static background, separating moving figures from reusable scenery.",
+    "cues": [
+      "transparent acetate overlay",
+      "flat opaque gouache fills",
+      "static painted background plate",
+      "slight cel-edge line",
+      "even studio lighting",
+      "visible dust and registration marks"
+    ],
+    "refs": [
+      "Walt Disney - Snow White and the Seven Dwarfs (1937)",
+      "Tezuka Osamu - Astro Boy (1963)",
+      "Richard Williams - The Thief and the Cobbler (1993)"
+    ],
+    "prompt": "traditional cel animation, painted acetate cels over static background, flat gouache colour, hand-inked outlines, film grain, 20th century cartoon look",
+    "img_q": "cel animation production cels Disney",
+    "wiki": "Cel",
+    "related": [
+      "full_animation",
+      "limited_animation",
+      "anime_cel_look"
+    ],
+    "tags": [
+      "hand-drawn",
+      "studio",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a6_full_animation",
+    "en": "Full Animation",
+    "zh": "全动画",
+    "aliases": [
+      "full-animation",
+      "every-frame animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "High frame-count drawing",
+    "era": "1930s-present",
+    "origin": "United States / Europe",
+    "def_zh": "每一格都重新绘制、按一秒12至24张作画的动画方法，动作连贯、形变细腻，是迪士尼黄金时代与欧洲作者动画的技术标准。",
+    "def_en": "An animation approach in which every frame is newly drawn at 12-24 drawings per second, producing fluid motion, detailed deformation and weight; the technical standard of the Disney Golden Age and European auteur animation.",
+    "cues": [
+      "24 drawings per second",
+      "smooth overlapping action",
+      "squash and stretch on every beat",
+      "detailed secondary motion",
+      "soft tonal shading",
+      "no held frames"
+    ],
+    "refs": [
+      "Walt Disney - Pinocchio (1940)",
+      "Hayao Miyazaki - Princess Mononoke (1997)",
+      "Richard Williams - Who Framed Roger Rabbit (1988)"
+    ],
+    "prompt": "full animation, every frame drawn, fluid 24fps motion, overlapping action, squash and stretch, rich secondary movement, classic feature quality",
+    "img_q": "full animation Disney Pinocchio animation drawing",
+    "wiki": "Full animation",
+    "related": [
+      "cel_animation",
+      "limited_animation",
+      "disney_golden_age"
+    ],
+    "tags": [
+      "hand-drawn",
+      "fluidity",
+      "feature"
+    ]
+  },
+  {
+    "id": "a6_limited_animation",
+    "en": "Limited Animation",
+    "zh": "有限动画",
+    "aliases": [
+      "limited-animation",
+      "reduced animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Economical frame reuse",
+    "era": "1940s-present",
+    "origin": "United States / Japan",
+    "def_zh": "为降低成本而减少作画张数、重复使用定格与分层部件的动画方法，以UPA和日本电视动画为代表，用静止与突然运动制造节奏。",
+    "def_en": "A cost-saving animation method that reduces drawing counts and reuses held frames, cycles and separate body parts; pioneered by UPA and central to Japanese TV anime, where stillness and sudden motion create rhythm.",
+    "cues": [
+      "held poses for several frames",
+      "reused walk cycles",
+      "separate mouth and eye layers",
+      "flat graphic shapes",
+      "minimal inbetweening",
+      "sudden snap movement"
+    ],
+    "refs": [
+      "UPA - Gerald McBoing-Boing (1950)",
+      "Tezuka Osamu - Astro Boy (1963)",
+      "Hanna-Barbera - The Flintstones (1960)"
+    ],
+    "prompt": "limited animation, held poses, reused cycles, flat graphic shapes, minimal inbetweens, snapping motion, economical TV cartoon style",
+    "img_q": "limited animation UPA Gerald McBoing Boing",
+    "wiki": "Limited animation",
+    "related": [
+      "cel_animation",
+      "upa_style",
+      "anime_cel_look"
+    ],
+    "tags": [
+      "economy",
+      "tv",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a6_rotoscoping",
+    "en": "Rotoscoping",
+    "zh": "转描",
+    "aliases": [
+      "rotoscope",
+      "rotoscoped animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Tracing live footage",
+    "era": "1915-present",
+    "origin": "United States",
+    "def_zh": "把实拍影像逐格投射到画纸上描摹、再上色成动画的技术，Max Fleischer于1915年申请专利，能得到真实的人体运动却保留绘画质感。",
+    "def_en": "A technique of projecting live-action footage frame by frame and tracing it into drawings, patented by Max Fleischer in 1915; it yields realistic human movement while retaining a drawn surface.",
+    "cues": [
+      "traced live-action silhouettes",
+      "naturalistic body weight",
+      "soft pencil edge",
+      "slightly uncanny realism",
+      "shifting line quality",
+      "photographic motion paths"
+    ],
+    "refs": [
+      "Max Fleischer - Out of the Inkwell (1918)",
+      "Ralph Bakshi - Wizards (1977)",
+      "Richard Linklater - A Scanner Darkly (2006)"
+    ],
+    "prompt": "rotoscoped animation, traced live-action movement, naturalistic figure motion, pencil line over paint, subtle uncanny realism, hand-drawn film look",
+    "img_q": "rotoscope Fleischer animation",
+    "wiki": "Rotoscoping",
+    "related": [
+      "motion_capture",
+      "performance_capture",
+      "rotoscope_feature"
+    ],
+    "tags": [
+      "trace",
+      "realism",
+      "hybrid"
+    ]
+  },
+  {
+    "id": "a6_stop_motion",
+    "en": "Stop Motion",
+    "zh": "定格动画",
+    "aliases": [
+      "stop-motion",
+      "frame-by-frame puppet film"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Physical object animation",
+    "era": "1890s-present",
+    "origin": "France / Europe / United States",
+    "def_zh": "逐格移动真实物体并单帧拍摄，放映时物体仿佛自行活动；材质、灯光和微缩布景带来实拍般的触感。",
+    "def_en": "A technique that photographs real objects one frame at a time while moving them slightly between exposures, so they appear to move on screen; miniature sets and tangible materials give it a physical presence.",
+    "cues": [
+      "tangible model surfaces",
+      "miniature set depth",
+      "slight frame-to-frame jitter",
+      "practical key lighting",
+      "fingerprint and seam detail",
+      "shallow depth of field"
+    ],
+    "refs": [
+      "Willis O'Brien - King Kong (1933)",
+      "Ray Harryhausen - Jason and the Argonauts (1963)",
+      "Nick Park - Wallace & Gromit: The Wrong Trousers (1993)"
+    ],
+    "prompt": "stop motion animation, handmade miniature set, tangible puppet textures, visible frame jitter, practical lighting, macro depth of field, craft film look",
+    "img_q": "stop motion puppet animation set",
+    "wiki": "Stop motion",
+    "related": [
+      "claymation",
+      "puppet_animation",
+      "object_animation"
+    ],
+    "tags": [
+      "physical",
+      "craft",
+      "miniature"
+    ]
+  },
+  {
+    "id": "a6_claymation",
+    "en": "Claymation",
+    "zh": "黏土动画",
+    "aliases": [
+      "clay animation",
+      "plasticine animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Plasticine stop motion",
+    "era": "1900s-present",
+    "origin": "United States / United Kingdom",
+    "def_zh": "用塑胶泥或黏土塑造可反复改形的角色、逐格调整姿态拍摄的定格动画分支，表面柔光和指纹让角色带有手工温度。",
+    "def_en": "A stop-motion branch using plasticine or clay figures that can be reshaped between frames; soft sheen, fingerprints and squashable volumes give characters a handmade warmth.",
+    "cues": [
+      "kneaded plasticine surface",
+      "visible fingerprints",
+      "soft waxy sheen",
+      "rounded squashy volumes",
+      "replaced mouths for speech",
+      "warm tungsten light"
+    ],
+    "refs": [
+      "Art Clokey - Gumby (1955)",
+      "Nick Park - Creature Comforts (1989)",
+      "Will Vinton - The Adventures of Mark Twain (1985)"
+    ],
+    "prompt": "claymation, plasticine characters, fingerprint texture, soft waxy sheen, rounded squashy forms, miniature practical set, warm stop motion lighting",
+    "img_q": "claymation plasticine animation",
+    "wiki": "Clay animation",
+    "related": [
+      "stop_motion",
+      "puppet_animation",
+      "aardman"
+    ],
+    "tags": [
+      "clay",
+      "handmade",
+      "comedy"
+    ]
+  },
+  {
+    "id": "a6_puppet_animation",
+    "en": "Puppet Animation",
+    "zh": "木偶动画",
+    "aliases": [
+      "puppet film",
+      "marionette animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Armatured figure performance",
+    "era": "1910s-present",
+    "origin": "Europe / Soviet Union / Japan",
+    "def_zh": "以带内部骨架的木偶、布偶或硅胶偶在微缩布景中逐格表演的定格动画，东欧和苏联学派尤其发达，强调材质与舞台感。",
+    "def_en": "Stop motion performed with jointed wooden, cloth or silicone puppets on miniature stages; the Eastern European and Soviet schools turned it into an art form stressing material and theatrical staging.",
+    "cues": [
+      "jointed limb articulation",
+      "fabric costume weave",
+      "painted theatrical backdrop",
+      "scale-model props",
+      "rig shadows",
+      "theatrical spotlighting"
+    ],
+    "refs": [
+      "Ladislas Starevich - The Cameraman's Revenge (1912)",
+      "Jiří Trnka - The Hand (1965)",
+      "Jan Švankmajer - Dimensions of Dialogue (1982)"
+    ],
+    "prompt": "puppet animation, jointed marionette, fabric costume, miniature theatre set, painted backdrop, theatrical spotlight, tactile stop motion texture",
+    "img_q": "puppet animation Trnka",
+    "wiki": "Puppet animation",
+    "related": [
+      "stop_motion",
+      "czech_puppet_school",
+      "jiri_trnka"
+    ],
+    "tags": [
+      "puppet",
+      "theatre",
+      "europe"
+    ]
+  },
+  {
+    "id": "a6_object_animation",
+    "en": "Object Animation",
+    "zh": "实物动画",
+    "aliases": [
+      "object stop motion",
+      "animate objects"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Everyday objects in motion",
+    "era": "1900s-present",
+    "origin": "France / Europe",
+    "def_zh": "让日用品、玩具、家具等现成物件自行移动的定格技术，不改造外形，靠调度与剪辑赋予物件性格，常见于超现实短片。",
+    "def_en": "A stop-motion technique that animates found everyday objects, toys or furniture without altering their form, giving them agency through placement and editing; a staple of surrealist short film.",
+    "cues": [
+      "recognisable household objects",
+      "no sculpted character",
+      "clean studio tabletop",
+      "crisp shadows",
+      "absurdist choreography",
+      "hard directional light"
+    ],
+    "refs": [
+      "Jan Švankmajer - Jabberwocky (1971)",
+      "The Brothers Quay - Street of Crocodiles (1986)",
+      "PES - Fresh Guacamole (2012)"
+    ],
+    "prompt": "object animation, everyday objects moving by themselves, tabletop stop motion, found objects, surreal choreography, crisp studio shadows, no characters",
+    "img_q": "object animation stop motion still life",
+    "wiki": "Object animation",
+    "related": [
+      "stop_motion",
+      "pixilation",
+      "surrealist_animation"
+    ],
+    "tags": [
+      "objects",
+      "surreal",
+      "tabletop"
+    ]
+  },
+  {
+    "id": "a6_sand_animation",
+    "en": "Sand Animation",
+    "zh": "沙动画",
+    "aliases": [
+      "sand art animation",
+      "sand-on-glass"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Light-table particulate drawing",
+    "era": "1960s-present",
+    "origin": "Canada / Hungary / Ukraine",
+    "def_zh": "在背光玻璃上铺撒细沙，用手指和刮片推移沙粒作画并逐格或连续拍摄，形成黑白高反差、边缘柔散的影像。",
+    "def_en": "Drawing by pushing sand across an illuminated glass plate, filmed frame by frame or in continuous performance; backlighting produces high-contrast silhouettes with softly dissolving edges.",
+    "cues": [
+      "backlit glass table",
+      "granular sand texture",
+      "monochrome silhouette",
+      "soft feathered edges",
+      "finger-swept gradients",
+      "glowing negative space"
+    ],
+    "refs": [
+      "Caroline Leaf - The Owl Who Married a Goose (1974)",
+      "Ferenc Cakó - Stones (2000)",
+      "Kseniya Simonova - Ukraine's Got Talent sand performance (2009)"
+    ],
+    "prompt": "sand animation, backlit glass, granular sand drawing, monochrome silhouette, soft feathered edges, glowing negative space, tactile particulate texture",
+    "img_q": "sand animation light table",
+    "wiki": "Sand animation",
+    "related": [
+      "paint_on_glass",
+      "direct_on_film",
+      "cutout_animation"
+    ],
+    "tags": [
+      "sand",
+      "monochrome",
+      "performance"
+    ]
+  },
+  {
+    "id": "a6_cutout_animation",
+    "en": "Cutout Animation",
+    "zh": "剪纸动画",
+    "aliases": [
+      "cut-out animation",
+      "paper cutout animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Flat articulated shapes",
+    "era": "1910s-present",
+    "origin": "Europe / Soviet Union / United States",
+    "def_zh": "用纸板、布料等平面材料剪出角色与背景，分层铰接、逐格移动拍摄，轮廓硬朗、层次扁平，杨·列尼察与劳特·赖尼格为代表。",
+    "def_en": "Animating flat articulated shapes cut from paper, card or cloth and layered under a camera; hard contours and shallow depth characterise the form, central to Lotte Reiniger and Soviet cutout film.",
+    "cues": [
+      "scissors-cut hard edges",
+      "layered paper depth",
+      "flat unshaded colour",
+      "visible joint pivots",
+      "decorative silhouette",
+      "matte paper texture"
+    ],
+    "refs": [
+      "Lotte Reiniger - The Adventures of Prince Achmed (1926)",
+      "Yuri Norstein - Hedgehog in the Fog (1975)",
+      "Terry Gilliam - Monty Python animations (1969-1974)"
+    ],
+    "prompt": "cutout animation, articulated paper shapes, scissors-cut edges, layered flat colour, visible joints, decorative silhouette, handmade paper texture",
+    "img_q": "cutout animation Lotte Reiniger silhouette",
+    "wiki": "Cutout animation",
+    "related": [
+      "silhouette_animation",
+      "lotte_reiniger",
+      "puppet_animation"
+    ],
+    "tags": [
+      "paper",
+      "flat",
+      "silhouette"
+    ]
+  },
+  {
+    "id": "a6_silhouette_animation",
+    "en": "Silhouette Animation",
+    "zh": "剪影动画",
+    "aliases": [
+      "silhouette film",
+      "shadow play animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Backlit black profiles",
+    "era": "1920s-present",
+    "origin": "Germany / France",
+    "def_zh": "角色只以背光下的黑色剪影出现、背景透光的动画形式，源自皮影与剪影肖像，赖尼格的《阿基米德王子历险记》为经典。",
+    "def_en": "Animation in which figures appear only as black profiles against a lit background, descended from shadow puppetry and silhouette portraiture; Reiniger's Prince Achmed is the canonical feature.",
+    "cues": [
+      "pure black profiles",
+      "luminous amber backdrop",
+      "no interior modelling",
+      "ornate lace-like edges",
+      "theatrical framing",
+      "tinted monochrome"
+    ],
+    "refs": [
+      "Lotte Reiniger - Cinderella (1922)",
+      "Michel Ocelot - Princes and Princesses (2000)",
+      "Lotte Reiniger - Papageno (1935)"
+    ],
+    "prompt": "silhouette animation, black paper profiles, backlit amber background, no facial detail, ornate cut edges, shadow play theatre, tinted monochrome",
+    "img_q": "silhouette animation Prince Achmed",
+    "wiki": "Silhouette animation",
+    "related": [
+      "cutout_animation",
+      "lotte_reiniger",
+      "shadow_puppetry"
+    ],
+    "tags": [
+      "silhouette",
+      "backlight",
+      "ornament"
+    ]
+  },
+  {
+    "id": "a6_pinscreen_animation",
+    "en": "Pinscreen Animation",
+    "zh": "针幕动画",
+    "aliases": [
+      "pinscreen",
+      "pin screen"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Shadow-sculpted pin surface",
+    "era": "1930s-present",
+    "origin": "France / Canada",
+    "def_zh": "在数百万根可推入推出的钢针上打侧光，针的深浅形成连续调影像，逐格按压针幕制作动画；Alexeïeff与Parker发明，NFB发扬。",
+    "def_en": "A vertical bed of millions of movable pins lit from the side, so their depth creates a continuous-tone image; pushing pins between frames yields animation with a unique engraved, shadowy relief.",
+    "cues": [
+      "engraved pin relief",
+      "continuous grey tone",
+      "soft raking side light",
+      "velvety shadow gradients",
+      "metallic micro-texture",
+      "no colour"
+    ],
+    "refs": [
+      "Alexandre Alexeïeff & Claire Parker - Night on Bald Mountain (1933)",
+      "Jacques Drouin - Mindscape (1976)",
+      "Alexandre Alexeïeff - The Nose (1963)"
+    ],
+    "prompt": "pinscreen animation, millions of pins, raking side light, engraved shadow relief, monochrome continuous tone, velvety metallic texture, tactile surface",
+    "img_q": "pinscreen animation Alexeieff",
+    "wiki": "Pinscreen animation",
+    "related": [
+      "sand_animation",
+      "direct_on_film",
+      "experimental_animation"
+    ],
+    "tags": [
+      "pins",
+      "monochrome",
+      "relief"
+    ]
+  },
+  {
+    "id": "a6_paint_on_glass_animation",
+    "en": "Paint-on-Glass Animation",
+    "zh": "玻璃油画动画",
+    "aliases": [
+      "glass paint animation",
+      "oil-on-glass"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Wet oil under camera",
+    "era": "1950s-present",
+    "origin": "Soviet Union / Canada / Russia",
+    "def_zh": "在玻璃板上用油画颜料作画，每拍一格就用手指或画笔改动湿颜料，画面如呼吸般持续变形；亚历山大·佩特罗夫为代表。",
+    "def_en": "Painting in oils on a glass sheet and modifying the wet paint between exposures, so images metamorphose continuously; Aleksandr Petrov's fingers and brushes make the surface itself the animation.",
+    "cues": [
+      "wet oil impasto",
+      "continuous morphing",
+      "luminous blending",
+      "finger-smudged transitions",
+      "atmospheric haze",
+      "rich saturated pigments"
+    ],
+    "refs": [
+      "Aleksandr Petrov - The Old Man and the Sea (1999)",
+      "Aleksandr Petrov - My Love (2006)",
+      "Caroline Leaf - The Street (1976)"
+    ],
+    "prompt": "paint-on-glass animation, wet oil paint under camera, continuous morphing, finger-smudged blending, luminous pigments, atmospheric haze, painterly motion",
+    "img_q": "paint on glass animation Petrov",
+    "wiki": "Paint-on-glass animation",
+    "related": [
+      "sand_animation",
+      "direct_on_film",
+      "oil_painting"
+    ],
+    "tags": [
+      "oil",
+      "painterly",
+      "morph"
+    ]
+  },
+  {
+    "id": "a6_direct_on_film_animation",
+    "en": "Direct-on-Film Animation",
+    "zh": "胶片直绘",
+    "aliases": [
+      "camera-less animation",
+      "direct animation",
+      "film scratching"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Marking the celluloid itself",
+    "era": "1930s-present",
+    "origin": "Canada / United States / United Kingdom",
+    "def_zh": "不用摄影机，直接在透明或黑色胶片上刮擦、手绘、贴片，每格画面即胶片本身，Len Lye与Norman McLaren使之为艺术形式。",
+    "def_en": "Animation made without a camera by scratching, painting or adhering materials directly onto film stock, one image per frame; Len Lye and Norman McLaren established it as an art form.",
+    "cues": [
+      "scratched emulsion lines",
+      "hand-painted film frames",
+      "flicker and dust",
+      "saturated dye colour",
+      "abstract graphic marks",
+      "visible sprocket holes"
+    ],
+    "refs": [
+      "Len Lye - A Colour Box (1935)",
+      "Norman McLaren - Begone Dull Care (1949)",
+      "Stan Brakhage - Mothlight (1963)"
+    ],
+    "prompt": "direct-on-film animation, scratched emulsion, hand-painted 16mm frames, flicker, saturated dye colour, abstract marks, filmstrip texture",
+    "img_q": "direct animation Len Lye film",
+    "wiki": "Direct animation",
+    "related": [
+      "pixilation",
+      "abstract_animation",
+      "experimental_animation"
+    ],
+    "tags": [
+      "film",
+      "abstract",
+      "handmade"
+    ]
+  },
+  {
+    "id": "a6_pixilation",
+    "en": "Pixilation",
+    "zh": "真人定格",
+    "aliases": [
+      "pixillated animation",
+      "live-action stop motion"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Actors shot frame by frame",
+    "era": "1910s-present",
+    "origin": "France / Canada",
+    "def_zh": "让真人演员像定格木偶一样逐格摆姿拍摄，造成跳跃、悬浮、瞬移的超现实效果，Norman McLaren推广该词。",
+    "def_en": "A stop-motion technique applied to live human performers, who hold poses while the camera exposes single frames, producing jerky, floating or teleporting motion; Norman McLaren popularised the term.",
+    "cues": [
+      "jerky human motion",
+      "floating bodies",
+      "teleporting positions",
+      "crisp frozen shadows",
+      "ordinary real locations",
+      "uncanny stillness between beats"
+    ],
+    "refs": [
+      "Norman McLaren - Neighbours (1952)",
+      "Jan Švankmajer - Food (1992)",
+      "Stephen R. Johnson - Peter Gabriel 'Sledgehammer' (1986)"
+    ],
+    "prompt": "pixilation, live actors animated frame by frame, jerky teleporting movement, floating bodies, real location, frozen shadows, surreal stop motion",
+    "img_q": "pixilation Norman McLaren Neighbours",
+    "wiki": "Pixilation",
+    "related": [
+      "stop_motion",
+      "object_animation",
+      "performance_capture"
+    ],
+    "tags": [
+      "live-action",
+      "surreal",
+      "jump"
+    ]
+  },
+  {
+    "id": "a6_replacement_animation",
+    "en": "Replacement Animation",
+    "zh": "替换动画",
+    "aliases": [
+      "replacement animation",
+      "puppet replacement"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Swapping pre-made parts",
+    "era": "1920s-present",
+    "origin": "United States / Europe",
+    "def_zh": "不做形变，而是在每一格换上一整套预先做好的不同表情或姿态部件，常用于偶动画面部与乐高式角色。",
+    "def_en": "Instead of deforming a puppet, animators swap in pre-built replacement heads, mouths or whole figures for each frame, giving crisp expression changes; standard in stop-motion faces and LEGO films.",
+    "cues": [
+      "crisp swapped expressions",
+      "seamless modular parts",
+      "hard-edged pose changes",
+      "identical body, new face",
+      "toy-like geometry",
+      "no squash deformation"
+    ],
+    "refs": [
+      "George Pal - Puppetoons (1930s-1940s)",
+      "Rankin/Bass - Rudolph the Red-Nosed Reindeer (1964)",
+      "The LEGO Movie (2014)"
+    ],
+    "prompt": "replacement animation, pre-made puppet faces swapped each frame, modular parts, crisp expression changes, toy-like stop motion, no deformation",
+    "img_q": "replacement animation Puppetoons George Pal",
+    "wiki": "Replacement animation",
+    "related": [
+      "stop_motion",
+      "puppet_animation",
+      "claymation"
+    ],
+    "tags": [
+      "puppet",
+      "modular",
+      "faces"
+    ]
+  },
+  {
+    "id": "a6_flash_animation",
+    "en": "Flash Animation",
+    "zh": "Flash动画",
+    "aliases": [
+      "Adobe Flash animation",
+      "vector web cartoon"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Vector timeline cartooning",
+    "era": "1996-2010s",
+    "origin": "United States / Internet",
+    "def_zh": "用Adobe Flash在矢量时间轴上做补间、符号复用和骨胳绑定，文件小、易在网页传播，塑造了2000年代网络卡通与电视低预算动画的视觉语言。",
+    "def_en": "Vector animation built in Adobe Flash using tweens, reusable symbols and simple rigs; small files and web distribution shaped 2000s internet cartoons and low-budget TV series.",
+    "cues": [
+      "crisp vector outlines",
+      "symbol reuse",
+      "motion tweens",
+      "cutout limb rigs",
+      "flat fills with minimal shading",
+      "thick uniform line weight"
+    ],
+    "refs": [
+      "Homestar Runner - Strong Bad Email (2000)",
+      "Craig McCracken - Foster's Home for Imaginary Friends (2004)",
+      "Alan Becker - Animator vs. Animation (2006)"
+    ],
+    "prompt": "Flash animation, vector outlines, tweened motion, reusable symbols, cutout limb rigs, flat fills, thick uniform lines, 2000s web cartoon",
+    "img_q": "Flash animation web cartoon",
+    "wiki": "Adobe Flash",
+    "related": [
+      "vector_animation",
+      "toon_boom_rig",
+      "web_animation"
+    ],
+    "tags": [
+      "vector",
+      "web",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a6_toon_boom_rig_animation",
+    "en": "Toon Boom Rig Animation",
+    "zh": "Toon Boom骨骼绑定动画",
+    "aliases": [
+      "Toon Boom Harmony rig",
+      "cutout rig animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Puppet-based digital 2D",
+    "era": "1990s-present",
+    "origin": "Canada",
+    "def_zh": "在Toon Boom Harmony中把角色拆成部件、用骨骼与变形器绑定后摆姿势的2D动画流程，兼顾手绘质感与电视所需的产能。",
+    "def_en": "A digital 2D pipeline in Toon Boom Harmony where characters are cut into parts and bound to bones and deformers, then posed like puppets, balancing hand-drawn feel with TV-series throughput.",
+    "cues": [
+      "smooth cutout deformation",
+      "layered anatomical parts",
+      "clean digital inking",
+      "reusable mouth charts",
+      "subtle bone bending",
+      "crisp HD line quality"
+    ],
+    "refs": [
+      "Nelvana - Bob and Margaret (1998)",
+      "Mercury Filmworks - The Wonderful World of Mickey Mouse (2020)",
+      "Ron Clements & John Musker - The Princess and the Frog (2009)"
+    ],
+    "prompt": "Toon Boom rig animation, cutout character parts, bone deformation, clean digital ink, reusable mouths, smooth 2D puppet motion, HD cartoon look",
+    "img_q": "Toon Boom Harmony animation rig",
+    "wiki": "Toon Boom Animation",
+    "related": [
+      "flash_animation",
+      "vector_animation",
+      "limited_animation"
+    ],
+    "tags": [
+      "rig",
+      "digital",
+      "tv"
+    ]
+  },
+  {
+    "id": "a6_3d_cgi_animation",
+    "en": "3D CGI Animation",
+    "zh": "三维电脑动画",
+    "aliases": [
+      "CG animation",
+      "computer-generated animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Polygon character performance",
+    "era": "1980s-present",
+    "origin": "United States / Japan",
+    "def_zh": "用多边形建模、骨骼绑定、关键帧或动作捕捉驱动角色，再由渲染器计算光影的动画方式，1995年《玩具总动员》标志长片时代开始。",
+    "def_en": "Character animation built from polygonal models, rigged skeletons and keyframes or motion capture, then lit and rendered by software; Toy Story (1995) opened the feature era.",
+    "cues": [
+      "smooth polygon surfaces",
+      "physically based shading",
+      "global illumination",
+      "subsurface skin",
+      "dynamic camera moves",
+      "detailed procedural environments"
+    ],
+    "refs": [
+      "John Lasseter - Toy Story (1995)",
+      "Andrew Stanton - Finding Nemo (2003)",
+      "Brad Bird - The Incredibles (2004)"
+    ],
+    "prompt": "3D CGI animation, smooth polygon characters, physically based shading, global illumination, subsurface skin, detailed virtual set, cinematic camera",
+    "img_q": "3D computer animation rendering",
+    "wiki": "Computer animation",
+    "related": [
+      "cel_shaded_3d",
+      "pixar",
+      "motion_capture"
+    ],
+    "tags": [
+      "3d",
+      "render",
+      "feature"
+    ]
+  },
+  {
+    "id": "a6_cel_shaded_3d",
+    "en": "Cel-Shaded 3D",
+    "zh": "三渲二 / 卡通渲染",
+    "aliases": [
+      "toon shading",
+      "cel shading",
+      "3D anime shading"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "3D rendered as flat 2D",
+    "era": "1999-present",
+    "origin": "Japan / United States",
+    "def_zh": "用3D模型配合阶梯化明暗、描边着色器和贴图，让渲染结果接近赛璐珞手绘，常见于动漫改编游戏与《蜘蛛侠：平行宇宙》式混合长片。",
+    "def_en": "Rendering 3D models with stepped lighting ramps, outline shaders and painted textures so the result reads as hand-drawn cel animation; used in anime games and hybrid features like Into the Spider-Verse.",
+    "cues": [
+      "stepped two-tone shading",
+      "ink outline shader",
+      "flat anime skin tones",
+      "graphic speed lines",
+      "paper-textured halftone",
+      "hand-drawn-looking highlights"
+    ],
+    "refs": [
+      "Guilty Gear X (2000)",
+      "Studio Trigger - Promare (2019)",
+      "Sony Pictures Animation - Spider-Man: Into the Spider-Verse (2018)"
+    ],
+    "prompt": "cel-shaded 3D, stepped two-tone lighting, ink outline shader, flat anime colours, graphic speed lines, comic halftone texture, hybrid 2D 3D look",
+    "img_q": "cel shaded 3D anime render",
+    "wiki": "Cel shading",
+    "related": [
+      "3d_cgi",
+      "3d_anime",
+      "anime_cel_look"
+    ],
+    "tags": [
+      "3d",
+      "anime",
+      "hybrid"
+    ]
+  },
+  {
+    "id": "a6_motion_capture",
+    "en": "Motion Capture",
+    "zh": "动作捕捉",
+    "aliases": [
+      "mocap",
+      "performance capture"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Tracked body performance",
+    "era": "1980s-present",
+    "origin": "United States / Japan",
+    "def_zh": "用光学或惯性传感器记录真人关节运动，再把数据映射到数字角色骨骼上的技术，保留演员的重心与节奏但可替换外形。",
+    "def_en": "Recording a performer's joint movement with optical or inertial sensors and retargeting the data onto a digital skeleton, preserving real weight and timing while allowing the body to be replaced.",
+    "cues": [
+      "naturalistic weight shift",
+      "precise joint arcs",
+      "slightly digital skin",
+      "realistic timing",
+      "marker-clean motion",
+      "photoreal face blend"
+    ],
+    "refs": [
+      "Robert Zemeckis - The Polar Express (2004)",
+      "James Cameron - Avatar (2009)",
+      "Naughty Dog - The Last of Us Part II (2020)"
+    ],
+    "prompt": "motion capture animation, realistic body weight, precise joint arcs, digital character skin, natural timing, performance-driven movement, photoreal render",
+    "img_q": "motion capture studio performance",
+    "wiki": "Motion capture",
+    "related": [
+      "performance_capture",
+      "rotoscoping",
+      "3d_cgi"
+    ],
+    "tags": [
+      "capture",
+      "realism",
+      "pipeline"
+    ]
+  },
+  {
+    "id": "a6_performance_capture",
+    "en": "Performance Capture",
+    "zh": "表演捕捉",
+    "aliases": [
+      "facial performance capture",
+      "full performance capture"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Face plus body acting",
+    "era": "2000s-present",
+    "origin": "United States / New Zealand",
+    "def_zh": "在动作捕捉基础上同时记录面部微表情、眼神与手指，把演员完整表演转为CG角色，安迪·瑟金斯的咕噜是里程碑。",
+    "def_en": "An extension of motion capture that simultaneously records facial micro-expressions, eye lines and fingers, transferring a complete acting performance to a CG character; Andy Serkis's Gollum is the landmark.",
+    "cues": [
+      "micro-expression detail",
+      "wet eye highlights",
+      "subtle lip tension",
+      "skin pore displacement",
+      "coherent body-face timing",
+      "photoreal creature integration"
+    ],
+    "refs": [
+      "Peter Jackson - The Lord of the Rings: The Two Towers (2002)",
+      "Matt Reeves - Dawn of the Planet of the Apes (2014)",
+      "James Cameron - Avatar: The Way of Water (2022)"
+    ],
+    "prompt": "performance capture, detailed facial micro-expressions, wet eye highlights, subtle lip tension, photoreal creature skin, integrated live-action lighting, actor-driven animation",
+    "img_q": "performance capture facial animation",
+    "wiki": "Performance capture",
+    "related": [
+      "motion_capture",
+      "3d_cgi",
+      "hybrid_live_action"
+    ],
+    "tags": [
+      "facial",
+      "acting",
+      "photoreal"
+    ]
+  },
+  {
+    "id": "a6_2_5d_animation",
+    "en": "2.5D Animation",
+    "zh": "2.5D动画",
+    "aliases": [
+      "two-and-a-half D",
+      "parallax 2D",
+      "layered depth animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Layered flatness in depth",
+    "era": "1930s-present (digital 1990s-present)",
+    "origin": "United States / Japan / Europe",
+    "def_zh": "把平面画稿、照片或剪纸拆成多层，在虚拟摄影机中前后移动制造视差与景深，看似3D却仍是2D素材。",
+    "def_en": "Separating flat artwork, photos or cutouts into layers and moving them at different depths under a virtual camera to create parallax and volume; it reads as 3D while remaining 2D imagery.",
+    "cues": [
+      "multiplane parallax",
+      "flat layers at varying depth",
+      "soft depth-of-field",
+      "cutout edges catching light",
+      "slow dolly through scenery",
+      "painted backdrop planes"
+    ],
+    "refs": [
+      "Walt Disney - The Old Mill (1937)",
+      "Satoshi Kon - Millennium Actress (2001)",
+      "Eran Hilleli - Between Bears (2010)"
+    ],
+    "prompt": "2.5D animation, layered flat artwork, multiplane parallax, soft depth of field, slow camera dolly, painted background planes, cutout depth",
+    "img_q": "multiplane camera animation",
+    "wiki": "2.5D",
+    "related": [
+      "cutout_animation",
+      "motion_graphics",
+      "mixed_media_animation"
+    ],
+    "tags": [
+      "parallax",
+      "layers",
+      "depth"
+    ]
+  },
+  {
+    "id": "a6_vector_animation",
+    "en": "Vector Animation",
+    "zh": "矢量动画",
+    "aliases": [
+      "vector-based animation",
+      "SVG animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Mathematical shape motion",
+    "era": "1980s-present",
+    "origin": "United States / Europe",
+    "def_zh": "以贝塞尔曲线和填充路径描述图形、可无限缩放而不失真的动画，依赖补间与路径变形，是动态图形与UI动效的基础。",
+    "def_en": "Animation of graphics defined by Bézier curves and fill paths that scale without pixelation; motion comes from tweening and path deformation, forming the base of motion graphics and UI animation.",
+    "cues": [
+      "razor-clean bezier edges",
+      "infinite scalability",
+      "flat untextured fills",
+      "shape morphing",
+      "geometric precision",
+      "no grain or brush"
+    ],
+    "refs": [
+      "John Whitney - Catalog (1961) computer graphics",
+      "John Whitney - Permutations (1968)",
+      "Google - Material Design motion (2014)"
+    ],
+    "prompt": "vector animation, clean bezier shapes, flat untextured fills, shape morphing, geometric precision, scalable graphics, motion design",
+    "img_q": "vector graphics animation",
+    "wiki": "Vector graphics",
+    "related": [
+      "flash_animation",
+      "motion_graphics",
+      "lottie"
+    ],
+    "tags": [
+      "vector",
+      "clean",
+      "motion"
+    ]
+  },
+  {
+    "id": "a6_sprite_animation",
+    "en": "Sprite Animation",
+    "zh": "精灵图动画",
+    "aliases": [
+      "2D game sprite animation",
+      "bitmap sprite"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Game character frame sets",
+    "era": "1970s-present",
+    "origin": "United States / Japan",
+    "def_zh": "游戏里把角色每个动作预先画成一组小位图帧、按序切换的动画方式，从街机到独立游戏都靠它实现即时响应。",
+    "def_en": "A game technique storing each character action as a sequence of small bitmaps switched in order at runtime; from arcades to indies it delivers immediate, readable feedback.",
+    "cues": [
+      "low-resolution pixel grid",
+      "small frame counts",
+      "snappy loops",
+      "transparent background cutout",
+      "side-view orthographic view",
+      "limited colour palette"
+    ],
+    "refs": [
+      "Nintendo - Super Mario Bros. (1985)",
+      "Capcom - Street Fighter II (1991)",
+      "Studio MDHR - Cuphead (2017)"
+    ],
+    "prompt": "sprite animation, low-resolution bitmap frames, snappy loop, side-view game character, limited palette, transparent cutout, arcade pixel look",
+    "img_q": "sprite sheet animation game",
+    "wiki": "Sprite (computer graphics)",
+    "related": [
+      "pixel_animation",
+      "cutout_animation",
+      "video_game_animation"
+    ],
+    "tags": [
+      "game",
+      "bitmap",
+      "loop"
+    ]
+  },
+  {
+    "id": "a6_pixel_animation",
+    "en": "Pixel Animation",
+    "zh": "像素动画",
+    "aliases": [
+      "pixel art animation",
+      "dot animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Grid-level frame drawing",
+    "era": "1980s-present",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "在低分辨率像素网格上逐帧手绘、以单像素为单位控制轮廓与明暗的动画，色数受限、锯齿明显，带有8/16位机时代记忆。",
+    "def_en": "Frame-by-frame animation drawn on a low-resolution pixel grid with single-pixel control of contour and shading; restricted palettes and visible aliasing evoke 8- and 16-bit hardware.",
+    "cues": [
+      "visible square pixels",
+      "restricted palette",
+      "aliased diagonal edges",
+      "dithered gradients",
+      "chunky outlines",
+      "crisp no-antialiasing"
+    ],
+    "refs": [
+      "Namco - Pac-Man (1980)",
+      "Konami - Castlevania (1986)",
+      "Lucas Pope - Return of the Obra Dinn (2018)"
+    ],
+    "prompt": "pixel animation, low-resolution grid, visible square pixels, restricted palette, dithering, aliased edges, retro 16-bit game aesthetic",
+    "img_q": "pixel art animation sprite",
+    "wiki": "Pixel art",
+    "related": [
+      "sprite_animation",
+      "retro_anime",
+      "video_game_animation"
+    ],
+    "tags": [
+      "pixel",
+      "retro",
+      "game"
+    ]
+  },
+  {
+    "id": "a6_gif_animation",
+    "en": "GIF Animation",
+    "zh": "GIF循环动画",
+    "aliases": [
+      "animated GIF",
+      "GIF loop"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Short looping web clip",
+    "era": "1987-present",
+    "origin": "United States / Internet",
+    "def_zh": "以GIF格式存储的短循环动画，256色、无音轨、自动播放，成为网络迷因、反应图与像素小循环的通用载体。",
+    "def_en": "A short looping animation stored as a GIF file: 256 colours, no audio, autoplaying, which made it the universal carrier of internet memes, reaction images and tiny pixel loops.",
+    "cues": [
+      "seamless loop",
+      "256-colour banding",
+      "no sound",
+      "small square crop",
+      "abrupt restart",
+      "compressed dither noise"
+    ],
+    "refs": [
+      "CompuServe - GIF89a animation extension (1989)",
+      "Netscape Navigator 2.0 - animated GIF support (1995)",
+      "Giphy - reaction GIF culture (2013-)"
+    ],
+    "prompt": "animated GIF loop, 256 colour banding, seamless repeat, small crop, no audio, compressed dither noise, early web aesthetic",
+    "img_q": "animated GIF loop",
+    "wiki": "GIF",
+    "related": [
+      "web_animation",
+      "pixel_animation",
+      "sprite_animation"
+    ],
+    "tags": [
+      "web",
+      "loop",
+      "meme"
+    ]
+  },
+  {
+    "id": "a6_machinima",
+    "en": "Machinima",
+    "zh": "游戏引擎电影",
+    "aliases": [
+      "machine cinema",
+      "game-engine film"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Filmmaking inside game engines",
+    "era": "1996-present",
+    "origin": "United States / United Kingdom",
+    "def_zh": "用电子游戏引擎的实时画面、角色与镜头录制成的影片，低成本、可即兴，从《雷神之锤》短片到《光环》红蓝对战文化。",
+    "def_en": "Filmmaking performed inside a video game engine, recording its real-time characters and cameras; cheap, improvisational and born from Quake demos and Red vs. Blue.",
+    "cues": [
+      "game-engine polygon assets",
+      "flat realtime lighting",
+      "fixed avatar rigs",
+      "third-person camera",
+      "HUD remnants",
+      "low-poly environment"
+    ],
+    "refs": [
+      "Rooster Teeth - Red vs. Blue (2003)",
+      "Hugh Hancock - Ozymandias (1996)",
+      "Molotov Alva - Second Life documentary (2007)"
+    ],
+    "prompt": "machinima, video game engine footage, low-poly avatars, realtime flat lighting, third-person game camera, in-game environment, improvised virtual cinema",
+    "img_q": "machinima game engine film",
+    "wiki": "Machinima",
+    "related": [
+      "video_game_animation",
+      "3d_cgi",
+      "screenlife"
+    ],
+    "tags": [
+      "game",
+      "realtime",
+      "lowcost"
+    ]
+  },
+  {
+    "id": "a6_ai_animation",
+    "en": "AI Animation",
+    "zh": "AI动画",
+    "aliases": [
+      "generative animation",
+      "diffusion animation",
+      "text-to-video animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Model-driven frame synthesis",
+    "era": "2022-present",
+    "origin": "United States / China / Europe",
+    "def_zh": "用扩散模型或视频生成模型按文本、图像或姿态序列合成动画帧的技术，常出现帧间闪烁、细节游移与风格漂移，需要后期稳定。",
+    "def_en": "Synthesising animation frames with diffusion or video-generation models conditioned on text, images or pose sequences; characteristic artefacts include temporal flicker, morphing detail and style drift.",
+    "cues": [
+      "temporal flicker",
+      "melting details",
+      "shifting facial identity",
+      "over-smooth surfaces",
+      "dreamlike morphing",
+      "inconsistent line work"
+    ],
+    "refs": [
+      "Runway - Gen-2 (2023)",
+      "Stability AI - Stable Video Diffusion (2023)",
+      "Sora - OpenAI video model (2024)"
+    ],
+    "prompt": "AI generated animation, temporal flicker, melting details, dreamlike morphing, over-smooth surfaces, inconsistent linework, generative video artefacts",
+    "img_q": "AI generated animation frames",
+    "wiki": "Text-to-video model",
+    "related": [
+      "generative_animation",
+      "glitch_animation",
+      "3d_cgi"
+    ],
+    "tags": [
+      "ai",
+      "generative",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a6_mixed_media_animation",
+    "en": "Mixed-Media Animation",
+    "zh": "混合媒介动画",
+    "aliases": [
+      "mixed media animation",
+      "combined technique"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Animation techniques",
+    "sub": "Colliding materials per frame",
+    "era": "1920s-present",
+    "origin": "Europe / Canada / United States",
+    "def_zh": "在同一部动画里并用绘画、照片、实物、沙、布偶或CG等多种媒介，靠材质冲突制造拼贴与超现实层次。",
+    "def_en": "Combining drawing, photography, found objects, sand, puppets or CG within one film; the clash of materials produces collage logic, surreal layering and tactile contrast.",
+    "cues": [
+      "collaged photographic fragments",
+      "clashing textures",
+      "scale jumps between media",
+      "cut-paper over live plate",
+      "paint on fabric",
+      "deliberate seams"
+    ],
+    "refs": [
+      "Jan Švankmajer - Alice (1988)",
+      "The Brothers Quay - The Piano Tuner of Earthquakes (2005)",
+      "Don Hertzfeldt - It's Such a Beautiful Day (2012)"
+    ],
+    "prompt": "mixed media animation, collaged photo fragments, clashing textures, cut paper over live action, paint on fabric, surreal scale jumps, visible seams",
+    "img_q": "mixed media animation collage",
+    "wiki": "Mixed media",
+    "related": [
+      "collage_animation",
+      "cutout_animation",
+      "experimental_animation"
+    ],
+    "tags": [
+      "collage",
+      "texture",
+      "surreal"
+    ]
+  },
+  {
+    "id": "a6_shanghai_animation_film_studio",
+    "en": "Shanghai Animation Film Studio",
+    "zh": "上海美术电影制片厂",
+    "aliases": [
+      "SAFS",
+      "Shanghai meishu dianying zhipianchang"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Chinese ink-wash animation",
+    "era": "1957-present",
+    "origin": "China",
+    "def_zh": "1957年成立的中国国营动画基地，发明水墨动画、折纸与剪纸片，以《小蝌蚪找妈妈》《大闹天宫》建立「中国学派」。",
+    "def_en": "China's state animation studio founded in 1957, inventor of ink-wash animation, paper folding and cutout film; Little Tadpoles and Havoc in Heaven defined the 'Chinese School'.",
+    "cues": [
+      "ink-wash diffusion",
+      "Peking-opera mask colour",
+      "gongbi fine line",
+      "paper-cut lattice",
+      "negative white space",
+      "lacquer red and jade green"
+    ],
+    "refs": [
+      "Te Wei - Where Is Mama (1960)",
+      "Wan Laiming - Havoc in Heaven (1961-1964)",
+      "Hu Jinqing - The Calabash Brothers (1986)"
+    ],
+    "prompt": "Chinese ink-wash animation, diffusing brush strokes, Peking opera colours, gongbi linework, paper-cut lattice, white negative space, lacquer red jade green",
+    "img_q": "Shanghai Animation Film Studio Havoc in Heaven",
+    "wiki": "Shanghai Animation Film Studio",
+    "related": [
+      "chinese_donghua",
+      "ink_wash_animation",
+      "cutout_animation"
+    ],
+    "tags": [
+      "china",
+      "ink",
+      "studio"
+    ]
+  },
+  {
+    "id": "a6_chinese_donghua",
+    "en": "Chinese Donghua",
+    "zh": "中国动画 / 国漫",
+    "aliases": [
+      "guoman",
+      "donghua",
+      "Chinese animation"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Contemporary Chinese series",
+    "era": "2000s-present",
+    "origin": "China",
+    "def_zh": "当代中国动画产业的总称，网络平台推动3D玄幻、仙侠与2D国风并行，常用水墨、山水与武侠元素构建东方幻想。",
+    "def_en": "The contemporary Chinese animation industry, driven by streaming platforms; 3D xianxia and 2D guofeng series mix ink-wash, landscape painting and wuxia tropes into Eastern fantasy.",
+    "cues": [
+      "xianxia floating robes",
+      "ink-wash cloud layers",
+      "jade and cinnabar palette",
+      "elaborate hair ornaments",
+      "3D cel-look rendering",
+      "mountain-and-mist compositions"
+    ],
+    "refs": [
+      "Bilibili - Link Click (2021)",
+      "Tencent - The King's Avatar (2017)",
+      "Light Chaser Animation - White Snake (2019)"
+    ],
+    "prompt": "Chinese donghua, xianxia floating robes, ink-wash clouds, jade and cinnabar palette, ornate hairpins, 3D cel-look render, misty mountain composition",
+    "img_q": "Chinese donghua animation",
+    "wiki": "Chinese animation",
+    "related": [
+      "shanghai_animation_film_studio",
+      "3d_anime",
+      "wuxia"
+    ],
+    "tags": [
+      "china",
+      "streaming",
+      "fantasy"
+    ]
+  },
+  {
+    "id": "a6_korean_animation",
+    "en": "Korean Animation",
+    "zh": "韩国动画",
+    "aliases": [
+      "K-animation",
+      "Hanguk aeni"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Outsourcing hub turned auteur scene",
+    "era": "1960s-present",
+    "origin": "South Korea",
+    "def_zh": "韩国动画从1960年代起承接美日外包，积累精细上色与构图能力，21世纪出现《美丽密语》《首尔站》等作者动画与网络短篇。",
+    "def_en": "Korean animation grew from 1960s US-Japan outsourcing into a technically precise industry, later producing auteur features such as My Beautiful Girl, Mari and Seoul Station plus web shorts.",
+    "cues": [
+      "clean inbetweening",
+      "soft pastel backgrounds",
+      "urban Seoul skyline",
+      "restrained character acting",
+      "delicate line quality",
+      "melancholic daylight"
+    ],
+    "refs": [
+      "Lee Sung-gang - My Beautiful Girl, Mari (2002)",
+      "Yeon Sang-ho - The King of Pigs (2011)",
+      "Studio Mir - The Legend of Korra (2012-2014)"
+    ],
+    "prompt": "Korean animation, clean inbetweening, soft pastel backgrounds, Seoul cityscape, restrained acting, delicate linework, melancholic daylight, auteur 2D",
+    "img_q": "Korean animation film",
+    "wiki": "Korean animation",
+    "related": [
+      "japanese_anime",
+      "studio_mir",
+      "animation_outsourcing"
+    ],
+    "tags": [
+      "korea",
+      "auteur",
+      "outsourcing"
+    ]
+  },
+  {
+    "id": "a6_japanese_anime",
+    "en": "Japanese Anime",
+    "zh": "日本动画",
+    "aliases": [
+      "anime",
+      "Japanese animation"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "National 2D animation tradition",
+    "era": "1963-present",
+    "origin": "Japan",
+    "def_zh": "日本自1963年《铁臂阿童木》起的商业动画体系，以有限动画、强构图、角色优先与类型化叙事形成全球辨识度。",
+    "def_en": "Japan's commercial animation system since Astro Boy (1963), built on limited animation, bold composition, character-driven storytelling and genre conventions that became globally recognisable.",
+    "cues": [
+      "large expressive eyes",
+      "spiky hair silhouettes",
+      "speed lines",
+      "painted sky gradients",
+      "held dramatic poses",
+      "screentone shading"
+    ],
+    "refs": [
+      "Tezuka Osamu - Astro Boy (1963)",
+      "Tomino Yoshiyuki - Mobile Suit Gundam (1979)",
+      "Anno Hideaki - Neon Genesis Evangelion (1995)"
+    ],
+    "prompt": "Japanese anime, large expressive eyes, spiky hair, speed lines, painted sky gradients, dramatic held pose, screentone shading, 2D cel look",
+    "img_q": "Japanese anime cel",
+    "wiki": "Anime",
+    "related": [
+      "toei",
+      "ghibli",
+      "anime_cel_look"
+    ],
+    "tags": [
+      "japan",
+      "2d",
+      "genre"
+    ]
+  }
+]

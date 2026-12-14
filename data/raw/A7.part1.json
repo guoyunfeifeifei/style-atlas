@@ -1,0 +1,2215 @@
+[
+  {
+    "id": "game_pixel_art",
+    "en": "Pixel art",
+    "zh": "像素艺术",
+    "aliases": [
+      "pixel graphics",
+      "dot art"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Raster image-making",
+    "era": "1980s-present",
+    "origin": "Japan / United States / global",
+    "def_zh": "以手工放置的方形像素构建游戏图像的美术方式，1980年代随街机与家用机普及；核心是在固定低分辨率下用轮廓、抖动与有限色板传达形体，而非平滑渐变。",
+    "def_en": "Game imagery built from individually placed square pixels, standardised by 1980s arcade and console hardware; form is carried by silhouette, dithering and a fixed palette rather than smooth gradients.",
+    "cues": [
+      "visible square pixels",
+      "limited indexed palette",
+      "hand-placed checkerboard dithering",
+      "hard one-pixel outlines",
+      "integer-scaled sprites",
+      "no anti-aliasing"
+    ],
+    "refs": [
+      "Namco - Pac-Man (1980)",
+      "Capcom - Mega Man 2 (1988)"
+    ],
+    "prompt": "pixel art game scene, chunky square pixels, limited palette, dithered shading, crisp silhouettes, no anti-aliasing, retro 2D composition",
+    "img_q": "pixel art video game scene",
+    "wiki": "Pixel art",
+    "related": [
+      "game_8_bit_graphics",
+      "game_sprite_art",
+      "game_high_res_pixel_art"
+    ],
+    "tags": [
+      "retro",
+      "2D",
+      "raster"
+    ]
+  },
+  {
+    "id": "game_8_bit_graphics",
+    "en": "8-bit graphics",
+    "zh": "8位图形",
+    "aliases": [
+      "third-generation graphics",
+      "NES-style graphics"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Third-generation console look",
+    "era": "1983-1990",
+    "origin": "Japan / United States",
+    "def_zh": "任天堂红白机等第三代主机的图形规范：约256×240分辨率、瓦片地图、每精灵有限色数与同屏精灵上限，形成高对比、色块化的画面。",
+    "def_en": "The display idiom of third-generation consoles such as the NES: roughly 256x240 resolution, tile-based backgrounds, few colours per sprite and strict sprite limits, producing high-contrast blocky scenes.",
+    "cues": [
+      "256x240 raster",
+      "8x8 tile grid",
+      "four-colour sprites",
+      "flat black outlines",
+      "saturated primary palette",
+      "sprite flicker at sprite limit"
+    ],
+    "refs": [
+      "Nintendo - Super Mario Bros. (1985)",
+      "Konami - Castlevania (1986)"
+    ],
+    "prompt": "8-bit NES game graphics, 256x240 resolution, tile-based backgrounds, four-colour sprites, flat black outlines, saturated primary palette",
+    "img_q": "Nintendo Entertainment System game screenshot",
+    "wiki": "8-bit color",
+    "related": [
+      "game_pixel_art",
+      "game_16_bit_graphics"
+    ],
+    "tags": [
+      "retro",
+      "console",
+      "third-generation"
+    ]
+  },
+  {
+    "id": "game_16_bit_graphics",
+    "en": "16-bit graphics",
+    "zh": "16位图形",
+    "aliases": [
+      "fourth-generation graphics",
+      "SNES and Genesis style"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Fourth-generation console look",
+    "era": "1988-1996",
+    "origin": "Japan / United States",
+    "def_zh": "超级任天堂与世嘉MD时代的画面规范：320×224级分辨率、更大色板、多层视差滚动与缩放旋转特效，像素密度和色彩层次明显高于8位。",
+    "def_en": "The look of fourth-generation consoles such as the SNES and Mega Drive: 320x224-class resolution, larger palettes, multi-layer parallax and scaling or rotation effects, with denser pixels and richer colour than 8-bit.",
+    "cues": [
+      "320x224 raster",
+      "multi-layer parallax",
+      "16-colour-plus sprites",
+      "gradient sky bands",
+      "Mode 7 ground planes",
+      "thick shading clusters"
+    ],
+    "refs": [
+      "Sega - Sonic the Hedgehog (1991)",
+      "Nintendo - Super Mario World (1990)"
+    ],
+    "prompt": "16-bit SNES game graphics, 320x224, layered parallax backgrounds, rich colour palette, chunky shaded sprites, Mode 7 horizon",
+    "img_q": "16-bit console game screenshot",
+    "wiki": "Fourth generation of video game consoles",
+    "related": [
+      "game_8_bit_graphics",
+      "game_32_bit_graphics",
+      "game_mode_7"
+    ],
+    "tags": [
+      "retro",
+      "console",
+      "fourth-generation"
+    ]
+  },
+  {
+    "id": "game_32_bit_graphics",
+    "en": "32-bit graphics",
+    "zh": "32位图形",
+    "aliases": [
+      "fifth-generation graphics",
+      "CD-era polygons"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Fifth-generation console look",
+    "era": "1994-2001",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "PlayStation与世嘉土星时代的早期3D外观：低面数带贴图多边形、240p输出、浓雾遮挡、CD画质的全动态影像与预渲染背景。",
+    "def_en": "Early 3D look of the PlayStation and Saturn era: low-polygon textured meshes at 240p, heavy distance fog, CD-quality full-motion video and pre-rendered backdrops.",
+    "cues": [
+      "low-poly textured meshes",
+      "240p output",
+      "heavy distance fog",
+      "dithered colour bands",
+      "pre-rendered backgrounds",
+      "compressed FMV grain"
+    ],
+    "refs": [
+      "Square - Final Fantasy VII (1997)",
+      "Sega - Nights into Dreams (1996)"
+    ],
+    "prompt": "32-bit PlayStation era graphics, low-poly textured models, 240p, heavy fog, dithered gradients, pre-rendered background, CD-era grain",
+    "img_q": "PlayStation 1 game screenshot",
+    "wiki": "Fifth generation of video game consoles",
+    "related": [
+      "game_ps1_low_poly",
+      "game_pre_rendered_3d",
+      "game_fmv_game"
+    ],
+    "tags": [
+      "retro",
+      "console",
+      "fifth-generation"
+    ]
+  },
+  {
+    "id": "game_high_res_pixel_art",
+    "en": "High-res pixel art",
+    "zh": "高清像素艺术",
+    "aliases": [
+      "modern pixel art",
+      "hi-bit pixel art"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Contemporary pixel rendering",
+    "era": "2010s-present",
+    "origin": "Global",
+    "def_zh": "在现代高分辨率屏幕上创作、但保留像素颗粒的当代像素美术：更大画布、亚像素动画、动态光效与手绘法线贴图，避免单纯放大旧素材。",
+    "def_en": "Contemporary pixel art authored for high-resolution displays while keeping visible pixels: larger canvases, sub-pixel animation, dynamic lighting and hand-painted normal maps instead of upscaled legacy assets.",
+    "cues": [
+      "fine pixel grid at 1080p",
+      "sub-pixel animation",
+      "dynamic 2D lights",
+      "hand-authored normal maps",
+      "rich ramps beyond indexed colour",
+      "particle pixel sparks"
+    ],
+    "refs": [
+      "ConcernedApe - Stardew Valley (2016)",
+      "Motion Twin - Dead Cells (2018)"
+    ],
+    "prompt": "high resolution pixel art game, fine pixel grid, sub-pixel animation, dynamic 2D lighting, painterly colour ramps, crisp particles",
+    "img_q": "modern pixel art game screenshot",
+    "wiki": "Pixel art",
+    "related": [
+      "game_pixel_art",
+      "game_sprite_art"
+    ],
+    "tags": [
+      "modern",
+      "2D",
+      "raster"
+    ]
+  },
+  {
+    "id": "game_sprite_art",
+    "en": "Sprite art",
+    "zh": "精灵图艺术",
+    "aliases": [
+      "2D character sprites",
+      "sprite sheet art"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Rendering and art direction",
+    "sub": "Animated 2D bitmaps",
+    "era": "1970s-present",
+    "origin": "United States / Japan",
+    "def_zh": "把角色或物体绘制成独立位图并按帧序列播放的技术与美术；强调剪影识别、逐帧夸张动作和与背景分离的描边，可叠加缩放旋转。",
+    "def_en": "The craft of drawing characters and objects as separate bitmaps played back as frame sequences; it prizes silhouette recognition, exaggerated frame-by-frame motion and edge separation from the background.",
+    "cues": [
+      "frame-by-frame pose changes",
+      "strong character silhouette",
+      "outline separating sprite from stage",
+      "smear frames on fast attacks",
+      "pivot-aligned limbs",
+      "palette-swapped variants"
+    ],
+    "refs": [
+      "SNK - Metal Slug (1996)",
+      "Vanillaware - Odin Sphere (2007)"
+    ],
+    "prompt": "2D sprite art game, hand-animated character frames, bold silhouette, expressive attack smear, clean outline, layered side-view stage",
+    "img_q": "2D sprite animation game",
+    "wiki": "Sprite (computer graphics)",
+    "related": [
+      "game_pixel_art",
+      "game_side_scrolling_view"
+    ],
+    "tags": [
+      "2D",
+      "animation",
+      "character"
+    ]
+  },
+  {
+    "id": "game_voxel_art",
+    "en": "Voxel art",
+    "zh": "体素艺术",
+    "aliases": [
+      "voxel graphics",
+      "cube-based rendering"
+    ],
+    "domain": "game",
+    "kind": "render",
+    "category": "Rendering and art direction",
+    "sub": "Volumetric cube rendering",
+    "era": "1990s-present",
+    "origin": "United States / Sweden / global",
+    "def_zh": "以三维网格上的小立方体（体素）堆积成形体的渲染与美术方式；表面呈阶梯状块面，可逐块破坏，光照按方块法线硬化。",
+    "def_en": "Rendering and modelling with small cubes on a 3D grid; surfaces become stepped block faces that can be destroyed cell by cell, with lighting hardened along cube normals.",
+    "cues": [
+      "uniform cube grid",
+      "stepped diagonal edges",
+      "per-block colour variation",
+      "blocky ambient occlusion",
+      "destructible holes",
+      "no smooth curvature"
+    ],
+    "refs": [
+      "Mojang - Minecraft (2011)",
+      "FromSoftware - 3D Dot Game Heroes (2009)"
+    ],
+    "prompt": "voxel art game world, cube grid terrain, stepped edges, per-block colour variation, blocky shadows, destructible voxel structures",
+    "img_q": "voxel art game world",
+    "wiki": "Voxel",
+    "related": [
+      "game_low_poly_art",
+      "game_diorama_aesthetic"
+    ],
+    "tags": [
+      "3D",
+      "cubes",
+      "sandbox"
+    ]
+  },
+  {
+    "id": "game_low_poly_art",
+    "en": "Low-poly art",
+    "zh": "低多边形艺术",
+    "aliases": [
+      "low-poly",
+      "faceted 3D"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Reduced polygon modelling",
+    "era": "1990s-present",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "有意使用少量多边形与平面法线构成形体的3D美术，既源于1990年代硬件限制，也成为当代独立游戏主动选择的几何极简风格。",
+    "def_en": "3D art built from deliberately few polygons and flat-shaded facets, originating in 1990s hardware limits and later adopted by indie games as a conscious geometric minimalism.",
+    "cues": [
+      "large triangular facets",
+      "visible hard edges",
+      "flat per-face lighting",
+      "angular silhouettes",
+      "sparse texture detail",
+      "bold vertex colours"
+    ],
+    "refs": [
+      "Nintendo - Star Fox (1993)",
+      "Sega - Virtua Fighter (1993)"
+    ],
+    "prompt": "low-poly 3D game art, large triangular facets, flat shading, angular silhouettes, bold vertex colours, minimalist geometry",
+    "img_q": "low poly 3D game art",
+    "wiki": "Low poly",
+    "related": [
+      "game_ps1_low_poly",
+      "game_flat_shading"
+    ],
+    "tags": [
+      "3D",
+      "minimal",
+      "geometry"
+    ]
+  },
+  {
+    "id": "game_ps1_low_poly",
+    "en": "PS1 low-poly",
+    "zh": "PS1低多边形",
+    "aliases": [
+      "PlayStation 1 aesthetic",
+      "PSX style"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Fifth-generation 3D artifacts",
+    "era": "1994-2001",
+    "origin": "Japan / Europe / United States",
+    "def_zh": "刻意保留初代PlayStation硬件缺陷的视觉风格：顶点抖动、仿射贴图扭曲、15位色抖动、浓雾与低分辨率纹理，常被独立恐怖游戏复兴。",
+    "def_en": "A style that preserves original PlayStation artefacts: vertex snapping, affine texture warping, 15-bit colour dithering, dense fog and tiny textures, revived by contemporary indie horror.",
+    "cues": [
+      "vertex jitter",
+      "affine texture swim",
+      "15-bit dithered gradients",
+      "very low-resolution textures",
+      "dense fog clipping",
+      "240p pixel crawl"
+    ],
+    "refs": [
+      "FromSoftware - King's Field (1994)",
+      "Konami - Silent Hill (1999)"
+    ],
+    "prompt": "PS1 low-poly horror game, vertex jitter, warped affine textures, 15-bit dithering, dense fog, 240p, grimy low-resolution surfaces",
+    "img_q": "PlayStation 1 low poly game screenshot",
+    "wiki": "PlayStation (console)",
+    "related": [
+      "game_32_bit_graphics",
+      "game_psx_horror"
+    ],
+    "tags": [
+      "retro",
+      "3D",
+      "horror"
+    ]
+  },
+  {
+    "id": "game_n64_low_poly",
+    "en": "N64 low-poly",
+    "zh": "N64低多边形",
+    "aliases": [
+      "Nintendo 64 aesthetic",
+      "fifth-generation console 3D"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Cartridge-era 3D look",
+    "era": "1996-2002",
+    "origin": "Japan / United States / United Kingdom",
+    "def_zh": "任天堂64的典型3D外观：圆润但面数极低的多边形、三线性过滤造成的模糊贴图、抗锯齿柔边、浓雾与无光盘流送的小型封闭关卡。",
+    "def_en": "The characteristic Nintendo 64 look: rounded but very low-polygon meshes, blurry trilinear-filtered textures, anti-aliased soft edges, heavy fog and small cartridge-sized levels.",
+    "cues": [
+      "rounded low-poly meshes",
+      "blurry filtered textures",
+      "soft anti-aliased edges",
+      "heavy coloured fog",
+      "simple vertex lighting",
+      "small enclosed arenas"
+    ],
+    "refs": [
+      "Nintendo - Super Mario 64 (1996)",
+      "Rare - GoldenEye 007 (1997)"
+    ],
+    "prompt": "N64 era 3D game, rounded low-poly models, blurry filtered textures, soft anti-aliasing, coloured fog, simple vertex lighting",
+    "img_q": "Nintendo 64 game screenshot",
+    "wiki": "Nintendo 64",
+    "related": [
+      "game_low_poly_art",
+      "game_gouraud_shading"
+    ],
+    "tags": [
+      "retro",
+      "3D",
+      "console"
+    ]
+  },
+  {
+    "id": "game_cel_shading",
+    "en": "Cel shading",
+    "zh": "卡通渲染",
+    "aliases": [
+      "toon shading",
+      "cartoon shading"
+    ],
+    "domain": "game",
+    "kind": "render",
+    "category": "Rendering and art direction",
+    "sub": "Banded non-photoreal shading",
+    "era": "1990s-present",
+    "origin": "Japan / United States",
+    "def_zh": "把连续光照量化为两到三段硬边色带的实时渲染，常配反向外扩描边，使3D模型呈现手绘赛璐璐动画的平面感。",
+    "def_en": "Real-time rendering that quantises continuous lighting into two or three hard-edged colour bands, usually with inverted-hull outlines, giving 3D models the flat look of cel animation.",
+    "cues": [
+      "two-tone shadow terminator",
+      "black inverted-hull outline",
+      "flat untextured fills",
+      "hard specular dot",
+      "minimal gradient on skin",
+      "graphic colour separation"
+    ],
+    "refs": [
+      "Sega - Jet Set Radio (2000)",
+      "CyberConnect2 - Naruto: Ultimate Ninja (2003)"
+    ],
+    "prompt": "cel shaded 3D game, hard two-tone lighting, black outline, flat colour fills, anime character, graphic shadows",
+    "img_q": "cel shaded video game screenshot",
+    "wiki": "Cel shading",
+    "related": [
+      "game_toon_shading",
+      "game_anime_game_art"
+    ],
+    "tags": [
+      "3D",
+      "anime",
+      "non-photoreal"
+    ]
+  },
+  {
+    "id": "game_toon_shading",
+    "en": "Toon shading",
+    "zh": "卡通着色",
+    "aliases": [
+      "stylised ramp shading"
+    ],
+    "domain": "game",
+    "kind": "render",
+    "category": "Rendering and art direction",
+    "sub": "Stylised lighting ramp",
+    "era": "2000s-present",
+    "origin": "Japan / United States",
+    "def_zh": "用可控明暗渐变带与夸张边缘光模拟插画体积的渲染方式，比赛璐璐着色更柔和，允许连续渐变和彩色阴影，不强制描边。",
+    "def_en": "A rendering approach that uses controlled lighting ramps and exaggerated rim light to imitate illustration volume; softer than cel shading, it allows gradients and coloured shadows without requiring outlines.",
+    "cues": [
+      "custom lighting ramp texture",
+      "broad soft terminator",
+      "coloured bounce shadows",
+      "strong rim light",
+      "painterly specular bloom",
+      "optional thin outline"
+    ],
+    "refs": [
+      "Nintendo - The Legend of Zelda: The Wind Waker (2002)",
+      "Arc System Works - Guilty Gear Xrd (2014)"
+    ],
+    "prompt": "toon shaded game, custom lighting ramp, soft banded shadows, strong rim light, stylised colour, illustrative 3D character",
+    "img_q": "toon shaded game screenshot",
+    "wiki": "Cel shading",
+    "related": [
+      "game_cel_shading",
+      "game_stylised_pbr"
+    ],
+    "tags": [
+      "3D",
+      "stylised",
+      "lighting"
+    ]
+  },
+  {
+    "id": "game_anime_game_art",
+    "en": "Anime game art",
+    "zh": "日式动画游戏美术",
+    "aliases": [
+      "anime aesthetic",
+      "Japanese animation style"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Anime character-led look",
+    "era": "1990s-present",
+    "origin": "Japan",
+    "def_zh": "以日本电视动画的造型语言组织游戏画面：大眼睛角色、发型块面、速度线、集中线与高饱和渐变，2D与3D均按动画摄影逻辑处理。",
+    "def_en": "Game art organised around Japanese TV-animation language: large-eyed characters, clumped hair shapes, speed lines, focus lines and saturated gradients, with 2D and 3D both composed like animation photography.",
+    "cues": [
+      "large simplified eyes",
+      "clumped glossy hair",
+      "speed and focus lines",
+      "saturated sky gradients",
+      "sparkle overlays",
+      "dramatic pose framing"
+    ],
+    "refs": [
+      "Bandai Namco - Tales of Arise (2021)",
+      "miHoYo - Genshin Impact (2020)"
+    ],
+    "prompt": "anime game art, large-eyed character, clumped hair, speed lines, saturated sky gradient, sparkle overlay, dramatic anime composition",
+    "img_q": "anime style video game screenshot",
+    "wiki": "Anime",
+    "related": [
+      "game_cel_shading",
+      "game_toon_shading"
+    ],
+    "tags": [
+      "anime",
+      "character",
+      "Japan"
+    ]
+  },
+  {
+    "id": "game_realistic_game_graphics",
+    "en": "Realistic game graphics",
+    "zh": "写实游戏画面",
+    "aliases": [
+      "realistic art direction"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Naturalistic representation",
+    "era": "2000s-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "按现实比例、材质与光照组织画面的主流3A美术方向，强调可信的解剖、磨损与大气透视，但仍经过电影化调色与构图夸张。",
+    "def_en": "The mainstream AAA direction that models plausible proportions, materials and lighting, prizing believable anatomy, wear and aerial perspective while still applying cinematic grading and composition.",
+    "cues": [
+      "human anatomical proportion",
+      "physically plausible materials",
+      "cinematic colour grading",
+      "aerial perspective haze",
+      "lens dirt and bloom",
+      "muted natural palette"
+    ],
+    "refs": [
+      "Rockstar - Grand Theft Auto V (2013)",
+      "Naughty Dog - The Last of Us Part II (2020)"
+    ],
+    "prompt": "realistic AAA game scene, natural human proportions, worn materials, cinematic grading, atmospheric haze, soft daylight, detailed environment",
+    "img_q": "realistic video game screenshot",
+    "wiki": "Realism (arts)",
+    "related": [
+      "game_photorealistic_rendering",
+      "game_physically_based_rendering"
+    ],
+    "tags": [
+      "3D",
+      "AAA",
+      "naturalism"
+    ]
+  },
+  {
+    "id": "game_photorealistic_rendering",
+    "en": "Photorealistic rendering",
+    "zh": "照片级真实渲染",
+    "aliases": [
+      "photoreal game art"
+    ],
+    "domain": "game",
+    "kind": "render",
+    "category": "Rendering and art direction",
+    "sub": "Camera-matched realism",
+    "era": "2010s-present",
+    "origin": "Europe / United States",
+    "def_zh": "以照片扫描、摄影测量、光谱级材质与物理光照逼近实拍影像的游戏渲染，追求镜头缺陷、皮肤次表面散射与真实曝光。",
+    "def_en": "Game rendering that approaches live-action footage through photogrammetry, scanned materials and physical light transport, reproducing lens defects, subsurface skin scattering and real exposure.",
+    "cues": [
+      "photogrammetry surface detail",
+      "subsurface skin scattering",
+      "anamorphic lens flares",
+      "film-like highlight rolloff",
+      "scanned fabric weave",
+      "shallow depth of field"
+    ],
+    "refs": [
+      "Quantic Dream - Detroit: Become Human (2018)",
+      "Ninja Theory - Senua’s Saga: Hellblade II (2024)"
+    ],
+    "prompt": "photorealistic game render, scanned materials, subsurface skin, anamorphic flare, shallow depth of field, filmic highlight rolloff, real exposure",
+    "img_q": "photorealistic video game character",
+    "wiki": "Photorealism",
+    "related": [
+      "game_realistic_game_graphics",
+      "game_path_tracing"
+    ],
+    "tags": [
+      "3D",
+      "AAA",
+      "realism"
+    ]
+  },
+  {
+    "id": "game_physically_based_rendering",
+    "en": "Physically based rendering",
+    "zh": "基于物理的渲染",
+    "aliases": [
+      "PBR",
+      "PBR materials"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Rendering and art direction",
+    "sub": "Energy-conserving materials",
+    "era": "2010s-present",
+    "origin": "United States / Europe",
+    "def_zh": "以反照率、粗糙度、金属度与法线等参数化材质，并按能量守恒与微表面理论计算反射的实时渲染管线，使金属、漆面与布料在同一光照下可信。",
+    "def_en": "A real-time pipeline that describes surfaces by albedo, roughness, metalness and normal maps and computes reflection with energy conservation and microfacet theory, so metal, lacquer and cloth respond plausibly to one light rig.",
+    "cues": [
+      "consistent specular highlights",
+      "metalness-driven reflections",
+      "roughness breakup",
+      "energy-conserving shadows",
+      "uniform material response",
+      "subtle Fresnel edges"
+    ],
+    "refs": [
+      "DICE - Battlefield 3 (2011)",
+      "Epic Games - Unreal Engine 4 (2014)"
+    ],
+    "prompt": "physically based rendering game, metalness roughness materials, consistent highlights, Fresnel edges, energy conserving light, realistic surfaces",
+    "img_q": "PBR material rendering game",
+    "wiki": "Physically based rendering",
+    "related": [
+      "game_photorealistic_rendering",
+      "game_stylised_pbr"
+    ],
+    "tags": [
+      "3D",
+      "materials",
+      "pipeline"
+    ]
+  },
+  {
+    "id": "game_stylised_pbr",
+    "en": "Stylised PBR",
+    "zh": "风格化PBR",
+    "aliases": [
+      "stylized PBR",
+      "hand-tuned PBR"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Exaggerated material realism",
+    "era": "2010s-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "保留PBR光照可信度、却放大比例、色相与材质对比的美术方向；用干净的大色块和手调粗糙度替代照片纹理，兼顾统一光照与卡通造型。",
+    "def_en": "An art direction that keeps PBR light response but exaggerates proportion, hue and material contrast, replacing photo textures with clean colour blocks and hand-tuned roughness so cartoon forms still sit in one coherent light rig.",
+    "cues": [
+      "clean saturated albedo",
+      "exaggerated silhouette proportion",
+      "hand-painted roughness breakup",
+      "broad stylised highlights",
+      "unified outdoor light rig",
+      "minimal grime texture"
+    ],
+    "refs": [
+      "Blizzard - Overwatch (2016)",
+      "Rare - Sea of Thieves (2018)"
+    ],
+    "prompt": "stylised PBR game art, clean saturated colours, exaggerated proportions, hand-tuned roughness, broad highlights, unified lighting, painterly material breakup",
+    "img_q": "stylized PBR game screenshot",
+    "wiki": "Physically based rendering",
+    "related": [
+      "game_physically_based_rendering",
+      "game_toon_shading"
+    ],
+    "tags": [
+      "3D",
+      "stylised",
+      "materials"
+    ]
+  },
+  {
+    "id": "game_hand_painted_textures",
+    "en": "Hand-painted textures",
+    "zh": "手绘贴图",
+    "aliases": [
+      "painted diffuse maps",
+      "hand-painted 3D"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Rendering and art direction",
+    "sub": "Painted surface maps",
+    "era": "2000s-present",
+    "origin": "United States / Europe / China",
+    "def_zh": "美术直接在UV贴图上绘制颜色、明暗与边缘高光，把光照信息烘进漫反射，使低面数模型呈现插画式细节，常见于MMO与移动端。",
+    "def_en": "Artists paint colour, shading and edge highlights directly into UV diffuse maps, baking lighting information into the texture so low-polygon models read as illustration, common in MMOs and mobile games.",
+    "cues": [
+      "painted-in shadows",
+      "bright rim strokes on edges",
+      "visible brush dabs in texture",
+      "stylised rock and cloth folds",
+      "saturated local colour",
+      "low geometric detail"
+    ],
+    "refs": [
+      "Blizzard - World of Warcraft (2004)",
+      "Supergiant Games - Bastion (2011)"
+    ],
+    "prompt": "hand-painted game textures, painted shadows, brushy edge highlights, stylised folds, saturated local colour, low-poly world",
+    "img_q": "hand painted game texture world",
+    "wiki": "Texture mapping",
+    "related": [
+      "game_painterly_game_art",
+      "game_stylised_pbr"
+    ],
+    "tags": [
+      "3D",
+      "texture",
+      "illustration"
+    ]
+  },
+  {
+    "id": "game_painterly_game_art",
+    "en": "Painterly game art",
+    "zh": "绘画式游戏美术",
+    "aliases": [
+      "painterly rendering",
+      "brushwork game art"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Brushstroke surfaces",
+    "era": "2000s-present",
+    "origin": "United States / Europe",
+    "def_zh": "让整个画面呈现可见笔触与颜料厚度的游戏美术，通过手绘背景、笔刷化贴图或后处理把3D场景统一为油画或丙烯质感。",
+    "def_en": "Game art in which the whole frame shows visible brushwork and paint body, unifying 3D scenes into oil or acrylic texture through painted backdrops, brush-filtered textures or post-process strokes.",
+    "cues": [
+      "visible directional brushstrokes",
+      "thick impasto highlights",
+      "soft blended edges",
+      "canvas or paper grain",
+      "limited painter palette",
+      "background painted as one plane"
+    ],
+    "refs": [
+      "Supergiant Games - Hades (2020)",
+      "Moon Studios - Ori and the Blind Forest (2015)"
+    ],
+    "prompt": "painterly game art, visible brushstrokes, impasto highlights, soft blended edges, canvas grain, limited palette, illustrated 3D world",
+    "img_q": "painterly video game art",
+    "wiki": "Painterly",
+    "related": [
+      "game_hand_painted_textures",
+      "game_watercolour_game_art"
+    ],
+    "tags": [
+      "painting",
+      "stylised",
+      "illustration"
+    ]
+  },
+  {
+    "id": "game_watercolour_game_art",
+    "en": "Watercolour game art",
+    "zh": "水彩游戏美术",
+    "aliases": [
+      "watercolor aesthetic"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Wash-based illustration",
+    "era": "2010s-present",
+    "origin": "Europe / United States",
+    "def_zh": "模拟水彩透明叠色、纸纹吸色与边缘沉积的游戏美术，形体靠淡彩晕染而非硬边，常用于抒情、童话与低冲突题材。",
+    "def_en": "Game art simulating transparent watercolour washes, paper absorption and pigment settling at edges; forms emerge through soft staining rather than hard contour, suited to lyrical or storybook subjects.",
+    "cues": [
+      "transparent overlapping washes",
+      "paper grain bleed",
+      "dark pigment edge drying",
+      "soft blooming silhouettes",
+      "pastel granulation",
+      "white paper negative space"
+    ],
+    "refs": [
+      "Nomada Studio - GRIS (2018)",
+      "Ubisoft - Child of Light (2014)"
+    ],
+    "prompt": "watercolour game art, transparent washes, paper grain, pigment edge bleed, soft pastel bloom, white negative space, storybook illustration",
+    "img_q": "watercolor video game art",
+    "wiki": "Watercolor painting",
+    "related": [
+      "game_painterly_game_art",
+      "game_storybook_illustration"
+    ],
+    "tags": [
+      "painting",
+      "soft",
+      "storybook"
+    ]
+  },
+  {
+    "id": "game_ink_wash_game_art",
+    "en": "Ink wash game art",
+    "zh": "水墨游戏美术",
+    "aliases": [
+      "sumi-e style",
+      "shuimo"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "East Asian brush monochrome",
+    "era": "2000s-present",
+    "origin": "Japan / China / United States",
+    "def_zh": "借中国水墨与日本墨绘语言的游戏美术：单色墨阶、飞白笔锋、大量留白与晕染边界，用极简笔触暗示山石、云雾与动作。",
+    "def_en": "Game art drawing on Chinese ink wash and Japanese sumi-e: monochrome ink values, dry flying-white brush edges, large empty areas and bleeding boundaries, suggesting rock, mist and motion with minimal strokes.",
+    "cues": [
+      "monochrome ink values",
+      "dry brush flying-white streaks",
+      "large negative space",
+      "bleeding wet edges",
+      "calligraphic contour",
+      "paper fibre texture"
+    ],
+    "refs": [
+      "Capcom - Okami (2006)",
+      "Sucker Punch - Ghost of Tsushima (2020)"
+    ],
+    "prompt": "ink wash game art, sumi-e brushwork, monochrome ink values, flying white dry brush, vast negative space, calligraphic landscape",
+    "img_q": "ink wash painting video game",
+    "wiki": "Ink wash painting",
+    "related": [
+      "game_watercolour_game_art",
+      "game_ukiyo_e_game_art"
+    ],
+    "tags": [
+      "ink",
+      "East Asia",
+      "minimal"
+    ]
+  },
+  {
+    "id": "game_papercraft_aesthetic",
+    "en": "Papercraft aesthetic",
+    "zh": "纸艺美学",
+    "aliases": [
+      "papercraft look",
+      "cut-paper style"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Rendering and art direction",
+    "sub": "Cut and folded paper",
+    "era": "2010s-present",
+    "origin": "United Kingdom / Japan / United States",
+    "def_zh": "用纸张、卡纸与折痕模拟游戏世界的视觉风格：可见裁切边、层叠投影、印刷网点与折线，材质哑光且带纤维。",
+    "def_en": "A game look built from paper, card and folds: visible cut edges, layered drop shadows, halftone printing and crease lines, with matte fibrous surfaces.",
+    "cues": [
+      "visible cut-paper edges",
+      "layered card shadow",
+      "fold crease lines",
+      "matte fibrous surface",
+      "printed halftone dots",
+      "flat pastel paper stock"
+    ],
+    "refs": [
+      "Media Molecule - Tearaway (2013)",
+      "State of Play - Lumino City (2014)"
+    ],
+    "prompt": "papercraft game world, cut paper layers, fold creases, matte card texture, halftone print, soft layered shadows, handmade diorama",
+    "img_q": "papercraft video game world",
+    "wiki": "Paper craft",
+    "related": [
+      "game_diorama_aesthetic",
+      "game_storybook_illustration"
+    ],
+    "tags": [
+      "craft",
+      "paper",
+      "handmade"
+    ]
+  },
+  {
+    "id": "game_claymation_aesthetic",
+    "en": "Claymation aesthetic",
+    "zh": "黏土动画美学",
+    "aliases": [
+      "clay look",
+      "plasticine style"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Rendering and art direction",
+    "sub": "Stop-motion clay",
+    "era": "1990s-present",
+    "origin": "United States / United Kingdom",
+    "def_zh": "模仿橡皮泥定格动画的游戏美术：指纹与工具压痕、微微融化的边缘、逐帧跳动的动作和柔和棚拍灯光。",
+    "def_en": "Game art imitating plasticine stop-motion: fingerprint and tool marks, slightly slumped edges, frame-stepped motion and soft studio lighting.",
+    "cues": [
+      "fingerprint surface dents",
+      "rounded slumped edges",
+      "frame-stepped animation",
+      "soft warm key light",
+      "visible seam lines",
+      "slightly glossy clay sheen"
+    ],
+    "refs": [
+      "Interplay - ClayFighter (1993)",
+      "Pencil Test Studios - Armikrog (2015)"
+    ],
+    "prompt": "claymation game art, plasticine characters, fingerprint texture, rounded edges, stop-motion stepping, warm studio light, handmade set",
+    "img_q": "claymation video game",
+    "wiki": "Claymation",
+    "related": [
+      "game_diorama_aesthetic",
+      "game_miniature_tilt_shift"
+    ],
+    "tags": [
+      "craft",
+      "clay",
+      "stop-motion"
+    ]
+  },
+  {
+    "id": "game_diorama_aesthetic",
+    "en": "Diorama aesthetic",
+    "zh": "微缩立体模型美学",
+    "aliases": [
+      "diorama look",
+      "tabletop miniature world"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Rendering and art direction",
+    "sub": "Boxed miniature scene",
+    "era": "2010s-present",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "把关卡呈现为可俯视的封闭微缩模型：可见底座与切边、按比例缩小的植被和建筑、移轴景深，像桌面沙盘而非开放世界。",
+    "def_en": "Levels presented as enclosed tabletop miniatures: visible plinth and cut edges, scaled-down vegetation and buildings, and tilt-shift depth of field, reading as a model set rather than an open world.",
+    "cues": [
+      "visible model base",
+      "scaled miniature buildings",
+      "tilt-shift blur",
+      "enclosed box framing",
+      "crafted terrain layers",
+      "soft overhead key light"
+    ],
+    "refs": [
+      "Nintendo - Captain Toad: Treasure Tracker (2014)",
+      "Nintendo - The Legend of Zelda: Link's Awakening (2019)"
+    ],
+    "prompt": "diorama game world, miniature set on a base, tilt-shift depth of field, crafted terrain, enclosed box composition, soft overhead light",
+    "img_q": "diorama video game level",
+    "wiki": "Diorama",
+    "related": [
+      "game_miniature_tilt_shift",
+      "game_papercraft_aesthetic"
+    ],
+    "tags": [
+      "miniature",
+      "3D",
+      "craft"
+    ]
+  },
+  {
+    "id": "game_miniature_tilt_shift",
+    "en": "Miniature tilt-shift",
+    "zh": "微缩移轴",
+    "aliases": [
+      "tilt-shift look",
+      "toy-town effect"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Rendering and art direction",
+    "sub": "Optical scale illusion",
+    "era": "2000s-present",
+    "origin": "Japan / United States",
+    "def_zh": "用移轴镜头的极浅景深与高饱和、高对比处理，把正常尺度场景伪装成玩具模型的摄影式效果，常见于城市建造与战略游戏。",
+    "def_en": "A photographic effect using tilt-shift shallow focus with high saturation and contrast to make full-scale scenes read as toy models, common in city builders and strategy games.",
+    "cues": [
+      "narrow band of sharp focus",
+      "strong foreground and background blur",
+      "top-down oblique angle",
+      "hyper-saturated colours",
+      "tiny-looking vehicles",
+      "bright miniature lighting"
+    ],
+    "refs": [
+      "Maxis - SimCity 4 (2003)",
+      "Colossal Order - Cities: Skylines (2015)"
+    ],
+    "prompt": "tilt-shift miniature city, narrow focus band, blurred foreground and background, top-down angle, saturated colours, toy-scale buildings",
+    "img_q": "tilt shift miniature city game",
+    "wiki": "Miniature faking",
+    "related": [
+      "game_diorama_aesthetic",
+      "game_god_view"
+    ],
+    "tags": [
+      "camera",
+      "miniature",
+      "city"
+    ]
+  },
+  {
+    "id": "game_flat_shading",
+    "en": "Flat shading",
+    "zh": "平面着色",
+    "aliases": [
+      "faceted shading",
+      "constant shading"
+    ],
+    "domain": "game",
+    "kind": "render",
+    "category": "Rendering and art direction",
+    "sub": "Per-face lighting",
+    "era": "1970s-present",
+    "origin": "United States / Japan",
+    "def_zh": "每个多边形使用单一法线计算光照、整面同色的早期3D渲染；面与面之间形成硬折线，突出几何结构而非表面细节。",
+    "def_en": "Early 3D rendering that lights each polygon from a single normal so the whole face holds one tone; hard creases between faces emphasise geometry over surface detail.",
+    "cues": [
+      "one tone per polygon",
+      "hard facet boundaries",
+      "visible triangulation",
+      "no gradient across faces",
+      "strong directional key",
+      "crystalline silhouettes"
+    ],
+    "refs": [
+      "Sega - Virtua Racing (1992)",
+      "Namco - Ridge Racer (1993)"
+    ],
+    "prompt": "flat shaded 3D game, one tone per polygon, hard facet edges, visible triangulation, crystalline geometry, strong directional light",
+    "img_q": "flat shaded 3D game",
+    "wiki": "Flat shading",
+    "related": [
+      "game_low_poly_art",
+      "game_gouraud_shading"
+    ],
+    "tags": [
+      "3D",
+      "lighting",
+      "retro"
+    ]
+  },
+  {
+    "id": "game_gouraud_shading",
+    "en": "Gouraud shading",
+    "zh": "高洛德着色",
+    "aliases": [
+      "vertex shading",
+      "smooth vertex lighting"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Rendering and art direction",
+    "sub": "Interpolated vertex light",
+    "era": "1970s-present",
+    "origin": "France / United States",
+    "def_zh": "在顶点计算光照后沿多边形边与内部线性插值颜色，使低面数模型呈现柔和连续明暗的经典渲染法，1990年代主机3D的主要外观。",
+    "def_en": "A classic technique that computes lighting at vertices and linearly interpolates colour across each polygon, giving low-poly models smooth continuous shading and defining 1990s console 3D.",
+    "cues": [
+      "smooth gradient across triangles",
+      "soft rounded limbs",
+      "no per-pixel specular",
+      "banding from 8-bit interpolation",
+      "gentle ambient fill",
+      "low-poly forms read as rounded"
+    ],
+    "refs": [
+      "Sony - Crash Bandicoot (1996)",
+      "Psygnosis - Wipeout (1995)"
+    ],
+    "prompt": "Gouraud shaded 3D game, smooth vertex lighting, soft gradients across polygons, rounded low-poly forms, gentle ambient fill, 1990s console look",
+    "img_q": "Gouraud shaded game screenshot",
+    "wiki": "Gouraud shading",
+    "related": [
+      "game_flat_shading",
+      "game_n64_low_poly"
+    ],
+    "tags": [
+      "3D",
+      "lighting",
+      "retro"
+    ]
+  },
+  {
+    "id": "game_ray_tracing",
+    "en": "Ray tracing",
+    "zh": "光线追踪",
+    "aliases": [
+      "RT",
+      "hardware ray tracing"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Rendering and art direction",
+    "sub": "Ray-scene intersection",
+    "era": "2018-present",
+    "origin": "United States / Sweden / global",
+    "def_zh": "从摄像机或光源发射光线与场景求交，实时计算反射、阴影与折射的渲染技术；在游戏中常与光栅化混合，呈现镜面般准确的一次反弹。",
+    "def_en": "Rendering that shoots rays from camera or light into the scene to solve reflections, shadows and refraction in real time; in games it usually hybridises with rasterisation for accurate single-bounce effects.",
+    "cues": [
+      "mirror-accurate reflections",
+      "sharp contact shadows",
+      "glass refraction",
+      "wet street bounce light",
+      "crisp ray-traced ambient occlusion",
+      "no screen-space smearing"
+    ],
+    "refs": [
+      "NVIDIA Lightspeed Studios - Quake II RTX (2019)",
+      "Remedy Entertainment - Control (2019)"
+    ],
+    "prompt": "ray traced game scene, mirror reflections, accurate contact shadows, glass refraction, wet ground bounce light, crisp ambient occlusion",
+    "img_q": "ray tracing video game screenshot",
+    "wiki": "Ray tracing (graphics)",
+    "related": [
+      "game_path_tracing",
+      "game_physically_based_rendering"
+    ],
+    "tags": [
+      "3D",
+      "lighting",
+      "technology"
+    ]
+  },
+  {
+    "id": "game_path_tracing",
+    "en": "Path tracing",
+    "zh": "路径追踪",
+    "aliases": [
+      "full global illumination",
+      "Monte Carlo rendering"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Rendering and art direction",
+    "sub": "Monte Carlo global illumination",
+    "era": "2022-present",
+    "origin": "United States / Europe",
+    "def_zh": "通过随机采样光路求解完整全局光照的渲染方式，能统一处理多次反弹、软阴影与焦散；实时游戏版依赖降噪器消除采样噪声。",
+    "def_en": "Rendering that solves full global illumination by randomly sampling light paths, unifying multiple bounces, soft shadows and caustics; real-time versions rely on denoisers to remove sampling noise.",
+    "cues": [
+      "multi-bounce colour bleed",
+      "physically soft shadows",
+      "caustic light patterns",
+      "noise-free denoised surfaces",
+      "accurate indirect glow",
+      "unified light transport"
+    ],
+    "refs": [
+      "CD Projekt Red - Cyberpunk 2077 RT Overdrive (2023)",
+      "NVIDIA - Portal with RTX (2022)"
+    ],
+    "prompt": "path traced game, global illumination, colour bleed, soft shadows, caustics, denoised surfaces, unified physically accurate light transport",
+    "img_q": "path traced game screenshot",
+    "wiki": "Path tracing",
+    "related": [
+      "game_ray_tracing",
+      "game_photorealistic_rendering"
+    ],
+    "tags": [
+      "3D",
+      "lighting",
+      "technology"
+    ]
+  },
+  {
+    "id": "game_neon_game_aesthetic",
+    "en": "Neon game aesthetic",
+    "zh": "霓虹游戏美学",
+    "aliases": [
+      "neon glow",
+      "synthwave glow"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Rendering and art direction",
+    "sub": "Saturated emissive light",
+    "era": "1980s-present",
+    "origin": "Japan / United States",
+    "def_zh": "以青、品红、紫等高饱和自发光色与湿地面反射构成画面主光的游戏美术，暗部近乎黑色，光源本身成为构图元素。",
+    "def_en": "Game art whose key light is saturated cyan, magenta and violet emission reflected in wet surfaces, with near-black shadows and light sources used as composition.",
+    "cues": [
+      "cyan and magenta emissive light",
+      "wet reflective ground",
+      "near-black shadows",
+      "bloom halos",
+      "holographic signage",
+      "strong colour contrast"
+    ],
+    "refs": [
+      "Ubisoft - Far Cry 3: Blood Dragon (2013)",
+      "Reikon Games - Ruiner (2017)"
+    ],
+    "prompt": "neon game scene, cyan magenta glow, wet reflective street, near-black shadows, bloom halos, holographic signs, high contrast",
+    "img_q": "neon video game screenshot",
+    "wiki": "Neon lighting",
+    "related": [
+      "game_neon_noir",
+      "game_cyberpunk_game_art"
+    ],
+    "tags": [
+      "lighting",
+      "colour",
+      "night"
+    ]
+  },
+  {
+    "id": "game_monochrome_game_art",
+    "en": "Monochrome game art",
+    "zh": "单色游戏美术",
+    "aliases": [
+      "black and white game",
+      "one-bit art"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Single-value palette",
+    "era": "1980s-present",
+    "origin": "Europe / United States / Japan",
+    "def_zh": "全画面只用一种色相或黑白色阶的游戏美术，靠明度层次、剪影与纹理区分物体，常见于恐怖、黑色电影与极简解谜。",
+    "def_en": "Game art restricted to one hue or a black-to-white value scale, separating objects by luminance, silhouette and texture, common in horror, noir and minimalist puzzle games.",
+    "cues": [
+      "single hue or greyscale",
+      "strong silhouette reading",
+      "texture as only colour cue",
+      "deep black negative space",
+      "high-contrast rim light",
+      "no hue-based object coding"
+    ],
+    "refs": [
+      "Playdead - Limbo (2010)",
+      "Lucas Pope - Return of the Obra Dinn (2018)"
+    ],
+    "prompt": "monochrome game art, single hue, deep black shadows, high contrast rim light, silhouette-driven composition, texture-only detail",
+    "img_q": "monochrome video game screenshot",
+    "wiki": "Monochrome",
+    "related": [
+      "game_sepia_game_art",
+      "game_noir_game_art"
+    ],
+    "tags": [
+      "colour",
+      "minimal",
+      "mood"
+    ]
+  },
+  {
+    "id": "game_sepia_game_art",
+    "en": "Sepia game art",
+    "zh": "棕褐调游戏美术",
+    "aliases": [
+      "sepia tone",
+      "old photograph look"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Rendering and art direction",
+    "sub": "Aged photographic tone",
+    "era": "2000s-present",
+    "origin": "Europe / United States",
+    "def_zh": "把画面统一压入棕黄单色域的调色处理，配暗角、划痕与颗粒，制造旧照片、探险手记或殖民时代档案的年代感。",
+    "def_en": "A grade that compresses the image into brown-yellow monochrome with vignetting, scratches and grain, producing the feel of old photographs, expedition journals or colonial archives.",
+    "cues": [
+      "brown-yellow monochrome",
+      "heavy vignette",
+      "emulsion scratches",
+      "coarse film grain",
+      "faded highlight bloom",
+      "archival photo border"
+    ],
+    "refs": [
+      "Maschinen-Mensch - The Curious Expedition (2016)",
+      "Rockstar - Red Dead Redemption 2 photo mode (2018)"
+    ],
+    "prompt": "sepia game art, brown monochrome, heavy vignette, scratched emulsion, coarse grain, faded highlights, antique photograph",
+    "img_q": "sepia video game screenshot",
+    "wiki": "Sepia (color)",
+    "related": [
+      "game_monochrome_game_art",
+      "game_film_grain"
+    ],
+    "tags": [
+      "colour",
+      "retro",
+      "photographic"
+    ]
+  },
+  {
+    "id": "game_duotone_game_art",
+    "en": "Duotone game art",
+    "zh": "双色调游戏美术",
+    "aliases": [
+      "two-colour palette",
+      "duotone rendering"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Rendering and art direction",
+    "sub": "Two-ink palette",
+    "era": "2010s-present",
+    "origin": "United States / Japan",
+    "def_zh": "只用两种主导色（常为黑与一高饱和色）分配明暗与强调的游戏美术，敌我、危险与可交互物件靠第二色直接编码。",
+    "def_en": "Game art that assigns light and emphasis with only two dominant inks, usually black plus one saturated colour, coding enemies, danger and interactables through the second colour.",
+    "cues": [
+      "black plus one accent hue",
+      "flat two-ink shapes",
+      "accent reserved for threats",
+      "high graphic contrast",
+      "minimal texture",
+      "poster-like composition"
+    ],
+    "refs": [
+      "SUPERHOT Team - SUPERHOT (2016)",
+      "Ojiro Fumoto - Downwell (2015)"
+    ],
+    "prompt": "duotone game art, black and one accent colour, flat graphic shapes, accent marks enemies, high contrast, poster-like composition",
+    "img_q": "duotone video game screenshot",
+    "wiki": "Duotone",
+    "related": [
+      "game_monochrome_game_art",
+      "game_minimalist_game_art"
+    ],
+    "tags": [
+      "colour",
+      "graphic",
+      "minimal"
+    ]
+  },
+  {
+    "id": "game_glitch_game_art",
+    "en": "Glitch game art",
+    "zh": "故障游戏美术",
+    "aliases": [
+      "glitch aesthetic",
+      "datamosh look"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Rendering and art direction",
+    "sub": "Digital error as style",
+    "era": "2000s-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "把数字传输错误当作视觉语言的游戏美术：RGB通道错位、块状压缩伪影、数据摩什拖影与界面撕裂，常用来表现黑客、记忆崩坏或虚拟现实失稳。",
+    "def_en": "Game art that treats digital transmission errors as visual language: RGB channel splits, macroblocking, datamosh smearing and torn interface layers, used for hacking, failing memory or unstable virtual worlds.",
+    "cues": [
+      "RGB channel split",
+      "macroblock compression artefacts",
+      "datamosh frame smear",
+      "torn UI bands",
+      "corrupted text glyphs",
+      "unstable scan jitter"
+    ],
+    "refs": [
+      "Ubisoft - Watch Dogs (2014)",
+      "Tendershoot - Hypnospace Outlaw (2019)"
+    ],
+    "prompt": "glitch game art, RGB split, macroblock artefacts, datamosh smear, corrupted UI, scan jitter, digital error aesthetic",
+    "img_q": "glitch art video game",
+    "wiki": "Glitch art",
+    "related": [
+      "game_vhs_filter",
+      "game_weirdcore_game_art"
+    ],
+    "tags": [
+      "digital",
+      "error",
+      "interface"
+    ]
+  },
+  {
+    "id": "game_wireframe_graphics",
+    "en": "Wireframe graphics",
+    "zh": "线框图形",
+    "aliases": [
+      "vector wireframe",
+      "line rendering"
+    ],
+    "domain": "game",
+    "kind": "render",
+    "category": "Rendering and art direction",
+    "sub": "Edge-only 3D display",
+    "era": "1970s-1980s",
+    "origin": "United States / United Kingdom",
+    "def_zh": "只用发光线条描绘多边形边缘、不填充表面的早期3D显示方式，靠透视网格与隐藏线缺失营造空间，常见于街机与家用电脑。",
+    "def_en": "Early 3D display that draws only glowing polygon edges without filled surfaces; perspective grids and missing hidden-line removal create space, typical of arcades and home computers.",
+    "cues": [
+      "glowing green or white lines",
+      "no surface fill",
+      "see-through geometry",
+      "strong perspective grid",
+      "black void background",
+      "vector beam flicker"
+    ],
+    "refs": [
+      "Atari - Battlezone (1980)",
+      "David Braben and Ian Bell - Elite (1984)"
+    ],
+    "prompt": "wireframe 3D game, glowing vector lines, no filled surfaces, see-through geometry, perspective grid, black void, retro arcade",
+    "img_q": "wireframe vector arcade game",
+    "wiki": "Wireframe model",
+    "related": [
+      "game_vector_game_art",
+      "game_flat_shading"
+    ],
+    "tags": [
+      "retro",
+      "3D",
+      "vector"
+    ]
+  },
+  {
+    "id": "game_ascii_graphics",
+    "en": "ASCII graphics",
+    "zh": "ASCII图形",
+    "aliases": [
+      "text graphics",
+      "roguelike glyphs"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "Rendering and art direction",
+    "sub": "Glyph-based display",
+    "era": "1970s-present",
+    "origin": "United States",
+    "def_zh": "用等宽字符与标点排列成地图和角色的游戏显示方式，依靠字符形状、颜色与网格位置编码地形、怪物与物品，而非绘制图像。",
+    "def_en": "A display mode that arranges monospaced characters and punctuation into maps and actors, encoding terrain, monsters and items through glyph shape, colour and grid position rather than drawn images.",
+    "cues": [
+      "monospaced character grid",
+      "glyph-coded terrain",
+      "single-character actors",
+      "terminal colour pairs",
+      "rectangular room layout",
+      "text status log"
+    ],
+    "refs": [
+      "Michael Toy and Glenn Wichman - Rogue (1980)",
+      "Bay 12 Games - Dwarf Fortress (2006)"
+    ],
+    "prompt": "ASCII game screen, monospaced character grid, glyph terrain, single-character monsters, terminal colours, text log, dungeon map",
+    "img_q": "ASCII roguelike game screenshot",
+    "wiki": "ASCII art",
+    "related": [
+      "game_roguelike_genre",
+      "game_pixel_ui"
+    ],
+    "tags": [
+      "text",
+      "retro",
+      "roguelike"
+    ]
+  },
+  {
+    "id": "game_vector_game_art",
+    "en": "Vector game art",
+    "zh": "矢量游戏美术",
+    "aliases": [
+      "vector graphics arcade",
+      "line-drawn arcade art"
+    ],
+    "domain": "game",
+    "kind": "render",
+    "category": "Rendering and art direction",
+    "sub": "Bezier line display",
+    "era": "1979-1985",
+    "origin": "United States",
+    "def_zh": "以矢量显示器直接绘制线段与多边形的街机画面，边缘锐利发光、无像素锯齿，颜色由荧光粉与滤色片决定，形体极简。",
+    "def_en": "Arcade imagery drawn directly as line segments and polygons on vector monitors: razor-sharp glowing edges without pixel stair-stepping, colour from phosphor and overlays, and radically simplified forms.",
+    "cues": [
+      "razor-sharp glowing lines",
+      "no pixel stair-stepping",
+      "flat black background",
+      "few luminous colours",
+      "geometric ship and rock shapes",
+      "beam trail persistence"
+    ],
+    "refs": [
+      "Atari - Asteroids (1979)",
+      "Cinematronics - Star Castle (1980)"
+    ],
+    "prompt": "vector arcade game, sharp glowing line art, black background, geometric shapes, luminous phosphor colours, no pixels, retro CRT",
+    "img_q": "vector arcade game screenshot",
+    "wiki": "Vector graphics",
+    "related": [
+      "game_wireframe_graphics",
+      "game_retro_crt_filter"
+    ],
+    "tags": [
+      "retro",
+      "arcade",
+      "vector"
+    ]
+  },
+  {
+    "id": "game_pre_rendered_3d",
+    "en": "Pre-rendered 3D",
+    "zh": "预渲染3D",
+    "aliases": [
+      "pre-rendered sprites",
+      "CGI sprites"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Rendering and art direction",
+    "sub": "Offline-rendered assets",
+    "era": "1990s",
+    "origin": "United Kingdom / Japan / United States",
+    "def_zh": "在高性能工作站离线渲染高面数3D模型，再压缩成精灵图或背景图放入游戏的美术流程；画面细腻但视角与光照固定。",
+    "def_en": "A pipeline that renders high-polygon 3D models offline on powerful workstations, then compresses them into sprites or backdrops for the game; detail is high but viewpoint and lighting are fixed.",
+    "cues": [
+      "smooth high-poly shading on 2D sprites",
+      "fixed baked lighting",
+      "rich gradient backgrounds",
+      "slight compression softness",
+      "non-interactive camera angle",
+      "photoreal material on flat image"
+    ],
+    "refs": [
+      "Rare - Donkey Kong Country (1994)",
+      "Capcom - Resident Evil (1996)"
+    ],
+    "prompt": "pre-rendered 3D game art, high-poly CGI sprite, baked lighting, fixed camera, smooth gradient background, 1990s CD-era detail",
+    "img_q": "pre-rendered 3D game art",
+    "wiki": "Pre-rendering",
+    "related": [
+      "game_32_bit_graphics",
+      "game_sprite_art"
+    ],
+    "tags": [
+      "retro",
+      "3D",
+      "pipeline"
+    ]
+  },
+  {
+    "id": "game_mode_7",
+    "en": "Mode 7",
+    "zh": "Mode 7 缩放",
+    "aliases": [
+      "Mode 7 scaling",
+      "SNES affine background"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Rendering and art direction",
+    "sub": "Affine plane transform",
+    "era": "1990-1996",
+    "origin": "Japan",
+    "def_zh": "超级任天堂的一种背景图层模式：把平面位图做旋转与缩放后铺满屏幕，制造伪3D地面与飞行视角，无真实透视校正。",
+    "def_en": "A Super Nintendo background mode that rotates and scales a flat bitmap to fill the screen, faking a 3D ground plane or flight view without true perspective correction.",
+    "cues": [
+      "flat texture plane receding to horizon",
+      "affine distortion",
+      "scaled rotating ground",
+      "sprite billboards above plane",
+      "horizon line fixed",
+      "mosaic at distance"
+    ],
+    "refs": [
+      "Nintendo - F-Zero (1990)",
+      "Square - Final Fantasy VI (1994)"
+    ],
+    "prompt": "Mode 7 game graphics, rotating scaled ground plane, affine horizon, billboard sprites, pseudo 3D flight, SNES mosaic",
+    "img_q": "Mode 7 SNES game screenshot",
+    "wiki": "Mode 7",
+    "related": [
+      "game_16_bit_graphics",
+      "game_2_5d"
+    ],
+    "tags": [
+      "retro",
+      "technique",
+      "pseudo-3D"
+    ]
+  },
+  {
+    "id": "game_isometric_perspective",
+    "en": "Isometric perspective",
+    "zh": "等距视角",
+    "aliases": [
+      "isometric view",
+      "iso"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "Axonometric camera",
+    "era": "1980s-present",
+    "origin": "United Kingdom / United States / Japan",
+    "def_zh": "用无透视缩放的轴测投影从斜上方观察战场的游戏视角，三个轴向等角，远近同尺寸，便于精确判读网格与掩体关系。",
+    "def_en": "An axonometric view from an oblique high angle with no perspective foreshortening, three axes at equal angles and constant scale, making grid and cover relationships precisely readable.",
+    "cues": [
+      "parallel projection lines",
+      "equal scale near and far",
+      "diamond floor grid",
+      "visible top and two sides",
+      "no vanishing point",
+      "crisp tile edges"
+    ],
+    "refs": [
+      "Julian Gollop - X-COM: UFO Defense (1994)",
+      "Blizzard - Diablo II (2000)"
+    ],
+    "prompt": "isometric game view, axonometric projection, diamond tile grid, equal scale, visible rooftops and walls, no perspective, tactical layout",
+    "img_q": "isometric video game screenshot",
+    "wiki": "Isometric projection",
+    "related": [
+      "game_dimetric_projection",
+      "game_god_view"
+    ],
+    "tags": [
+      "camera",
+      "tactics",
+      "projection"
+    ]
+  },
+  {
+    "id": "game_dimetric_projection",
+    "en": "Dimetric projection",
+    "zh": "二测视角",
+    "aliases": [
+      "2:1 isometric",
+      "pixel isometric"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "Two-axis axonometric",
+    "era": "1980s-present",
+    "origin": "United States / Japan",
+    "def_zh": "只有两个轴向按等角缩放的轴测投影，常见2:1像素斜率，比标准等距更扁平，是经典城市建造与RPG地图的实际做法。",
+    "def_en": "An axonometric projection in which only two axes share an equal angle, typically with a 2:1 pixel slope; flatter than true isometric, it underlies classic city builders and RPG maps.",
+    "cues": [
+      "2:1 pixel slope",
+      "flattened diamond tiles",
+      "two equal axes one shorter",
+      "stacked building heights",
+      "clean diagonal edges",
+      "grid-aligned props"
+    ],
+    "refs": [
+      "Maxis - SimCity 2000 (1993)",
+      "Ensemble Studios - Age of Empires II (1999)"
+    ],
+    "prompt": "dimetric game view, 2:1 pixel isometric, flattened diamond tiles, stacked buildings, clean diagonals, classic strategy map",
+    "img_q": "dimetric isometric game screenshot",
+    "wiki": "Dimetric projection",
+    "related": [
+      "game_isometric_perspective",
+      "game_pixel_art"
+    ],
+    "tags": [
+      "camera",
+      "projection",
+      "strategy"
+    ]
+  },
+  {
+    "id": "game_top_down_perspective",
+    "en": "Top-down perspective",
+    "zh": "俯视视角",
+    "aliases": [
+      "overhead view",
+      "bird view"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "Vertical overhead camera",
+    "era": "1970s-present",
+    "origin": "United States / Japan",
+    "def_zh": "摄像机近乎垂直向下、只显示地面与物体顶部的游戏视角，省略地平线，便于同时呈现房间、弹幕与大量单位。",
+    "def_en": "A camera looking almost straight down, showing ground and object tops with no horizon, suited to reading rooms, bullet patterns and many units at once.",
+    "cues": [
+      "no horizon line",
+      "roof and floor plan visible",
+      "character seen from crown",
+      "symmetrical room layout",
+      "screen-space bullet patterns",
+      "uniform tile scale"
+    ],
+    "refs": [
+      "Nintendo - The Legend of Zelda (1986)",
+      "Rockstar - Grand Theft Auto (1997)"
+    ],
+    "prompt": "top down game view, overhead camera, no horizon, visible floor plan, character crowns, symmetrical rooms, readable bullet patterns",
+    "img_q": "top down video game screenshot",
+    "wiki": "",
+    "related": [
+      "game_god_view",
+      "game_tate_mode"
+    ],
+    "tags": [
+      "camera",
+      "overhead",
+      "2D"
+    ]
+  },
+  {
+    "id": "game_side_scrolling_view",
+    "en": "Side-scrolling view",
+    "zh": "横版卷轴视角",
+    "aliases": [
+      "side view",
+      "lateral scrolling"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "Lateral tracking camera",
+    "era": "1970s-present",
+    "origin": "United States / Japan",
+    "def_zh": "摄像机沿水平轴跟随角色、背景分层视差移动的2D视角，角色以侧面剪影呈现，垂直空间用于跳跃与平台判读。",
+    "def_en": "A 2D camera tracking the avatar along a horizontal axis with parallaxed background layers; characters read as side silhouettes and vertical space carries jump and platform judgement.",
+    "cues": [
+      "side-on character silhouette",
+      "horizontal camera track",
+      "parallax background layers",
+      "platform edges aligned to grid",
+      "ground line near lower third",
+      "foreground occlusion strips"
+    ],
+    "refs": [
+      "Nintendo - Super Mario Bros. (1985)",
+      "Konami - Castlevania: Symphony of the Night (1997)"
+    ],
+    "prompt": "side scrolling game view, side-on character, horizontal camera, parallax layers, platform edges, foreground occlusion, 2D stage",
+    "img_q": "side scrolling platform game screenshot",
+    "wiki": "Side-scrolling",
+    "related": [
+      "game_platformer_genre",
+      "game_2_5d"
+    ],
+    "tags": [
+      "camera",
+      "2D",
+      "platformer"
+    ]
+  },
+  {
+    "id": "game_2_5d",
+    "en": "2.5D",
+    "zh": "2.5D",
+    "aliases": [
+      "two-and-a-half D",
+      "2.5D graphics"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "Camera and perspective",
+    "sub": "Hybrid 2D/3D presentation",
+    "era": "1990s-present",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "在2D玩法平面上使用3D模型、光照或景深，或反之用3D空间模拟2D横版的呈现方式；玩法仍受二维轴约束，画面却有体积与镜头运动。",
+    "def_en": "Presentation that mixes a 2D play plane with 3D models, lighting or depth, or uses 3D space to emulate a 2D side view; gameplay stays axis-bound while the image gains volume and camera motion.",
+    "cues": [
+      "3D models on a 2D plane",
+      "layered depth of field",
+      "side-on camera with perspective",
+      "volumetric light shafts",
+      "2D collision logic",
+      "parallax in true depth"
+    ],
+    "refs": [
+      "Ubisoft - Rayman Legends (2013)",
+      "MercurySteam - Metroid: Samus Returns (2017)"
+    ],
+    "prompt": "2.5D game, 3D models on side-scrolling plane, layered depth, volumetric light, perspective camera, 2D gameplay, parallax depth",
+    "img_q": "2.5D video game screenshot",
+    "wiki": "2.5D",
+    "related": [
+      "game_side_scrolling_view",
+      "game_mode_7"
+    ],
+    "tags": [
+      "hybrid",
+      "camera",
+      "3D"
+    ]
+  },
+  {
+    "id": "game_first_person_view",
+    "en": "First-person view",
+    "zh": "第一人称视角",
+    "aliases": [
+      "FPS camera",
+      "egocentric view"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "Avatar-eye camera",
+    "era": "1970s-present",
+    "origin": "United States / Japan",
+    "def_zh": "摄像机置于角色眼睛位置、只显示手臂或武器的视角，屏幕中心即瞄准方向，用视野晃动与头部摆动传递身体存在。",
+    "def_en": "A camera at the avatar eye position showing only hands or weapon, with screen centre as aim direction and view bob or sway conveying embodiment.",
+    "cues": [
+      "weapon or hands at screen edge",
+      "crosshair at centre",
+      "camera locked to head height",
+      "view bob while walking",
+      "no visible player body",
+      "wide field of view"
+    ],
+    "refs": [
+      "id Software - Wolfenstein 3D (1992)",
+      "Valve - Half-Life (1998)"
+    ],
+    "prompt": "first person game view, weapon in lower right, centre crosshair, head-height camera, view bob, wide field of view, immersive perspective",
+    "img_q": "first person shooter screenshot",
+    "wiki": "First-person (video games)",
+    "related": [
+      "game_over_the_shoulder_camera",
+      "game_vr_first_person"
+    ],
+    "tags": [
+      "camera",
+      "immersion",
+      "3D"
+    ]
+  },
+  {
+    "id": "game_third_person_view",
+    "en": "Third-person view",
+    "zh": "第三人称视角",
+    "aliases": [
+      "follow camera",
+      "behind-character view"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "Avatar-following camera",
+    "era": "1990s-present",
+    "origin": "Japan / United States",
+    "def_zh": "摄像机悬在角色后方或侧后方、持续跟随其移动的视角，让玩家看到完整角色表演与周围空间，镜头可绕角色旋转。",
+    "def_en": "A camera floating behind or beside the avatar and following its movement, showing the full character performance and surrounding space, often orbiting the player.",
+    "cues": [
+      "full avatar visible in frame",
+      "camera orbits with right stick",
+      "character centred or offset",
+      "environment framed around body",
+      "collision-aware camera pull-in",
+      "clear traversal sightline"
+    ],
+    "refs": [
+      "Rockstar - Grand Theft Auto III (2001)",
+      "Nintendo - The Legend of Zelda: Ocarina of Time (1998)"
+    ],
+    "prompt": "third person game view, full character in frame, orbiting follow camera, environment around avatar, traversal sightline, cinematic framing",
+    "img_q": "third person video game screenshot",
+    "wiki": "Third-person (video games)",
+    "related": [
+      "game_over_the_shoulder_camera",
+      "game_fixed_camera_angle"
+    ],
+    "tags": [
+      "camera",
+      "3D",
+      "character"
+    ]
+  },
+  {
+    "id": "game_over_the_shoulder_camera",
+    "en": "Over-the-shoulder camera",
+    "zh": "越肩视角",
+    "aliases": [
+      "OTS camera",
+      "shoulder cam"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "Offset close follow",
+    "era": "2000s-present",
+    "origin": "United States / Japan",
+    "def_zh": "摄像机贴近角色肩后并偏置到一侧，使角色占据画面一角、准星对准前方目标的视角，兼顾角色可见性与射击精度。",
+    "def_en": "A close camera offset behind one shoulder so the avatar occupies a screen corner while the reticle aligns forward, balancing character visibility with aiming precision.",
+    "cues": [
+      "avatar shoulder filling one corner",
+      "offset reticle",
+      "tight framing on target",
+      "camera sway with aim",
+      "shallow depth behind character",
+      "cover-hugging composition"
+    ],
+    "refs": [
+      "Epic Games - Gears of War (2006)",
+      "Naughty Dog - Uncharted 2: Among Thieves (2009)"
+    ],
+    "prompt": "over the shoulder game camera, character shoulder in corner, offset reticle, tight aiming frame, cover composition, cinematic depth",
+    "img_q": "over the shoulder video game screenshot",
+    "wiki": "Third-person (video games)",
+    "related": [
+      "game_third_person_view",
+      "game_first_person_view"
+    ],
+    "tags": [
+      "camera",
+      "shooter",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "game_fixed_camera_angle",
+    "en": "Fixed camera angle",
+    "zh": "固定镜头",
+    "aliases": [
+      "static camera",
+      "pre-set camera"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "Predesigned static viewpoints",
+    "era": "1990s-present",
+    "origin": "Japan",
+    "def_zh": "摄像机固定在预设位置、随场景切换而非跟随玩家的视角；构图像舞台或监控，制造被观看感并隐藏视野外威胁。",
+    "def_en": "A camera locked to predesigned positions that cut between rooms instead of following the player; framing feels theatrical or surveillance-like, hiding threats outside the view.",
+    "cues": [
+      "static wide shot per room",
+      "cuts on room transition",
+      "avatar small in frame",
+      "foreground furniture occlusion",
+      "off-screen threat space",
+      "theatrical composition"
+    ],
+    "refs": [
+      "Capcom - Resident Evil (1996)",
+      "Konami - Silent Hill (1999)"
+    ],
+    "prompt": "fixed camera survival horror, static room-wide shot, small avatar, foreground occlusion, theatrical framing, off-screen threat, deliberate cuts",
+    "img_q": "fixed camera survival horror game",
+    "wiki": "Cinematic camera",
+    "related": [
+      "game_survival_horror_genre",
+      "game_pre_rendered_3d"
+    ],
+    "tags": [
+      "camera",
+      "horror",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "game_tate_mode",
+    "en": "Tate mode",
+    "zh": "竖屏模式",
+    "aliases": [
+      "vertical mode",
+      "TATE"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "Camera and perspective",
+    "sub": "Rotated vertical display",
+    "era": "1990s-present",
+    "origin": "Japan",
+    "def_zh": "把显示器或画面旋转90度、以纵向比例呈现的街机射击惯例，为密集弹幕留出上下空间，构图沿垂直轴展开。",
+    "def_en": "An arcade shooting convention that rotates the display or image 90 degrees to a portrait ratio, giving dense bullet patterns vertical room and composing action along the vertical axis.",
+    "cues": [
+      "portrait screen ratio",
+      "vertical stage progression",
+      "dense symmetric bullet fans",
+      "ship near bottom edge",
+      "score column at side",
+      "rotated HUD text"
+    ],
+    "refs": [
+      "Cave - DoDonPachi (1997)",
+      "Treasure - Ikaruga (2001)"
+    ],
+    "prompt": "tate mode vertical shooter, portrait screen, ship at bottom, dense bullet fans, vertical stage, side score column, arcade HUD",
+    "img_q": "vertical bullet hell arcade game",
+    "wiki": "Tate mode",
+    "related": [
+      "game_bullet_hell",
+      "game_top_down_perspective"
+    ],
+    "tags": [
+      "arcade",
+      "format",
+      "shmup"
+    ]
+  },
+  {
+    "id": "game_forced_perspective_game",
+    "en": "Forced perspective (game)",
+    "zh": "强制透视（游戏）",
+    "aliases": [
+      "impossible perspective",
+      "perspective puzzle"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "View-dependent spatial illusion",
+    "era": "2010s-present",
+    "origin": "United Kingdom / United States / Japan",
+    "def_zh": "利用单一固定视点让不同深度的物体在画面上拼接成连续通路或不可能几何的关卡设计，转动镜头即暴露错觉。",
+    "def_en": "Level design that aligns objects at different depths into a continuous path or impossible geometry from one fixed viewpoint, with the illusion breaking as the camera moves.",
+    "cues": [
+      "single mandatory viewpoint",
+      "depth gaps hidden by alignment",
+      "impossible stair loops",
+      "flat-shaded readable silhouettes",
+      "rotating architectural fragments",
+      "Escher-like joins"
+    ],
+    "refs": [
+      "ustwo games - Monument Valley (2014)",
+      "Pillow Castle - Superliminal (2019)"
+    ],
+    "prompt": "forced perspective puzzle game, impossible geometry, aligned distant platforms, single viewpoint illusion, Escher architecture, clean flat colours",
+    "img_q": "forced perspective puzzle game",
+    "wiki": "Forced perspective",
+    "related": [
+      "game_isometric_perspective",
+      "game_puzzle_genre"
+    ],
+    "tags": [
+      "illusion",
+      "puzzle",
+      "camera"
+    ]
+  },
+  {
+    "id": "game_split_screen",
+    "en": "Split-screen",
+    "zh": "分屏",
+    "aliases": [
+      "local multiplayer split screen",
+      "couch co-op view"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "Camera and perspective",
+    "sub": "Multi-viewport display",
+    "era": "1990s-present",
+    "origin": "United States / Japan / United Kingdom",
+    "def_zh": "把同一屏幕切成两个或多个独立视口、各自跟随一名玩家的显示方式，用于本地多人；分界线与视口比例本身成为构图元素。",
+    "def_en": "A display mode dividing one screen into two or more independent viewports, each following a player, for local multiplayer; the divider and viewport ratio become compositional elements.",
+    "cues": [
+      "two or four viewports",
+      "visible divider line",
+      "independent cameras",
+      "duplicated HUD per pane",
+      "synchronised action across panes",
+      "reduced per-player resolution"
+    ],
+    "refs": [
+      "Rare - GoldenEye 007 (1997)",
+      "Nintendo - Mario Kart 64 (1996)"
+    ],
+    "prompt": "split screen local multiplayer game, two viewports, visible divider, independent cameras, duplicated HUD, couch co-op action",
+    "img_q": "split screen multiplayer game",
+    "wiki": "Split screen (video games)",
+    "related": [
+      "game_party_game_genre",
+      "game_kart_racer_genre"
+    ],
+    "tags": [
+      "multiplayer",
+      "display",
+      "local"
+    ]
+  },
+  {
+    "id": "game_vr_first_person",
+    "en": "VR first-person",
+    "zh": "VR第一人称",
+    "aliases": [
+      "VR immersion",
+      "six-degrees-of-freedom view"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "Camera and perspective",
+    "sub": "Head-tracked embodied view",
+    "era": "2016-present",
+    "origin": "United States / Japan / Europe",
+    "def_zh": "头显追踪玩家头部与双手、摄像机与真实视线完全同步的第一人称呈现；尺度感、手柄交互与防眩晕设计决定画面构图。",
+    "def_en": "A first-person presentation in which headset-tracked head and hands drive the camera one-to-one with the player gaze; sense of scale, hand interaction and comfort govern composition.",
+    "cues": [
+      "one-to-one head tracking",
+      "visible tracked hands",
+      "true stereoscopic depth",
+      "room-scale framing",
+      "comfort vignette during motion",
+      "close-up object scale"
+    ],
+    "refs": [
+      "Valve - Half-Life: Alyx (2020)",
+      "Epic Games - Robo Recall (2017)"
+    ],
+    "prompt": "VR first person game, tracked hands, stereoscopic depth, room-scale view, close object interaction, comfort vignette, immersive scale",
+    "img_q": "virtual reality game screenshot",
+    "wiki": "Virtual reality",
+    "related": [
+      "game_first_person_view",
+      "game_vr_ui"
+    ],
+    "tags": [
+      "VR",
+      "immersion",
+      "3D"
+    ]
+  },
+  {
+    "id": "game_cockpit_view",
+    "en": "Cockpit view",
+    "zh": "座舱视角",
+    "aliases": [
+      "cockpit camera",
+      "in-cabin view"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "Interior vehicle viewpoint",
+    "era": "1990s-present",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "摄像机置于载具驾驶舱内部、以仪表盘、框架与挡风玻璃构成画框的视角，用舱内遮挡强化速度感与机械临场感。",
+    "def_en": "A camera inside a vehicle cabin, framing the world through dashboard, pillars and windshield; interior occlusion intensifies speed and mechanical presence.",
+    "cues": [
+      "dashboard and wheel in frame",
+      "A-pillar framing",
+      "reflective canopy glass",
+      "instrument glow at night",
+      "narrow forward sightline",
+      "cabin vibration"
+    ],
+    "refs": [
+      "Project Aces - Ace Combat 7: Skies Unknown (2019)",
+      "Frontier Developments - Elite Dangerous (2014)"
+    ],
+    "prompt": "cockpit view game, dashboard and wheel framing, windshield, instrument glow, narrow sightline, vibration, vehicle interior immersion",
+    "img_q": "cockpit view flight game",
+    "wiki": "Cockpit",
+    "related": [
+      "game_flight_sim",
+      "game_first_person_view"
+    ],
+    "tags": [
+      "vehicle",
+      "camera",
+      "immersion"
+    ]
+  },
+  {
+    "id": "game_god_view",
+    "en": "God view",
+    "zh": "上帝视角",
+    "aliases": [
+      "god's-eye view",
+      "high oblique view"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "Camera and perspective",
+    "sub": "Elevated omniscient camera",
+    "era": "1980s-present",
+    "origin": "United States / United Kingdom / Japan",
+    "def_zh": "高悬于场景上方、可自由缩放平移的全局视角，玩家像造物主一样同时看到整片领土与所有单位，不绑定任何角色。",
+    "def_en": "A high, freely zoomable and pannable camera that shows the whole territory and all units at once, binding to no character and positioning the player as an omniscient planner.",
+    "cues": [
+      "very high oblique angle",
+      "wide territorial overview",
+      "free pan and zoom",
+      "tiny individual units",
+      "visible borders and resources",
+      "no avatar anchor"
+    ],
+    "refs": [
+      "Bullfrog - Populous (1989)",
+      "Maxis - SimCity (1989)"
+    ],
+    "prompt": "god view strategy game, high oblique camera, wide territory, tiny units, free zoom, visible borders, omniscient overview",
+    "img_q": "god view strategy game screenshot",
+    "wiki": "God game",
+    "related": [
+      "game_isometric_perspective",
+      "game_rts_genre"
+    ],
+    "tags": [
+      "camera",
+      "strategy",
+      "overview"
+    ]
+  }
+]

@@ -1,0 +1,2120 @@
+[
+ {
+  "id": "a4_cannibal_film",
+  "en": "Cannibal Film",
+  "zh": "食人族电影",
+  "aliases": [
+   "Cannibal boom"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Cult and low-budget genres",
+  "sub": "Jungle taboo",
+  "era": "1972-1981",
+  "origin": "Italy",
+  "def_zh": "1970年代意大利食人族剥削片，把亚马逊丛林、假纪录片素材与极端暴力并置，以文明与野蛮的伪命题制造震撼。",
+  "def_en": "1970s Italian cannibal exploitation films juxtaposing Amazon jungle, faux-documentary footage and extreme violence around a false civilisation-versus-savagery premise.",
+  "cues": [
+   "lush jungle green",
+   "sweat and dirt",
+   "faux-documentary inserts",
+   "graphic practical gore",
+   "tribal body paint",
+   "riverboat travel",
+   "degraded film stock"
+  ],
+  "refs": [
+   "Umberto Lenzi - Man from Deep River (1972)",
+   "Ruggero Deodato - Cannibal Holocaust (1980)",
+   "Eli Roth - The Green Inferno (2013)"
+  ],
+  "prompt": "cannibal film, amazon jungle, sweat and dirt, faux documentary, tribal body paint, exploitation, lush jungle green",
+  "img_q": "Cannibal Holocaust 1980 still",
+  "wiki": "Cannibal film",
+  "related": [
+   "mondo_film",
+   "exploitation_film"
+  ],
+  "tags": [
+   "genre",
+   "exploitation",
+   "jungle"
+  ]
+ },
+ {
+  "id": "a4_poliziotteschi",
+  "en": "Poliziotteschi",
+  "zh": "意大利警匪片",
+  "aliases": [
+   "Italian crime film"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Cult and low-budget genres",
+  "sub": "Milanese pursuit",
+  "era": "1968-1980",
+  "origin": "Italy",
+  "def_zh": "1960年代末至70年代的意大利警匪动作片，以米兰都市、急速变焦、追车与犬儒暴力回应当年政治暴力。",
+  "def_en": "Late-1960s to 1970s Italian crime action films answering the Years of Lead with Milanese streets, crash zooms, car chases and cynical violence.",
+  "cues": [
+   "Milanese concrete street",
+   "crash zoom",
+   "muscle car chase",
+   "1970s brown palette",
+   "handheld pursuit",
+   "bloody squib",
+   "rooftop chase"
+  ],
+  "refs": [
+   "Fernando Di Leo - Milano calibro 9 (1972)",
+   "Umberto Lenzi - Almost Human (1974)",
+   "Enzo G. Castellari - The Big Racket (1976)"
+  ],
+  "prompt": "poliziotteschi, 1970s milan street, crash zoom, car chase, brown palette, italian crime, milanese concrete street",
+  "img_q": "Milano calibro 9 1972 still",
+  "wiki": "Poliziotteschi",
+  "related": [
+   "giallo",
+   "spaghetti_western"
+  ],
+  "tags": [
+   "genre",
+   "italian",
+   "crime"
+  ]
+ },
+ {
+  "id": "a4_eurospy",
+  "en": "Eurospy",
+  "zh": "欧洲间谍片",
+  "aliases": [
+   "Spy-fi",
+   "Bond imitation"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Cult and low-budget genres",
+  "sub": "Cut-price glamour",
+  "era": "1964-1970",
+  "origin": "Italy / France / West Germany",
+  "def_zh": "1960年代欧洲跟风007的低成本间谍片，以异国度假地、漫画式反派基地与浮夸科技装置构成廉价奢华。",
+  "def_en": "1960s European low-budget Bond imitations built on exotic resorts, comic-book villain lairs and flamboyant gadgetry as cut-price luxury.",
+  "cues": [
+   "exotic resort location",
+   "comic-book villain lair",
+   "chrome gadget",
+   "mod 1960s fashion",
+   "process-screen driving",
+   "pop-art title sequence",
+   "bright primary colour"
+  ],
+  "refs": [
+   "Alberto De Martino - Special Mission Lady Chaplin (1966)",
+   "Mario Bava - Danger: Diabolik (1968)",
+   "Mario Bava - Dr. Goldfoot and the Girl Bombs (1966)"
+  ],
+  "prompt": "eurospy film, 1960s spy, exotic resort, villain lair, chrome gadget, mod fashion, pop art title",
+  "img_q": "Danger Diabolik 1968 still",
+  "wiki": "Eurospy",
+  "related": [
+   "spy_film",
+   "cinema_du_look"
+  ],
+  "tags": [
+   "genre",
+   "spy",
+   "1960s"
+  ]
+ },
+ {
+  "id": "a4_ozploitation",
+  "en": "Ozploitation",
+  "zh": "澳大利亚剥削片",
+  "aliases": [
+   "Aussie exploitation"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Cult and low-budget genres",
+  "sub": "Outback menace",
+  "era": "1971-1980s",
+  "origin": "Australia",
+  "def_zh": "1970年代澳大利亚本土类型片爆发，以炙热内陆、改装车与粗野男性气概拍出殖民地的焦虑与暴力。",
+  "def_en": "1970s Australian genre-film boom using blazing outback, modified cars and rough machismo to film colonial anxiety and violence.",
+  "cues": [
+   "blinding outback glare",
+   "red dust",
+   "muscle car",
+   "wide brown land",
+   "pub interior",
+   "sunburnt skin",
+   "roadkill detail"
+  ],
+  "refs": [
+   "Ted Kotcheff - Wake in Fright (1971)",
+   "George Miller - Mad Max (1979)",
+   "Richard Franklin - Roadgames (1981)"
+  ],
+  "prompt": "ozploitation, outback glare, red dust, muscle car, australian pub, 1970s grindhouse, wide brown land, outback menace",
+  "img_q": "Mad Max 1979 still",
+  "wiki": "Ozploitation",
+  "related": [
+   "exploitation_film",
+   "road_movie"
+  ],
+  "tags": [
+   "genre",
+   "australian",
+   "exploitation"
+  ]
+ },
+ {
+  "id": "a4_disaster_film",
+  "en": "Disaster Film",
+  "zh": "灾难片",
+  "aliases": [
+   "Disaster movie"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Spectacle genres",
+  "sub": "Mass destruction",
+  "era": "1970s-present",
+  "origin": "United States",
+  "def_zh": "以大规模灾难与一群幸存者为核心的奇观类型，用交叉剪辑、模型特效与群众恐慌制造规模感。",
+  "def_en": "Spectacle genre centring on a mass catastrophe and an ensemble of survivors, using crosscutting, miniature effects and crowd panic to produce scale.",
+  "cues": [
+   "ensemble crosscutting",
+   "mass destruction wide shot",
+   "practical miniature",
+   "panic crowd",
+   "emergency command centre",
+   "split-screen telephony",
+   "fire and smoke"
+  ],
+  "refs": [
+   "Ronald Neame - The Poseidon Adventure (1972)",
+   "Mark Robson - Earthquake (1974)",
+   "James Cameron - Titanic (1997)"
+  ],
+  "prompt": "disaster film, mass destruction, miniature city, panic crowd, fire smoke, 1970s spectacle, ensemble crosscutting, mass destruction",
+  "img_q": "The Poseidon Adventure 1972 still",
+  "wiki": "Disaster film",
+  "related": [
+   "kaiju",
+   "blockbuster"
+  ],
+  "tags": [
+   "genre",
+   "spectacle",
+   "catastrophe"
+  ]
+ },
+ {
+  "id": "a4_b_movie",
+  "en": "B-Movie",
+  "zh": "B级片",
+  "aliases": [
+   "B picture",
+   "programmer"
+  ],
+  "domain": "video",
+  "kind": "genre",
+  "category": "Cult and low-budget genres",
+  "sub": "Economy genre craft",
+  "era": "1930s-1970s",
+  "origin": "United States",
+  "def_zh": "制片厂体系中的低成本配套片，以短周期、固定布景与类型公式完成高效率叙事，后来成为作者风格的温床。",
+  "def_en": "Low-budget studio support feature made on short schedules and standing sets, whose formulaic economy later became a seedbed for distinctive auteurs.",
+  "cues": [
+   "standing set reuse",
+   "stock footage insert",
+   "two-shot economy staging",
+   "35mm scratch and grain",
+   "formulaic genre iconography",
+   "flat frontal lighting",
+   "quick dissolve"
+  ],
+  "refs": [
+   "Edgar G. Ulmer - Detour (1945)",
+   "Roger Corman - The Little Shop of Horrors (1960)",
+   "John Carpenter - Dark Star (1974)"
+  ],
+  "prompt": "b movie, low budget 1950s, standing set, stock footage, flat lighting, genre poster, economy genre craft",
+  "img_q": "Detour 1945 film still",
+  "wiki": "B movie",
+  "related": [
+   "exploitation_film",
+   "spaghetti_western"
+  ],
+  "tags": [
+   "genre",
+   "low-budget",
+   "studio"
+  ]
+ },
+ {
+  "id": "a4_kaiju",
+  "en": "Kaiju",
+  "zh": "怪兽电影",
+  "aliases": [
+   "Monster film",
+   "tokusatsu"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "Asian film movements",
+  "sub": "City-crushing monster",
+  "era": "1954-present",
+  "origin": "Japan",
+  "def_zh": "日本以巨型怪兽为核心的特摄类型，用皮套演员、微缩城市与低角度摄影制造对核时代与自然反扑的视觉恐惧。",
+  "def_en": "Japanese tokusatsu genre built on giant monsters, suit performers, miniature cities and low-angle photography to visualise nuclear-age and ecological dread.",
+  "cues": [
+   "rubber suit creature",
+   "miniature city skyline",
+   "low-angle destruction",
+   "model tanks and trains",
+   "matte skyline backdrop",
+   "towering scale contrast",
+   "smoke and searchlight"
+  ],
+  "refs": [
+   "Ishirō Honda - Godzilla (1954)",
+   "Ishirō Honda - Mothra (1961)",
+   "Guillermo del Toro - Pacific Rim (2013)"
+  ],
+  "prompt": "kaiju, giant monster, miniature city, rubber suit, low angle destruction, tokusatsu, searchlight, city-crushing monster, 1954-present",
+  "img_q": "Godzilla 1954 film still",
+  "wiki": "Kaiju",
+  "related": [
+   "disaster_film",
+   "chambara"
+  ],
+  "tags": [
+   "movement",
+   "japanese",
+   "monster"
+  ]
+ },
+ {
+  "id": "a4_wuxia",
+  "en": "Wuxia",
+  "zh": "武侠",
+  "aliases": [
+   "Wuxia pian",
+   "swordplay film"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "Asian film movements",
+  "sub": "Flying swordplay",
+  "era": "1920s-present",
+  "origin": "China / Hong Kong / Taiwan",
+  "def_zh": "中国武侠片传统，以轻功飞行、剑气、竹林与山水意境把武术提升为诗性空间中的伦理对决。",
+  "def_en": "Chinese martial-arts film tradition elevating combat into poetic landscape through wire-assisted flight, sword energy, bamboo groves and shan-shui imagery.",
+  "cues": [
+   "wire-assisted flight",
+   "sword energy trail",
+   "bamboo forest",
+   "flowing silk robe",
+   "misty mountain",
+   "slow-motion duel",
+   "calligraphic composition"
+  ],
+  "refs": [
+   "King Hu - Come Drink with Me (1966)",
+   "Ang Lee - Crouching Tiger, Hidden Dragon (2000)",
+   "Zhang Yimou - Hero (2002)"
+  ],
+  "prompt": "wuxia, flying swordsman, bamboo forest, flowing robe, misty mountain, slow motion duel, chinese landscape, wire-assisted flight",
+  "img_q": "Crouching Tiger Hidden Dragon 2000 still",
+  "wiki": "Wuxia",
+  "related": [
+   "chambara",
+   "jidaigeki"
+  ],
+  "tags": [
+   "movement",
+   "chinese",
+   "martial-arts"
+  ]
+ },
+ {
+  "id": "a4_bollywood_masala",
+  "en": "Bollywood Masala",
+  "zh": "宝莱坞马沙拉",
+  "aliases": [
+   "Masala film",
+   "Hindi commercial cinema"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "Asian film movements",
+  "sub": "Multi-genre spectacle",
+  "era": "1970s-present",
+  "origin": "India",
+  "def_zh": "印度印地语商业片的拼盘式结构，把爱情、动作、喜剧与歌舞段落缝合在一起，以饱和色彩和情绪强度取胜。",
+  "def_en": "Hindi commercial cinema of the masala mode, stitching romance, action, comedy and song sequences into one saturated, emotionally heightened spectacle.",
+  "cues": [
+   "song-and-dance interlude",
+   "saturated primary colour",
+   "costume change montage",
+   "location switch",
+   "melodramatic close-up",
+   "slow-motion hero entrance",
+   "elaborate wedding set"
+  ],
+  "refs": [
+   "Ramesh Sippy - Sholay (1975)",
+   "Manmohan Desai - Amar Akbar Anthony (1977)",
+   "Karan Johar - Kabhi Khushi Kabhie Gham (2001)"
+  ],
+  "prompt": "bollywood masala, song and dance, saturated colour, costume montage, melodramatic close up, indian wedding, multi-genre spectacle",
+  "img_q": "Sholay 1975 still",
+  "wiki": "Masala film",
+  "related": [
+   "technicolor_musical",
+   "melodrama"
+  ],
+  "tags": [
+   "movement",
+   "indian",
+   "musical"
+  ]
+ },
+ {
+  "id": "a4_direct_cinema",
+  "en": "Direct Cinema",
+  "zh": "直接电影",
+  "aliases": [
+   "Observational documentary"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "Documentary movements",
+  "sub": "Unobtrusive observation",
+  "era": "1958-1970s",
+  "origin": "United States / Canada",
+  "def_zh": "1950年代末随轻便同步录音设备出现的纪录片方法，摄影机不介入、不旁白，只观察事件自行展开。",
+  "def_en": "Late-1950s documentary mode enabled by portable sync sound, observing events without narration or intervention as they unfold.",
+  "cues": [
+   "unobtrusive handheld",
+   "available light",
+   "sync location sound",
+   "no narration",
+   "long observational take",
+   "crowd intimacy",
+   "fly-on-the-wall framing"
+  ],
+  "refs": [
+   "Robert Drew - Primary (1960)",
+   "D. A. Pennebaker - Dont Look Back (1967)",
+   "Frederick Wiseman - Titicut Follies (1967)"
+  ],
+  "prompt": "direct cinema, observational documentary, handheld 16mm, available light, sync sound, fly on the wall, unobtrusive handheld",
+  "img_q": "Primary 1960 documentary still",
+  "wiki": "Direct Cinema",
+  "related": [
+   "cinema_verite",
+   "third_cinema"
+  ],
+  "tags": [
+   "movement",
+   "documentary",
+   "1960s"
+  ]
+ },
+ {
+  "id": "a4_cinema_verite",
+  "en": "Cinéma Vérité",
+  "zh": "真实电影",
+  "aliases": [
+   "Cinema verite"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "Documentary movements",
+  "sub": "Reflexive encounter",
+  "era": "1960-present",
+  "origin": "France",
+  "def_zh": "法国纪录片传统，允许导演出现在画面中并主动激发情境，以摄影机本身的介入揭示真实。",
+  "def_en": "French documentary tradition in which the filmmaker appears on screen and provokes situations, treating camera intervention itself as truth-revealing.",
+  "cues": [
+   "filmmaker on camera",
+   "reflexive interview",
+   "handheld 16mm",
+   "provoked encounter",
+   "Paris street",
+   "direct sound",
+   "conversational close-up"
+  ],
+  "refs": [
+   "Jean Rouch - Moi, un noir (1958)",
+   "Jean Rouch and Edgar Morin - Chronicle of a Summer (1961)",
+   "Chris Marker - Le Joli Mai (1963)"
+  ],
+  "prompt": "cinema verite, handheld 16mm, filmmaker on camera, reflexive interview, paris street, direct sound, provoked encounter",
+  "img_q": "Chronicle of a Summer 1961 still",
+  "wiki": "Cinéma vérité",
+  "related": [
+   "direct_cinema",
+   "found_footage"
+  ],
+  "tags": [
+   "movement",
+   "documentary",
+   "french"
+  ]
+ },
+ {
+  "id": "a4_third_cinema",
+  "en": "Third Cinema",
+  "zh": "第三电影",
+  "aliases": [
+   "Tercer cine"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "Global film movements",
+  "sub": "Anti-colonial screen",
+  "era": "1968-1980s",
+  "origin": "Latin America / Africa",
+  "def_zh": "1968年由索拉纳斯与赫蒂诺提出的革命电影概念，以集体制作、反叙事与第三世界解放斗争对抗好莱坞与作者电影。",
+  "def_en": "Revolutionary cinema concept proposed by Solanas and Getino in 1968, opposing Hollywood and auteur cinema with collective production, anti-narrative form and Third World liberation.",
+  "cues": [
+   "militant documentary",
+   "text intertitle",
+   "anti-colonial imagery",
+   "rough 16mm",
+   "collective authorship",
+   "newsreel montage",
+   "handheld protest footage"
+  ],
+  "refs": [
+   "Fernando Solanas and Octavio Getino - The Hour of the Furnaces (1968)",
+   "Ousmane Sembène - Black Girl (1966)",
+   "Kidlat Tahimik - Perfumed Nightmare (1977)"
+  ],
+  "prompt": "third cinema, militant documentary, anti colonial, text intertitle, rough 16mm, newsreel montage, collective authorship, anti-colonial screen",
+  "img_q": "The Hour of the Furnaces 1968 still",
+  "wiki": "Third Cinema",
+  "related": [
+   "cinema_novo",
+   "direct_cinema"
+  ],
+  "tags": [
+   "movement",
+   "political",
+   "documentary"
+  ]
+ },
+ {
+  "id": "a4_la_rebellion",
+  "en": "L.A. Rebellion",
+  "zh": "洛杉矶反叛",
+  "aliases": [
+   "Los Angeles School of Black Filmmakers"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "American film movements",
+  "sub": "Black independent LA",
+  "era": "1969-1980s",
+  "origin": "United States",
+  "def_zh": "1960年代末加州大学洛杉矶分校培养的黑人独立电影群体，以诗意纪实、非职业演员与日常生活抵抗刻板印象。",
+  "def_en": "Black independent filmmaking circle trained at UCLA from the late 1960s, resisting stereotypes through poetic documentary, non-actors and everyday life.",
+  "cues": [
+   "black-and-white LA",
+   "non-actor intimacy",
+   "vérité observation",
+   "poetic montage",
+   "domestic interior",
+   "front porch framing",
+   "natural skin tones"
+  ],
+  "refs": [
+   "Charles Burnett - Killer of Sheep (1978)",
+   "Haile Gerima - Bush Mama (1979)",
+   "Julie Dash - Daughters of the Dust (1991)"
+  ],
+  "prompt": "la rebellion, black independent cinema, black and white los angeles, domestic interior, poetic realism, 1970s",
+  "img_q": "Killer of Sheep 1978 still",
+  "wiki": "L.A. Rebellion",
+  "related": [
+   "blaxploitation",
+   "direct_cinema"
+  ],
+  "tags": [
+   "movement",
+   "black-cinema",
+   "independent"
+  ]
+ },
+ {
+  "id": "a4_new_queer_cinema",
+  "en": "New Queer Cinema",
+  "zh": "新酷儿电影",
+  "aliases": [
+   "NQC"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "American film movements",
+  "sub": "Queer insurrection",
+  "era": "1991-1997",
+  "origin": "United States / United Kingdom",
+  "def_zh": "1990年代初的酷儿电影浪潮，以挪用、营仿与愤怒姿态公开呈现同性欲望，回应艾滋病危机。",
+  "def_en": "Early-1990s queer film wave asserting visible same-sex desire through appropriation, camp and anger in response to the AIDS crisis.",
+  "cues": [
+   "queer intimacy",
+   "camp irony",
+   "DIY 16mm",
+   "archive appropriation",
+   "drag ball glamour",
+   "AIDS-era anger",
+   "handheld close-up"
+  ],
+  "refs": [
+   "Jennie Livingston - Paris Is Burning (1990)",
+   "Todd Haynes - Poison (1991)",
+   "Gregg Araki - The Living End (1992)"
+  ],
+  "prompt": "new queer cinema, camp, diy 16mm, drag ball, queer intimacy, 1990s independent, archive appropriation, queer insurrection",
+  "img_q": "Paris Is Burning 1990 still",
+  "wiki": "New Queer Cinema",
+  "related": [
+   "la_rebellion",
+   "mumblecore"
+  ],
+  "tags": [
+   "movement",
+   "queer",
+   "1990s"
+  ]
+ },
+ {
+  "id": "a4_australian_new_wave",
+  "en": "Australian New Wave",
+  "zh": "澳大利亚新浪潮",
+  "aliases": [
+   "Australian film revival"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "Oceanian film movements",
+  "sub": "Gothic bush",
+  "era": "1971-1980s",
+  "origin": "Australia",
+  "def_zh": "1970年代澳大利亚电影复兴，以殖民历史、哥特丛林与炙热光线构建与欧美不同的地域美学。",
+  "def_en": "1970s Australian cinema revival constructing a regional aesthetic from colonial history, gothic bush and scorching light.",
+  "cues": [
+   "sun-bleached landscape",
+   "gothic bush",
+   "colonial costume",
+   "dreamy haze",
+   "wide empty sky",
+   "veranda house",
+   "dusty country town"
+  ],
+  "refs": [
+   "Peter Weir - Picnic at Hanging Rock (1975)",
+   "Gillian Armstrong - My Brilliant Career (1979)",
+   "Bruce Beresford - Breaker Morant (1980)"
+  ],
+  "prompt": "australian new wave, gothic bush, sun bleached landscape, colonial costume, dreamy haze, wide sky, gothic bush",
+  "img_q": "Picnic at Hanging Rock 1975 still",
+  "wiki": "Australian New Wave",
+  "related": [
+   "ozploitation",
+   "folk_horror"
+  ],
+  "tags": [
+   "movement",
+   "australian",
+   "1970s"
+  ]
+ },
+ {
+  "id": "a4_greek_weird_wave",
+  "en": "Greek Weird Wave",
+  "zh": "希腊怪异浪潮",
+  "aliases": [
+   "Weird Wave"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "European film movements",
+  "sub": "Deadpan absurdity",
+  "era": "2009-2010s",
+  "origin": "Greece",
+  "def_zh": "2009年金融危机后出现的希腊电影群体，以死板对称构图、情感扁平与荒诞对白表现社会失序。",
+  "def_en": "Post-2009 Greek filmmaking using rigid symmetrical framing, flattened affect and absurd dialogue to register social breakdown.",
+  "cues": [
+   "symmetrical static framing",
+   "deadpan performance",
+   "flat sterile interior",
+   "cold white light",
+   "absurd dialogue",
+   "wide master shot",
+   "family as grotesque"
+  ],
+  "refs": [
+   "Yorgos Lanthimos - Dogtooth (2009)",
+   "Athina Rachel Tsangari - Attenberg (2010)",
+   "Yorgos Lanthimos - Alps (2011)"
+  ],
+  "prompt": "greek weird wave, symmetrical static framing, deadpan, sterile interior, cold light, absurd family, deadpan absurdity",
+  "img_q": "Dogtooth 2009 still",
+  "wiki": "Greek Weird Wave",
+  "related": [
+   "berlin_school",
+   "slow_cinema"
+  ],
+  "tags": [
+   "movement",
+   "greek",
+   "absurdist"
+  ]
+ },
+ {
+  "id": "a4_thai_new_wave",
+  "en": "Thai New Wave",
+  "zh": "泰国新浪潮",
+  "aliases": [
+   "Thai art cinema"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "Asian film movements",
+  "sub": "Tropical dream",
+  "era": "1997-2010s",
+  "origin": "Thailand",
+  "def_zh": "1990年代末泰国艺术电影兴起，以丛林、鬼魂信仰、缓慢长镜头与类型拼贴构成热带现代主义。",
+  "def_en": "Late-1990s Thai art cinema forming a tropical modernism from jungle, spirit belief, slow long takes and genre collage.",
+  "cues": [
+   "lush jungle",
+   "ghostly daylight",
+   "slow long take",
+   "folk myth imagery",
+   "saturated pastiche colour",
+   "river landscape",
+   "dream logic"
+  ],
+  "refs": [
+   "Wisit Sasanatieng - Tears of the Black Tiger (2000)",
+   "Pen-Ek Ratanaruang - Last Life in the Universe (2003)",
+   "Apichatpong Weerasethakul - Tropical Malady (2004)"
+  ],
+  "prompt": "thai new wave, lush jungle, ghostly daylight, slow long take, folk myth, tropical dream, tropical dream",
+  "img_q": "Tropical Malady 2004 still",
+  "wiki": "Thai New Wave",
+  "related": [
+   "slow_cinema",
+   "taiwan_new_wave"
+  ],
+  "tags": [
+   "movement",
+   "thai",
+   "art-cinema"
+  ]
+ },
+ {
+  "id": "a4_italian_futurist_cinema",
+  "en": "Italian Futurist Cinema",
+  "zh": "意大利未来主义电影",
+  "aliases": [
+   "Cinema futurista"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "European film movements",
+  "sub": "Speed and simultaneity",
+  "era": "1916-1920s",
+  "origin": "Italy",
+  "def_zh": "未来主义运动在电影领域的延伸，主张以抽象色彩、碎片化与同时性取代线性情节，现存作品极少。",
+  "def_en": "Futurist extension into film proposing abstract colour, fragmentation and simultaneity over linear plot, with few surviving works.",
+  "cues": [
+   "fragmented image",
+   "abstract colour field",
+   "simultaneous action",
+   "speed blur",
+   "geometric city",
+   "anti-narrative collage",
+   "painted film"
+  ],
+  "refs": [
+   "Futurist Cinema Manifesto (1916)",
+   "Arnaldo Ginna - Vita futurista (1916)",
+   "Bruno Corra - Music of Colours (1912)"
+  ],
+  "prompt": "italian futurist cinema, abstract colour, fragmentation, speed blur, geometric city, avant garde, fragmented image, speed and simultaneity",
+  "img_q": "Futurist Cinema Manifesto 1916",
+  "wiki": "Italian Futurism",
+  "related": [
+   "abstract_film",
+   "soviet_montage"
+  ],
+  "tags": [
+   "movement",
+   "italian",
+   "avant-garde"
+  ]
+ },
+ {
+  "id": "a4_british_kitchen_sink",
+  "en": "British Kitchen Sink Realism",
+  "zh": "英国厨房水槽现实主义",
+  "aliases": [
+   "Kitchen sink drama",
+   "angry young man film"
+  ],
+  "domain": "video",
+  "kind": "movement",
+  "category": "European film movements",
+  "sub": "Working-class anger",
+  "era": "1959-1963",
+  "origin": "United Kingdom",
+  "def_zh": "1950年代末英国自由电影影响下的剧情片，以灰暗工业城镇、工人阶级青年与反叛对白打破中产趣味。",
+  "def_en": "Late-1950s British drama shaped by Free Cinema, breaking middle-class taste with grey industrial towns, working-class youth and rebellious dialogue.",
+  "cues": [
+   "grey northern street",
+   "terraced house",
+   "factory floor",
+   "monochrome grit",
+   "angry young man",
+   "pub interior",
+   "rain-wet brick"
+  ],
+  "refs": [
+   "Karel Reisz - Saturday Night and Sunday Morning (1960)",
+   "Tony Richardson - The Loneliness of the Long Distance Runner (1962)",
+   "Lindsay Anderson - This Sporting Life (1963)"
+  ],
+  "prompt": "british kitchen sink realism, grey northern street, terraced house, factory, angry young man, black and white",
+  "img_q": "Saturday Night and Sunday Morning 1960 still",
+  "wiki": "Kitchen sink realism",
+  "related": [
+   "italian_neorealism",
+   "new_german_cinema"
+  ],
+  "tags": [
+   "movement",
+   "british",
+   "social-realism"
+  ]
+ },
+ {
+  "id": "a4_chiaroscuro",
+  "en": "Chiaroscuro",
+  "zh": "明暗对照",
+  "aliases": [
+   "Chiaroscuro lighting"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Modelled darkness",
+  "era": "15th century-present",
+  "origin": "Italy / Europe",
+  "def_zh": "源自文艺复兴绘画的明暗对比法，在电影中以单一强光源塑造体积，让暗部与亮部形成戏剧性雕刻感。",
+  "def_en": "Renaissance-derived treatment of light and dark, applied in film to sculpt volume with a single strong source and dramatic falloff into black.",
+  "cues": [
+   "single hard source",
+   "deep black shadow",
+   "half-lit face",
+   "candle pool light",
+   "sculpted volume",
+   "steep falloff",
+   "baroque composition"
+  ],
+  "refs": [
+   "F. W. Murnau - Nosferatu (1922)",
+   "Orson Welles - Citizen Kane (1941)",
+   "Gordon Willis - The Godfather (1972)"
+  ],
+  "prompt": "chiaroscuro film lighting, single hard source, half lit face, deep black shadow, sculpted volume, baroque",
+  "img_q": "Citizen Kane 1941 chiaroscuro still",
+  "wiki": "Chiaroscuro",
+  "related": [
+   "low_key_lighting",
+   "film_noir"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "contrast"
+  ]
+ },
+ {
+  "id": "a4_low_key_lighting",
+  "en": "Low-Key Lighting",
+  "zh": "低调照明",
+  "aliases": [
+   "Low key"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Shadow dominant",
+  "era": "1940s-present",
+  "origin": "United States",
+  "def_zh": "以少量主光和大面积阴影构成画面的布光方式，曝光偏暗，靠边缘光勾出轮廓，制造压抑或危险感。",
+  "def_en": "Lighting style built on a small key and large areas of shadow, underexposed overall and relying on edge light to separate figures, producing menace or unease.",
+  "cues": [
+   "mostly shadow",
+   "small hard key",
+   "negative fill",
+   "rim highlight",
+   "underexposed midtones",
+   "pool of light",
+   "black background"
+  ],
+  "refs": [
+   "John Alton - T-Men (1947)",
+   "Billy Wilder - Double Indemnity (1944)",
+   "David Fincher - Se7en (1995)"
+  ],
+  "prompt": "low key lighting, dark frame, small key light, rim highlight, deep shadow, noir mood, mostly shadow",
+  "img_q": "T-Men 1947 film still",
+  "wiki": "Low-key lighting",
+  "related": [
+   "film_noir",
+   "chiaroscuro"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "noir"
+  ]
+ },
+ {
+  "id": "a4_high_key_lighting",
+  "en": "High-Key Lighting",
+  "zh": "高调照明",
+  "aliases": [
+   "High key"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Even brightness",
+  "era": "1930s-present",
+  "origin": "United States",
+  "def_zh": "用大面积柔光和补光消除阴影、提高整体曝光的布光方式，画面明亮均匀，常用于喜剧与歌舞片。",
+  "def_en": "Lighting approach using broad soft fill to eliminate shadow and raise overall exposure, producing bright even frames typical of comedy and musicals.",
+  "cues": [
+   "even fill",
+   "minimal shadow",
+   "white or pastel set",
+   "bright exposure",
+   "soft wrap light",
+   "clean highlights",
+   "cheerful flatness"
+  ],
+  "refs": [
+   "Frank Capra - It Happened One Night (1934)",
+   "George Cukor - The Philadelphia Story (1940)",
+   "Stanley Kubrick - 2001: A Space Odyssey (1968)"
+  ],
+  "prompt": "high key lighting, bright even frame, soft fill, white set, minimal shadow, cheerful, even fill",
+  "img_q": "The Philadelphia Story 1940 still",
+  "wiki": "High-key lighting",
+  "related": [
+   "low_key_lighting",
+   "soft_light"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "bright"
+  ]
+ },
+ {
+  "id": "a4_naturalistic_lighting",
+  "en": "Naturalistic Lighting",
+  "zh": "自然主义照明",
+  "aliases": [
+   "Natural light style"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Motivated daylight",
+  "era": "1940s-present",
+  "origin": "Europe / Global",
+  "def_zh": "模拟真实光源逻辑的布光，让窗、天空与灯具成为唯一可见光源，保留不均匀与不完美的曝光。",
+  "def_en": "Lighting that follows real-world source logic, letting windows, sky and lamps be the only visible sources while keeping uneven, imperfect exposure.",
+  "cues": [
+   "window light",
+   "visible source motivation",
+   "low contrast",
+   "uneven exposure",
+   "real location",
+   "soft directional daylight",
+   "practical spill"
+  ],
+  "refs": [
+   "Vittorio De Sica - Bicycle Thieves (1948)",
+   "Éric Rohmer - My Night at Maud s (1969)",
+   "Terrence Malick - Days of Heaven (1978)"
+  ],
+  "prompt": "naturalistic lighting, window light, soft daylight, real location, low contrast, unpolished realism, visible source motivation",
+  "img_q": "Bicycle Thieves 1948 still",
+  "wiki": "Natural lighting",
+  "related": [
+   "available_light",
+   "practical_lighting"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "realism"
+  ]
+ },
+ {
+  "id": "a4_neon_noir",
+  "en": "Neon Noir",
+  "zh": "霓虹黑色",
+  "aliases": [
+   "Neon noir"
+  ],
+  "domain": "video",
+  "kind": "style",
+  "category": "Cinematography and lighting",
+  "sub": "Electric colour night",
+  "era": "1980s-present",
+  "origin": "United States / Hong Kong / Japan",
+  "def_zh": "把黑色电影的夜城阴影换成霓虹与LED色光的视觉风格，以青、品红、钠黄的湿反射主导画面。",
+  "def_en": "Visual style replacing classic noir shadow with neon and LED colour, dominated by cyan, magenta and sodium reflections on wet surfaces.",
+  "cues": [
+   "magenta and cyan neon",
+   "wet reflective asphalt",
+   "dark ambient base",
+   "coloured rim light",
+   "signage in frame",
+   "rain haze",
+   "electric blue shadow"
+  ],
+  "refs": [
+   "Wong Kar-wai - Fallen Angels (1995)",
+   "Michael Mann - Collateral (2004)",
+   "Nicolas Winding Refn - Drive (2011)"
+  ],
+  "prompt": "neon noir, magenta cyan neon, wet asphalt reflection, dark night, coloured rim light, signage, electric colour night",
+  "img_q": "Fallen Angels 1995 still",
+  "wiki": "Neon noir",
+  "related": [
+   "neo_noir",
+   "cinema_du_look"
+  ],
+  "tags": [
+   "style",
+   "lighting",
+   "neon"
+  ]
+ },
+ {
+  "id": "a4_teal_and_orange",
+  "en": "Teal and Orange",
+  "zh": "青橙色调",
+  "aliases": [
+   "Orange and teal",
+   "complementary grading"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Colour and post-production",
+  "sub": "Blockbuster grade",
+  "era": "2000s-present",
+  "origin": "United States",
+  "def_zh": "当代商业片常见的调色方案，把肤色推向橙、阴影推向青蓝，用互补色分离人物与背景。",
+  "def_en": "Contemporary blockbuster grading scheme pushing skin tones orange and shadows teal-blue so complementary colours separate figures from background.",
+  "cues": [
+   "orange skin tones",
+   "teal shadow",
+   "complementary separation",
+   "crushed blacks",
+   "warm highlight",
+   "cool background",
+   "high saturation contrast"
+  ],
+  "refs": [
+   "Michael Bay - Transformers (2007)",
+   "Jon Favreau - Iron Man (2008)",
+   "George Miller - Mad Max: Fury Road (2015)"
+  ],
+  "prompt": "teal and orange colour grade, orange skin tone, teal shadow, complementary contrast, blockbuster look, blockbuster grade",
+  "img_q": "Mad Max Fury Road 2015 still",
+  "wiki": "Teal and orange",
+  "related": [
+   "bleach_bypass",
+   "colour_grading"
+  ],
+  "tags": [
+   "technique",
+   "colour",
+   "grading"
+  ]
+ },
+ {
+  "id": "a4_bleach_bypass",
+  "en": "Bleach Bypass",
+  "zh": "跳漂白",
+  "aliases": [
+   "Silver retention",
+   "ENR"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Colour and post-production",
+  "sub": "Desaturated silver",
+  "era": "1990s-present",
+  "origin": "United States / Europe",
+  "def_zh": "冲洗时跳过漂白工序的胶片工艺，保留银盐使画面高对比、低饱和并带金属灰感，常用于战争与惊悚片。",
+  "def_en": "Laboratory process skipping bleach during development, retaining silver for high-contrast, desaturated images with a metallic grey cast, common in war and thriller films.",
+  "cues": [
+   "desaturated colour",
+   "metallic silver cast",
+   "crushed blacks",
+   "harsh highlight",
+   "low saturation",
+   "gritty texture",
+   "cold grey skin"
+  ],
+  "refs": [
+   "Steven Spielberg - Saving Private Ryan (1998)",
+   "David Fincher - Fight Club (1999)",
+   "Steven Spielberg - Minority Report (2002)"
+  ],
+  "prompt": "bleach bypass, desaturated metallic, silver retained, high contrast, gritty war film, cold grey, desaturated colour",
+  "img_q": "Saving Private Ryan 1998 still",
+  "wiki": "Bleach bypass",
+  "related": [
+   "teal_and_orange",
+   "film_grain"
+  ],
+  "tags": [
+   "technique",
+   "colour",
+   "film-lab"
+  ]
+ },
+ {
+  "id": "a4_day_for_night",
+  "en": "Day-for-Night",
+  "zh": "日拍夜",
+  "aliases": [
+   "American night",
+   "Nuit américaine"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Sun disguised as moon",
+  "era": "1930s-present",
+  "origin": "United States / France",
+  "def_zh": "在白天拍摄夜景的经典技术，通过欠曝、蓝滤镜与逆光把日光伪装成月光，产生硬朗而失真的夜间阴影。",
+  "def_en": "Classic technique of shooting night scenes in daylight, underexposing and blue-filtering sunlight into moonlight with hard, slightly unreal shadows.",
+  "cues": [
+   "blue-grey grade",
+   "underexposed daylight",
+   "hard sun shadow",
+   "darkened sky",
+   "silver rim light",
+   "artificial moonlight",
+   "contrasty landscape"
+  ],
+  "refs": [
+   "Charles Laughton - The Night of the Hunter (1955)",
+   "George Stevens - Shane (1953)",
+   "François Truffaut - Day for Night (1973)"
+  ],
+  "prompt": "day for night, blue moonlight, underexposed daylight, hard shadow, artificial night, silver rim, blue-grey grade",
+  "img_q": "Night of the Hunter 1955 still",
+  "wiki": "Day for night",
+  "related": [
+   "golden_hour",
+   "naturalistic_lighting"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "classic"
+  ]
+ },
+ {
+  "id": "a4_golden_hour",
+  "en": "Golden Hour",
+  "zh": "黄金时刻",
+  "aliases": [
+   "Magic hour"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Low warm sun",
+  "era": "1920s-present",
+  "origin": "Global",
+  "def_zh": "日出后或日落前的低角度暖光时段，长阴影与柔和方向光赋予画面金色轮廓与怀旧温度。",
+  "def_en": "The low-sun period after sunrise or before sunset, whose long shadows and soft directional warmth give images golden rim light and nostalgia.",
+  "cues": [
+   "low warm sun",
+   "long shadows",
+   "golden rim light",
+   "hazy flare",
+   "warm skin tone",
+   "soft directional light",
+   "amber landscape"
+  ],
+  "refs": [
+   "David Lean - Lawrence of Arabia (1962)",
+   "Terrence Malick - Days of Heaven (1978)",
+   "Damien Chazelle - La La Land (2016)"
+  ],
+  "prompt": "golden hour, low warm sun, long shadow, golden rim light, hazy flare, amber landscape, long shadows",
+  "img_q": "Days of Heaven 1978 still",
+  "wiki": "Golden hour (photography)",
+  "related": [
+   "soft_light",
+   "naturalistic_lighting"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "warm"
+  ]
+ },
+ {
+  "id": "a4_available_light",
+  "en": "Available Light",
+  "zh": "现有光",
+  "aliases": [
+   "Existing light",
+   "ambient light"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "No added lamps",
+  "era": "1950s-present",
+  "origin": "United States / Europe",
+  "def_zh": "不额外布光、只使用场景中已有光线的拍摄方式，以高感胶片或数字摄影保留真实的不均匀与颗粒。",
+  "def_en": "Shooting with only the light already present in a location, relying on fast film or digital sensitivity and keeping real unevenness and grain.",
+  "cues": [
+   "window and street light",
+   "no added fill",
+   "uneven exposure",
+   "visible grain",
+   "soft ambient falloff",
+   "documentary immediacy",
+   "mixed colour temperature"
+  ],
+  "refs": [
+   "John Cassavetes - Shadows (1959)",
+   "Stanley Kubrick - Barry Lyndon (1975)",
+   "Chloé Zhao - The Rider (2017)"
+  ],
+  "prompt": "available light cinematography, window light, no fill, uneven exposure, grain, documentary intimacy, no added lamps",
+  "img_q": "Barry Lyndon 1975 candlelight still",
+  "wiki": "Available light",
+  "related": [
+   "naturalistic_lighting",
+   "direct_cinema"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "realism"
+  ]
+ },
+ {
+  "id": "a4_practical_lighting",
+  "en": "Practical Lighting",
+  "zh": "实用光源照明",
+  "aliases": [
+   "Practicals"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Lamps inside the frame",
+  "era": "1940s-present",
+  "origin": "United States",
+  "def_zh": "把灯具本身拍进画面并作为主要光源，让台灯、霓虹与烛火既照明又叙事，形成可信的空间光池。",
+  "def_en": "Placing light fixtures in frame and using them as the key source, so lamps, neon and candles both illuminate and narrate, creating believable pools of light.",
+  "cues": [
+   "lamp visible in frame",
+   "neon sign glow",
+   "motivated pool of light",
+   "warm tungsten",
+   "coloured spill",
+   "dark surround",
+   "domestic source logic"
+  ],
+  "refs": [
+   "Gordon Willis - The Godfather (1972)",
+   "Wong Kar-wai - In the Mood for Love (2000)",
+   "Roger Deakins - Blade Runner 2049 (2017)"
+  ],
+  "prompt": "practical lighting, lamp in frame, tungsten pool, neon spill, motivated light, dark interior, lamps inside the frame",
+  "img_q": "In the Mood for Love 2000 still",
+  "wiki": "Practical lighting",
+  "related": [
+   "available_light",
+   "neon_noir"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "interior"
+  ]
+ },
+ {
+  "id": "a4_hard_light",
+  "en": "Hard Light",
+  "zh": "硬光",
+  "aliases": [
+   "Specular light"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Sharp shadow edge",
+  "era": "1920s-present",
+  "origin": "Global",
+  "def_zh": "来自点光源的直射光，阴影边缘锐利、质感强烈，能突出皱纹、尘埃与建筑棱角，常用于西部片与黑色电影。",
+  "def_en": "Direct point-source light producing razor-sharp shadow edges and strong texture, emphasising wrinkles, dust and architectural angles, common in westerns and noir.",
+  "cues": [
+   "sharp shadow edge",
+   "specular highlight",
+   "strong surface texture",
+   "high contrast",
+   "defined nose shadow",
+   "dust in beam",
+   "sunlit geometry"
+  ],
+  "refs": [
+   "Orson Welles - Touch of Evil (1958)",
+   "Sergio Leone - The Good, the Bad and the Ugly (1966)",
+   "Federico Fellini - La Dolce Vita (1960)"
+  ],
+  "prompt": "hard light, sharp shadow edge, specular highlight, strong texture, high contrast, sunlit, sharp shadow edge",
+  "img_q": "Touch of Evil 1958 still",
+  "wiki": "Hard light",
+  "related": [
+   "soft_light",
+   "chiaroscuro"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "contrast"
+  ]
+ },
+ {
+  "id": "a4_soft_light",
+  "en": "Soft Light",
+  "zh": "柔光",
+  "aliases": [
+   "Diffused light"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Wrapped shadow",
+  "era": "1920s-present",
+  "origin": "Global",
+  "def_zh": "经柔光布或反射扩散的光线，阴影边缘模糊、过渡平缓，让皮肤与织物呈现柔和渐变的质感。",
+  "def_en": "Light diffused through fabric or bounce, giving shadows soft edges and gradual falloff so skin and fabric render as gentle gradients.",
+  "cues": [
+   "diffused source",
+   "gradual shadow falloff",
+   "gentle skin gradient",
+   "low contrast",
+   "large source",
+   "wrapped highlight",
+   "romantic glow"
+  ],
+  "refs": [
+   "David Lean - Brief Encounter (1945)",
+   "Satyajit Ray - Charulata (1964)",
+   "Wong Kar-wai - In the Mood for Love (2000)"
+  ],
+  "prompt": "soft light, diffused source, gradual shadow, gentle skin gradient, low contrast, romantic, wrapped shadow, 1920s-present",
+  "img_q": "Brief Encounter 1945 still",
+  "wiki": "Soft light",
+  "related": [
+   "hard_light",
+   "high_key_lighting"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "portrait"
+  ]
+ },
+ {
+  "id": "a4_silhouette",
+  "en": "Silhouette",
+  "zh": "剪影",
+  "aliases": [
+   "Backlit silhouette"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Figure as shape",
+  "era": "1910s-present",
+  "origin": "Global",
+  "def_zh": "以强逆光让主体变成纯黑轮廓、背景保持明亮的构图手法，用形状与姿态代替面部表情叙事。",
+  "def_en": "Compositional device using strong backlight to turn figures into black shapes against a bright field, narrating through posture and outline instead of face.",
+  "cues": [
+   "strong backlight",
+   "pure black figure",
+   "bright background",
+   "shape-driven composition",
+   "no facial detail",
+   "rim of haze",
+   "graphic outline"
+  ],
+  "refs": [
+   "F. W. Murnau - Sunrise (1927)",
+   "Carol Reed - The Third Man (1949)",
+   "Steven Spielberg - E.T. the Extra-Terrestrial (1982)"
+  ],
+  "prompt": "silhouette, strong backlight, black figure outline, bright background, graphic composition, shape-driven composition, figure as shape",
+  "img_q": "The Third Man 1949 doorway silhouette",
+  "wiki": "Silhouette",
+  "related": [
+   "hard_light",
+   "chiaroscuro"
+  ],
+  "tags": [
+   "technique",
+   "composition",
+   "backlight"
+  ]
+ },
+ {
+  "id": "a4_split_diopter",
+  "en": "Split Diopter",
+  "zh": "分割屈光镜",
+  "aliases": [
+   "Split focus"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lenses",
+  "sub": "Two planes in focus",
+  "era": "1970s-present",
+  "origin": "United States",
+  "def_zh": "在镜头前加半片近摄屈光镜，使极近与极远两个平面同时清晰、中间模糊，制造不安的空间张力。",
+  "def_en": "Attachment placing a half close-up lens over the camera lens so near and far planes are sharp while the middle blurs, producing uneasy spatial tension.",
+  "cues": [
+   "two sharp planes",
+   "blurred middle ground",
+   "foreground object in focus",
+   "deep background in focus",
+   "wide-angle distortion",
+   "composed tension",
+   "anomalous depth"
+  ],
+  "refs": [
+   "Brian De Palma - Blow Out (1981)",
+   "Ridley Scott - Alien (1979)",
+   "Quentin Tarantino - Pulp Fiction (1994)"
+  ],
+  "prompt": "split diopter shot, foreground and background both sharp, blurred middle, wide angle, tension, two sharp planes",
+  "img_q": "Blow Out 1981 split diopter still",
+  "wiki": "Split diopter",
+  "related": [
+   "deep_focus",
+   "shallow_focus"
+  ],
+  "tags": [
+   "technique",
+   "lens",
+   "composition"
+  ]
+ },
+ {
+  "id": "a4_deep_focus",
+  "en": "Deep Focus",
+  "zh": "深焦",
+  "aliases": [
+   "Deep focus cinematography"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lenses",
+  "sub": "Everything sharp",
+  "era": "1930s-present",
+  "origin": "United States",
+  "def_zh": "用小光圈与广角镜头让前景到远景同时清晰，演员可在不同景深层面同时表演，保留空间的政治关系。",
+  "def_en": "Using small apertures and wide lenses to keep foreground to background sharp, allowing simultaneous action across depth planes and preserving spatial relationships.",
+  "cues": [
+   "sharp foreground to horizon",
+   "wide-angle lens",
+   "small aperture",
+   "layered staging",
+   "doorway within doorway",
+   "expansive set",
+   "no bokeh"
+  ],
+  "refs": [
+   "Orson Welles - Citizen Kane (1941)",
+   "Jean Renoir - The Rules of the Game (1939)",
+   "Akira Kurosawa - Seven Samurai (1954)"
+  ],
+  "prompt": "deep focus, everything sharp, wide angle, layered staging, doorway composition, expansive set, sharp foreground to horizon",
+  "img_q": "Citizen Kane 1941 deep focus still",
+  "wiki": "Deep focus",
+  "related": [
+   "shallow_focus",
+   "split_diopter"
+  ],
+  "tags": [
+   "technique",
+   "lens",
+   "space"
+  ]
+ },
+ {
+  "id": "a4_shallow_focus",
+  "en": "Shallow Focus",
+  "zh": "浅景深",
+  "aliases": [
+   "Shallow depth of field"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lenses",
+  "sub": "Isolated plane",
+  "era": "1940s-present",
+  "origin": "Global",
+  "def_zh": "用大光圈与长焦只保留一个狭窄清晰平面，把背景化成光斑，强制观众注视人物面部或单一细节。",
+  "def_en": "Using wide apertures and long lenses to keep only a narrow plane sharp and dissolve the background into bokeh, forcing attention onto a face or detail.",
+  "cues": [
+   "blurred background",
+   "isolated sharp subject",
+   "bokeh lights",
+   "long lens compression",
+   "soft foreground",
+   "portrait isolation",
+   "flattened space"
+  ],
+  "refs": [
+   "Ingmar Bergman - Persona (1966)",
+   "Terrence Malick - The Tree of Life (2011)",
+   "Denis Villeneuve - Blade Runner 2049 (2017)"
+  ],
+  "prompt": "shallow focus, blurred bokeh background, isolated face, long lens, soft foreground, portrait, isolated sharp subject",
+  "img_q": "Persona 1966 still",
+  "wiki": "Shallow focus",
+  "related": [
+   "deep_focus",
+   "soft_light"
+  ],
+  "tags": [
+   "technique",
+   "lens",
+   "portrait"
+  ]
+ },
+ {
+  "id": "a4_dolly_zoom",
+  "en": "Dolly Zoom",
+  "zh": "移轴变焦",
+  "aliases": [
+   "Vertigo effect",
+   "contre-zoom"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Camera movement and lenses",
+  "sub": "Space collapses",
+  "era": "1958-present",
+  "origin": "United States",
+  "def_zh": "摄影机后退的同时变焦推进，保持主体大小不变却让背景透视剧烈变化，制造眩晕与心理失衡。",
+  "def_en": "Camera tracks backward while zooming in, holding subject size constant while background perspective warps, producing vertigo and psychological destabilisation.",
+  "cues": [
+   "subject size constant",
+   "warping background",
+   "perspective distortion",
+   "corridor stretch",
+   "vertiginous feeling",
+   "wide to long lens shift",
+   "disoriented space"
+  ],
+  "refs": [
+   "Alfred Hitchcock - Vertigo (1958)",
+   "Martin Scorsese - Goodfellas (1990)",
+   "Steven Spielberg - Jaws (1975)"
+  ],
+  "prompt": "dolly zoom, vertigo effect, warping background, subject constant size, perspective distortion, staircase, space collapses, 1958-present",
+  "img_q": "Vertigo 1958 staircase shot",
+  "wiki": "Dolly zoom",
+  "related": [
+   "dutch_angle",
+   "one_point_perspective"
+  ],
+  "tags": [
+   "technique",
+   "camera",
+   "psychology"
+  ]
+ },
+ {
+  "id": "a4_dutch_angle",
+  "en": "Dutch Angle",
+  "zh": "荷兰角",
+  "aliases": [
+   "Canted angle",
+   "oblique angle"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Camera framing",
+  "sub": "Tilted horizon",
+  "era": "1920s-present",
+  "origin": "Germany / Global",
+  "def_zh": "摄影机绕光轴倾斜拍摄，让水平线歪斜，以不稳定的构图传达混乱、疯狂或道德失衡。",
+  "def_en": "Camera tilted around its optical axis so the horizon slants, using unstable composition to convey chaos, madness or moral imbalance.",
+  "cues": [
+   "tilted horizon",
+   "diagonal composition",
+   "unstable frame",
+   "off-balance subject",
+   "skewed architecture",
+   "disorientation",
+   "expressionist inheritance"
+  ],
+  "refs": [
+   "Robert Wiene - The Cabinet of Dr. Caligari (1920)",
+   "Carol Reed - The Third Man (1949)",
+   "Tim Burton - Batman (1989)"
+  ],
+  "prompt": "dutch angle, tilted horizon, diagonal composition, unstable frame, skewed architecture, unease, off-balance subject, disorientation, expressionist inheritance",
+  "img_q": "The Third Man 1949 tilted shot",
+  "wiki": "Dutch angle",
+  "related": [
+   "german_expressionism",
+   "one_point_perspective"
+  ],
+  "tags": [
+   "technique",
+   "camera",
+   "composition"
+  ]
+ },
+ {
+  "id": "a4_one_point_perspective",
+  "en": "One-Point Perspective",
+  "zh": "单点透视",
+  "aliases": [
+   "Central perspective",
+   "symmetrical perspective"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Composition and staging",
+  "sub": "Vanishing point centre",
+  "era": "15th century-present",
+  "origin": "Europe / Global",
+  "def_zh": "把消失点置于画面正中，让道路、走廊与建筑线条向中心汇聚，形成仪式感与强烈的深度引导。",
+  "def_en": "Composition placing the vanishing point at frame centre so roads, corridors and architecture converge inward, creating ritual gravity and strong depth cues.",
+  "cues": [
+   "central vanishing point",
+   "symmetrical architecture",
+   "converging lines",
+   "corridor symmetry",
+   "frontal staging",
+   "deep axis",
+   "ritual composition"
+  ],
+  "refs": [
+   "Stanley Kubrick - 2001: A Space Odyssey (1968)",
+   "Wes Anderson - The Grand Budapest Hotel (2014)",
+   "Akira Kurosawa - Rashomon (1950)"
+  ],
+  "prompt": "one point perspective, central vanishing point, symmetrical corridor, converging lines, frontal composition, symmetrical architecture, corridor symmetry",
+  "img_q": "2001 Space Odyssey corridor still",
+  "wiki": "Perspective (graphical)",
+  "related": [
+   "symmetrical_composition",
+   "deep_focus"
+  ],
+  "tags": [
+   "technique",
+   "composition",
+   "symmetry"
+  ]
+ },
+ {
+  "id": "a4_rembrandt_lighting",
+  "en": "Rembrandt Lighting",
+  "zh": "伦勃朗光",
+  "aliases": [
+   "Rembrandt light"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Triangle of light",
+  "era": "1930s-present",
+  "origin": "Netherlands / Hollywood",
+  "def_zh": "肖像布光法，主光高侧位使脸部一侧形成三角形亮斑，另一侧沉入阴影，营造沉思与油画质感。",
+  "def_en": "Portrait lighting with a high side key creating a small triangle of light on the shadowed cheek, lending contemplation and painterly weight.",
+  "cues": [
+   "triangle highlight on cheek",
+   "half-face shadow",
+   "high side key",
+   "soft falloff",
+   "catchlight in eye",
+   "dark background",
+   "painterly skin"
+  ],
+  "refs": [
+   "Cecil B. DeMille - The Cheat (1915)",
+   "Ingmar Bergman - Wild Strawberries (1957)",
+   "Roger Deakins - The Assassination of Jesse James (2007)"
+  ],
+  "prompt": "rembrandt lighting, triangle of light on cheek, half face shadow, painterly portrait, dark background, triangle of light",
+  "img_q": "Rembrandt lighting portrait film still",
+  "wiki": "Rembrandt lighting",
+  "related": [
+   "chiaroscuro",
+   "soft_light"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "portrait"
+  ]
+ },
+ {
+  "id": "a4_cameo_lighting",
+  "en": "Cameo Lighting",
+  "zh": "剪影轮廓光",
+  "aliases": [
+   "Cameo light"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lighting",
+  "sub": "Figure against black",
+  "era": "1930s-1950s",
+  "origin": "United States",
+  "def_zh": "经典好莱坞布光法，用背光把人物从纯黑背景中切出，只留轮廓与少量面部光，强调形状与神秘。",
+  "def_en": "Classical Hollywood lighting that cuts a figure out of a black background with backlight, leaving only outline and minimal face light for shape and mystery.",
+  "cues": [
+   "black background",
+   "backlit outline",
+   "minimal face fill",
+   "isolated figure",
+   "graphic shape",
+   "high contrast",
+   "theatrical staging"
+  ],
+  "refs": [
+   "Michael Curtiz - Casablanca (1942)",
+   "Jacques Tourneur - Cat People (1942)",
+   "Orson Welles - The Lady from Shanghai (1947)"
+  ],
+  "prompt": "cameo lighting, black background, backlit outline, isolated figure, high contrast, classic hollywood, minimal face fill",
+  "img_q": "Cat People 1942 still",
+  "wiki": "Cameo lighting",
+  "related": [
+   "silhouette",
+   "low_key_lighting"
+  ],
+  "tags": [
+   "technique",
+   "lighting",
+   "hollywood"
+  ]
+ },
+ {
+  "id": "a4_long_take",
+  "en": "Long Take",
+  "zh": "长镜头",
+  "aliases": [
+   "Oners",
+   "sequence shot"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Editing and duration",
+  "sub": "Unbroken duration",
+  "era": "1920s-present",
+  "origin": "Global",
+  "def_zh": "在不剪辑的情况下持续拍摄一个完整段落，用摄影机运动与场面调度维持时间与空间的连续性。",
+  "def_en": "Unbroken shot sustaining a complete passage without cutting, using camera movement and staging to preserve continuity of time and space.",
+  "cues": [
+   "unbroken duration",
+   "continuous camera move",
+   "choreographed staging",
+   "real-time action",
+   "depth staging",
+   "no cutaway",
+   "mounting tension"
+  ],
+  "refs": [
+   "Alfred Hitchcock - Rope (1948)",
+   "Orson Welles - Touch of Evil (1958)",
+   "Béla Tarr - Sátántangó (1994)"
+  ],
+  "prompt": "long take, unbroken shot, continuous camera move, choreographed staging, real time, depth, unbroken duration, unbroken duration",
+  "img_q": "Touch of Evil 1958 opening shot",
+  "wiki": "Long take",
+  "related": [
+   "slow_cinema",
+   "steadicam"
+  ],
+  "tags": [
+   "technique",
+   "editing",
+   "duration"
+  ]
+ },
+ {
+  "id": "a4_handheld_camera",
+  "en": "Handheld Camera",
+  "zh": "手持摄影",
+  "aliases": [
+   "Handheld"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Camera movement",
+  "sub": "Body-borne instability",
+  "era": "1950s-present",
+  "origin": "Global",
+  "def_zh": "由摄影师身体支撑摄影机拍摄，画面随呼吸与步伐轻微晃动，带来现场感、紧迫感与不稳定性。",
+  "def_en": "Camera supported by the operator body, its slight sway following breath and steps to produce immediacy, urgency and instability.",
+  "cues": [
+   "frame sway",
+   "breathing motion",
+   "reframing instability",
+   "close pursuit",
+   "documentary immediacy",
+   "uneven horizon",
+   "physical proximity"
+  ],
+  "refs": [
+   "John Cassavetes - Shadows (1959)",
+   "Daniel Myrick and Eduardo Sánchez - The Blair Witch Project (1999)",
+   "Paul Greengrass - United 93 (2006)"
+  ],
+  "prompt": "handheld camera, frame sway, close pursuit, documentary immediacy, unstable frame, urgency, breathing motion, reframing instability",
+  "img_q": "Shadows 1959 handheld still",
+  "wiki": "Hand-held camera",
+  "related": [
+   "direct_cinema",
+   "found_footage"
+  ],
+  "tags": [
+   "technique",
+   "camera",
+   "movement"
+  ]
+ },
+ {
+  "id": "a4_steadicam",
+  "en": "Steadicam",
+  "zh": "斯坦尼康",
+  "aliases": [
+   "Steadicam stabiliser"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Camera movement",
+  "sub": "Floating glide",
+  "era": "1976-present",
+  "origin": "United States",
+  "def_zh": "由加勒特·布朗发明的身体稳定器，让摄影机在行走与奔跑中保持平滑，制造漂浮般的连续跟拍。",
+  "def_en": "Body-mounted stabiliser invented by Garrett Brown, keeping the camera smooth through walking and running to create floating continuous tracking.",
+  "cues": [
+   "smooth gliding motion",
+   "floating follow",
+   "long unbroken tracking",
+   "stable frame at speed",
+   "corridor glide",
+   "subjective drift",
+   "fluid stair work"
+  ],
+  "refs": [
+   "John G. Avildsen - Rocky (1976)",
+   "Stanley Kubrick - The Shining (1980)",
+   "Martin Scorsese - Goodfellas (1990)"
+  ],
+  "prompt": "steadicam, smooth gliding camera, floating follow, corridor glide, long tracking shot, subjective drift, fluid stair work",
+  "img_q": "The Shining 1980 corridor steadicam",
+  "wiki": "Steadicam",
+  "related": [
+   "long_take",
+   "handheld_camera"
+  ],
+  "tags": [
+   "technique",
+   "camera",
+   "movement"
+  ]
+ },
+ {
+  "id": "a4_rack_focus",
+  "en": "Rack Focus",
+  "zh": "移焦",
+  "aliases": [
+   "Focus pull",
+   "pull focus"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lenses",
+  "sub": "Attention shift",
+  "era": "1930s-present",
+  "origin": "Global",
+  "def_zh": "在镜头内改变对焦距离，让清晰平面从一个主体滑向另一个，无需剪辑即可转移注意力或揭示关系。",
+  "def_en": "Changing focus distance within a shot so sharpness slides from one subject to another, shifting attention or revealing relationship without a cut.",
+  "cues": [
+   "focus shift within shot",
+   "foreground to background pull",
+   "soft then sharp",
+   "attention redirection",
+   "layered subjects",
+   "subtle blur transition",
+   "no cut"
+  ],
+  "refs": [
+   "Orson Welles - Citizen Kane (1941)",
+   "Akira Kurosawa - High and Low (1963)",
+   "Steven Soderbergh - Out of Sight (1998)"
+  ],
+  "prompt": "rack focus, focus pull, foreground to background shift, attention shift, layered subjects, focus shift within shot",
+  "img_q": "High and Low 1963 still",
+  "wiki": "Rack focus",
+  "related": [
+   "deep_focus",
+   "shallow_focus"
+  ],
+  "tags": [
+   "technique",
+   "lens",
+   "focus"
+  ]
+ },
+ {
+  "id": "a4_lens_flare",
+  "en": "Lens Flare",
+  "zh": "镜头光晕",
+  "aliases": [
+   "Flare"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Cinematography and lenses",
+  "sub": "Light hits glass",
+  "era": "1960s-present",
+  "origin": "Global",
+  "def_zh": "强光源直射镜头产生的光斑、光条与雾化，既可能被视为缺陷，也被用作营造真实感或未来感的手段。",
+  "def_en": "Artefacts from strong light hitting the lens, including veiling haze, streaks and ghosts, treated as flaw or expressive device for realism and futurism.",
+  "cues": [
+   "veiling glare",
+   "anamorphic streak",
+   "hexagonal ghost",
+   "washed contrast",
+   "sun in frame",
+   "rainbow artifact",
+   "hazy highlight"
+  ],
+  "refs": [
+   "Steven Spielberg - Close Encounters of the Third Kind (1977)",
+   "J. J. Abrams - Star Trek (2009)",
+   "Denis Villeneuve - Blade Runner 2049 (2017)"
+  ],
+  "prompt": "lens flare, anamorphic streak, veiling glare, sun in frame, ghost artifact, hazy highlight, hexagonal ghost",
+  "img_q": "Close Encounters 1977 lens flare",
+  "wiki": "Lens flare",
+  "related": [
+   "anamorphic_widescreen",
+   "golden_hour"
+  ],
+  "tags": [
+   "technique",
+   "lens",
+   "light"
+  ]
+ },
+ {
+  "id": "a4_film_grain",
+  "en": "Film Grain",
+  "zh": "胶片颗粒",
+  "aliases": [
+   "Grain"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Film stock and texture",
+  "sub": "Silver clumping",
+  "era": "1890s-present",
+  "origin": "Global",
+  "def_zh": "胶片乳剂中银盐颗粒随机分布形成的细密噪点，在高感或放大时明显，被视为有机质感的标志。",
+  "def_en": "Random clumping of silver halide crystals in film emulsion, visible as fine noise especially in fast stock or enlargement, read as organic texture.",
+  "cues": [
+   "fine random noise",
+   "silver speckle",
+   "textured shadow",
+   "analog softness",
+   "density flicker",
+   "halation edge",
+   "organic imperfection"
+  ],
+  "refs": [
+   "Henri-Georges Clouzot - The Wages of Fear (1953)",
+   "John Cassavetes - Shadows (1959)",
+   "Steven Spielberg - Saving Private Ryan (1998)"
+  ],
+  "prompt": "film grain, visible silver noise, analog texture, halation, organic imperfection, 35mm, fine random noise, silver speckle",
+  "img_q": "The Wages of Fear 1953 still",
+  "wiki": "Film grain",
+  "related": [
+   "bleach_bypass",
+   "vhs_aesthetic"
+  ],
+  "tags": [
+   "technique",
+   "texture",
+   "analog"
+  ]
+ },
+ {
+  "id": "a4_colour_grading",
+  "en": "Colour Grading",
+  "zh": "调色",
+  "aliases": [
+   "Colour timing",
+   "DI grade"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Colour and post-production",
+  "sub": "Look creation",
+  "era": "1920s-present",
+  "origin": "Global",
+  "def_zh": "在后期统一调整画面的色彩、对比与色温以建立整体「看感」，数字中间片时代可精确到每个镜头。",
+  "def_en": "Post-production adjustment of colour, contrast and temperature to establish an overall look, precise per shot since the digital intermediate era.",
+  "cues": [
+   "unified palette",
+   "split toning",
+   "lift-gamma-gain",
+   "selective saturation",
+   "colour script",
+   "shot matching",
+   "LUT look"
+  ],
+  "refs": [
+   "Steven Soderbergh - Traffic (2000)",
+   "Jean-Pierre Jeunet - Amélie (2001)",
+   "Wes Anderson - The Grand Budapest Hotel (2014)"
+  ],
+  "prompt": "colour grading, cinematic lut, split toning, unified palette, teal shadow, warm highlight, lift-gamma-gain, selective saturation",
+  "img_q": "Traffic 2000 colour grade still",
+  "wiki": "Color grading",
+  "related": [
+   "teal_and_orange",
+   "bleach_bypass"
+  ],
+  "tags": [
+   "technique",
+   "colour",
+   "post-production"
+  ]
+ },
+ {
+  "id": "a4_crane_shot",
+  "en": "Crane Shot",
+  "zh": "升降镜头",
+  "aliases": [
+   "Crane",
+   "jib shot"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Camera movement",
+  "sub": "Vertical reveal",
+  "era": "1920s-present",
+  "origin": "United States / Global",
+  "def_zh": "用摇臂让摄影机垂直升降，从高处俯视揭示场景规模或从地面升向天空，制造空间与情绪的扩张。",
+  "def_en": "Camera mounted on a crane or jib rising or falling vertically to reveal scale or lift from ground to sky, expanding space and emotion.",
+  "cues": [
+   "vertical camera rise",
+   "high-angle reveal",
+   "scale expansion",
+   "sweeping descent",
+   "crowd revealed below",
+   "architectural overview",
+   "smooth arc"
+  ],
+  "refs": [
+   "Vincente Minnelli - Meet Me in St. Louis (1944)",
+   "Alfred Hitchcock - Notorious (1946)",
+   "Robert Wise - West Side Story (1961)"
+  ],
+  "prompt": "crane shot, vertical camera rise, high angle reveal, sweeping descent, scale, musical number, vertical reveal",
+  "img_q": "West Side Story 1961 crane shot",
+  "wiki": "Crane shot",
+  "related": [
+   "steadicam",
+   "long_take"
+  ],
+  "tags": [
+   "technique",
+   "camera",
+   "movement"
+  ]
+ },
+ {
+  "id": "a4_symmetrical_composition",
+  "en": "Symmetrical Composition",
+  "zh": "对称构图",
+  "aliases": [
+   "Bilateral symmetry",
+   "centred framing"
+  ],
+  "domain": "video",
+  "kind": "technique",
+  "category": "Composition and staging",
+  "sub": "Mirror balance",
+  "era": "1920s-present",
+  "origin": "Global",
+  "def_zh": "把主体与场景沿画面中轴镜像排列，形成平面化、图形化且略带仪式感的稳定构图。",
+  "def_en": "Arranging subject and set as a mirror around the frame axis, producing flat, graphic and faintly ritual stability.",
+  "cues": [
+   "centred subject",
+   "bilateral symmetry",
+   "flat frontal staging",
+   "eye-level camera",
+   "graphic balance",
+   "decorative repetition",
+   "precision framing"
+  ],
+  "refs": [
+   "Yasujiro Ozu - Tokyo Story (1953)",
+   "Stanley Kubrick - Barry Lyndon (1975)",
+   "Wes Anderson - The Grand Budapest Hotel (2014)"
+  ],
+  "prompt": "symmetrical composition, centred subject, bilateral symmetry, flat frontal staging, graphic balance, eye-level camera, decorative repetition",
+  "img_q": "The Grand Budapest Hotel 2014 symmetrical frame",
+  "wiki": "Symmetry",
+  "related": [
+   "one_point_perspective",
+   "tableau_shot"
+  ],
+  "tags": [
+   "technique",
+   "composition",
+   "symmetry"
+  ]
+ }
+]

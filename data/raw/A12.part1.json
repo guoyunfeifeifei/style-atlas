@@ -1,0 +1,1908 @@
+[
+  {
+    "id": "a12_kente_cloth",
+    "en": "Kente Cloth",
+    "zh": "肯特布",
+    "aliases": [
+      "Kente",
+      "Ashanti kente",
+      "Ewe kente"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "West African strip weaving",
+    "era": "17th century-present",
+    "origin": "Asante and Ewe, Ghana / Togo",
+    "def_zh": "加纳阿散蒂与埃维人的窄幅条带织布，将约十厘米宽的手织带逐条缝合成长袍，以高对比几何色块和谚语图案标识身份与场合。",
+    "def_en": "A Ghanaian and Togolese narrow-strip cloth woven on small drag-weight looms and sewn strip to strip, its high-contrast geometric blocks and named proverbs signalling rank and occasion.",
+    "cues": [
+      "narrow strip-woven bands sewn edge to edge",
+      "bold block-and-stripe geometry",
+      "gold, green, red and black palette",
+      "warp-faced tabby with supplementary weft",
+      "checks, zigzags and stepped motifs",
+      "lustrous silk or rayon sheen"
+    ],
+    "refs": [
+      "Kente cloth wrapper, Asante, Ghana (19th century, British Museum)",
+      "Ewe kente cloth with supplementary-weft figures (early 20th century)"
+    ],
+    "prompt": "kente cloth, narrow strip weaving, bold geometric blocks, gold green red black, supplementary weft, lustrous sheen, West African textile",
+    "img_q": "Kente cloth Ghana",
+    "wiki": "Kente cloth",
+    "related": [
+      "a12_adinkra_cloth",
+      "a12_aso_oke"
+    ],
+    "tags": [
+      "textile",
+      "west-africa",
+      "strip-weave",
+      "ceremonial"
+    ]
+  },
+  {
+    "id": "a12_adinkra_cloth",
+    "en": "Adinkra Cloth",
+    "zh": "阿丁克拉布",
+    "aliases": [
+      "Adinkra",
+      "Adinkra symbols"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Stamped symbol cloth",
+    "era": "19th century-present",
+    "origin": "Asante, Ghana",
+    "def_zh": "加纳阿散蒂人的礼仪印花布，用葫芦刻成的印章蘸铁泥黑浆，在棉布上排印「 sankofa 」等谚语符号，纹样本身即一套可读的伦理词汇。",
+    "def_en": "An Asante ceremonial cloth from Ghana, printed with calabash-cut stamps dipped in iron-rich black dye so that each ideographic symbol encodes a proverb or funerary message.",
+    "cues": [
+      "stamped black ideographic symbols",
+      "grid repeat of adinkra motifs",
+      "calabash-die hand stamping",
+      "earthy black on russet or indigo cloth",
+      "combed grid lines between stamps",
+      "proverb-coded geometric signs"
+    ],
+    "refs": [
+      "Adinkra mourning cloth, Asante, Ghana (late 19th century, British Museum)",
+      "Adinkra cloth with sankofa and gye nyame stamps (c.1930, Smithsonian NMAfA)"
+    ],
+    "prompt": "adinkra cloth, hand-stamped black symbols, grid repeat, russet cotton ground, Asante Ghana, combed lines, funerary textile",
+    "img_q": "Adinkra cloth Asante Ghana",
+    "wiki": "Adinkra symbols",
+    "related": [
+      "a12_kente_cloth",
+      "a12_bogolanfini"
+    ],
+    "tags": [
+      "textile",
+      "west-africa",
+      "stamp",
+      "symbol"
+    ]
+  },
+  {
+    "id": "a12_bogolanfini",
+    "en": "Bògòlanfini",
+    "zh": "博戈兰菲尼泥染布",
+    "aliases": [
+      "Bogolan",
+      "Mud cloth"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Mud-resist dyeing",
+    "era": "12th century-present",
+    "origin": "Bamana, Mali",
+    "def_zh": "马里巴马纳人的泥染棉布，先以树叶汁浸染，再用含铁河泥手绘图案，经漂洗后形成黑、赭与米白三色的几何符号。",
+    "def_en": "Malian Bamana mud cloth: handspun cotton strip-woven, dyed with leaf liquor, then painted with iron-rich river mud so the resist leaves black, ochre and bleached-white geometry.",
+    "cues": [
+      "handspun cotton strip cloth",
+      "iron-mud painted motifs",
+      "black, ochre and bleached white",
+      "Bamana geometric signs",
+      "crackled fermented-mud texture",
+      "freehand painted lines"
+    ],
+    "refs": [
+      "Bògòlanfini wrapper, Bamana, Mali (20th century, Musée du quai Branly)",
+      "Mud cloth panel with Bamana graphic signs (c.1970)"
+    ],
+    "prompt": "bogolanfini mud cloth, hand-painted iron mud motifs, black ochre white, Bamana Mali, strip-woven cotton, crackled texture",
+    "img_q": "Bogolanfini mud cloth Mali",
+    "wiki": "Bògòlanfini",
+    "related": [
+      "a12_adinkra_cloth",
+      "a12_adire"
+    ],
+    "tags": [
+      "textile",
+      "west-africa",
+      "resist-dye",
+      "mud"
+    ]
+  },
+  {
+    "id": "a12_kuba_cloth",
+    "en": "Kuba Cloth",
+    "zh": "库巴布",
+    "aliases": [
+      "Kuba raffia",
+      "Shoowa velvet"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Cut-pile raffia",
+    "era": "17th-20th century",
+    "origin": "Kuba Kingdom, Democratic Republic of Congo",
+    "def_zh": "刚果库巴王国的拉菲草织物，以纬线切割成绒形成「天鹅绒」浮雕，几何块面拼缝，是宫廷与葬礼用的身份织物。",
+    "def_en": "Raffia textile of the Kuba kingdom in Congo, its cut-pile 'velvet' surface built by clipping weft loops into relief and assembling contrasting patterned squares into court and funerary cloth.",
+    "cues": [
+      "cut-pile raffia velvet",
+      "interlocking Kuba geometry",
+      "natural tan, black and red dye",
+      "patchwork squares of varied pattern",
+      "raised tufted texture",
+      "asymmetric border bands"
+    ],
+    "refs": [
+      "Kuba cut-pile raffia panel, DR Congo (19th century, British Museum)",
+      "Shoowa velvet cloth, Kuba kingdom (early 20th century, Metropolitan Museum of Art)"
+    ],
+    "prompt": "kuba cloth, cut-pile raffia velvet, interlocking geometric patterns, tan black red, patchwork squares, raised tufted texture, Congolese textile",
+    "img_q": "Kuba cloth raffia Congo",
+    "wiki": "Kuba textiles",
+    "related": [
+      "a12_kente_cloth",
+      "a12_ndebele_beadwork"
+    ],
+    "tags": [
+      "textile",
+      "central-africa",
+      "raffia",
+      "cut-pile"
+    ]
+  },
+  {
+    "id": "a12_ndebele_beadwork",
+    "en": "Ndebele Beadwork",
+    "zh": "恩德贝勒珠绣",
+    "aliases": [
+      "Ndebele beadwork",
+      "Southern Ndebele beadwork"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Bead mosaic",
+    "era": "19th century-present",
+    "origin": "Ndebele, South Africa",
+    "def_zh": "南非恩德贝勒女性的玻璃珠绣，用密排小珠在围裙、披肩与门帘上铺出黑、白、红、蓝的硬边几何带，既是装饰也是已婚身份的标记。",
+    "def_en": "Southern Ndebele women's beadwork from South Africa, massing small glass beads into hard-edged black, white, red and blue geometric fields on aprons, capes and doorways as both ornament and status marker.",
+    "cues": [
+      "dense bead mosaic on cloth",
+      "black white red blue bands",
+      "geometric triangles and chevrons",
+      "beadwork aprons and capes",
+      "flat matte glass seed beads",
+      "contrasting outline rows"
+    ],
+    "refs": [
+      "Ndebele beaded apron (jocolo), South Africa (mid 20th century, British Museum)",
+      "Ndebele beaded cape, Transvaal (c.1950)"
+    ],
+    "prompt": "ndebele beadwork, dense glass bead mosaic, black white red blue, geometric chevrons, beaded apron, South African textile",
+    "img_q": "Ndebele beadwork South Africa",
+    "wiki": "",
+    "related": [
+      "a12_shweshwe",
+      "a12_kuba_cloth"
+    ],
+    "tags": [
+      "textile",
+      "southern-africa",
+      "beadwork",
+      "geometric"
+    ]
+  },
+  {
+    "id": "a12_shweshwe",
+    "en": "Shweshwe",
+    "zh": "舒舒维印花布",
+    "aliases": [
+      "Seshweshwe",
+      "Ujamani",
+      "German print"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Indigo discharge print",
+    "era": "1840s-present",
+    "origin": "Eastern Cape, South Africa / imported from Europe",
+    "def_zh": "南非东南部流行的靛蓝印花棉布，源自十九世纪德国与英国出口的印染布，以细密白色卷草、圆点和条纹的硬挺蓝白图案著称。",
+    "def_en": "A stiff indigo-printed cotton worn in the Eastern Cape, descended from 19th-century German and British export cloth, patterned with fine white arabesques, dots and stripes on deep blue.",
+    "cues": [
+      "indigo discharge-printed cotton",
+      "fine white arabesque and dot patterns",
+      "geometric stripes and circles",
+      "crisp two-tone blue on white",
+      "stiff glazed hand",
+      "pin-dot ground"
+    ],
+    "refs": [
+      "Shweshwe cloth, Eastern Cape, South Africa (20th century)",
+      "Three Cats indigo print, Da Gama Textiles (c.1980)"
+    ],
+    "prompt": "shweshwe cloth, indigo discharge print, fine white arabesque, dots and stripes, stiff cotton, blue and white, South African dress fabric",
+    "img_q": "Shweshwe fabric South Africa",
+    "wiki": "Shweshwe",
+    "related": [
+      "a12_ndebele_beadwork",
+      "a12_ankara"
+    ],
+    "tags": [
+      "textile",
+      "southern-africa",
+      "print",
+      "indigo"
+    ]
+  },
+  {
+    "id": "a12_ankara",
+    "en": "Ankara",
+    "zh": "安卡拉蜡染布",
+    "aliases": [
+      "African wax print",
+      "Kitenge",
+      "Wax hollandais"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Industrial wax print",
+    "era": "1890s-present",
+    "origin": "Netherlands / West Africa",
+    "def_zh": "西非日常穿用的蜡染风格印花棉布，由荷兰与英国工厂以机械蜡印模仿爪哇蜡染，蜡裂产生细密纹路，配以高饱和重复花型。",
+    "def_en": "West African wax-print cotton, industrially produced in Europe to imitate Javanese batik; wax cracking yields fine veining under saturated repeating floral and geometric patterns.",
+    "cues": [
+      "wax-crackle veining",
+      "saturated multicolour repeats",
+      "large floral and geometric blocks",
+      "offset registration halos",
+      "glossy cotton",
+      "all-over repeat pattern"
+    ],
+    "refs": [
+      "Vlisco wax print cloth, Netherlands (20th century)",
+      "Ankara wrapper, Nigeria (late 20th century, British Museum)"
+    ],
+    "prompt": "ankara African wax print, saturated repeating florals, wax crackle veining, glossy cotton, multicolour, West African dress fabric",
+    "img_q": "Ankara African wax print fabric",
+    "wiki": "African wax prints",
+    "related": [
+      "a12_batik",
+      "a12_shweshwe"
+    ],
+    "tags": [
+      "textile",
+      "west-africa",
+      "print",
+      "wax-resist"
+    ]
+  },
+  {
+    "id": "a12_aso_oke",
+    "en": "Aso Oke",
+    "zh": "阿索奥凯织布",
+    "aliases": [
+      "Aso oke",
+      "Sanyan"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Yoruba handweaving",
+    "era": "17th century-present",
+    "origin": "Yoruba, Nigeria",
+    "def_zh": "尼日利亚约鲁巴人的手织窄幅布，以开口透孔的经浮组织、深靛与洋红条纹和补充纬花著称，用于婚礼与 naming 礼服。",
+    "def_en": "Yoruba handwoven narrow-strip cloth from Nigeria, characterised by openwork weft floats, indigo and magenta striping and supplementary-weft motifs for weddings and naming ceremonies.",
+    "cues": [
+      "handwoven narrow strip cloth",
+      "openwork lace-like weft floats",
+      "indigo and magenta stripes",
+      "supplementary weft motifs",
+      "crisp stiff texture",
+      "wrapper and agbada tailoring"
+    ],
+    "refs": [
+      "Aso oke cloth, Yoruba, Nigeria (20th century, British Museum)",
+      "Sanyan silk aso oke wrapper (c.1950)"
+    ],
+    "prompt": "aso oke cloth, Yoruba handweaving, openwork weft floats, indigo magenta stripes, supplementary weft motifs, stiff cotton, Nigerian ceremonial textile",
+    "img_q": "Aso oke Yoruba cloth",
+    "wiki": "Aso oke",
+    "related": [
+      "a12_kente_cloth",
+      "a12_adire"
+    ],
+    "tags": [
+      "textile",
+      "west-africa",
+      "weaving",
+      "ceremonial"
+    ]
+  },
+  {
+    "id": "a12_adire",
+    "en": "Adire",
+    "zh": "阿迪雷靛蓝染布",
+    "aliases": [
+      "Adire eleko",
+      "Adire oniko"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Yoruba resist dyeing",
+    "era": "19th century-present",
+    "origin": "Yoruba, Nigeria",
+    "def_zh": "约鲁巴女性的靛蓝防染棉布，用木薯淀粉手绘或扎结防染，在深蓝底上留下白色卷草、圆环与格网图案。",
+    "def_en": "Yoruba women's indigo resist-dyed cotton from Nigeria, with cassava-starch painting or tied resist leaving white scrollwork, rings and grids on a deep blue ground.",
+    "cues": [
+      "indigo resist-dyed cotton",
+      "cassava-starch painted patterns",
+      "white motifs on deep blue",
+      "tie-dye circles and spirals",
+      "gridded repeat designs",
+      "freehand painted scrolls"
+    ],
+    "refs": [
+      "Adire eleko wrapper, Yoruba, Nigeria (mid 20th century, British Museum)",
+      "Adire oniko tie-dyed cloth (c.1960)"
+    ],
+    "prompt": "adire cloth, Yoruba indigo resist dye, cassava starch painted patterns, white on deep blue, tie-dye rings, hand-painted scrollwork, Nigerian textile",
+    "img_q": "Adire indigo cloth Nigeria",
+    "wiki": "Adire",
+    "related": [
+      "a12_bogolanfini",
+      "a12_aso_oke"
+    ],
+    "tags": [
+      "textile",
+      "west-africa",
+      "resist-dye",
+      "indigo"
+    ]
+  },
+  {
+    "id": "a12_batik",
+    "en": "Batik",
+    "zh": "蜡染",
+    "aliases": [
+      "Batik tulis",
+      "Javanese batik",
+      "Batik cap"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Wax-resist dyeing",
+    "era": "17th century-present (Javanese court peak)",
+    "origin": "Java, Indonesia",
+    "def_zh": "爪哇蜡染：以铜壶或铜章将热蜡绘印于棉布，染色后蜡裂处渗出细纹，形成棕、靛蓝与米白的负形图案。",
+    "def_en": "Javanese wax-resist dyeing in which hot wax is drawn with a copper canting or stamped with a copper block, so dye seeps through cracks and leaves fine veining around negative-space motifs.",
+    "cues": [
+      "wax-resist crackle lines",
+      "sogan brown and indigo palette",
+      "repeating floral and parang motifs",
+      "fine canting dotting",
+      "negative white veining",
+      "stamped repeat bands"
+    ],
+    "refs": [
+      "Javanese batik sarong, Yogyakarta (19th century, Tropenmuseum)",
+      "Parang rusak batik, Surakarta (c.1900)"
+    ],
+    "prompt": "Javanese batik, wax-resist crackle, sogan brown and indigo, repeating floral parang motifs, fine canting dots, negative white lines, Indonesian textile",
+    "img_q": "Javanese batik textile",
+    "wiki": "Batik",
+    "related": [
+      "a12_ankara",
+      "a12_ikat"
+    ],
+    "tags": [
+      "textile",
+      "southeast-asia",
+      "resist-dye",
+      "pattern"
+    ]
+  },
+  {
+    "id": "a12_ikat",
+    "en": "Ikat",
+    "zh": "伊卡特扎经染色",
+    "aliases": [
+      "Ikat",
+      "Adras",
+      "Geringsing"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Resist-dyed warp",
+    "era": "medieval-present",
+    "origin": "Central Asia / Indonesia / India",
+    "def_zh": "先对经线（或经纬同时）扎结染色再上机织造的技术，图案边缘因纱线位移而形成柔和的羽状模糊，是中亚与东南亚共有的显贵织物。",
+    "def_en": "A resist-dye technique in which warp (or both warp and weft) threads are bound and dyed before weaving, producing motifs with soft feathered edges where threads shift out of register.",
+    "cues": [
+      "blurred feathered motif edges",
+      "warp-dyed pattern",
+      "symmetrical stepped diamonds",
+      "earth red, indigo and cream",
+      "double-ikat mirroring",
+      "handloom weave texture"
+    ],
+    "refs": [
+      "Uzbek silk ikat adras panel (19th century)",
+      "Balinese geringsing double ikat (early 20th century, Metropolitan Museum of Art)"
+    ],
+    "prompt": "ikat textile, feathered blurry motif edges, warp-dyed stepped diamonds, earth red indigo cream, Central Asian silk, handloom texture",
+    "img_q": "Ikat textile Central Asia",
+    "wiki": "Ikat",
+    "related": [
+      "a12_batik",
+      "a12_suzani"
+    ],
+    "tags": [
+      "textile",
+      "central-asia",
+      "resist-dye",
+      "weaving"
+    ]
+  },
+  {
+    "id": "a12_shibori",
+    "en": "Shibori",
+    "zh": "绞染（日本扎染）",
+    "aliases": [
+      "Shibori",
+      "Kanoko shibori",
+      "Arashi shibori"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Japanese shaped resist",
+    "era": "8th century-present",
+    "origin": "Japan",
+    "def_zh": "日本防染工艺的总称，通过缝扎、夹板、绕柱等手法在染色前压缩布料，形成细点、条纹与褶皱状的靛蓝图案。",
+    "def_en": "The family of Japanese resist techniques that bind, stitch or clamp cloth before indigo dyeing, yielding ringed dots, diagonal storms and pleated stripes.",
+    "cues": [
+      "indigo dyed pleated cloth",
+      "kanoko dot rings",
+      "arashi diagonal streaks",
+      "soft bleeding edges",
+      "crimped and bound texture",
+      "white on deep indigo"
+    ],
+    "refs": [
+      "Shibori arashi kimono fabric, Japan (19th century)",
+      "Kanoko shibori kimono, Edo period (18th century, Tokyo National Museum)"
+    ],
+    "prompt": "shibori, indigo tie-dye, kanoko dot rings, arashi diagonal pleat streaks, soft bleeding edges, white on deep blue, Japanese textile",
+    "img_q": "Shibori indigo textile Japan",
+    "wiki": "Shibori",
+    "related": [
+      "a12_batik",
+      "a12_sashiko"
+    ],
+    "tags": [
+      "textile",
+      "japan",
+      "resist-dye",
+      "indigo"
+    ]
+  },
+  {
+    "id": "a12_sashiko",
+    "en": "Sashiko",
+    "zh": "刺子绣",
+    "aliases": [
+      "Sashiko",
+      "Little stabs"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Japanese running-stitch reinforcement",
+    "era": "17th century-present",
+    "origin": "Japan",
+    "def_zh": "日本以白色棉线在靛蓝布上反复平针缝的加固与装饰工艺，规则的小针脚排成网格、波浪与七宝纹，兼具保温与耐磨。",
+    "def_en": "Japanese running-stitch reinforcement and decoration in white cotton on indigo cloth, its regular dashes forming grids, waves and linked-circle patterns while adding warmth and wear-resistance.",
+    "cues": [
+      "white running stitches on indigo",
+      "grid and wave stitch patterns",
+      "even dashed line texture",
+      "reinforced patch seams",
+      "stark thread contrast",
+      "hitomezashi small grid"
+    ],
+    "refs": [
+      "Indigo sashiko farmer's coat, Japan (19th century, Metropolitan Museum of Art)",
+      "Sashiko stitched work jacket (hanten), Japan (Meiji period)"
+    ],
+    "prompt": "sashiko stitching, white running stitches on indigo, grid and wave patterns, even dashed lines, reinforced patch seams, Japanese folk textile",
+    "img_q": "Sashiko stitching indigo",
+    "wiki": "Sashiko",
+    "related": [
+      "a12_boro",
+      "a12_kogin_zashi"
+    ],
+    "tags": [
+      "textile",
+      "japan",
+      "embroidery",
+      "mending"
+    ]
+  },
+  {
+    "id": "a12_boro",
+    "en": "Boro",
+    "zh": "褴褛（日本拼补布）",
+    "aliases": [
+      "Boro",
+      "Boro textile"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Japanese patched cloth",
+    "era": "17th-20th century",
+    "origin": "Japan",
+    "def_zh": "日本东北农村世代缝补的靛蓝棉布，层层补丁与密集平针形成斑驳的深浅蓝块和厚重肌理，是贫困与惜物的产物。",
+    "def_en": "Layered, repeatedly mended indigo cotton from rural northern Japan, its overlapping patches and dense running stitches producing mottled blues and heavy quilted texture born of scarcity.",
+    "cues": [
+      "layered indigo patchwork",
+      "visible running stitch repairs",
+      "faded mottled blues",
+      "ragged frayed edges",
+      "heavy quilted weight",
+      "irregular patch geometry"
+    ],
+    "refs": [
+      "Boro sleeping kimono (yogi), Japan (19th century, Amuse Museum)",
+      "Boro noragi work coat, Aomori (Meiji period)"
+    ],
+    "prompt": "boro textile, layered indigo patches, visible running stitch repairs, faded mottled blues, frayed edges, heavy quilted Japanese workwear",
+    "img_q": "Boro Japanese patched indigo cloth",
+    "wiki": "Boro (textile)",
+    "related": [
+      "a12_sashiko",
+      "a12_kogin_zashi"
+    ],
+    "tags": [
+      "textile",
+      "japan",
+      "patchwork",
+      "mending"
+    ]
+  },
+  {
+    "id": "a12_kogin_zashi",
+    "en": "Kogin-zashi",
+    "zh": "こぎん刺し",
+    "aliases": [
+      "Kogin",
+      "Kogin sashiko"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Counted embroidery",
+    "era": "18th century-present",
+    "origin": "Tsugaru, Aomori, Japan",
+    "def_zh": "青森津轻地区的计数刺绣，在粗麻布上以白棉线逐格平针填出菱形、锯齿与阶梯纹，原为农妇加固冬衣的实用工艺。",
+    "def_en": "Counted white running stitch from Tsugaru, Japan, worked row by row on coarse hemp to build diamond, zigzag and stepped fills that once reinforced peasant winter garments.",
+    "cues": [
+      "dense counted running stitch",
+      "diamond and zigzag fill",
+      "white thread on indigo",
+      "modular geometric bands",
+      "reversible knotless surface",
+      "stiff hemp ground"
+    ],
+    "refs": [
+      "Kogin-zashi work coat, Tsugaru, Japan (19th century)",
+      "Kogin stitch sampler, Aomori (Meiji period)"
+    ],
+    "prompt": "kogin-zashi embroidery, counted white running stitch, diamond zigzag fills, indigo ground, modular geometric bands, Japanese folk textile",
+    "img_q": "Kogin zashi embroidery",
+    "wiki": "Kogin-zashi",
+    "related": [
+      "a12_sashiko",
+      "a12_boro"
+    ],
+    "tags": [
+      "textile",
+      "japan",
+      "embroidery",
+      "counted"
+    ]
+  },
+  {
+    "id": "a12_suzani",
+    "en": "Suzani",
+    "zh": "苏扎尼刺绣",
+    "aliases": [
+      "Suzani",
+      "Suzani embroidery"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Central Asian embroidery",
+    "era": "18th-20th century",
+    "origin": "Uzbekistan / Tajikistan / Kazakhstan",
+    "def_zh": "中亚家庭的巨型刺绣挂毯，以链式绣满石榴、藤蔓与圆形花盘，红、金与靛蓝对比强烈，是嫁妆与墙面装饰。",
+    "def_en": "Large Central Asian embroidered hangings, worked in chain stitch with pomegranates, vines and round floral discs in crimson, gold and indigo, made as dowry and wall furnishing.",
+    "cues": [
+      "large medallion embroidery",
+      "pomegranate and vine motifs",
+      "silk chain stitch on cotton",
+      "crimson, gold and indigo",
+      "outlined floral discs",
+      "wide undyed borders"
+    ],
+    "refs": [
+      "Suzani wall hanging, Bukhara, Uzbekistan (19th century, Textile Museum)",
+      "Tashkent suzani with pomegranate palmette (early 19th century)"
+    ],
+    "prompt": "suzani embroidery, large floral medallions, pomegranate vines, silk chain stitch, crimson gold indigo, Central Asian wall hanging",
+    "img_q": "Suzani embroidery Uzbekistan",
+    "wiki": "Suzani",
+    "related": [
+      "a12_ikat",
+      "a12_kilim"
+    ],
+    "tags": [
+      "textile",
+      "central-asia",
+      "embroidery",
+      "dowry"
+    ]
+  },
+  {
+    "id": "a12_kilim",
+    "en": "Kilim",
+    "zh": "基里姆平织毯",
+    "aliases": [
+      "Kilim",
+      "Gelim",
+      "Palas"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Flat tapestry weave",
+    "era": "medieval-present",
+    "origin": "Anatolia / Iran / Caucasus",
+    "def_zh": "无绒头的平织地毯，以纬线完全覆盖经线织出阶梯状几何纹样，不同色块交界处留缝形成锯齿轮廓。",
+    "def_en": "A pileless tapestry-woven rug in which coloured wefts completely cover the warp, building stepped geometric medallions whose colour boundaries open into characteristic slits.",
+    "cues": [
+      "flat tapestry weave",
+      "stepped geometric medallions",
+      "slit-tapestry outlines",
+      "wool madder red and indigo",
+      "repeating hooked motifs",
+      "no pile"
+    ],
+    "refs": [
+      "Anatolian kilim, Konya region (19th century)",
+      "Persian kilim with latch-hook diamonds (c.1900)"
+    ],
+    "prompt": "kilim rug, flat tapestry weave, stepped geometric medallions, slit outlines, madder red and indigo wool, hooked motifs, no pile",
+    "img_q": "Kilim rug Anatolia",
+    "wiki": "Kilim",
+    "related": [
+      "a12_persian_rug",
+      "a12_turkish_rug"
+    ],
+    "tags": [
+      "textile",
+      "anatolia",
+      "weaving",
+      "rug"
+    ]
+  },
+  {
+    "id": "a12_persian_rug",
+    "en": "Persian Rug",
+    "zh": "波斯地毯",
+    "aliases": [
+      "Persian carpet",
+      "Farsh",
+      "Qali"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Knotted pile carpet",
+    "era": "16th century-present",
+    "origin": "Iran",
+    "def_zh": "伊朗城市工坊的细密打结羊毛或丝毯，以中央圆章、四角隅饰与多道边饰构成对称花园式构图，植物卷草极其繁复。",
+    "def_en": "Iranian urban-workshop knotted carpets with a symmetrical garden composition of central medallion, corner spandrels and multiple borders, densely filled with arabesque vine scrolls.",
+    "cues": [
+      "dense symmetrical knotting",
+      "central medallion and corner spandrels",
+      "arabesque vine scrolls",
+      "lac red and indigo",
+      "multiple framed borders",
+      "curvilinear floral cartouches"
+    ],
+    "refs": [
+      "Ardabil Carpet (1539-40, Victoria and Albert Museum)",
+      "Tabriz medallion carpet (16th century, Metropolitan Museum of Art)"
+    ],
+    "prompt": "Persian rug, dense symmetrical knots, central medallion, corner spandrels, arabesque vine scrolls, lac red and indigo, framed borders",
+    "img_q": "Persian carpet medallion",
+    "wiki": "Persian carpet",
+    "related": [
+      "a12_turkish_rug",
+      "a12_kilim"
+    ],
+    "tags": [
+      "textile",
+      "iran",
+      "carpet",
+      "medallion"
+    ]
+  },
+  {
+    "id": "a12_turkish_rug",
+    "en": "Turkish Rug",
+    "zh": "土耳其地毯",
+    "aliases": [
+      "Anatolian rug",
+      "Hereke carpet",
+      "Ushak carpet"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Anatolian knotted carpet",
+    "era": "13th century-present",
+    "origin": "Anatolia, Turkey",
+    "def_zh": "安纳托利亚打结地毯，常见祈祷龛构图与几何化郁金香、康乃馨纹，红蓝主色对比强烈，乌沙克与赫雷凯为著名产地。",
+    "def_en": "Anatolian knotted carpets built around a prayer-arch field and geometric carnations and tulips, with strong red-blue contrasts; Uşak and Hereke are canonical workshop centres.",
+    "cues": [
+      "prayer-arch niche",
+      "geometric memling gul motifs",
+      "bold primary red and blue",
+      "knot-pile wool",
+      "stylised carnations and tulips",
+      "double border bands"
+    ],
+    "refs": [
+      "Holbein carpet, Anatolia (15th century)",
+      "Hereke silk carpet (19th century, Topkapı Palace)"
+    ],
+    "prompt": "Turkish rug, prayer arch niche, geometric carnations, bold red and blue, wool pile, double border bands, Anatolian carpet",
+    "img_q": "Turkish carpet Anatolia",
+    "wiki": "Turkish carpet",
+    "related": [
+      "a12_persian_rug",
+      "a12_kilim"
+    ],
+    "tags": [
+      "textile",
+      "anatolia",
+      "carpet",
+      "prayer-rug"
+    ]
+  },
+  {
+    "id": "a12_berber_rug",
+    "en": "Berber Rug",
+    "zh": "柏柏尔地毯",
+    "aliases": [
+      "Beni Ourain",
+      "Azilal rug",
+      "Moroccan rug"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Amazigh weaving",
+    "era": "19th century-present",
+    "origin": "Atlas Mountains, Morocco",
+    "def_zh": "摩洛哥阿马齐格部落的手结羊毛毯，以未染米白底配深色菱形、折线与零星符号，构图不对称，绒面松厚。",
+    "def_en": "Amazigh tribal knotted wool rugs from the Moroccan Atlas, working sparse dark diamonds, zigzags and personal symbols onto undyed ivory wool in loose, asymmetric compositions.",
+    "cues": [
+      "ivory wool with dark line work",
+      "asymmetric diamond lattice",
+      "hand-knotted shag pile",
+      "undyed natural wool",
+      "loose irregular fringe",
+      "sparse symbolic motifs"
+    ],
+    "refs": [
+      "Beni Ourain carpet, Middle Atlas, Morocco (mid 20th century)",
+      "Azilal rug with multicolour motifs (c.1970)"
+    ],
+    "prompt": "Berber rug, ivory undyed wool, dark diamond lattice, asymmetric motifs, shag pile, loose fringe, Moroccan Amazigh weaving",
+    "img_q": "Beni Ourain Berber rug",
+    "wiki": "",
+    "related": [
+      "a12_kilim",
+      "a12_turkish_rug"
+    ],
+    "tags": [
+      "textile",
+      "morocco",
+      "carpet",
+      "amazigh"
+    ]
+  },
+  {
+    "id": "a12_navajo_weaving",
+    "en": "Navajo Weaving",
+    "zh": "纳瓦霍织毯",
+    "aliases": [
+      "Diné weaving",
+      "Navajo rug",
+      "Chief's blanket"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Southwest tapestry",
+    "era": "17th century-present",
+    "origin": "Diné (Navajo), Southwestern United States",
+    "def_zh": "美国西南部迪内（纳瓦霍）人的竖机挂毯织造，几何菱形、阶梯与锯齿边饰由手工纺制的羊毛织成，19世纪后以红、黑、白为主。",
+    "def_en": "Diné (Navajo) upright-loom tapestry weaving of the American Southwest, its diamonds, steps and serrated borders worked in handspun wool, classically in red, black and white after the 1860s.",
+    "cues": [
+      "warp-faced tapestry weave",
+      "central diamond and step motifs",
+      "Ganado red, black and white",
+      "serrated zigzag borders",
+      "handspun churro wool",
+      "spirit line break"
+    ],
+    "refs": [
+      "Navajo chief's blanket, classic period (c.1850, Smithsonian)",
+      "Navajo Ganado rug (c.1920, Heard Museum)"
+    ],
+    "prompt": "Navajo weaving, warp-faced tapestry, central diamond, stepped motifs, Ganado red black white, serrated borders, handspun wool rug",
+    "img_q": "Navajo rug weaving",
+    "wiki": "Navajo weaving",
+    "related": [
+      "a12_chilkat_weaving",
+      "a12_huipil"
+    ],
+    "tags": [
+      "textile",
+      "north-america",
+      "indigenous",
+      "tapestry"
+    ]
+  },
+  {
+    "id": "a12_chilkat_weaving",
+    "en": "Chilkat Weaving",
+    "zh": "奇尔卡特织毯",
+    "aliases": [
+      "Chilkat blanket",
+      "Naaxiin"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Northwest Coast twining",
+    "era": "18th century-present",
+    "origin": "Tlingit, Pacific Northwest Coast",
+    "def_zh": "阿拉斯加特林吉特人的礼仪舞毯，以雪松树皮纬线与山羊毛经线绞织，呈现弯曲的眼形与科层化图腾，下缘垂长流苏。",
+    "def_en": "Tlingit ceremonial dancing blankets from Alaska, twined from cedar-bark warp and mountain-goat wool weft into curving ovoid formline crests with a long fringe.",
+    "cues": [
+      "twined cedar-bark and wool",
+      "formline ovoid shapes",
+      "black, yellow and blue-green",
+      "fringed dance blanket",
+      "bilateral crest symmetry",
+      "softly undulating outlines"
+    ],
+    "refs": [
+      "Chilkat dancing blanket, Tlingit (19th century, American Museum of Natural History)",
+      "Chilkat robe with whale crest (c.1880)"
+    ],
+    "prompt": "Chilkat blanket, twined cedar bark wool, formline ovoid shapes, black yellow blue green, fringe, Tlingit ceremonial textile",
+    "img_q": "Chilkat blanket Tlingit",
+    "wiki": "Chilkat weaving",
+    "related": [
+      "a12_navajo_weaving",
+      "a12_totem_pole"
+    ],
+    "tags": [
+      "textile",
+      "north-america",
+      "indigenous",
+      "twining"
+    ]
+  },
+  {
+    "id": "a12_huipil",
+    "en": "Huipil",
+    "zh": "维皮尔（中美洲女衫）",
+    "aliases": [
+      "Huipil",
+      "Güipil"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Mesoamerican brocade",
+    "era": "pre-Columbian-present",
+    "origin": "Maya and other Mesoamerican peoples, Mexico / Guatemala",
+    "def_zh": "中美洲原住民女性的套头方裁上衣，由两三幅手织布缝合，胸前与肩部以补充纬线织出花卉、圣像与几何纹带。",
+    "def_en": "The Mesoamerican woman's boxy tunic of two or three handwoven panels, its chest and shoulders brocaded with floral, figural or geometric bands identifying village and lineage.",
+    "cues": [
+      "three-panel woven blouse",
+      "brocaded floral and geometric bands",
+      "bright reds and oranges",
+      "loom-woven rectangles with fringe",
+      "symmetrical neck opening",
+      "supplementary weft figures"
+    ],
+    "refs": [
+      "Huipil, Maya, Guatemala (20th century, Textile Museum)",
+      "Huipil from Chiapas with brocaded figures (c.1950)"
+    ],
+    "prompt": "huipil blouse, Maya handwoven panels, supplementary weft brocade, floral geometric bands, bright red orange, fringed, Mesoamerican textile",
+    "img_q": "Huipil Maya Guatemala",
+    "wiki": "Huipil",
+    "related": [
+      "a12_mola",
+      "a12_otomi_embroidery"
+    ],
+    "tags": [
+      "textile",
+      "mesoamerica",
+      "indigenous",
+      "brocade"
+    ]
+  },
+  {
+    "id": "a12_mola",
+    "en": "Mola",
+    "zh": "莫拉拼布",
+    "aliases": [
+      "Mola",
+      "Guna mola"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Reverse appliqué",
+    "era": "19th century-present",
+    "origin": "Guna Yala, Panama",
+    "def_zh": "巴拿马库纳人的多层反贴布，将叠合的彩布层层剪开、翻边缝制，形成同心轮廓的动物或几何图形，常见于女衫前后片。",
+    "def_en": "Guna reverse appliqué from Panama: stacked coloured cloths are cut away and their edges turned under and stitched, leaving concentric outlined animals or geometry on blouse panels.",
+    "cues": [
+      "reverse-appliqué layered fabric",
+      "cut-out silhouettes with multicolour outlines",
+      "Guna geometric and animal motifs",
+      "dense parallel stitching",
+      "red-orange dominant ground",
+      "negative-space layering"
+    ],
+    "refs": [
+      "Mola blouse, Guna Yala, Panama (20th century, Smithsonian NMAI)",
+      "Mola panel with bird design (c.1960)"
+    ],
+    "prompt": "mola reverse applique, layered coloured cloth cut away, concentric outlines, Guna animal motifs, dense stitching, Panamanian textile",
+    "img_q": "Mola Guna textile Panama",
+    "wiki": "Mola (art form)",
+    "related": [
+      "a12_applique",
+      "a12_huipil"
+    ],
+    "tags": [
+      "textile",
+      "central-america",
+      "applique",
+      "indigenous"
+    ]
+  },
+  {
+    "id": "a12_otomi_embroidery",
+    "en": "Otomí Embroidery",
+    "zh": "奥托米刺绣",
+    "aliases": [
+      "Tenango embroidery",
+      "Otomí embroidery"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Mexican folk embroidery",
+    "era": "19th century-present",
+    "origin": "Tenango de Doria, Hidalgo, Mexico",
+    "def_zh": "墨西哥伊达尔戈州奥托米人的白布彩绣，以细密的缎面针脚绣出对称的动物、花卉与村落场景，色彩浓烈如民间壁画。",
+    "def_en": "Otomí embroidery from Tenango de Doria, Mexico, covering white cotton with dense satin-stitched animals, flowers and village scenes in saturated colour.",
+    "cues": [
+      "white cotton ground",
+      "dense satin-stitch animals",
+      "bright multicolour flora and fauna",
+      "single-stitch outlines",
+      "symmetrical composition",
+      "narrative village scenes"
+    ],
+    "refs": [
+      "Tenango embroidered cloth, Hidalgo, Mexico (20th century)",
+      "Otomí embroidered blouse with animal motifs (c.1970)"
+    ],
+    "prompt": "Tenango Otomi embroidery, white cloth, dense satin stitch animals and flowers, bright multicolour, symmetrical folk composition, Mexican textile",
+    "img_q": "Tenango Otomi embroidery",
+    "wiki": "",
+    "related": [
+      "a12_huipil",
+      "a12_retablo"
+    ],
+    "tags": [
+      "textile",
+      "mexico",
+      "embroidery",
+      "folk"
+    ]
+  },
+  {
+    "id": "a12_applique",
+    "en": "Appliqué",
+    "zh": "贴花（拼贴布艺）",
+    "aliases": [
+      "Appliqué",
+      "Applied work"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Sewn-on cut shapes",
+    "era": "antiquity-present",
+    "origin": "global (Egypt, Peru, West Africa, Polynesia)",
+    "def_zh": "将剪好的布片缝缀于底布之上的通用装饰技法，轮廓以毯边针或暗针固定，形成平涂色块而非层叠镂空。",
+    "def_en": "The universal technique of stitching cut fabric shapes onto a ground cloth, edges secured with blanket or blind stitch to make flat colour silhouettes rather than layered cut-outs.",
+    "cues": [
+      "cut fabric shapes sewn onto ground",
+      "contrasting solid colours",
+      "buttonhole or blanket stitch edge",
+      "flat graphic silhouettes",
+      "slight textile relief",
+      "motifs repeated in borders"
+    ],
+    "refs": [
+      "Hawaiian quilt with breadfruit appliqué (19th century)",
+      "Baker Lake appliqué wall hanging, Nunavut (c.1975)"
+    ],
+    "prompt": "applique textile, cut fabric shapes on ground cloth, contrasting solid colours, blanket stitch edges, flat graphic silhouettes, border motifs",
+    "img_q": "Applique quilt textile",
+    "wiki": "Appliqué",
+    "related": [
+      "a12_mola",
+      "a12_patchwork"
+    ],
+    "tags": [
+      "textile",
+      "technique",
+      "folk",
+      "quilt"
+    ]
+  },
+  {
+    "id": "a12_patchwork",
+    "en": "Patchwork",
+    "zh": "拼布",
+    "aliases": [
+      "Patchwork",
+      "Pieced work"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Pieced textile",
+    "era": "medieval-present",
+    "origin": "Europe / North America / India",
+    "def_zh": "把碎布按几何模板缝合为整幅布面的技法，重复的三角形、六边形与方块组成镶嵌式图案，接缝本身成为构图线条。",
+    "def_en": "The piecing of scrap fabric into a whole cloth through repeated geometric templates, so that seam lines become the drawing and the tessellation carries the design.",
+    "cues": [
+      "geometric pieced blocks",
+      "repeated triangles and squares",
+      "scrap-fabric colour play",
+      "precise seam lines",
+      "all-over tessellation",
+      "mixed cotton prints"
+    ],
+    "refs": [
+      "English hexagon patchwork coverlet (c.1800, Victoria and Albert Museum)",
+      "American Log Cabin patchwork quilt (19th century)"
+    ],
+    "prompt": "patchwork quilt, geometric pieced blocks, repeated triangles squares, scrap fabric colours, precise seam lines, tessellated textile",
+    "img_q": "Patchwork quilt geometric",
+    "wiki": "Patchwork",
+    "related": [
+      "a12_amish_quilt",
+      "a12_applique"
+    ],
+    "tags": [
+      "textile",
+      "technique",
+      "quilt",
+      "geometry"
+    ]
+  },
+  {
+    "id": "a12_amish_quilt",
+    "en": "Amish Quilt",
+    "zh": "阿米什拼布被",
+    "aliases": [
+      "Amish quilt",
+      "Lancaster County quilt"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Plain-cloth quilting",
+    "era": "1880s-1940s",
+    "origin": "Pennsylvania and Midwest, United States",
+    "def_zh": "美国阿米什社区的素色拼布被，拒绝印花布，以大块深色羊毛与棉布构成中央菱形或星形，配宽边与极密的直线绗缝。",
+    "def_en": "Amish plain-cloth quilts from Pennsylvania and the Midwest, rejecting printed fabric for large fields of dark wool and cotton arranged as a central diamond or star with wide borders and dense straight-line quilting.",
+    "cues": [
+      "solid dark wools and cottons",
+      "bold central diamond or star",
+      "wide plain borders",
+      "dense even quilting lines",
+      "no printed fabrics",
+      "muted plum, navy and teal"
+    ],
+    "refs": [
+      "Amish quilt, Lancaster County, Pennsylvania (c.1920)",
+      "Amish Diamond in a Square quilt (c.1930, Philadelphia Museum of Art)"
+    ],
+    "prompt": "Amish quilt, solid dark wool, central diamond, wide plain borders, dense straight-line quilting, no prints, muted plum navy teal",
+    "img_q": "Amish quilt Lancaster County",
+    "wiki": "Amish quilts",
+    "related": [
+      "a12_patchwork",
+      "a12_gee_s_bend_quilt"
+    ],
+    "tags": [
+      "textile",
+      "north-america",
+      "quilt",
+      "plain"
+    ]
+  },
+  {
+    "id": "a12_gee_s_bend_quilt",
+    "en": "Gee's Bend Quilt",
+    "zh": "吉斯本德拼布被",
+    "aliases": [
+      "Gee's Bend quilts",
+      "Boykin quilts"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Improvisational piecing",
+    "era": "20th century-present",
+    "origin": "Gee's Bend (Boykin), Alabama, United States",
+    "def_zh": "阿拉巴马州吉斯本德非裔社区的女性拼布，以旧工装与牛仔裤即兴裁条拼接，偏离网格的色块与粗手针形成强烈节奏。",
+    "def_en": "Quilts by women of the Gee's Bend community in Alabama, improvising strips of worn work clothes and denim into off-grid colour blocks held by bold hand quilting.",
+    "cues": [
+      "improvisational strip piecing",
+      "worn denim and corduroy",
+      "off-grid wonky geometry",
+      "asymmetric colour blocks",
+      "visible hand quilting",
+      "heavy utilitarian wear"
+    ],
+    "refs": [
+      "Annie Mae Young - Work-clothes quilt, Gee's Bend (c.1965)",
+      "Lucy T. Pettway - quilt, Gee's Bend (c.1950, Philadelphia Museum of Art)"
+    ],
+    "prompt": "Gee's Bend quilt, improvisational strip piecing, worn denim corduroy, off-grid geometric blocks, visible hand stitching, Alabama folk textile",
+    "img_q": "Gee's Bend quilt",
+    "wiki": "Gee's Bend",
+    "related": [
+      "a12_patchwork",
+      "a12_amish_quilt"
+    ],
+    "tags": [
+      "textile",
+      "north-america",
+      "quilt",
+      "improvisation"
+    ]
+  },
+  {
+    "id": "a12_cross_stitch",
+    "en": "Cross-stitch",
+    "zh": "十字绣",
+    "aliases": [
+      "Cross stitch",
+      "Counted cross-stitch"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Counted embroidery",
+    "era": "medieval-present",
+    "origin": "Europe / global",
+    "def_zh": "在等格织物上以 X 形针脚计数绣制的技法，图案呈像素化方块边缘，常见于 sampler、民间服饰与家庭箴言。",
+    "def_en": "Counted embroidery on evenweave ground in which each X-shaped stitch occupies one grid square, producing pixel-stepped motifs on samplers, costume and domestic mottoes.",
+    "cues": [
+      "X-shaped counted stitches",
+      "grid-aligned motifs",
+      "sampler alphabets and borders",
+      "muted wool on linen",
+      "symmetrical folk patterns",
+      "visible evenweave ground"
+    ],
+    "refs": [
+      "English band sampler (17th century, Victoria and Albert Museum)",
+      "American schoolgirl sampler (c.1830, Metropolitan Museum of Art)"
+    ],
+    "prompt": "cross-stitch sampler, X-shaped counted stitches, grid-aligned motifs, alphabet bands, muted wool on linen, folk embroidery",
+    "img_q": "Cross-stitch sampler",
+    "wiki": "Cross-stitch",
+    "related": [
+      "a12_needlepoint",
+      "a12_blackletter"
+    ],
+    "tags": [
+      "textile",
+      "embroidery",
+      "counted",
+      "sampler"
+    ]
+  },
+  {
+    "id": "a12_needlepoint",
+    "en": "Needlepoint",
+    "zh": "绒线刺绣（帆布绣）",
+    "aliases": [
+      "Canvas work",
+      "Petit point",
+      "Tent stitch"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Canvas embroidery",
+    "era": "16th century-present",
+    "origin": "Europe",
+    "def_zh": "在硬质网眼帆布上用羊毛或丝线满绣的技法，斜向的 tent stitch 像像素一样堆叠明暗，成品硬挺，多用于座椅与靠垫。",
+    "def_en": "Embroidery that covers a rigid canvas mesh with wool or silk, its slanted tent stitches stacking like pixels to model shading on stiff upholstery and cushions.",
+    "cues": [
+      "stitched wool on canvas grid",
+      "dense tent-stitch coverage",
+      "sloping continental stitch texture",
+      "painted-canvas florals",
+      "blocky pixel-like shading",
+      "upholstery weight"
+    ],
+    "refs": [
+      "Petit point upholstery panel, France (18th century, Victoria and Albert Museum)",
+      "Berlin woolwork chair seat (c.1840)"
+    ],
+    "prompt": "needlepoint canvas work, dense tent stitch, wool on grid canvas, painted floral design, blocky pixel shading, upholstery texture",
+    "img_q": "Needlepoint canvas work",
+    "wiki": "Needlepoint",
+    "related": [
+      "a12_cross_stitch",
+      "a12_tapestry"
+    ],
+    "tags": [
+      "textile",
+      "embroidery",
+      "canvas",
+      "interior"
+    ]
+  },
+  {
+    "id": "a12_tapestry",
+    "en": "Tapestry",
+    "zh": "挂毯",
+    "aliases": [
+      "Gobelin",
+      "Tapestry weaving",
+      "Arras"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Woven picture",
+    "era": "medieval-present",
+    "origin": "Europe / Egypt / Andes",
+    "def_zh": "以纬线在经线上手工织出整幅图画的织物，色块之间可留缝，表面呈横向肋纹，常用于宫廷叙事与宗教装饰。",
+    "def_en": "Handwoven pictorial cloth in which coloured wefts form the entire image on a hidden warp, leaving slits between colour areas and a ribbed surface, used for court narrative and devotional display.",
+    "cues": [
+      "woven pictorial surface",
+      "weft-faced slit weave",
+      "muted dye palette",
+      "large-scale narrative composition",
+      "visible weft ribs",
+      "cartoon-derived figures"
+    ],
+    "refs": [
+      "The Lady and the Unicorn: 'À mon seul désir' (c.1500, Musée de Cluny)",
+      "The Hunt of the Unicorn series (c.1495-1505, The Cloisters)"
+    ],
+    "prompt": "tapestry weaving, woven pictorial narrative, weft-faced slit weave, muted dyes, visible ribbed texture, medieval court hanging",
+    "img_q": "Medieval tapestry unicorn",
+    "wiki": "Tapestry",
+    "related": [
+      "a12_bayeux_tapestry",
+      "a12_kilim"
+    ],
+    "tags": [
+      "textile",
+      "europe",
+      "weaving",
+      "narrative"
+    ]
+  },
+  {
+    "id": "a12_bayeux_tapestry",
+    "en": "Bayeux Tapestry",
+    "zh": "贝叶挂毯",
+    "aliases": [
+      "Tapisserie de Bayeux",
+      "Bayeux embroidery"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Narrative embroidery",
+    "era": "c.1070s",
+    "origin": "Normandy / England",
+    "def_zh": "长约七十米的亚麻底羊毛绣带，以八种土色线连续叙述诺曼征服英格兰，人物侧身、马匹层叠，上下配拉丁文题记与动物边饰。",
+    "def_en": "A seventy-metre linen band embroidered in wool with eight earth colours, narrating the Norman Conquest in continuous lateral scenes with Latin tituli and a marginal bestiary.",
+    "cues": [
+      "continuous narrative frieze",
+      "wool embroidery on linen",
+      "eight earth-tone colours",
+      "Latin tituli inscriptions",
+      "marginal animals and comet",
+      "profiled figures and horses"
+    ],
+    "refs": [
+      "Bayeux Tapestry (c.1070s, Musée de la Tapisserie de Bayeux)",
+      "Bayeux Tapestry, death of Harold scene (c.1070s)"
+    ],
+    "prompt": "Bayeux tapestry, continuous narrative embroidery, woollen earth tones, profiled figures horses, Latin inscriptions, animal border, Romanesque",
+    "img_q": "Bayeux Tapestry scene",
+    "wiki": "Bayeux Tapestry",
+    "related": [
+      "a12_tapestry",
+      "a12_stained_glass"
+    ],
+    "tags": [
+      "textile",
+      "medieval",
+      "embroidery",
+      "narrative"
+    ]
+  },
+  {
+    "id": "a12_lace",
+    "en": "Lace",
+    "zh": "蕾丝",
+    "aliases": [
+      "Bobbin lace",
+      "Needle lace",
+      "Dentelle"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Textile traditions",
+    "sub": "Openwork textile",
+    "era": "16th century-present",
+    "origin": "Italy / Flanders / France",
+    "def_zh": "以梭子编结或针线缝制、不依赖底布的透空织物，图案由网地与花叶组成，边缘呈扇贝状 picot，轻薄而具建筑感。",
+    "def_en": "Openwork textile built without a ground cloth, either by twisting bobbins or needle-and-loop, its motifs suspended in mesh and finished with scalloped picot edges.",
+    "cues": [
+      "openwork mesh ground",
+      "bobbin-twisted threads",
+      "floral scroll motifs",
+      "scalloped picot edges",
+      "sheer white linen",
+      "symmetrical border repeat"
+    ],
+    "refs": [
+      "Point de Venise needle lace collar (17th century, Victoria and Albert Museum)",
+      "Brussels bobbin lace flounce (18th century)"
+    ],
+    "prompt": "bobbin lace, openwork mesh, floral scroll motifs, scalloped picot edges, sheer white linen, symmetrical border, delicate textile",
+    "img_q": "Bobbin lace detail",
+    "wiki": "Lace",
+    "related": [
+      "a12_crochet",
+      "a12_needlepoint"
+    ],
+    "tags": [
+      "textile",
+      "europe",
+      "lace",
+      "openwork"
+    ]
+  },
+  {
+    "id": "a12_crochet",
+    "en": "Crochet",
+    "zh": "钩针编织",
+    "aliases": [
+      "Crochet",
+      "Irish crochet"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Looped needlework",
+    "era": "19th century-present",
+    "origin": "Europe",
+    "def_zh": "用带钩针将单根线连续套环成织物的技法，结构自由，可做镂空花片、圆形桌布或厚实的大方格毯。",
+    "def_en": "A single-hook looped textile technique in which one continuous thread is pulled through live loops, allowing freeform openwork doilies, motif squares and thick blankets.",
+    "cues": [
+      "looped chain stitches",
+      "granny-square motifs",
+      "openwork doily circles",
+      "stiff cotton thread",
+      "colour-blocked rounds",
+      "handmade irregular tension"
+    ],
+    "refs": [
+      "Irish crochet lace collar (19th century, Victoria and Albert Museum)",
+      "Crocheted granny-square blanket (c.1970)"
+    ],
+    "prompt": "crochet textile, looped chain stitches, granny square motifs, openwork doily, cotton thread, colour-blocked rounds, handmade texture",
+    "img_q": "Crochet doily detail",
+    "wiki": "Crochet",
+    "related": [
+      "a12_lace",
+      "a12_macrame"
+    ],
+    "tags": [
+      "textile",
+      "technique",
+      "looped",
+      "domestic"
+    ]
+  },
+  {
+    "id": "a12_macrame",
+    "en": "Macramé",
+    "zh": "绳结编织",
+    "aliases": [
+      "Macramé",
+      "Square-knot work"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Knotted cord",
+    "era": "13th century-present (1970s revival)",
+    "origin": "Arabia / Mediterranean / global",
+    "def_zh": "以手工打结而非织造构成图案的绳艺，方结与半结排列出菱形网格、流苏与垂坠结构，常见于壁挂、花盆吊绳与服饰。",
+    "def_en": "Cord craft built entirely from knots rather than weaving, square and half knots arranged into diamond lattices, fringes and hanging structures for wall pieces and plant hangers.",
+    "cues": [
+      "square-knot patterns",
+      "hanging fringe",
+      "natural jute and cotton cord",
+      "diamond lattice knots",
+      "plant-hanger silhouettes",
+      "1970s wall hanging"
+    ],
+    "refs": [
+      "Sailor's macramé bell rope (19th century, National Maritime Museum)",
+      "Macramé owl wall hanging (1970s)"
+    ],
+    "prompt": "macrame wall hanging, square knots, diamond lattice, natural jute cotton cord, long fringe, 1970s bohemian textile",
+    "img_q": "Macrame wall hanging",
+    "wiki": "Macramé",
+    "related": [
+      "a12_crochet",
+      "a12_lace"
+    ],
+    "tags": [
+      "textile",
+      "knotting",
+      "fiber",
+      "bohemian"
+    ]
+  },
+  {
+    "id": "a12_kantha",
+    "en": "Kantha",
+    "zh": "康塔绣被",
+    "aliases": [
+      "Kantha",
+      "Nakshi kantha"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Bengal running-stitch quilt",
+    "era": "16th century-present",
+    "origin": "Bengal (Bangladesh / West Bengal)",
+    "def_zh": "孟加拉妇女把旧纱丽叠合，以细密平针满缝成被，针脚形成波纹肌理，再用轮廓线绣出动物、花卉与生活场景。",
+    "def_en": "Bengali women layer worn saris and cover them in dense running stitches, the stitched ripples carrying outlined animals, flowers and domestic scenes.",
+    "cues": [
+      "dense running-stitch darning",
+      "layered sari fabric",
+      "rippled quilted texture",
+      "outlined animal and floral motifs",
+      "muted indigo and madder",
+      "embroidered border bands"
+    ],
+    "refs": [
+      "Kantha quilt, Bengal (19th century, Victoria and Albert Museum)",
+      "Nakshi kantha, Bangladesh (c.1900)"
+    ],
+    "prompt": "kantha quilt, dense running stitches, layered sari cloth, rippled texture, outlined animals flowers, muted indigo madder, Bengali textile",
+    "img_q": "Kantha quilt Bengal",
+    "wiki": "Kantha",
+    "related": [
+      "a12_sashiko",
+      "a12_patchwork"
+    ],
+    "tags": [
+      "textile",
+      "bengal",
+      "embroidery",
+      "quilt"
+    ]
+  },
+  {
+    "id": "a12_bandhani",
+    "en": "Bandhani",
+    "zh": "班丹扎染",
+    "aliases": [
+      "Bandhani",
+      "Bandhej",
+      "Tie-dye of Gujarat"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Indian tie-resist dyeing",
+    "era": "medieval-present",
+    "origin": "Gujarat / Rajasthan, India",
+    "def_zh": "印度西北部用指甲掐起布面、以线扎结再染色的工艺，解开后形成密集的小圆点，连成菱形、波浪与花卉格网。",
+    "def_en": "Indian tie-resist dyeing in which pinched cloth is bound with thread before dyeing, releasing into dense dot lattices of diamonds, waves and flowers.",
+    "cues": [
+      "tiny tied-resist dots",
+      "ring-shaped dye marks",
+      "geometric dot lattices",
+      "bright magenta and yellow",
+      "fine puckered cloth texture",
+      "diagonal dot bands"
+    ],
+    "refs": [
+      "Bandhani odhni, Gujarat (19th century, Calico Museum of Textiles)",
+      "Bandhani saree, Rajasthan (c.1950)"
+    ],
+    "prompt": "bandhani tie-dye, tiny resist dots, ring-shaped marks, geometric dot lattice, bright magenta yellow, puckered cotton, Indian textile",
+    "img_q": "Bandhani tie dye India",
+    "wiki": "Bandhani",
+    "related": [
+      "a12_shibori",
+      "a12_ikat"
+    ],
+    "tags": [
+      "textile",
+      "india",
+      "resist-dye",
+      "dots"
+    ]
+  },
+  {
+    "id": "a12_songket",
+    "en": "Songket",
+    "zh": "宋吉金织",
+    "aliases": [
+      "Songket",
+      "Sungkit"
+    ],
+    "domain": "craft",
+    "kind": "technique",
+    "category": "Textile traditions",
+    "sub": "Malay supplementary weft",
+    "era": "14th century-present",
+    "origin": "Palembang / Malay Peninsula / Borneo",
+    "def_zh": "马来世界的丝绸或棉布，以金线或银线作补充纬花浮织于表面，形成闪光的菱形与花卉带，是婚礼与宫廷礼服。",
+    "def_en": "Malay-world silk or cotton in which gold or silver thread floats as supplementary weft across the surface, building glittering diamond and floral bands for weddings and court dress.",
+    "cues": [
+      "floating metallic supplementary weft",
+      "gold thread on crimson or purple",
+      "diamond and floral bands",
+      "silk ground sheen",
+      "stiff heavy drape",
+      "metallic highlight flicker"
+    ],
+    "refs": [
+      "Songket cloth, Palembang (19th century, Textile Museum, Jakarta)",
+      "Songket sarong, Terengganu (c.1900)"
+    ],
+    "prompt": "songket cloth, floating gold supplementary weft, metallic motifs, crimson silk ground, diamond floral bands, stiff drape, Malay textile",
+    "img_q": "Songket gold thread textile",
+    "wiki": "Songket",
+    "related": [
+      "a12_ikat",
+      "a12_suzani"
+    ],
+    "tags": [
+      "textile",
+      "malay",
+      "gold",
+      "ceremonial"
+    ]
+  },
+  {
+    "id": "a12_raku",
+    "en": "Raku",
+    "zh": "乐烧",
+    "aliases": [
+      "Raku-yaki",
+      "乐焼"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Japanese low-fire pottery",
+    "era": "16th century-present",
+    "origin": "Kyoto, Japan",
+    "def_zh": "日本茶道用低温陶，素坯施釉后快速取出投入炭火与稻草中还原冷却，釉面开片、烟黑与铜红随机生成，形态刻意不规整。",
+    "def_en": "Japanese tea-ceremony low-fire pottery, pulled red-hot from the kiln into charcoal or straw, where reduction and thermal shock produce crackle, smoke blackening and copper-red flashes on deliberately irregular forms.",
+    "cues": [
+      "crackled glaze",
+      "smoke-blackened clay body",
+      "irregular hand-built form",
+      "copper-red and charcoal mottling",
+      "post-fire reduction",
+      "matte rough texture"
+    ],
+    "refs": [
+      "Chōjirō - Raku tea bowl (16th century, Raku Museum)",
+      "Hon'ami Kōetsu - Raku tea bowl (17th century)"
+    ],
+    "prompt": "raku tea bowl, crackled glaze, smoke-blackened clay, irregular hand-built form, copper red mottling, matte rough texture, Japanese pottery",
+    "img_q": "Raku tea bowl",
+    "wiki": "Raku ware",
+    "related": [
+      "a12_celadon",
+      "a12_urushi_lacquer"
+    ],
+    "tags": [
+      "ceramic",
+      "japan",
+      "tea",
+      "low-fire"
+    ]
+  },
+  {
+    "id": "a12_majolica",
+    "en": "Majolica",
+    "zh": "马约利卡陶",
+    "aliases": [
+      "Maiolica",
+      "Italian maiolica"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Tin-glazed earthenware",
+    "era": "14th-17th century (revival 19th)",
+    "origin": "Italy (via Islamic Spain)",
+    "def_zh": "意大利文艺复兴时期的锡釉陶，白色不透明釉面吸收颜料，可在其上绘出蓝、赭、绿的叙事画与怪诞纹样。",
+    "def_en": "Italian Renaissance tin-glazed earthenware whose opaque white surface accepts painted oxides, carrying istoriato narrative scenes, grotesques and arabesques in blue, ochre and green.",
+    "cues": [
+      "tin-glaze white ground",
+      "blue, ochre and green brushwork",
+      "grotesque and arabesque ornament",
+      "opaque lustrous surface",
+      "istoriato narrative panels",
+      "slightly pooled glaze"
+    ],
+    "refs": [
+      "Majolica charger, Urbino (c.1560, Victoria and Albert Museum)",
+      "Deruta maiolica dish with profile portrait (c.1520)"
+    ],
+    "prompt": "majolica pottery, tin-glaze white ground, blue ochre green brushwork, grotesque arabesque ornament, narrative charger, Italian Renaissance ceramic",
+    "img_q": "Maiolica Italian plate",
+    "wiki": "Majolica",
+    "related": [
+      "a12_delftware",
+      "a12_talavera"
+    ],
+    "tags": [
+      "ceramic",
+      "italy",
+      "tin-glaze",
+      "renaissance"
+    ]
+  },
+  {
+    "id": "a12_delftware",
+    "en": "Delftware",
+    "zh": "代尔夫特蓝陶",
+    "aliases": [
+      "Delft blue",
+      "Hollants porselein"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Dutch tin-glazed earthenware",
+    "era": "17th-18th century",
+    "origin": "Delft, Netherlands",
+    "def_zh": "荷兰代尔夫特的锡釉陶，以钴蓝在白色釉面上模仿中国青花，绘风景、船舶与东方庭园，常见蓝线边饰与成组瓷砖。",
+    "def_en": "Dutch tin-glazed earthenware from Delft that imitates Chinese blue-and-white with cobalt painting on white, depicting landscapes, ships and chinoiserie gardens, often as tile sets.",
+    "cues": [
+      "white tin glaze",
+      "cobalt blue painted scenes",
+      "chinoiserie landscapes",
+      "blue dash border",
+      "tile-grid repetition",
+      "slight glaze pinholes"
+    ],
+    "refs": [
+      "Delftware tulip vase, De Grieksche A factory (c.1690, Rijksmuseum)",
+      "Delft blue-and-white tile tableau (18th century)"
+    ],
+    "prompt": "Delftware, white tin glaze, cobalt blue chinoiserie landscape, blue dash border, tile grid, Dutch ceramic",
+    "img_q": "Delftware blue and white tile",
+    "wiki": "Delftware",
+    "related": [
+      "a12_majolica",
+      "a12_blue_and_white"
+    ],
+    "tags": [
+      "ceramic",
+      "netherlands",
+      "tin-glaze",
+      "chinoiserie"
+    ]
+  },
+  {
+    "id": "a12_jingdezhen_porcelain",
+    "en": "Jingdezhen Porcelain",
+    "zh": "景德镇瓷器",
+    "aliases": [
+      "Jingdezhen ware",
+      "China porcelain"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Chinese high-fired porcelain",
+    "era": "10th century-present",
+    "origin": "Jingdezhen, Jiangxi, China",
+    "def_zh": "江西景德镇的高温瓷体系，以高岭土烧出半透明胎体，代表性品种包括元青花、斗彩、粉彩与颜色釉，长期供应宫廷与外销。",
+    "def_en": "The high-fired porcelain tradition of Jingdezhen, Jiangxi, whose kaolin body fires translucent; its blue-and-white, doucai, famille-rose and monochrome glazes supplied both imperial and export markets.",
+    "cues": [
+      "porcelain white body",
+      "underglaze cobalt blue",
+      "famille-rose enamels",
+      "eggshell translucency",
+      "dragon and phoenix motifs",
+      "imperial reign marks"
+    ],
+    "refs": [
+      "Jingdezhen blue-and-white Meiping vase, Yuan dynasty (14th century, Palace Museum, Beijing)",
+      "Famille-rose vase, Qianlong reign (18th century, Victoria and Albert Museum)"
+    ],
+    "prompt": "Jingdezhen porcelain, translucent white body, underglaze cobalt blue, famille rose enamel, dragon motif, imperial reign mark, Chinese ceramic",
+    "img_q": "Jingdezhen porcelain vase",
+    "wiki": "Jingdezhen porcelain",
+    "related": [
+      "a12_blue_and_white",
+      "a12_celadon"
+    ],
+    "tags": [
+      "ceramic",
+      "china",
+      "porcelain",
+      "imperial"
+    ]
+  },
+  {
+    "id": "a12_celadon",
+    "en": "Celadon",
+    "zh": "青瓷",
+    "aliases": [
+      "Celadon",
+      "Qingci",
+      "Seiji"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Reduction-glazed stoneware",
+    "era": "10th century-present",
+    "origin": "China / Korea / Japan",
+    "def_zh": "以含铁釉在还原气氛中烧成的青绿色陶瓷，釉层肥厚如玉，常配刻划莲瓣与开片，宋代龙泉与高丽镶嵌青瓷为代表。",
+    "def_en": "Iron-bearing glaze fired in reduction to a jade-green stoneware, often thick and crackled, incised with lotus or inlaid with slip; Longquan and Goryeo wares are canonical.",
+    "cues": [
+      "grey-green crazed glaze",
+      "jade-like translucency",
+      "incised lotus and peony",
+      "crackle network",
+      "pooled thick glaze at foot",
+      "soft muted green tonal range"
+    ],
+    "refs": [
+      "Longquan celadon dish, Song dynasty (13th century, Palace Museum, Beijing)",
+      "Goryeo celadon ewer with inlaid slip (12th century, National Museum of Korea)"
+    ],
+    "prompt": "celadon ceramic, jade green glaze, crackle network, incised lotus, thick pooled glaze, Song dynasty stoneware, muted translucent surface",
+    "img_q": "Celadon Song dynasty",
+    "wiki": "Celadon",
+    "related": [
+      "a12_jingdezhen_porcelain",
+      "a12_raku"
+    ],
+    "tags": [
+      "ceramic",
+      "china",
+      "korea",
+      "glaze"
+    ]
+  },
+  {
+    "id": "a12_blue_and_white",
+    "en": "Blue and White",
+    "zh": "青花瓷",
+    "aliases": [
+      "Blue-and-white porcelain",
+      "Qinghua"
+    ],
+    "domain": "craft",
+    "kind": "tradition",
+    "category": "Ceramics and glass",
+    "sub": "Underglaze cobalt",
+    "era": "14th century-present",
+    "origin": "China (Jingdezhen) / global export",
+    "def_zh": "在素坯上用钴料绘画后罩透明釉高温烧成的瓷器，白地蓝花，纹样从元代的云龙、缠枝莲到明清的故事人物与外销定制。",
+    "def_en": "Porcelain painted in cobalt under a clear glaze and fired high, its white ground and blue drawing ranging from Yuan cloud-dragons to Ming narrative scenes and export commissions.",
+    "cues": [
+      "white porcelain ground",
+      "underglaze cobalt blue",
+      "cloud-dragon and lotus scroll",
+      "blue halo where pigment pooled",
+      "dense banded borders",
+      "slightly blurred brush edges"
+    ],
+    "refs": [
+      "David Vases, Jingdezhen (1351, British Museum)",
+      "Ming Xuande blue-and-white moon flask (15th century, Palace Museum, Beijing)"
+    ],
+    "prompt": "blue and white porcelain, white ground, underglaze cobalt painting, cloud dragon, lotus scroll, banded borders, Chinese ceramic",
+    "img_q": "Blue and white porcelain vase",
+    "wiki": "Blue and white pottery",
+    "related": [
+      "a12_jingdezhen_porcelain",
+      "a12_delftware"
+    ],
+    "tags": [
+      "ceramic",
+      "china",
+      "porcelain",
+      "cobalt"
+    ]
+  }
+]

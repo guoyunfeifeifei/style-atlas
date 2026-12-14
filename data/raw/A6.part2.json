@@ -1,0 +1,2149 @@
+[
+  {
+    "id": "a6_disney_golden_age",
+    "en": "Disney Golden Age",
+    "zh": "迪士尼黄金时代",
+    "aliases": [
+      "Classic Disney",
+      "1937-1942 era"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "American feature animation",
+    "era": "1937-1942",
+    "origin": "United States",
+    "def_zh": "1937至1942年迪士尼长片创作高峰期，以全动画、多平面摄影机、Technicolor和圆润角色设计建立动画长片的叙事与视觉标准。",
+    "def_en": "Disney's feature peak of 1937-1942, when full animation, the multiplane camera, Technicolor and rounded character design established the visual and narrative standard of the animated feature.",
+    "cues": [
+      "rounded rubbery character design",
+      "lush Technicolor palette",
+      "multiplane depth",
+      "soft edge shading",
+      "fairy-tale forest settings",
+      "expressive animal sidekicks"
+    ],
+    "refs": [
+      "Walt Disney - Snow White and the Seven Dwarfs (1937)",
+      "Walt Disney - Pinocchio (1940)",
+      "Walt Disney - Fantasia (1940)"
+    ],
+    "prompt": "Disney golden age animation, rounded characters, lush Technicolor, multiplane depth, soft shading, fairy tale forest, 1940s feature polish",
+    "img_q": "Snow White 1937 Disney animation",
+    "wiki": "Disney Renaissance",
+    "related": [
+      "full_animation",
+      "cel_animation",
+      "disney_renaissance"
+    ],
+    "tags": [
+      "disney",
+      "feature",
+      "1930s"
+    ]
+  },
+  {
+    "id": "a6_disney_renaissance",
+    "en": "Disney Renaissance",
+    "zh": "迪士尼文艺复兴",
+    "aliases": [
+      "Disney Revival",
+      "Second Golden Age"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Broadway-style feature revival",
+    "era": "1989-1999",
+    "origin": "United States",
+    "def_zh": "1989至1999年迪士尼以百老汇歌舞结构、强烈角色弧光与CAPS数字上色复兴长片，画面更锐利、镜头更电影化。",
+    "def_en": "Disney's 1989-1999 revival combining Broadway song structure, strong character arcs and CAPS digital ink-and-paint, yielding sharper linework and more cinematic staging.",
+    "cues": [
+      "Broadway musical staging",
+      "bold clean outlines",
+      "saturated jewel palette",
+      "digital compositing glow",
+      "sweeping camera moves",
+      "comic sidekick business"
+    ],
+    "refs": [
+      "Ron Clements & John Musker - The Little Mermaid (1989)",
+      "Gary Trousdale & Kirk Wise - Beauty and the Beast (1991)",
+      "Roger Allers & Rob Minkoff - The Lion King (1994)"
+    ],
+    "prompt": "Disney renaissance animation, Broadway staging, bold clean outlines, jewel palette, digital compositing glow, sweeping camera, 1990s feature musical",
+    "img_q": "Beauty and the Beast 1991 animation",
+    "wiki": "Disney Renaissance",
+    "related": [
+      "disney_golden_age",
+      "cel_animation",
+      "full_animation"
+    ],
+    "tags": [
+      "disney",
+      "musical",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a6_warner_bros_cartoons",
+    "en": "Warner Bros. Cartoons",
+    "zh": "华纳兄弟动画",
+    "aliases": [
+      "Termite Terrace",
+      "Looney Tunes style"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Anarchic American shorts",
+    "era": "1933-1969",
+    "origin": "United States",
+    "def_zh": "华纳兄弟短片部门（绰号Termite Terrace）以橡皮管式夸张、强烈姿势对位、打破第四面墙和爵士配乐，形成与迪士尼相反的无政府喜剧。",
+    "def_en": "Warner's shorts unit, nicknamed Termite Terrace, opposed Disney with rubbery exaggeration, extreme pose-to-pose acting, fourth-wall gags and jazz-timed anarchy.",
+    "cues": [
+      "extreme stretched poses",
+      "rubbery limb distortion",
+      "bold black outlines",
+      "flat limited backgrounds",
+      "smear frames",
+      "irreverent direct-address gags"
+    ],
+    "refs": [
+      "Bob Clampett - Porky in Wackyland (1938)",
+      "Chuck Jones - What's Opera, Doc? (1957)",
+      "Friz Freleng - Knighty Knight Bugs (1958)"
+    ],
+    "prompt": "Warner Bros cartoon style, extreme stretched poses, rubbery limbs, bold black outlines, flat backgrounds, smear frames, anarchic 1940s slapstick",
+    "img_q": "Looney Tunes animation cel",
+    "wiki": "Warner Bros. Cartoons",
+    "related": [
+      "mgm_cartoons",
+      "limited_animation",
+      "slapstick"
+    ],
+    "tags": [
+      "comedy",
+      "shorts",
+      "1940s"
+    ]
+  },
+  {
+    "id": "a6_mgm_cartoons",
+    "en": "MGM Cartoons",
+    "zh": "米高梅动画",
+    "aliases": [
+      "MGM cartoon studio",
+      "Hanna-Barbera unit"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Lush slapstick shorts",
+    "era": "1937-1958",
+    "origin": "United States",
+    "def_zh": "米高梅卡通部以《猫和老鼠》为代表，用高预算的油画背景、精准的追逐节奏和极端暴力喜剧，在1940年代多次获奥斯卡。",
+    "def_en": "MGM's cartoon department, home of Tom and Jerry, paired expensive painted backgrounds with precision chase timing and extreme slapstick, winning several 1940s Oscars.",
+    "cues": [
+      "richly painted interior backgrounds",
+      "fluid chase choreography",
+      "violent comic impact",
+      "rounded animal anatomy",
+      "warm domestic palette",
+      "orchestral musical hits"
+    ],
+    "refs": [
+      "William Hanna & Joseph Barbera - The Cat Concerto (1947)",
+      "Tex Avery - Red Hot Riding Hood (1943)",
+      "Tex Avery - Swing Shift Cinderella (1945)"
+    ],
+    "prompt": "MGM cartoon style, Tom and Jerry chase, painted interior backgrounds, fluid slapstick violence, rounded animals, warm domestic palette, orchestral hits",
+    "img_q": "Tom and Jerry 1940s animation",
+    "wiki": "Metro-Goldwyn-Mayer cartoon studio",
+    "related": [
+      "warner_bros_cartoons",
+      "full_animation",
+      "slapstick"
+    ],
+    "tags": [
+      "comedy",
+      "shorts",
+      "mgm"
+    ]
+  },
+  {
+    "id": "a6_upa_style",
+    "en": "UPA Style",
+    "zh": "UPA风格",
+    "aliases": [
+      "United Productions of America",
+      "cartoon modern"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Mid-century graphic modernism",
+    "era": "1944-1970s",
+    "origin": "United States",
+    "def_zh": "美国联合制片公司（UPA）把现代主义平面设计带入动画：简化几何形状、留白构图、限制动画与爵士乐，催生「卡通现代」风格。",
+    "def_en": "United Productions of America brought modernist graphic design into animation: simplified geometry, negative space, limited motion and jazz scores, creating the 'cartoon modern' look.",
+    "cues": [
+      "flat geometric shapes",
+      "generous negative space",
+      "off-register colour blocks",
+      "textured paper grain",
+      "asymmetric composition",
+      "muted mid-century palette"
+    ],
+    "refs": [
+      "Robert Cannon - Gerald McBoing-Boing (1950)",
+      "John Hubley - Rooty Toot Toot (1951)",
+      "Ted Parmelee - The Tell-Tale Heart (1953)"
+    ],
+    "prompt": "UPA cartoon modern, flat geometric shapes, negative space, off-register colour, paper texture, asymmetric composition, muted 1950s palette, limited motion",
+    "img_q": "UPA Gerald McBoing Boing animation",
+    "wiki": "United Productions of America",
+    "related": [
+      "limited_animation",
+      "zagreb_school",
+      "mid_century_modern"
+    ],
+    "tags": [
+      "modernist",
+      "graphic",
+      "1950s"
+    ]
+  },
+  {
+    "id": "a6_zagreb_school",
+    "en": "Zagreb School",
+    "zh": "萨格勒布学派",
+    "aliases": [
+      "Zagrebačka škola",
+      "Zagreb Film school"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Yugoslav reduced animation",
+    "era": "1950s-1980s",
+    "origin": "Yugoslavia (Croatia)",
+    "def_zh": "1950年代南斯拉夫萨格勒布电影公司形成的动画学派，反迪士尼式写实，用简化线条、平面色块和黑色幽默表达现代主义与政治讽喻。",
+    "def_en": "The animation school around Zagreb Film in 1950s Yugoslavia, rejecting Disney realism for reduced line, flat colour and black humour, often with political or absurdist bite.",
+    "cues": [
+      "sparse single-weight line",
+      "flat unmodulated colour",
+      "white or grey field",
+      "absurdist visual gags",
+      "decorative abstraction",
+      "deadpan character design"
+    ],
+    "refs": [
+      "Dušan Vukotić - The Substitute (1961)",
+      "Zagreb Film - Professor Balthazar (1967-1978)",
+      "Zlatko Grgić - Hot Stuff (1971)"
+    ],
+    "prompt": "Zagreb school animation, sparse single-weight line, flat colour, white field, absurdist gag, decorative abstraction, deadpan characters, 1960s Yugoslav cartoon",
+    "img_q": "Zagreb Film animation Surogat",
+    "wiki": "Zagreb Film",
+    "related": [
+      "upa_style",
+      "limited_animation",
+      "czech_puppet_school"
+    ],
+    "tags": [
+      "yugoslavia",
+      "modernist",
+      "satire"
+    ]
+  },
+  {
+    "id": "a6_soyuzmultfilm",
+    "en": "Soyuzmultfilm",
+    "zh": "苏联动画联盟",
+    "aliases": [
+      "Soyuzmultfilm",
+      "Soyuzdetmultfilm"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Soviet state animation",
+    "era": "1936-present",
+    "origin": "Soviet Union / Russia",
+    "def_zh": "1936年成立的苏联国家动画制片厂，集合二维、木偶与转描部门，以文学改编、柔和粉彩背景和Norstein的诗性层叠闻名。",
+    "def_en": "The Soviet Union's central animation studio founded in 1936, housing 2D, puppet and rotoscope units; known for literary adaptations, soft pastel backgrounds and Norstein's poetic layering.",
+    "cues": [
+      "soft pastel gouache backgrounds",
+      "delicate ink line",
+      "melancholic muted palette",
+      "layered glass-painting depth",
+      "anthropomorphic animals",
+      "snowy birch-forest settings"
+    ],
+    "refs": [
+      "Ivan Ivanov-Vano - The Humpbacked Horse (1947)",
+      "Fyodor Khitruk - Winnie-the-Pooh (1969)",
+      "Yuri Norstein - Hedgehog in the Fog (1975)"
+    ],
+    "prompt": "Soyuzmultfilm animation, soft pastel gouache, delicate ink line, melancholic palette, layered depth, anthropomorphic animals, snowy birch forest, Soviet 2D",
+    "img_q": "Soyuzmultfilm Hedgehog in the Fog",
+    "wiki": "Soyuzmultfilm",
+    "related": [
+      "yuri_norstein",
+      "puppet_animation",
+      "russian_animation"
+    ],
+    "tags": [
+      "soviet",
+      "studio",
+      "poetic"
+    ]
+  },
+  {
+    "id": "a6_czech_puppet_animation_school",
+    "en": "Czech Puppet Animation School",
+    "zh": "捷克木偶动画学派",
+    "aliases": [
+      "Czech puppet film",
+      "Barrandov puppet animation"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Central European marionette film",
+    "era": "1940s-1990s",
+    "origin": "Czechoslovakia (Czech Republic)",
+    "def_zh": "捷克以数百年木偶戏传统为基础，在国营制片体系下发展出精工木偶、玻璃眼珠与舞台布光的定格动画，强调文学性与手工质感。",
+    "def_en": "Building on centuries of Czech marionette theatre, the state studios developed stop motion with carved puppets, glass eyes and theatrical lighting, stressing literary adaptation and craft.",
+    "cues": [
+      "carved wooden puppet faces",
+      "glass bead eyes",
+      "proscenium stage framing",
+      "warm tungsten pools of light",
+      "folk costume detail",
+      "visible string rigs"
+    ],
+    "refs": [
+      "Jiří Trnka - The Czech Year (1947)",
+      "Hermína Týrlová - The Revolt of the Toys (1946)",
+      "Karel Zeman - Journey to the Beginning of Time (1955)"
+    ],
+    "prompt": "Czech puppet animation, carved wooden marionettes, glass eyes, proscenium staging, warm tungsten light, folk costume, visible strings, handcrafted stop motion",
+    "img_q": "Czech puppet animation Trnka",
+    "wiki": "Czech animation",
+    "related": [
+      "jiri_trnka",
+      "puppet_animation",
+      "stop_motion"
+    ],
+    "tags": [
+      "czech",
+      "puppet",
+      "craft"
+    ]
+  },
+  {
+    "id": "a6_jiri_trnka",
+    "en": "Jiří Trnka",
+    "zh": "伊里·特恩卡",
+    "aliases": [
+      "Jiri Trnka",
+      "Trnka school"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Poetic puppet auteur",
+    "era": "1945-1969",
+    "origin": "Czechoslovakia",
+    "def_zh": "捷克动画大师特恩卡以木偶长片改编民间传说与文学，镜头如绘画般构图，动作缓慢庄重，把木偶动画提升为作者电影。",
+    "def_en": "Czech master Jiří Trnka adapted folklore and literature into puppet features with painterly framing and slow, ceremonial movement, elevating puppet film to auteur cinema.",
+    "cues": [
+      "painterly storybook framing",
+      "slow ceremonial gesture",
+      "muted earth palette",
+      "carved expressive faces",
+      "deep stage perspective",
+      "seasonal folk ritual"
+    ],
+    "refs": [
+      "Jiří Trnka - The Czech Year (1947)",
+      "Jiří Trnka - The Emperor's Nightingale (1949)",
+      "Jiří Trnka - The Hand (1965)"
+    ],
+    "prompt": "Jiri Trnka puppet animation, painterly storybook framing, slow ceremonial gesture, muted earth palette, carved faces, deep stage perspective, poetic Czech film",
+    "img_q": "Jiri Trnka puppet film",
+    "wiki": "Jiří Trnka",
+    "related": [
+      "czech_puppet_school",
+      "puppet_animation",
+      "stop_motion"
+    ],
+    "tags": [
+      "czech",
+      "auteur",
+      "poetic"
+    ]
+  },
+  {
+    "id": "a6_lotte_reiniger",
+    "en": "Lotte Reiniger",
+    "zh": "洛特·赖尼格",
+    "aliases": [
+      "Lotte Reiniger silhouette film"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Silhouette feature pioneer",
+    "era": "1919-1980",
+    "origin": "Germany / United Kingdom",
+    "def_zh": "德国动画先驱赖尼格用剪刀剪出精密关节纸偶，在背光玻璃台上逐格拍摄，1926年完成现存最早动画长片《阿基米德王子历险记》。",
+    "def_en": "German pioneer Lotte Reiniger cut intricately jointed paper figures and shot them on a backlit glass table, completing the earliest surviving animated feature, The Adventures of Prince Achmed, in 1926.",
+    "cues": [
+      "lace-fine paper filigree",
+      "pure black silhouette",
+      "gold and teal tinting",
+      "ornamental border patterns",
+      "jointed cut-paper limbs",
+      "East Asian storybook decor"
+    ],
+    "refs": [
+      "Lotte Reiniger - The Adventures of Prince Achmed (1926)",
+      "Lotte Reiniger - Papageno (1935)",
+      "Lotte Reiniger - The Star of Bethlehem (1956)"
+    ],
+    "prompt": "Lotte Reiniger silhouette animation, lace-fine paper filigree, black profiles, gold teal tinting, ornamental borders, jointed cut paper, 1920s fairy tale",
+    "img_q": "Lotte Reiniger Prince Achmed silhouette",
+    "wiki": "Lotte Reiniger",
+    "related": [
+      "silhouette_animation",
+      "cutout_animation",
+      "czech_puppet_school"
+    ],
+    "tags": [
+      "germany",
+      "silhouette",
+      "pioneer"
+    ]
+  },
+  {
+    "id": "a6_aardman_animations",
+    "en": "Aardman Animations",
+    "zh": "阿德曼动画",
+    "aliases": [
+      "Aardman",
+      "Bristol clay studio"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "British plasticine comedy",
+    "era": "1972-present",
+    "origin": "United Kingdom",
+    "def_zh": "英国布里斯托尔工作室，以黏土角色、英式冷幽默、精确的定格表演和手工微缩布景闻名，代表《超级无敌掌门狗》与《小鸡快跑》。",
+    "def_en": "The Bristol studio known for plasticine characters, British deadpan humour, precise stop-motion performance and handmade miniature sets, from Wallace & Gromit to Chicken Run.",
+    "cues": [
+      "thumbprint plasticine skin",
+      "wide toothy grins",
+      "cluttered British interiors",
+      "warm domestic lamplight",
+      "miniature props with wear",
+      "sight-gag density"
+    ],
+    "refs": [
+      "Peter Lord & David Sproxton - Morph (1977)",
+      "Nick Park - The Wrong Trousers (1993)",
+      "Peter Lord & Nick Park - Chicken Run (2000)"
+    ],
+    "prompt": "Aardman claymation, thumbprint plasticine, toothy grins, cluttered British interior, warm lamplight, miniature props, dense sight gags, stop motion comedy",
+    "img_q": "Wallace and Gromit claymation",
+    "wiki": "Aardman Animations",
+    "related": [
+      "claymation",
+      "stop_motion",
+      "british_animation"
+    ],
+    "tags": [
+      "britain",
+      "clay",
+      "comedy"
+    ]
+  },
+  {
+    "id": "a6_laika",
+    "en": "Laika",
+    "zh": "莱卡工作室",
+    "aliases": [
+      "Laika Entertainment",
+      "Laika Studios"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Dark stop-motion features",
+    "era": "2005-present",
+    "origin": "United States",
+    "def_zh": "美国俄勒冈州定格长片工作室，用3D打印替换脸、硅胶与布料偶、微缩布景结合CG特效，主打哥特童话与阴郁成长题材。",
+    "def_en": "The Oregon stop-motion feature studio combining 3D-printed replacement faces, silicone-and-cloth puppets and miniature sets with CG effects, specialising in gothic fairy tales and dark coming-of-age stories.",
+    "cues": [
+      "3D-printed facial replacements",
+      "desaturated gothic palette",
+      "foggy miniature forests",
+      "fine fabric costume texture",
+      "long shadows and practical haze",
+      "uncanny doll-like eyes"
+    ],
+    "refs": [
+      "Henry Selick - Coraline (2009)",
+      "Chris Butler & Sam Fell - ParaNorman (2012)",
+      "Travis Knight - Kubo and the Two Strings (2016)"
+    ],
+    "prompt": "Laika stop motion, 3D printed replacement faces, desaturated gothic palette, foggy miniature forest, fabric costume detail, long shadows, doll-like eyes",
+    "img_q": "Laika Coraline puppet",
+    "wiki": "Laika, LLC",
+    "related": [
+      "stop_motion",
+      "replacement_animation",
+      "gothic"
+    ],
+    "tags": [
+      "stop-motion",
+      "gothic",
+      "feature"
+    ]
+  },
+  {
+    "id": "a6_pixar",
+    "en": "Pixar",
+    "zh": "皮克斯",
+    "aliases": [
+      "Pixar Animation Studios"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Story-first CG features",
+    "era": "1986-present",
+    "origin": "United States",
+    "def_zh": "皮克斯以3D渲染技术起步，确立「故事优先」的CG长片范式：可信材质、弹性夸张的角色表演与明亮全球光照。",
+    "def_en": "Pixar began as a rendering-technology group and set the CG feature paradigm of story-first filmmaking: believable materials, elastic exaggerated acting and bright global illumination.",
+    "cues": [
+      "physically accurate materials",
+      "bright global illumination",
+      "elastic squash-and-stretch 3D",
+      "clean suburban Americana",
+      "expressive simplified faces",
+      "camera lens depth of field"
+    ],
+    "refs": [
+      "John Lasseter - Toy Story (1995)",
+      "Andrew Stanton - WALL-E (2008)",
+      "Pete Docter - Inside Out (2015)"
+    ],
+    "prompt": "Pixar style 3D animation, believable materials, bright global illumination, elastic squash and stretch, clean Americana, expressive simplified faces, cinematic depth of field",
+    "img_q": "Pixar Toy Story animation",
+    "wiki": "Pixar",
+    "related": [
+      "3d_cgi",
+      "dreamworks",
+      "illumination"
+    ],
+    "tags": [
+      "3d",
+      "feature",
+      "studio"
+    ]
+  },
+  {
+    "id": "a6_dreamworks_animation",
+    "en": "DreamWorks Animation",
+    "zh": "梦工厂动画",
+    "aliases": [
+      "DreamWorks",
+      "DreamWorks SKG animation"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Irreverent CG comedy",
+    "era": "1998-present",
+    "origin": "United States",
+    "def_zh": "梦工厂以CG长片为主，风格比迪士尼更讽刺、更依赖流行文化梗与明星配音，角色造型夸张、动作幅度大。",
+    "def_en": "DreamWorks' CG features are more satirical than Disney's, leaning on pop-culture parody and star voice casts, with exaggerated character shapes and broad physical comedy.",
+    "cues": [
+      "caricatured celebrity-like faces",
+      "broad pop-culture parody",
+      "dynamic action camera",
+      "saturated warm palette",
+      "detailed hair and cloth sim",
+      "smirking eyebrow acting"
+    ],
+    "refs": [
+      "Andrew Adamson & Vicky Jenson - Shrek (2001)",
+      "John Stevenson & Mark Osborne - Kung Fu Panda (2008)",
+      "Chris Sanders & Dean DeBlois - How to Train Your Dragon (2010)"
+    ],
+    "prompt": "DreamWorks 3D animation, caricatured faces, pop culture parody, dynamic action camera, saturated warm palette, detailed hair simulation, broad comedy",
+    "img_q": "DreamWorks Shrek animation",
+    "wiki": "DreamWorks Animation",
+    "related": [
+      "pixar",
+      "3d_cgi",
+      "illumination"
+    ],
+    "tags": [
+      "3d",
+      "comedy",
+      "studio"
+    ]
+  },
+  {
+    "id": "a6_illumination",
+    "en": "Illumination",
+    "zh": "照明娱乐",
+    "aliases": [
+      "Illumination Entertainment"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Bright low-cost CG slapstick",
+    "era": "2007-present",
+    "origin": "United States / France",
+    "def_zh": "照明娱乐以中等预算的明亮CG喜剧取胜：高饱和黄蓝配色、极简角色轮廓、密集肢体笑料和怀旧流行金曲。",
+    "def_en": "Illumination's mid-budget CG comedies rely on high-saturation yellow-blue palettes, minimal character silhouettes, dense physical gags and nostalgic pop needle drops.",
+    "cues": [
+      "high-saturation yellow and blue",
+      "simple bean-shaped silhouettes",
+      "goggle-eyed expressions",
+      "bright even lighting",
+      "slapstick group chaos",
+      "suburban clutter"
+    ],
+    "refs": [
+      "Pierre Coffin & Chris Renaud - Despicable Me (2010)",
+      "Chris Renaud - The Secret Life of Pets (2016)",
+      "Aaron Horvath & Michael Jelenic - The Super Mario Bros. Movie (2023)"
+    ],
+    "prompt": "Illumination 3D animation, saturated yellow blue palette, bean-shaped silhouettes, goggle eyes, bright even light, slapstick group chaos, playful family comedy",
+    "img_q": "Illumination Despicable Me Minions",
+    "wiki": "Illumination (company)",
+    "related": [
+      "pixar",
+      "dreamworks",
+      "3d_cgi"
+    ],
+    "tags": [
+      "3d",
+      "family",
+      "comedy"
+    ]
+  },
+  {
+    "id": "a6_cartoon_saloon",
+    "en": "Cartoon Saloon",
+    "zh": "卡通沙龙",
+    "aliases": [
+      "Cartoon Saloon Kilkenny"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Irish hand-drawn folklore",
+    "era": "1999-present",
+    "origin": "Ireland",
+    "def_zh": "爱尔兰基尔肯尼工作室，以手绘二维、凯尔特纹样、扁平装饰性构图和民俗神话著称，画面像中世纪泥金抄本与挂毯。",
+    "def_en": "The Kilkenny studio's hand-drawn 2D features draw on Celtic pattern, flat decorative composition and folklore, making frames resemble illuminated manuscripts and tapestries.",
+    "cues": [
+      "flat decorative composition",
+      "Celtic knotwork borders",
+      "earthy moss and gold palette",
+      "geometric stylised figures",
+      "layered translucent colour",
+      "circle-and-spiral motifs"
+    ],
+    "refs": [
+      "Tomm Moore & Nora Twomey - The Secret of Kells (2009)",
+      "Tomm Moore - Song of the Sea (2014)",
+      "Tomm Moore & Ross Stewart - Wolfwalkers (2020)"
+    ],
+    "prompt": "Cartoon Saloon style, flat decorative composition, Celtic knotwork, moss and gold palette, geometric figures, translucent layers, illuminated manuscript, Irish folklore",
+    "img_q": "Cartoon Saloon Secret of Kells",
+    "wiki": "Cartoon Saloon",
+    "related": [
+      "cutout_animation",
+      "european_animation",
+      "folk_art"
+    ],
+    "tags": [
+      "ireland",
+      "hand-drawn",
+      "folklore"
+    ]
+  },
+  {
+    "id": "a6_gobelins",
+    "en": "Gobelins",
+    "zh": "戈布兰动画学院",
+    "aliases": [
+      "Gobelins school",
+      "Gobelins l'École de l'image"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "French animation school",
+    "era": "1975-present",
+    "origin": "France",
+    "def_zh": "巴黎戈布兰图像学院以高强度二维动画教学和年度学生短片闻名，作品以大胆色彩、流畅形变和视觉噱头见长。",
+    "def_en": "Paris's Gobelins school is known for intensive 2D training and annual student shorts marked by bold colour, fluid metamorphosis and visual invention.",
+    "cues": [
+      "bold flat colour",
+      "fluid shape metamorphosis",
+      "expressive squash and stretch",
+      "clean vector-like line",
+      "graphic negative space",
+      "playful surreal gags"
+    ],
+    "refs": [
+      "Gobelins students - Oktapodi (2007)",
+      "Gobelins students - French Roast (2008)",
+      "Gobelins students - Le Building (2005)"
+    ],
+    "prompt": "Gobelins student animation, bold flat colour, fluid metamorphosis, expressive squash and stretch, clean line, graphic negative space, playful surreal gag",
+    "img_q": "Gobelins animation short",
+    "wiki": "Gobelins, l'École de l'image",
+    "related": [
+      "annecy_school",
+      "european_animation",
+      "vector_animation"
+    ],
+    "tags": [
+      "france",
+      "school",
+      "short"
+    ]
+  },
+  {
+    "id": "a6_annecy_school",
+    "en": "Annecy School",
+    "zh": "安纳西学派",
+    "aliases": [
+      "French auteur animation",
+      "Annecy festival scene"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Festival-driven French auteur",
+    "era": "1960-present",
+    "origin": "France",
+    "def_zh": "以安纳西国际动画电影节为中心的法国作者动画生态，偏爱文学性旁白、有限动画、手绘质感与哲学寓言，而非工业化系列。",
+    "def_en": "The French auteur ecosystem centred on the Annecy festival, favouring literary voice-over, limited animation, hand-drawn texture and philosophical fable over industrial series.",
+    "cues": [
+      "limited expressive motion",
+      "gouache and pastel texture",
+      "literary voice-over",
+      "muted Mediterranean palette",
+      "flat theatrical staging",
+      "philosophical fable mood"
+    ],
+    "refs": [
+      "René Laloux - Fantastic Planet (1973)",
+      "Jean-François Laguionie - Rowing Across the Atlantic (1978)",
+      "Michel Ocelot - Kirikou and the Sorceress (1998)"
+    ],
+    "prompt": "Annecy auteur animation, limited expressive motion, gouache texture, literary voice over, muted Mediterranean palette, flat theatrical staging, philosophical fable",
+    "img_q": "Annecy animation festival French",
+    "wiki": "Annecy International Animation Film Festival",
+    "related": [
+      "gobelins",
+      "european_animation",
+      "limited_animation"
+    ],
+    "tags": [
+      "france",
+      "auteur",
+      "festival"
+    ]
+  },
+  {
+    "id": "a6_toei_animation",
+    "en": "Toei Animation",
+    "zh": "东映动画",
+    "aliases": [
+      "Toei Dōga",
+      "Toei Douga"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Japanese studio system",
+    "era": "1948-present",
+    "origin": "Japan",
+    "def_zh": "日本历史最久的动画公司之一，1958年《白蛇传》开启东映长片传统，后以《魔神Z》《美少女战士》确立电视类型片工业。",
+    "def_en": "One of Japan's oldest animation studios; The Tale of the White Serpent (1958) launched its feature tradition, and Mazinger Z and Sailor Moon established its TV genre factory.",
+    "cues": [
+      "theatrical feature polish",
+      "bold hero poses",
+      "saturated primary palette",
+      "dynamic diagonal composition",
+      "transformation sequence",
+      "sparkling eye highlights"
+    ],
+    "refs": [
+      "Taiji Yabushita - The Tale of the White Serpent (1958)",
+      "Toei Animation - Mazinger Z (1972)",
+      "Toei Animation - Sailor Moon (1992)"
+    ],
+    "prompt": "Toei animation, bold hero poses, saturated primaries, dynamic diagonals, transformation sequence, sparkling eyes, Japanese TV anime, 1970s studio look",
+    "img_q": "Toei Animation Mazinger Z",
+    "wiki": "Toei Animation",
+    "related": [
+      "japanese_anime",
+      "magical_girl",
+      "mecha_anime"
+    ],
+    "tags": [
+      "japan",
+      "studio",
+      "tv"
+    ]
+  },
+  {
+    "id": "a6_studio_ghibli",
+    "en": "Studio Ghibli",
+    "zh": "吉卜力工作室",
+    "aliases": [
+      "Ghibli",
+      "Studio Ghibli Inc."
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Japanese hand-painted features",
+    "era": "1985-present",
+    "origin": "Japan",
+    "def_zh": "宫崎骏与高畑勋创立的东京工作室，以手绘水彩背景、细腻日常动作、飞行与自然意象，以及反战生态主题构建作者长片。",
+    "def_en": "The Tokyo studio of Miyazaki and Takahata, built on hand-painted watercolour backgrounds, minute everyday movement, flight and nature imagery, and anti-war ecological themes.",
+    "cues": [
+      "watercolour sky gradients",
+      "dense hand-painted foliage",
+      "soft wind-blown hair and cloth",
+      "rounded gentle character faces",
+      "warm nostalgic interiors",
+      "flight over landscape"
+    ],
+    "refs": [
+      "Hayao Miyazaki - My Neighbor Totoro (1988)",
+      "Isao Takahata - Grave of the Fireflies (1988)",
+      "Hayao Miyazaki - Spirited Away (2001)"
+    ],
+    "prompt": "Studio Ghibli style, watercolour sky, dense hand-painted foliage, wind-blown hair, rounded gentle faces, warm nostalgic interior, flight over landscape, Japanese 2D",
+    "img_q": "Studio Ghibli Spirited Away background",
+    "wiki": "Studio Ghibli",
+    "related": [
+      "japanese_anime",
+      "iyashikei",
+      "background_art"
+    ],
+    "tags": [
+      "japan",
+      "hand-painted",
+      "feature"
+    ]
+  },
+  {
+    "id": "a6_gainax",
+    "en": "Gainax",
+    "zh": "GAINAX",
+    "aliases": [
+      "Gainax studio"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Otaku-culture animation",
+    "era": "1984-2015",
+    "origin": "Japan",
+    "def_zh": "由御宅族创作者组成的日本工作室，以机甲、科幻考据、心理独白与极限省钱演出著称，《新世纪福音战士》重塑90年代动画。",
+    "def_en": "An otaku-founded Japanese studio known for mecha, sci-fi detail, introspective monologue and extreme cost-saving staging; Neon Genesis Evangelion reshaped 1990s anime.",
+    "cues": [
+      "static held frame with voice-over",
+      "bold title cards",
+      "mecha silhouette against sky",
+      "high-contrast white flash",
+      "psychological close-up",
+      "hand-lettered on-screen text"
+    ],
+    "refs": [
+      "Hideaki Anno - Gunbuster (1988)",
+      "Hideaki Anno - Neon Genesis Evangelion (1995)",
+      "Kazuya Tsurumaki - FLCL (2000)"
+    ],
+    "prompt": "Gainax anime, held static frame, bold title cards, mecha against sky, high contrast flash, psychological close-up, on-screen text, 1990s otaku sci-fi",
+    "img_q": "Neon Genesis Evangelion anime",
+    "wiki": "Gainax",
+    "related": [
+      "trigger",
+      "mecha_anime",
+      "postmodern_anime"
+    ],
+    "tags": [
+      "japan",
+      "mecha",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a6_studio_trigger",
+    "en": "Studio Trigger",
+    "zh": "扳机社",
+    "aliases": [
+      "Trigger",
+      "Studio TRIGGER"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Hyperkinetic anime",
+    "era": "2011-present",
+    "origin": "Japan",
+    "def_zh": "由GAINAX出走的今石洋之等人创立，以粗犷线条、荧光撞色、极端透视和高速作画（sakuga）堆叠出爆炸式能量。",
+    "def_en": "Founded by ex-Gainax staff including Hiroyuki Imaishi, Trigger stacks rough lines, fluorescent clashing colour, extreme perspective and high-speed sakuga into explosive energy.",
+    "cues": [
+      "rough energetic line",
+      "fluorescent pink and cyan",
+      "extreme wide-angle perspective",
+      "smear and impact frames",
+      "bold block-letter titles",
+      "speed-line bursts"
+    ],
+    "refs": [
+      "Hiroyuki Imaishi - Kill la Kill (2013)",
+      "Yoh Yoshinari - Little Witch Academia (2013)",
+      "Hiroyuki Imaishi - Promare (2019)"
+    ],
+    "prompt": "Studio Trigger anime, rough energetic line, fluorescent pink cyan, extreme perspective, smear frames, impact frames, bold titles, high speed sakuga",
+    "img_q": "Studio Trigger Promare",
+    "wiki": "Studio Trigger",
+    "related": [
+      "gainax",
+      "sakuga",
+      "mecha_anime"
+    ],
+    "tags": [
+      "japan",
+      "kinetic",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a6_kyoto_animation",
+    "en": "Kyoto Animation",
+    "zh": "京都动画",
+    "aliases": [
+      "KyoAni",
+      "Kyoto Animation Co."
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Polished everyday realism",
+    "era": "1981-present",
+    "origin": "Japan",
+    "def_zh": "京都动画以细致入微的日常动作、柔和自然光、精致背景美术和稳定的作画质量著称，塑造了2000年代以来的萌系与青春片范式。",
+    "def_en": "Kyoto Animation is known for minute everyday movement, soft natural light, detailed background art and consistent drawing quality, shaping 2000s moe and coming-of-age anime.",
+    "cues": [
+      "soft diffused daylight",
+      "detailed cluttered rooms",
+      "subtle hair and skirt motion",
+      "gentle lens bloom",
+      "warm wood interiors",
+      "expressive eye close-ups"
+    ],
+    "refs": [
+      "Tatsuya Ishihara - The Melancholy of Haruhi Suzumiya (2006)",
+      "Naoko Yamada - K-On! (2009)",
+      "Naoko Yamada - A Silent Voice (2016)"
+    ],
+    "prompt": "Kyoto Animation style, soft diffused daylight, detailed cluttered room, subtle hair motion, gentle lens bloom, warm wood interior, expressive eye close-up, polished 2D",
+    "img_q": "Kyoto Animation K-On",
+    "wiki": "Kyoto Animation",
+    "related": [
+      "moe",
+      "slice_of_life_anime",
+      "japanese_anime"
+    ],
+    "tags": [
+      "japan",
+      "moe",
+      "detail"
+    ]
+  },
+  {
+    "id": "a6_ufotable",
+    "en": "Ufotable",
+    "zh": "飞碟社",
+    "aliases": [
+      "ufotable",
+      "Yūfōteburu"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Digital effects anime",
+    "era": "2000-present",
+    "origin": "Japan",
+    "def_zh": "日本工作室以重度数字合成、粒子光效、镜头光晕与3D背景结合手绘角色著称，战斗场面强调发光轨迹与空间纵深。",
+    "def_en": "The Japanese studio known for heavy digital compositing, particle effects, lens flares and 3D backgrounds combined with drawn characters; fights emphasise glowing trails and spatial depth.",
+    "cues": [
+      "glowing particle trails",
+      "anamorphic lens flare",
+      "3D camera sweeps through 2D",
+      "deep atmospheric haze",
+      "high-contrast night palette",
+      "detailed magical circles"
+    ],
+    "refs": [
+      "Tomonori Sudō - Kara no Kyoukai (2007)",
+      "Ei Aoki - Fate/Zero (2011)",
+      "Haruo Sotozaki - Demon Slayer (2019)"
+    ],
+    "prompt": "ufotable anime, glowing particle trails, anamorphic flare, 3D camera sweep, atmospheric haze, high contrast night, magical circle, digital compositing",
+    "img_q": "Demon Slayer ufotable animation",
+    "wiki": "Ufotable",
+    "related": [
+      "digital_anime",
+      "sakuga",
+      "japanese_anime"
+    ],
+    "tags": [
+      "japan",
+      "fx",
+      "digital"
+    ]
+  },
+  {
+    "id": "a6_mappa",
+    "en": "MAPPA",
+    "zh": "MAPPA",
+    "aliases": [
+      "MAPPA studio",
+      "Maruyama Animation Produce Project Association"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Muscular contemporary anime",
+    "era": "2011-present",
+    "origin": "Japan",
+    "def_zh": "2011年成立的日本工作室，以高密度动作作画、粗粝阴影、身体恐怖与成人向题材著称，作品常带压迫性的低饱和色调。",
+    "def_en": "Founded in 2011, MAPPA is known for dense action animation, coarse shadowing, body horror and adult themes, often under a pressurised low-saturation palette.",
+    "cues": [
+      "coarse cross-hatched shadow",
+      "low-saturation urban palette",
+      "dense muscular action",
+      "visceral impact frames",
+      "grime and sweat detail",
+      "wide-angle fight staging"
+    ],
+    "refs": [
+      "Sayo Yamamoto - Yuri!!! on Ice (2016)",
+      "Sunghoo Park - Jujutsu Kaisen (2020)",
+      "Ryu Nakayama - Chainsaw Man (2022)"
+    ],
+    "prompt": "MAPPA anime, coarse cross-hatched shadow, low saturation urban palette, dense muscular action, visceral impact frames, grime detail, wide angle fight staging",
+    "img_q": "MAPPA Jujutsu Kaisen animation",
+    "wiki": "MAPPA",
+    "related": [
+      "dark_fantasy_anime",
+      "sakuga",
+      "japanese_anime"
+    ],
+    "tags": [
+      "japan",
+      "action",
+      "adult"
+    ]
+  },
+  {
+    "id": "a6_fleischer_studios",
+    "en": "Fleischer Studios",
+    "zh": "弗莱舍工作室",
+    "aliases": [
+      "Fleischer",
+      "Out of the Inkwell Films"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "New York surreal animation",
+    "era": "1921-1942",
+    "origin": "United States",
+    "def_zh": "纽约弗莱舍兄弟工作室以转描、爵士时代都市感、橡皮管肢体和超现实比例著称，创造贝蒂娃娃与大力水手。",
+    "def_en": "The New York studio of the Fleischer brothers combined rotoscoping, Jazz Age urbanity, rubber-hose limbs and surreal scale, creating Betty Boop and Popeye.",
+    "cues": [
+      "rubber-hose limbs",
+      "jazz-age urban backdrop",
+      "surreal scale shifts",
+      "rotoscoped dancer motion",
+      "high-contrast black ink",
+      "grinning anthropomorphic objects"
+    ],
+    "refs": [
+      "Fleischer Studios - Out of the Inkwell (1918-1929)",
+      "Dave Fleischer - Minnie the Moocher (1932)",
+      "Dave Fleischer - Superman: The Mad Scientist (1941)"
+    ],
+    "prompt": "Fleischer studio cartoon, rubber hose limbs, jazz age city, surreal scale, rotoscoped dancing, high contrast ink, grinning objects, 1930s New York animation",
+    "img_q": "Fleischer Betty Boop animation",
+    "wiki": "Fleischer Studios",
+    "related": [
+      "rotoscoping",
+      "warner_bros_cartoons",
+      "art_deco"
+    ],
+    "tags": [
+      "usa",
+      "surreal",
+      "1930s"
+    ]
+  },
+  {
+    "id": "a6_national_film_board_of_canada",
+    "en": "National Film Board of Canada",
+    "zh": "加拿大国家电影局",
+    "aliases": [
+      "NFB",
+      "ONF"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "State-funded experimental animation",
+    "era": "1941-present",
+    "origin": "Canada",
+    "def_zh": "加拿大公共制片机构，设立动画部支持作者短片，孕育直接胶片、沙动画、像素动画与纪录动画，强调实验与社会议题。",
+    "def_en": "Canada's public film agency, whose animation department backed auteur shorts and incubated direct film, sand animation, pixilation and animated documentary with a social conscience.",
+    "cues": [
+      "handmade material texture",
+      "documentary voice-over",
+      "bold abstract graphic",
+      "muted national landscape palette",
+      "experimental optical printing",
+      "social-realist observation"
+    ],
+    "refs": [
+      "Norman McLaren - Neighbours (1952)",
+      "Caroline Leaf - The Street (1976)",
+      "Wendy Tilby & Amanda Forbis - When the Day Breaks (1999)"
+    ],
+    "prompt": "NFB animation, handmade material texture, documentary voice over, bold abstract graphic, muted landscape palette, optical printing, social observation, Canadian short",
+    "img_q": "National Film Board Canada animation",
+    "wiki": "National Film Board of Canada",
+    "related": [
+      "direct_on_film",
+      "sand_animation",
+      "animated_documentary"
+    ],
+    "tags": [
+      "canada",
+      "experimental",
+      "public"
+    ]
+  },
+  {
+    "id": "a6_studio_mir",
+    "en": "Studio Mir",
+    "zh": "Studio Mir",
+    "aliases": [
+      "Mir",
+      "Studio MIR"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Korean action animation",
+    "era": "2010-present",
+    "origin": "South Korea",
+    "def_zh": "首尔工作室以承接美国系列起家，作画强调清晰剪影、流畅武术动作与稳定透视，是跨太平洋电视动画协作的典型。",
+    "def_en": "The Seoul studio rose through US series co-productions, with clean silhouettes, fluid martial-arts action and stable perspective, typifying trans-Pacific TV animation collaboration.",
+    "cues": [
+      "clean readable silhouettes",
+      "fluid martial-arts choreography",
+      "stable perspective",
+      "bold elemental effects",
+      "strong key-light rim",
+      "graphic wind and dust"
+    ],
+    "refs": [
+      "Studio Mir - The Legend of Korra (2012-2014)",
+      "Studio Mir - Voltron: Legendary Defender (2016-2018)",
+      "Studio Mir - Dota: Dragon's Blood (2021)"
+    ],
+    "prompt": "Studio Mir animation, clean silhouettes, fluid martial arts choreography, stable perspective, bold elemental effects, rim light, graphic wind, Korean action 2D",
+    "img_q": "Legend of Korra animation",
+    "wiki": "Studio Mir",
+    "related": [
+      "korean_animation",
+      "japanese_anime",
+      "action_animation"
+    ],
+    "tags": [
+      "korea",
+      "action",
+      "tv"
+    ]
+  },
+  {
+    "id": "a6_estonian_animation",
+    "en": "Estonian Animation",
+    "zh": "爱沙尼亚动画",
+    "aliases": [
+      "Joonisfilm",
+      "Nukufilm",
+      "Tallinn animation"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Absurdist Baltic animation",
+    "era": "1970s-present",
+    "origin": "Estonia",
+    "def_zh": "爱沙尼亚以Joonisfilm与Nukufilm两厂为核心，普里特·帕恩一代用扁平造型、冷面荒诞和黑色寓言建立独特作者传统。",
+    "def_en": "Centred on the Joonisfilm and Nukufilm studios, Estonian animation developed a distinctive auteur tradition of flat figures, deadpan absurdity and dark allegory, led by Priit Pärn.",
+    "cues": [
+      "flat deadpan figures",
+      "muted grey-brown palette",
+      "absurdist scale shifts",
+      "static wide composition",
+      "hand-drawn wobble",
+      "bleak comic timing"
+    ],
+    "refs": [
+      "Priit Pärn - Breakfast on the Grass (1987)",
+      "Priit Pärn - 1895 (1995)",
+      "Ülo Pikkov - Body Memory (2011)"
+    ],
+    "prompt": "Estonian animation, flat deadpan figures, muted grey brown palette, absurdist scale shift, static wide composition, hand drawn wobble, bleak comic timing",
+    "img_q": "Priit Parn animation",
+    "wiki": "Estonian animation",
+    "related": [
+      "polish_animation_school",
+      "czech_puppet_school",
+      "european_animation"
+    ],
+    "tags": [
+      "estonia",
+      "absurd",
+      "auteur"
+    ]
+  },
+  {
+    "id": "a6_polish_animation_school",
+    "en": "Polish Animation School",
+    "zh": "波兰动画学派",
+    "aliases": [
+      "Polska Szkoła Animacji",
+      "Polish school of animation"
+    ],
+    "domain": "animation",
+    "kind": "school",
+    "category": "National schools and studios",
+    "sub": "Collage and paint experiment",
+    "era": "1950s-1980s",
+    "origin": "Poland",
+    "def_zh": "波兰动画学派以拼贴、手绘直绘胶片、变形与隐喻著称，在国营制片厂体系下用抽象语言回应战争与审查。",
+    "def_en": "The Polish animation school used collage, direct painting on film, metamorphosis and metaphor, answering war and censorship with abstraction inside the state studio system.",
+    "cues": [
+      "torn-paper collage",
+      "painted film frames",
+      "continuous metamorphosis",
+      "muted ink and sepia",
+      "grotesque figures",
+      "hand-scratched texture"
+    ],
+    "refs": [
+      "Jan Lenica & Walerian Borowczyk - Dom (1958)",
+      "Witold Giersz - The Horse (1967)",
+      "Daniel Szczechura - The Chair (1963)"
+    ],
+    "prompt": "Polish animation school, torn paper collage, painted film frames, continuous metamorphosis, muted ink sepia, grotesque figure, scratched texture, 1960s experimental",
+    "img_q": "Polish animation Jan Lenica",
+    "wiki": "",
+    "related": [
+      "estonian_animation",
+      "mixed_media_animation",
+      "direct_on_film"
+    ],
+    "tags": [
+      "poland",
+      "collage",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a6_90s_ova",
+    "en": "90s OVA",
+    "zh": "90年代OVA",
+    "aliases": [
+      "original video animation era",
+      "VHS anime"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Direct-to-video anime",
+    "era": "1983-1990s",
+    "origin": "Japan",
+    "def_zh": "以录像带直接发售、不受电视尺度限制的日本动画形态，90年代OVA以高作画密度、成人题材、实验演出与浓重阴影著称。",
+    "def_en": "Direct-to-video anime sold on VHS and free from broadcast limits; 1990s OVA is marked by dense drawing, adult themes, experimental staging and heavy shadow.",
+    "cues": [
+      "dense detailed shading",
+      "muted VHS colour",
+      "adult violence and nudity",
+      "soft tape blur",
+      "dark gradient skies",
+      "hand-painted mechanical detail"
+    ],
+    "refs": [
+      "Mamoru Oshii - Mobile Police Patlabor (1988)",
+      "Yasuhiro Imagawa - Giant Robo (1992)",
+      "Kazuhiro Furuhashi - Rurouni Kenshin: Trust & Betrayal (1999)"
+    ],
+    "prompt": "90s OVA anime, dense detailed shading, muted VHS colour, adult tone, soft tape blur, dark gradient sky, hand-painted mecha, direct to video aesthetic",
+    "img_q": "90s OVA anime VHS",
+    "wiki": "Original video animation",
+    "related": [
+      "anime_cel_look",
+      "retro_anime",
+      "mecha_anime"
+    ],
+    "tags": [
+      "anime",
+      "ova",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a6_shonen_action",
+    "en": "Shōnen Action",
+    "zh": "少年热血",
+    "aliases": [
+      "shonen",
+      "battle shonen"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Tournament-and-training formula",
+    "era": "1960s-present",
+    "origin": "Japan",
+    "def_zh": "面向少年读者的战斗类型，以修行—升级—淘汰赛结构、喊出招式名、冲撞定格与夸张速度线制造肾上腺节奏。",
+    "def_en": "The boys' battle genre built on training-powerup-tournament loops, shouted attack names, impact freezes and exaggerated speed lines for adrenaline rhythm.",
+    "cues": [
+      "shouted attack names",
+      "impact freeze frame",
+      "radial speed lines",
+      "power-up aura glow",
+      "muscular angular anatomy",
+      "dust and debris burst"
+    ],
+    "refs": [
+      "Dragon Ball Z (1989-1996)",
+      "One Piece (1999-present)",
+      "Naruto (2002-2007)"
+    ],
+    "prompt": "shonen action anime, shouted attack name, impact freeze, radial speed lines, power-up aura, muscular angular anatomy, debris burst, battle manga energy",
+    "img_q": "shonen anime battle",
+    "wiki": "Shōnen",
+    "related": [
+      "sports_anime",
+      "sakuga",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "battle",
+      "genre"
+    ]
+  },
+  {
+    "id": "a6_shojo_anime",
+    "en": "Shōjo Anime",
+    "zh": "少女动画",
+    "aliases": [
+      "shoujo",
+      "girls' anime"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Emotional romance aesthetic",
+    "era": "1960s-present",
+    "origin": "Japan",
+    "def_zh": "面向少女读者的类型，源自少女漫画的星眼、花瓣飘落、抽象花卉背景与内心独白，强调情感与关系而非战斗。",
+    "def_en": "The girls' genre inherited from shōjo manga: star-filled eyes, drifting petals, abstract floral backgrounds and interior monologue, centred on emotion and relationships.",
+    "cues": [
+      "sparkling star eyes",
+      "drifting flower petals",
+      "abstract pastel backdrop",
+      "slender elongated figures",
+      "blush and soft focus",
+      "decorative frame border"
+    ],
+    "refs": [
+      "Osamu Dezaki - The Rose of Versailles (1979)",
+      "Sailor Moon (1992-1997)",
+      "Cardcaptor Sakura (1998-2000)"
+    ],
+    "prompt": "shojo anime, sparkling star eyes, drifting petals, abstract pastel background, slender figures, blush, soft focus, decorative frame, romantic 2D",
+    "img_q": "shojo anime Rose of Versailles",
+    "wiki": "Shōjo manga",
+    "related": [
+      "magical_girl",
+      "bl_anime",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "romance",
+      "genre"
+    ]
+  },
+  {
+    "id": "a6_magical_girl",
+    "en": "Magical Girl",
+    "zh": "魔法少女",
+    "aliases": [
+      "mahō shōjo",
+      "maho shojo"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Transformation heroine genre",
+    "era": "1966-present",
+    "origin": "Japan",
+    "def_zh": "少女获得魔法力量变身战斗的类型，以华丽变身序列、换装、宠物伙伴与「爱与正义」口号为标志，90年代后加入重装武器。",
+    "def_en": "A genre in which girls gain magic and transform to fight, defined by elaborate transformation sequences, costume changes, animal companions and 'love and justice' rhetoric.",
+    "cues": [
+      "spiral transformation sequence",
+      "ribbon and bow costume",
+      "pink and gold sparkle",
+      "magical circle sigil",
+      "cute animal mascot",
+      "floating hair and skirt"
+    ],
+    "refs": [
+      "Toei Animation - Sally the Witch (1966)",
+      "Toei Animation - Sailor Moon (1992)",
+      "Akiyuki Shinbo - Puella Magi Madoka Magica (2011)"
+    ],
+    "prompt": "magical girl anime, spiral transformation, ribbon bow costume, pink gold sparkle, magic circle, cute mascot, floating hair, sparkle effects, 2D anime",
+    "img_q": "magical girl anime transformation",
+    "wiki": "Magical girl",
+    "related": [
+      "shojo_anime",
+      "toei",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "fantasy",
+      "genre"
+    ]
+  },
+  {
+    "id": "a6_mecha_anime",
+    "en": "Mecha Anime",
+    "zh": "机甲动画",
+    "aliases": [
+      "robot anime",
+      "mecha"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Piloted robot drama",
+    "era": "1963-present",
+    "origin": "Japan",
+    "def_zh": "以巨大机器人战斗为核心的日本类型，从超级系英雄到真实系军事科幻，强调 cockpit 视角、发射甲板与机械细节。",
+    "def_en": "The Japanese genre of giant robot combat, from super-robot heroes to realist military sci-fi, built on cockpit viewpoints, launch decks and mechanical detail.",
+    "cues": [
+      "cockpit HUD overlays",
+      "hangar launch deck",
+      "panel-lined mechanical surfaces",
+      "rocket exhaust plume",
+      "huge scale against skyline",
+      "warning-red alert lighting"
+    ],
+    "refs": [
+      "Mobile Suit Gundam (1979-1980)",
+      "Neon Genesis Evangelion (1995-1996)",
+      "Gurren Lagann (2007)"
+    ],
+    "prompt": "mecha anime, cockpit HUD, hangar launch deck, panel-lined robot armour, rocket exhaust, giant scale against city, red alert lighting, Japanese sci-fi",
+    "img_q": "mecha anime Gundam",
+    "wiki": "Mecha anime and manga",
+    "related": [
+      "toei",
+      "gainax",
+      "cyberpunk_anime"
+    ],
+    "tags": [
+      "anime",
+      "robot",
+      "sci-fi"
+    ]
+  },
+  {
+    "id": "a6_slice_of_life_anime",
+    "en": "Slice-of-Life Anime",
+    "zh": "日常系动画",
+    "aliases": [
+      "nichijō-kei",
+      "daily life anime"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Plotless everyday observation",
+    "era": "1990s-present",
+    "origin": "Japan",
+    "def_zh": "几乎没有主线冲突、以学校或小镇日常片段串联的日本类型，靠季节变化、食物、通学路与闲聊营造舒缓节奏。",
+    "def_en": "A Japanese genre with little overarching conflict, built from school or small-town vignettes; seasonal change, food, commutes and chatter set a gentle rhythm.",
+    "cues": [
+      "seasonal cherry blossom or cicada",
+      "classroom afternoon light",
+      "food close-up",
+      "walk home at sunset",
+      "quiet wide shot",
+      "soft pastel palette"
+    ],
+    "refs": [
+      "Azumanga Daioh (2002)",
+      "Lucky Star (2007)",
+      "Non Non Biyori (2013)"
+    ],
+    "prompt": "slice of life anime, seasonal blossoms, classroom afternoon light, food close up, walk home at sunset, quiet wide shot, soft pastel, gentle everyday mood",
+    "img_q": "slice of life anime scenery",
+    "wiki": "Slice of life",
+    "related": [
+      "iyashikei",
+      "kyoto_animation",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "gentle",
+      "genre"
+    ]
+  },
+  {
+    "id": "a6_isekai",
+    "en": "Isekai",
+    "zh": "异世界",
+    "aliases": [
+      "another-world anime",
+      "isekai tensei"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Transportation fantasy",
+    "era": "1990s-present (boom 2012-)",
+    "origin": "Japan",
+    "def_zh": "主角被传送或转生到异世界的日本类型，常见中世纪欧洲城镇、状态面板、公会与龙，混合游戏系统与殖民式冒险。",
+    "def_en": "A Japanese genre in which a protagonist is transported or reborn into another world, typically a medieval-European town with status screens, guilds and dragons, mixing game systems with colonial adventure.",
+    "cues": [
+      "medieval European town square",
+      "floating status panel UI",
+      "adventurer guild hall",
+      "fantasy RPG armour",
+      "pastoral farmland and dragon",
+      "bright isekai daylight"
+    ],
+    "refs": [
+      "The Twelve Kingdoms (2002-2003)",
+      "Sword Art Online (2012)",
+      "Re:Zero - Starting Life in Another World (2016)"
+    ],
+    "prompt": "isekai anime, medieval European town, floating status panel, adventurer guild, fantasy RPG armour, pastoral farmland, dragon, bright daylight, another world",
+    "img_q": "isekai anime fantasy town",
+    "wiki": "Isekai",
+    "related": [
+      "fantasy_anime",
+      "web_anime",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "fantasy",
+      "genre"
+    ]
+  },
+  {
+    "id": "a6_moe",
+    "en": "Moe",
+    "zh": "萌系",
+    "aliases": [
+      "moé",
+      "moe aesthetic"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Affection-driven character design",
+    "era": "1990s-present",
+    "origin": "Japan",
+    "def_zh": "以唤起保护欲与喜爱为核心的角色审美：大头小身、圆眼、柔软发丝与羞怯小动作，服务于角色消费与同人文化。",
+    "def_en": "A character aesthetic designed to provoke affection and protectiveness: oversized heads, round eyes, soft hair and timid gestures, feeding character merchandising and fan culture.",
+    "cues": [
+      "oversized head small body",
+      "large round glossy eyes",
+      "soft wispy hair strands",
+      "blush and tiny mouth",
+      "pastel wardrobe",
+      "cute clumsy gesture"
+    ],
+    "refs": [
+      "K-On! (2009)",
+      "Lucky Star (2007)",
+      "Is the Order a Rabbit? (2014)"
+    ],
+    "prompt": "moe anime, oversized head, large glossy round eyes, wispy hair, blush, tiny mouth, pastel outfit, cute gesture, soft lighting, affectionate character design",
+    "img_q": "moe anime character",
+    "wiki": "Moe (slang)",
+    "related": [
+      "kyoto_animation",
+      "chibi",
+      "shojo_anime"
+    ],
+    "tags": [
+      "anime",
+      "cute",
+      "character"
+    ]
+  },
+  {
+    "id": "a6_chibi",
+    "en": "Chibi",
+    "zh": "Q版",
+    "aliases": [
+      "super-deformed",
+      "SD",
+      "chibi style"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Two-to-four-head proportions",
+    "era": "1980s-present",
+    "origin": "Japan",
+    "def_zh": "把角色压缩成二至四头身、保留标志性发型与配饰的日本漫画动画手法，用于喜剧插入、教学说明与周边商品。",
+    "def_en": "A Japanese shorthand that compresses a character to two-to-four heads tall while keeping signature hair and accessories, used for comic inserts, explanations and merchandise.",
+    "cues": [
+      "two-to-four head proportions",
+      "oversized head",
+      "stubby limbs",
+      "simplified dot eyes",
+      "signature hair retained",
+      "flat bright colour"
+    ],
+    "refs": [
+      "SD Gundam (1988-)",
+      "Chibi Maruko-chan (1990)",
+      "Hetalia: Axis Powers (2009)"
+    ],
+    "prompt": "chibi style, two head proportions, oversized head, stubby limbs, dot eyes, signature hair, flat bright colour, cute comic shorthand, anime",
+    "img_q": "chibi super deformed anime",
+    "wiki": "Chibi",
+    "related": [
+      "moe",
+      "superflat_anime",
+      "anime_comedy"
+    ],
+    "tags": [
+      "anime",
+      "cute",
+      "comedy"
+    ]
+  },
+  {
+    "id": "a6_superflat_anime",
+    "en": "Superflat Anime",
+    "zh": "超扁平动画",
+    "aliases": [
+      "superflat",
+      "Murakami superflat"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Flatness as art theory",
+    "era": "2000-present",
+    "origin": "Japan",
+    "def_zh": "村上隆提出的「超扁平」概念，把动漫、浮世绘与消费文化压成无透视的平面，用于批判日本艺术的扁平化与可爱化。",
+    "def_en": "Takashi Murakami's 'superflat' concept flattens anime, ukiyo-e and consumer culture into a perspectiveless plane, critiquing the flattening and cuteness of Japanese art.",
+    "cues": [
+      "zero perspective depth",
+      "flat anime faces on flat ground",
+      "repeated smiling flowers",
+      "acid pastel and silver",
+      "ukiyo-e wave pattern",
+      "graphic logo overlay"
+    ],
+    "refs": [
+      "Takashi Murakami - Superflat exhibition (2000)",
+      "Takashi Murakami - Flower (2002)",
+      "Takashi Murakami - My Lonesome Cowboy (1998)"
+    ],
+    "prompt": "superflat art, zero perspective, flat anime faces, repeated smiling flowers, acid pastel silver, ukiyo-e wave pattern, graphic logo, Murakami flatness",
+    "img_q": "Takashi Murakami superflat art",
+    "wiki": "Superflat",
+    "related": [
+      "chibi",
+      "moe",
+      "contemporary_art"
+    ],
+    "tags": [
+      "anime",
+      "art",
+      "flatness"
+    ]
+  },
+  {
+    "id": "a6_sakuga",
+    "en": "Sakuga",
+    "zh": "作画",
+    "aliases": [
+      "sakuga",
+      "key animation showcase"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Animator-driven movement",
+    "era": "1970s-present (term 2000s)",
+    "origin": "Japan",
+    "def_zh": "日本动画圈用语，指作画张数激增、原画师个人风格强烈的高质量段落，观众以「作画回」识别和追看。",
+    "def_en": "Japanese fandom terminology for passages of unusually dense, individually expressive key animation, identified and followed as 'sakuga episodes'.",
+    "cues": [
+      "dense inbetweening",
+      "distorted perspective during motion",
+      "smear and impact frames",
+      "loose expressive line",
+      "dynamic camera rotation",
+      "debris and dust detail"
+    ],
+    "refs": [
+      "Mitsuo Iso - The End of Evangelion (1997)",
+      "Yutaka Nakamura - Sword of the Stranger (2007)",
+      "Hiroyuki Imaishi - Gurren Lagann (2007)"
+    ],
+    "prompt": "sakuga anime, dense inbetweening, distorted perspective, smear frames, loose expressive line, rotating camera, debris detail, virtuoso key animation",
+    "img_q": "sakuga anime key animation",
+    "wiki": "Sakuga",
+    "related": [
+      "trigger",
+      "ufotable",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "animation",
+      "craft"
+    ]
+  },
+  {
+    "id": "a6_gekiga_anime",
+    "en": "Gekiga Anime",
+    "zh": "剧画动画",
+    "aliases": [
+      "gekiga",
+      "dramatic pictures"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Adult dramatic manga look",
+    "era": "1968-present",
+    "origin": "Japan",
+    "def_zh": "源自1950年代日本「剧画」漫画的成人向写实风格，粗重阴影、硬派面部与电影分镜，影响《明日之丈》《鲁邦三世》。",
+    "def_en": "An adult realist style from 1950s gekiga manga, with heavy shadow, hard-boiled faces and cinematic panel cutting, shaping Ashita no Joe and Lupin III.",
+    "cues": [
+      "heavy ink shadow",
+      "angular hard-boiled faces",
+      "cinematic panel framing",
+      "gritty urban setting",
+      "muted brown palette",
+      "dramatic profile close-up"
+    ],
+    "refs": [
+      "Ashita no Joe (1970-1971)",
+      "Lupin III (1971-1972)",
+      "Akira (1988)"
+    ],
+    "prompt": "gekiga anime, heavy ink shadow, angular hard-boiled face, cinematic framing, gritty urban setting, muted brown palette, dramatic profile, adult manga realism",
+    "img_q": "gekiga anime Ashita no Joe",
+    "wiki": "Gekiga",
+    "related": [
+      "dark_fantasy_anime",
+      "retro_anime",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "realism",
+      "adult"
+    ]
+  },
+  {
+    "id": "a6_anime_cel_look",
+    "en": "Anime Cel Look",
+    "zh": "赛璐珞动画质感",
+    "aliases": [
+      "cel anime aesthetic",
+      "painted cel texture"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Physical paint texture",
+    "era": "1963-2000s",
+    "origin": "Japan",
+    "def_zh": "模拟日本赛璐珞时代的物质痕迹：颜料厚薄不均、胶片颗粒、轻微套色错位与手绘高光，而非干净的数字平涂。",
+    "def_en": "The material signature of Japanese cel-era anime: uneven paint thickness, film grain, slight colour misregistration and hand-painted highlights rather than clean digital fills.",
+    "cues": [
+      "uneven gouache paint",
+      "visible film grain",
+      "slight colour misregistration",
+      "hand-painted eye highlights",
+      "vinegar-syndrome warping",
+      "soft optical bloom"
+    ],
+    "refs": [
+      "Katsuhiro Otomo - Akira (1988)",
+      "Mamoru Oshii - Ghost in the Shell (1995)",
+      "Hideaki Anno - Neon Genesis Evangelion (1995)"
+    ],
+    "prompt": "anime cel look, uneven gouache paint, film grain, colour misregistration, hand-painted eye highlights, optical bloom, 1990s acetate texture",
+    "img_q": "anime production cel",
+    "wiki": "Cel",
+    "related": [
+      "cel_animation",
+      "retro_anime",
+      "90s_ova"
+    ],
+    "tags": [
+      "anime",
+      "texture",
+      "cel"
+    ]
+  },
+  {
+    "id": "a6_digital_anime",
+    "en": "Digital Anime",
+    "zh": "数字动画",
+    "aliases": [
+      "digital composited anime",
+      "2000s anime look"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Clean composited 2D",
+    "era": "2000-present",
+    "origin": "Japan",
+    "def_zh": "全面数字化后的日本动画：无纸作画、After Effects合成、锐利线条、数字光晕与3D背景，画面更干净也更均质。",
+    "def_en": "Fully digitised Japanese anime: paperless drawing, After Effects compositing, razor-sharp lines, digital glow and 3D backgrounds, cleaner but more uniform than cels.",
+    "cues": [
+      "razor-sharp digital line",
+      "clean flat fill",
+      "digital glow and bloom",
+      "3D background camera",
+      "gradient sky banding",
+      "uniform line weight"
+    ],
+    "refs": [
+      "Ghost in the Shell: Stand Alone Complex (2002)",
+      "Makoto Shinkai - Your Name (2016)",
+      "Demon Slayer (2019)"
+    ],
+    "prompt": "digital anime, razor sharp line, clean flat fill, digital glow, 3D background camera, gradient sky, uniform line weight, modern 2D compositing",
+    "img_q": "modern digital anime background",
+    "wiki": "",
+    "related": [
+      "anime_cel_look",
+      "ufotable",
+      "3d_anime"
+    ],
+    "tags": [
+      "anime",
+      "digital",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a6_3d_anime",
+    "en": "3D Anime",
+    "zh": "3D动画番剧",
+    "aliases": [
+      "CG anime",
+      "full 3D anime"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Full-CG anime series",
+    "era": "2010s-present",
+    "origin": "Japan",
+    "def_zh": "以全三维模型与卡通渲染制作、但沿用日本动画演出与角色设计的作品，镜头自由旋转而保留二维式面部符号。",
+    "def_en": "Series built entirely from 3D models with toon shading while retaining anime staging and character design, allowing free camera rotation with 2D-style facial symbols.",
+    "cues": [
+      "free-rotating 3D camera",
+      "toon-ramp shading",
+      "3D hair clumps",
+      "flat anime face texture",
+      "soft ambient occlusion",
+      "consistent model lighting"
+    ],
+    "refs": [
+      "Land of the Lustrous (2017)",
+      "Dragon Ball Super: Broly (2018)",
+      "Beastars (2019)"
+    ],
+    "prompt": "3D anime, full CG models, toon ramp shading, 3D hair clumps, flat anime face texture, ambient occlusion, rotating camera, cel-shaded series",
+    "img_q": "3D CG anime series",
+    "wiki": "",
+    "related": [
+      "cel_shaded_3d",
+      "digital_anime",
+      "3d_cgi"
+    ],
+    "tags": [
+      "anime",
+      "3d",
+      "series"
+    ]
+  },
+  {
+    "id": "a6_retro_anime",
+    "en": "Retro Anime",
+    "zh": "复古动画风",
+    "aliases": [
+      "80s anime aesthetic",
+      "retro anime look"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Showa-era broadcast patina",
+    "era": "1970s-1990s (revival 2010s-)",
+    "origin": "Japan",
+    "def_zh": "模仿70至90年代日本电视动画的怀旧视觉：低饱和胶片色、柔和光晕、手绘城市背景与圆润角色线条。",
+    "def_en": "A nostalgic imitation of 1970s-90s Japanese TV anime: desaturated film colour, soft halation, hand-painted city backgrounds and rounded character linework.",
+    "cues": [
+      "desaturated film colour",
+      "soft halation around lights",
+      "hand-painted city backdrop",
+      "rounded 80s character line",
+      "visible tape noise",
+      "warm sunset gradient"
+    ],
+    "refs": [
+      "Mobile Suit Gundam (1979)",
+      "Urusei Yatsura (1981)",
+      "City Hunter (1987)"
+    ],
+    "prompt": "retro anime, desaturated film colour, soft halation, hand-painted city backdrop, rounded 80s line, tape noise, warm sunset gradient, Showa era broadcast",
+    "img_q": "1980s anime City Hunter",
+    "wiki": "",
+    "related": [
+      "90s_ova",
+      "anime_cel_look",
+      "city_pop"
+    ],
+    "tags": [
+      "anime",
+      "retro",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "a6_cyberpunk_anime",
+    "en": "Cyberpunk Anime",
+    "zh": "赛博朋克动画",
+    "aliases": [
+      "cyberpunk anime aesthetic",
+      "Neo-Tokyo anime"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Neon megacity dystopia",
+    "era": "1980s-present",
+    "origin": "Japan",
+    "def_zh": "以近未来亚洲巨型城市、义体、企业权力与霓虹雨夜为核心的日本动画类型，画面高对比、信息过载、垂直纵深强。",
+    "def_en": "Japanese animation of near-future Asian megacities, cybernetics, corporate power and neon rain, marked by high contrast, information overload and vertical depth.",
+    "cues": [
+      "neon signage in rain",
+      "vertical city canyon",
+      "cybernetic body detail",
+      "CRT and holographic UI",
+      "teal magenta night palette",
+      "crowded street clutter"
+    ],
+    "refs": [
+      "Katsuhiro Otomo - Akira (1988)",
+      "Mamoru Oshii - Ghost in the Shell (1995)",
+      "Studio Trigger - Cyberpunk: Edgerunners (2022)"
+    ],
+    "prompt": "cyberpunk anime, neon signage in rain, vertical city canyon, cybernetic detail, holographic UI, teal magenta night, crowded street, dystopian megacity",
+    "img_q": "cyberpunk anime Neo Tokyo",
+    "wiki": "Cyberpunk",
+    "related": [
+      "mecha_anime",
+      "dark_fantasy_anime",
+      "city_pop"
+    ],
+    "tags": [
+      "anime",
+      "sci-fi",
+      "neon"
+    ]
+  },
+  {
+    "id": "a6_dark_fantasy_anime",
+    "en": "Dark Fantasy Anime",
+    "zh": "黑暗奇幻动画",
+    "aliases": [
+      "grimdark anime",
+      "dark fantasy"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Brutal mythic world",
+    "era": "1980s-present",
+    "origin": "Japan",
+    "def_zh": "以腐朽王国、怪物、宗教隐喻与道德灰度为背景的日本奇幻类型，画面低明度、重纹理，暴力与牺牲被直接呈现。",
+    "def_en": "Japanese fantasy set in decayed kingdoms, monsters, religious allegory and moral grey, rendered in low-key light and heavy texture with violence and sacrifice shown directly.",
+    "cues": [
+      "low-key desaturated light",
+      "gothic armour and ruins",
+      "grotesque monster anatomy",
+      "blood and grime texture",
+      "overcast grey sky",
+      "candlelit stone interior"
+    ],
+    "refs": [
+      "Berserk (1997-1998)",
+      "Claymore (2007)",
+      "Attack on Titan (2013-2023)"
+    ],
+    "prompt": "dark fantasy anime, low key desaturated light, gothic armour, ruins, grotesque monster, blood grime texture, overcast sky, candlelit stone, grim mythic world",
+    "img_q": "dark fantasy anime Berserk",
+    "wiki": "Dark fantasy",
+    "related": [
+      "mappa",
+      "gekiga_anime",
+      "horror_anime"
+    ],
+    "tags": [
+      "anime",
+      "fantasy",
+      "dark"
+    ]
+  },
+  {
+    "id": "a6_sports_anime",
+    "en": "Sports Anime",
+    "zh": "运动番",
+    "aliases": [
+      "supokon",
+      "sports manga anime"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Competition and teamwork",
+    "era": "1968-present",
+    "origin": "Japan",
+    "def_zh": "以校园或职业竞技为舞台的日本类型，用慢动作、内心独白、汗水和观众席反应把一次射门拉长成数集的心理战。",
+    "def_en": "Japanese competition drama that stretches a single shot across episodes using slow motion, interior monologue, sweat and crowd reaction, turning sport into psychology.",
+    "cues": [
+      "slow-motion mid-air ball",
+      "sweat droplets",
+      "crowd reaction cutaway",
+      "court-line perspective",
+      "team jersey colour",
+      "speed-line sprint"
+    ],
+    "refs": [
+      "Ashita no Joe (1970)",
+      "Slam Dunk (1993-1996)",
+      "Haikyu!! (2014-2020)"
+    ],
+    "prompt": "sports anime, slow motion midair ball, sweat droplets, crowd reaction, court line perspective, team jersey colour, speed lines, intense competition, 2D anime",
+    "img_q": "sports anime Haikyu",
+    "wiki": "Sports manga",
+    "related": [
+      "shonen_action",
+      "slice_of_life_anime",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "sport",
+      "genre"
+    ]
+  },
+  {
+    "id": "a6_iyashikei",
+    "en": "Iyashikei",
+    "zh": "治愈系",
+    "aliases": [
+      "healing anime",
+      "iyashi"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Therapeutic stillness",
+    "era": "1990s-present",
+    "origin": "Japan",
+    "def_zh": "以疗愈为目的的日本类型，弱化冲突，用自然景观、缓慢节奏、环境音与重复的日常仪式让观众放松。",
+    "def_en": "A Japanese 'healing' genre that minimises conflict and uses landscape, slow pacing, ambient sound and repeated daily ritual to induce calm.",
+    "cues": [
+      "wide landscape with small figure",
+      "slow ambient pacing",
+      "lush green or snowy palette",
+      "food and tea ritual",
+      "soft natural sound",
+      "still long take"
+    ],
+    "refs": [
+      "Mushishi (2005-2006)",
+      "Aria the Animation (2005)",
+      "Laid-Back Camp (2018)"
+    ],
+    "prompt": "iyashikei anime, wide landscape small figure, slow ambient pacing, lush green palette, tea ritual, still long take, soft natural light, healing atmosphere",
+    "img_q": "iyashikei anime landscape",
+    "wiki": "Iyashikei",
+    "related": [
+      "slice_of_life_anime",
+      "ghibli",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "healing",
+      "calm"
+    ]
+  }
+]

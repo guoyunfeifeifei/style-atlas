@@ -1,0 +1,2038 @@
+[
+ {
+  "id": "a1_cave_painting",
+  "en": "Cave Painting",
+  "zh": "洞穴壁画",
+  "aliases": [
+   "Upper Palaeolithic cave art",
+   "Grotteckmalerei"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Upper Palaeolithic image-making",
+  "era": "c.40,000-10,000 BCE",
+  "origin": "Western Europe (Dordogne, Cantabria, Ardèche)",
+  "def_zh": "旧石器时代晚期绘制于石灰岩洞窟深处的图像传统，以矿物颜料和木炭直接画在粗糙岩壁上，常与动物、狩猎仪式和萨满信仰相关。",
+  "def_en": "Upper Palaeolithic image-making tradition in which mineral pigments and charcoal were applied directly to limestone cave walls, usually depicting animals and often linked to hunting ritual or shamanic belief.",
+  "cues": [
+   "charcoal outline over uneven rock",
+   "ochre red and manganese black only",
+   "animals in profile, no ground line",
+   "exploited rock convexity as volume",
+   "overlapping repeated figures",
+   "hand stencils and dotted marks"
+  ],
+  "refs": [
+   "Lascaux cave, Hall of the Bulls (c.17,000 BCE)",
+   "Chauvet Cave, Lions panel (c.30,000 BCE)",
+   "Altamira cave, bison ceiling (c.14,000 BCE)"
+  ],
+  "prompt": "upper palaeolithic cave painting, charcoal animal outlines, red ochre and black pigment, undulating rock surface, profile bison, torchlit, no ground line",
+  "img_q": "Lascaux cave painting bulls",
+  "wiki": "Cave painting",
+  "related": [],
+  "tags": [
+   "prehistoric",
+   "ritual",
+   "pigment"
+  ]
+ },
+ {
+  "id": "a1_venus_figurine",
+  "en": "Venus Figurine",
+  "zh": "维纳斯小像",
+  "aliases": [
+   "Palaeolithic Venus",
+   "Frauenstatuette"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Upper Palaeolithic sculpture",
+  "era": "c.35,000-11,000 BCE",
+  "origin": "Europe and Siberia",
+  "def_zh": "旧石器时代晚期的小型女性雕像传统，多用猛犸象牙、软石或陶土雕成，夸张乳房、腹部与臀部而忽略面部和手足细节。",
+  "def_en": "Upper Palaeolithic tradition of small female figurines carved from mammoth ivory, soft stone or fired clay, exaggerating breasts, belly and hips while suppressing face, hands and feet.",
+  "cues": [
+   "steatopygous volumes",
+   "faceless ovoid head",
+   "arms folded over breasts",
+   "polished ivory or ochre-stained limestone",
+   "symmetrical frontal pose",
+   "no feet, pointed legs"
+  ],
+  "refs": [
+   "Venus of Willendorf (c.28,000 BCE)",
+   "Venus of Hohle Fels (c.35,000 BCE)",
+   "Venus of Lespugue (c.25,000 BCE)"
+  ],
+  "prompt": "palaeolithic venus figurine, exaggerated female volumes, faceless ivory carving, folded arms, ochre stained surface, frontal symmetrical, museum object",
+  "img_q": "Venus of Willendorf figurine",
+  "wiki": "Venus figurine",
+  "related": [],
+  "tags": [
+   "prehistoric",
+   "sculpture",
+   "fertility"
+  ]
+ },
+ {
+  "id": "a1_ancient_egyptian_art",
+  "en": "Ancient Egyptian Art",
+  "zh": "古埃及艺术",
+  "aliases": [
+   "Egyptian canonical style"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Nile Valley canonical art",
+  "era": "c.3100-30 BCE",
+  "origin": "Egypt",
+  "def_zh": "沿尼罗河发展出的三千年稳定视觉体系，以正面律、固定比例网格和象形文字结合图像，服务于法老权力与来世信仰。",
+  "def_en": "Three-millennia-long visual system of the Nile Valley, combining frontal-shoulder profile-face convention, proportional grids and hieroglyphic inscription in the service of royal power and afterlife belief.",
+  "cues": [
+   "profile head on frontal shoulders",
+   "strict proportional grid",
+   "flat local colour, no shading",
+   "register bands stacked vertically",
+   "hieroglyphs integrated with figures",
+   "lapis blue, malachite green, ochre"
+  ],
+  "refs": [
+   "Tomb of Nebamun wall paintings (c.1350 BCE)",
+   "Great Sphinx of Giza (c.2500 BCE)",
+   "Book of the Dead of Hunefer (c.1275 BCE)"
+  ],
+  "prompt": "ancient egyptian tomb painting, profile head frontal shoulders, flat local colour, hieroglyph register bands, lapis and ochre palette, canonical proportions",
+  "img_q": "ancient Egyptian tomb painting Nebamun",
+  "wiki": "Art of ancient Egypt",
+  "related": [],
+  "tags": [
+   "ancient",
+   "canonical",
+   "funerary"
+  ]
+ },
+ {
+  "id": "a1_amarna_art",
+  "en": "Amarna Art",
+  "zh": "阿马尔那风格",
+  "aliases": [
+   "Amarna period style",
+   "Tell el-Amarna art"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "New Kingdom court naturalism",
+  "era": "c.1353-1336 BCE",
+  "origin": "Egypt (Akhetaten)",
+  "def_zh": "阿肯那顿宗教改革时期的宫廷风格，打破古埃及比例规范，人物颈长腹凸、姿态松弛，出现前所未有的亲密家庭场景与动态。",
+  "def_en": "Court style of Akhenaten's religious revolution, breaking canonical Egyptian proportion with elongated necks, swollen bellies, relaxed posture and unprecedented intimate family scenes.",
+  "cues": [
+   "elongated skull and neck",
+   "swollen belly and thighs",
+   "curved, swaying posture",
+   "informal family intimacy",
+   "sun-disc rays ending in hands",
+   "soft naturalistic modelling"
+  ],
+  "refs": [
+   "Bust of Nefertiti (c.1345 BCE)",
+   "Stela of Akhenaten and family (c.1350 BCE)",
+   "Colossal statue of Akhenaten, Karnak (c.1350 BCE)"
+  ],
+  "prompt": "amarna period egyptian art, elongated neck and skull, swollen belly, relaxed swaying pose, sun disc rays, soft modelling, warm limestone colour",
+  "img_q": "Amarna Nefertiti bust",
+  "wiki": "Amarna art",
+  "related": [],
+  "tags": [
+   "ancient",
+   "royal",
+   "naturalism"
+  ]
+ },
+ {
+  "id": "a1_minoan_art",
+  "en": "Minoan Art",
+  "zh": "米诺斯艺术",
+  "aliases": [
+   "Cretan Bronze Age art"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Aegean Bronze Age",
+  "era": "c.2700-1100 BCE",
+  "origin": "Crete",
+  "def_zh": "克里特岛青铜时代的爱琴海艺术，以流畅曲线、海洋生物母题和翻腾的壁画人物著称，空间感开放而非埃及式严谨。",
+  "def_en": "Aegean Bronze Age art of Crete, characterised by fluid curvilinear rhythm, marine motifs and leaping fresco figures, with an open spatial sense unlike Egyptian rigidity.",
+  "cues": [
+   "flowing curvilinear contour",
+   "bull-leaping acrobats",
+   "marine motifs: octopus, dolphins",
+   "flat wash fresco on plaster",
+   "wasp-waisted figures in profile",
+   "buon fresco earth pigments"
+  ],
+  "refs": [
+   "Bull-Leaping Fresco, Knossos (c.1450 BCE)",
+   "Octopus Flask, Palaikastro (c.1500 BCE)",
+   "Akrotiri frescoes, Thera (c.1600 BCE)"
+  ],
+  "prompt": "minoan fresco, bull leaping acrobats, fluid curved outlines, marine octopus motif, flat earth pigment wash, aegean bronze age, open composition",
+  "img_q": "Minoan bull leaping fresco Knossos",
+  "wiki": "Minoan art",
+  "related": [],
+  "tags": [
+   "ancient",
+   "aegean",
+   "fresco"
+  ]
+ },
+ {
+  "id": "a1_mycenaean_art",
+  "en": "Mycenaean Art",
+  "zh": "迈锡尼艺术",
+  "aliases": [
+   "Helladic Late Bronze Age art"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Aegean Bronze Age",
+  "era": "c.1600-1100 BCE",
+  "origin": "Greek mainland (Mycenae, Tiryns)",
+  "def_zh": "希腊本土晚期青铜时代的艺术，较米诺斯更为几何化与军事化，偏好对称、重甲、狮鹫与城堡浮雕。",
+  "def_en": "Late Bronze Age art of the Greek mainland, more geometric and martial than Minoan, favouring symmetry, heavy ornament, griffins and fortress relief.",
+  "cues": [
+   "stiff frontal symmetry",
+   "heraldic lion and griffin pairs",
+   "gold repoussé mask",
+   "megaron wall painting",
+   "dense geometric ornament",
+   "dark ground with light figures"
+  ],
+  "refs": [
+   "Mask of Agamemnon (c.1550 BCE)",
+   "Lion Gate, Mycenae (c.1250 BCE)",
+   "Tomb of the Dendra octopus amphora (c.1500 BCE)"
+  ],
+  "prompt": "mycenaean art, gold repousse death mask, heraldic lions, stiff symmetry, geometric ornament, dark ground, bronze age citadel relief",
+  "img_q": "Mask of Agamemnon Mycenae",
+  "wiki": "Mycenaean art",
+  "related": [],
+  "tags": [
+   "ancient",
+   "aegean",
+   "gold"
+  ]
+ },
+ {
+  "id": "a1_geometric_art",
+  "en": "Geometric Art",
+  "zh": "几何风格",
+  "aliases": [
+   "Greek Geometric period"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Early Greek pottery",
+  "era": "c.900-700 BCE",
+  "origin": "Greece (Athens)",
+  "def_zh": "希腊黑暗时代之后的陶器风格，器表被水平带分割并填满回纹、三角与同心圆，人物简化为剪影式几何构件。",
+  "def_en": "Greek pottery style after the Dark Age, in which the vase surface is divided into horizontal bands filled with meander, triangles and concentric circles, and figures reduced to silhouetted geometric units.",
+  "cues": [
+   "meander key border",
+   "horizontal band division",
+   "black silhouette figures",
+   "hatched triangle fills",
+   "no depth or foreshortening",
+   "dense horror vacui"
+  ],
+  "refs": [
+   "Dipylon Amphora, Athens (c.750 BCE)",
+   "Hirschfeld krater (c.750 BCE)",
+   "Geometric oinochoe, Athens (c.730 BCE)"
+  ],
+  "prompt": "greek geometric pottery, meander key pattern, horizontal bands, black silhouette figures, hatched triangles, horror vacui, terracotta ground",
+  "img_q": "Dipylon amphora geometric",
+  "wiki": "Geometric art",
+  "related": [],
+  "tags": [
+   "ancient",
+   "greek",
+   "pottery"
+  ]
+ },
+ {
+  "id": "a1_archaic_greek_art",
+  "en": "Archaic Greek Art",
+  "zh": "古风时期艺术",
+  "aliases": [
+   "Archaic period"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Formative Greek art",
+  "era": "c.800-480 BCE",
+  "origin": "Greece and Ionia",
+  "def_zh": "希腊艺术的形成期，雕塑出现固定正面站姿与「古风微笑」，陶绘由黑绘转为红绘，人体开始被系统观察但仍程式化。",
+  "def_en": "Formative phase of Greek art marked by the frontal kouros stance and archaic smile, the shift from black- to red-figure vase painting, and systematic but still formulaic observation of the body.",
+  "cues": [
+   "frontal kouros stance, left foot forward",
+   "archaic smile",
+   "hair as bead-like curls",
+   "black-figure incision",
+   "red-figure reserve technique",
+   "Egyptian-derived proportional grid"
+  ],
+  "refs": [
+   "Kouros of Sounion (c.600 BCE)",
+   "Exekias, Achilles and Ajax playing dice (c.540 BCE)",
+   "Kore of Euthydikos (c.490 BCE)"
+  ],
+  "prompt": "archaic greek kouros, frontal stance, archaic smile, beaded hair, black figure vase incision, terracotta, egyptian proportion grid",
+  "img_q": "archaic Greek kouros statue",
+  "wiki": "Archaic Greek art",
+  "related": [],
+  "tags": [
+   "ancient",
+   "greek",
+   "sculpture"
+  ]
+ },
+ {
+  "id": "a1_classical_greek_art",
+  "en": "Classical Greek Art",
+  "zh": "古典时期艺术",
+  "aliases": [
+   "Classical period",
+   "Attic style"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Greek high achievement",
+  "era": "c.480-323 BCE",
+  "origin": "Athens and the Greek world",
+  "def_zh": "以理想化人体比例、对立平衡站姿和理性构图为标志的希腊艺术高峰，雕塑追求可测量的和谐，绘画追求错觉深度。",
+  "def_en": "Peak of Greek art defined by idealised proportion, contrapposto and rational composition, with sculpture pursuing measurable harmony and painting illusionistic depth.",
+  "cues": [
+   "contrapposto weight shift",
+   "idealised muscular canon",
+   "wet-drapery folds revealing anatomy",
+   "severe facial calm",
+   "symmetrical pedimental composition",
+   "restrained polychromy"
+  ],
+  "refs": [
+   "Polykleitos, Doryphoros (c.440 BCE)",
+   "Parthenon frieze, Athens (c.438 BCE)",
+   "Polygnotos wall paintings, Delphi (c.460 BCE)"
+  ],
+  "prompt": "classical greek sculpture, contrapposto, idealised anatomy, wet drapery folds, severe calm face, marble with traces of pigment, symmetrical composition",
+  "img_q": "Doryphoros Polykleitos classical Greek",
+  "wiki": "Classical Greek art",
+  "related": [],
+  "tags": [
+   "ancient",
+   "greek",
+   "idealism"
+  ]
+ },
+ {
+  "id": "a1_hellenistic_art",
+  "en": "Hellenistic Art",
+  "zh": "希腊化艺术",
+  "aliases": [
+   "Hellenistic period style"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Greek art after Alexander",
+  "era": "c.323-31 BCE",
+  "origin": "Eastern Mediterranean, Pergamon, Alexandria",
+  "def_zh": "亚历山大之后的希腊艺术，转向戏剧化动态、强烈表情、老幼病弱题材与复杂群像，空间与情感都被推向极致。",
+  "def_en": "Greek art after Alexander, turning to dramatic movement, intense expression, subjects of age, infancy and suffering, and complex multi-figure groups that push space and emotion to extremes.",
+  "cues": [
+   "violent twisting movement",
+   "deep carved drill shadows",
+   "pathos and suffering faces",
+   "diagonal multi-figure composition",
+   "drapery whipped by wind",
+   "age and ethnic variety"
+  ],
+  "refs": [
+   "Laocoön and His Sons (c.40 BCE)",
+   "Winged Victory of Samothrace (c.190 BCE)",
+   "Battle of the Giants frieze, Pergamon (c.170 BCE)"
+  ],
+  "prompt": "hellenistic sculpture, violent twisting motion, deep drill shadows, anguished expression, wind-blown drapery, dramatic diagonal group, marble",
+  "img_q": "Laocoon and his sons sculpture",
+  "wiki": "Hellenistic art",
+  "related": [],
+  "tags": [
+   "ancient",
+   "greek",
+   "drama"
+  ]
+ },
+ {
+  "id": "a1_etruscan_art",
+  "en": "Etruscan Art",
+  "zh": "伊特鲁里亚艺术",
+  "aliases": [
+   "Etruscan painting"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Pre-Roman Italy",
+  "era": "c.700-200 BCE",
+  "origin": "Etruria (central Italy)",
+  "def_zh": "意大利中部前罗马文明的艺术，墓室壁画以鲜活的宴饮、舞蹈和占卜场景为主，人物动作自由、色彩温暖而少有希腊式理想化。",
+  "def_en": "Art of the pre-Roman civilisation of central Italy, whose tomb frescoes show lively banqueting, dance and divination, with free movement and warm colour rather than Greek idealisation.",
+  "cues": [
+   "warm red ochre and black ground",
+   "dancing, gesturing figures",
+   "profile heads with large almond eyes",
+   "painted tomb chamber bands",
+   "terracotta sarcophagus reclining couple",
+   "lively asymmetry"
+  ],
+  "refs": [
+   "Tomb of the Leopards, Tarquinia (c.470 BCE)",
+   "Sarcophagus of the Spouses, Cerveteri (c.520 BCE)",
+   "Tomb of the Augurs, Tarquinia (c.520 BCE)"
+  ],
+  "prompt": "etruscan tomb fresco, dancing banqueting figures, warm red ochre, black ground, almond eyes, lively asymmetry, ancient italian tomb chamber",
+  "img_q": "Etruscan tomb fresco Tarquinia",
+  "wiki": "Etruscan art",
+  "related": [],
+  "tags": [
+   "ancient",
+   "italian",
+   "funerary"
+  ]
+ },
+ {
+  "id": "a1_pompeian_fresco",
+  "en": "Pompeian Fresco Styles",
+  "zh": "庞贝壁画四风格",
+  "aliases": [
+   "Roman wall painting",
+   "Four Pompeian Styles"
+  ],
+  "domain": "image",
+  "kind": "technique",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Roman domestic decoration",
+  "era": "c.200 BCE-79 CE",
+  "origin": "Campania, Rome",
+  "def_zh": "罗马坎帕尼亚地区宅邸壁画的四阶段体系，从仿大理石砌面到透视建筑幻景再到装饰性平面构图，以湿壁画技法营造室内错觉空间。",
+  "def_en": "Four-phase system of Roman domestic wall painting in Campania, moving from faux-marble revetment through illusionistic architectural vistas to ornamental flat composition, executed in buon fresco to expand interior space.",
+  "cues": [
+   "faux marble panels",
+   "illusionistic architectural vista",
+   "painted columns and ledges",
+   "cinnabar red and Egyptian blue",
+   "mythological panel inset",
+   "scenic masked stage front"
+  ],
+  "refs": [
+   "Villa of the Mysteries, Pompeii (c.60 BCE)",
+   "House of the Vettii, Pompeii (c.62 CE)",
+   "Villa Boscotrecase, Black Room (c.10 BCE)"
+  ],
+  "prompt": "pompeian fresco, faux marble panels, illusionistic architectural vista, cinnabar red, painted columns, mythological inset panel, roman villa interior",
+  "img_q": "Pompeii Villa of the Mysteries fresco",
+  "wiki": "Pompeian Styles",
+  "related": [],
+  "tags": [
+   "ancient",
+   "roman",
+   "fresco"
+  ]
+ },
+ {
+  "id": "a1_roman_art",
+  "en": "Roman Imperial Art",
+  "zh": "罗马帝国艺术",
+  "aliases": [
+   "Roman art"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Imperial visual propaganda",
+  "era": "c.27 BCE-476 CE",
+  "origin": "Rome and the empire",
+  "def_zh": "罗马帝国的官方与公共艺术，以写实肖像、历史叙事浮雕和工程纪念性为核心，把政治权力翻译成可读的石头与混凝土。",
+  "def_en": "Official and public art of the Roman Empire, centred on veristic portraiture, historical narrative relief and engineering monumentality, translating political power into legible stone and concrete.",
+  "cues": [
+   "veristic wrinkled portrait heads",
+   "continuous narrative spiral relief",
+   "triumphal arch composition",
+   "Corinthian and composite orders",
+   "deep fold carving, drill work",
+   "purple and gold imperial colour"
+  ],
+  "refs": [
+   "Trajan's Column, Rome (113 CE)",
+   "Augustus of Prima Porta (c.20 BCE)",
+   "Arch of Constantine, Rome (315 CE)"
+  ],
+  "prompt": "roman imperial relief, continuous narrative spiral, veristic portrait, triumphal arch, corinthian order, marble, deep drill carved folds, imperial monument",
+  "img_q": "Trajan's Column relief Roman",
+  "wiki": "Roman art",
+  "related": [],
+  "tags": [
+   "ancient",
+   "roman",
+   "propaganda"
+  ]
+ },
+ {
+  "id": "a1_late_antique_art",
+  "en": "Late Antique Art",
+  "zh": "晚期古代艺术",
+  "aliases": [
+   "Late antiquity"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Transition to medieval",
+  "era": "c.250-750 CE",
+  "origin": "Mediterranean world",
+  "def_zh": "罗马帝国晚期至中世纪早期的过渡风格，放弃解剖真实，转向正面性、巨大眼神、扁平色块与象征性尺度，为拜占庭与中世纪艺术铺路。",
+  "def_en": "Transitional style from the late Roman Empire to the early Middle Ages, abandoning anatomical realism for frontality, enlarged eyes, flat colour and symbolic scale, paving the way for Byzantine and medieval art.",
+  "cues": [
+   "frontal rigid poses",
+   "enlarged staring eyes",
+   "flat unmodelled colour",
+   "hieratic scale by importance",
+   "gold ground and purple",
+   "compact crowded composition"
+  ],
+  "refs": [
+   "Mosaic of Justinian, San Vitale, Ravenna (c.547)",
+   "Portrait of the Tetrarchs, Venice (c.300)",
+   "Catacomb of Commodilla, Rome (c.370)"
+  ],
+  "prompt": "late antique mosaic, frontal rigid figures, enlarged staring eyes, flat colour, gold ground, hieratic scale, ravenna byzantine transition",
+  "img_q": "Ravenna San Vitale Justinian mosaic",
+  "wiki": "Late antiquity",
+  "related": [],
+  "tags": [
+   "late-antique",
+   "transitional",
+   "mosaic"
+  ]
+ },
+ {
+  "id": "a1_fayum_mummy_portraits",
+  "en": "Fayum Mummy Portraits",
+  "zh": "法尤姆木乃伊肖像",
+  "aliases": [
+   "Fayum portraits",
+   "Roman Egyptian portraits"
+  ],
+  "domain": "image",
+  "kind": "genre",
+  "category": "Prehistoric and ancient Mediterranean",
+  "sub": "Roman Egypt panel painting",
+  "era": "c.1st-3rd century CE",
+  "origin": "Roman Egypt (Fayum, Antinoopolis)",
+  "def_zh": "罗马统治时期埃及用于覆盖木乃伊面部的木板肖像，以蜡彩或蛋彩直接描绘死者生前容貌，是古代罕见的独立写实肖像画遗存。",
+  "def_en": "Panel portraits painted in encaustic or tempera on wood and attached to mummies in Roman Egypt, depicting the deceased in life; the rare surviving body of independent realistic portraiture from antiquity.",
+  "cues": [
+   "direct frontal gaze",
+   "encaustic brushy flesh modelling",
+   "gold leaf background or wreath",
+   "Roman hairstyle and jewellery",
+   "visible brush and spatula marks",
+   "dark ground, warm skin tones"
+  ],
+  "refs": [
+   "Portrait of a Young Woman, Fayum (c.150 CE)",
+   "Portrait of Eutyches, Fayum (c.100 CE)",
+   "Mummy portrait of Hermione, Fayum (c.40 CE)"
+  ],
+  "prompt": "fayum mummy portrait, frontal gaze, encaustic flesh modelling, gold leaf background, roman hairstyle, wooden panel, warm skin tones, ancient egypt",
+  "img_q": "Fayum mummy portrait young woman",
+  "wiki": "Fayum mummy portraits",
+  "related": [],
+  "tags": [
+   "ancient",
+   "portrait",
+   "encaustic"
+  ]
+ },
+ {
+  "id": "a1_early_christian_art",
+  "en": "Early Christian Art",
+  "zh": "早期基督教艺术",
+  "aliases": [
+   "Paleochristian art"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Medieval",
+  "sub": "Christian art before Byzantium",
+  "era": "c.200-500 CE",
+  "origin": "Rome, Ravenna, eastern Mediterranean",
+  "def_zh": "基督教合法化前后在罗马与地中海世界形成的宗教艺术，借用罗马图像语言，以地下墓窟壁画、石棺浮雕和巴西利卡镶嵌画传播救赎叙事。",
+  "def_en": "Religious art formed in Rome and the Mediterranean around the legalisation of Christianity, reusing Roman visual language in catacomb fresco, sarcophagus relief and basilica mosaic to convey salvation narrative.",
+  "cues": [
+   "Good Shepherd as beardless youth",
+   "orant figure with raised arms",
+   "catacomb red and green wash",
+   "sarcophagus frieze of episodes",
+   "gold glass roundel",
+   "basilica apse semi-dome"
+  ],
+  "refs": [
+   "Catacomb of Priscilla, Rome (c.250)",
+   "Sarcophagus of Junius Bassus (359)",
+   "Mosaic of Christ as Good Shepherd, Ravenna (c.425)"
+  ],
+  "prompt": "early christian catacomb fresco, good shepherd, orant figure, red and green wash, roman sarcophagus relief, gold glass, basilica apse mosaic",
+  "img_q": "Catacomb of Priscilla fresco",
+  "wiki": "Early Christian art and architecture",
+  "related": [],
+  "tags": [
+   "medieval",
+   "christian",
+   "fresco"
+  ]
+ },
+ {
+  "id": "a1_byzantine_art",
+  "en": "Byzantine Art",
+  "zh": "拜占庭艺术",
+  "aliases": [
+   "Eastern Roman art"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Medieval",
+  "sub": "Orthodox imperial Christian art",
+  "era": "c.330-1453",
+  "origin": "Constantinople and the Orthodox world",
+  "def_zh": "东罗马帝国的基督教艺术体系，以金色底、正面圣像、等级化构图和程式化面容为特征，图像被视为神圣临在而非自然再现。",
+  "def_en": "Christian art system of the Eastern Roman Empire, defined by gold grounds, frontal icons, hierarchical composition and stylised faces, in which the image is treated as divine presence rather than natural representation.",
+  "cues": [
+   "gold leaf ground",
+   "frontal elongated figures",
+   "almond-shaped eyes, small mouth",
+   "hieratic scale and symmetry",
+   "jewelled enamelled borders",
+   "apocalyptic iconography"
+  ],
+  "refs": [
+   "Hagia Sophia, Constantinople (537)",
+   "Mosaic of Christ Pantocrator, Daphni (c.1100)",
+   "Vladimir Mother of God icon (c.1130)"
+  ],
+  "prompt": "byzantine mosaic, gold ground, frontal elongated saints, almond eyes, jewelled border, hieratic symmetry, apse semi-dome, sacred icon",
+  "img_q": "Byzantine mosaic Christ Pantocrator",
+  "wiki": "Byzantine art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "orthodox",
+   "gold"
+  ]
+ },
+ {
+  "id": "a1_macedonian_renaissance",
+  "en": "Macedonian Renaissance",
+  "zh": "马其顿文艺复兴",
+  "aliases": [
+   "Macedonian period art"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Medieval",
+  "sub": "Middle Byzantine revival",
+  "era": "c.867-1056",
+  "origin": "Constantinople",
+  "def_zh": "马其顿王朝时期的拜占庭艺术复兴，重新引入古典化的人体、表情与叙事细节，在金色神圣空间中让圣徒显得更有血肉。",
+  "def_en": "Middle Byzantine revival under the Macedonian dynasty that reintroduced classical anatomy, expression and narrative detail, giving saints flesh within the golden sacred space.",
+  "cues": [
+   "classicising facial modelling",
+   "softer rounded drapery",
+   "narrative gospel cycles",
+   "ivory carving with deep undercut",
+   "illuminated psalter miniatures",
+   "refined gold mosaic setting"
+  ],
+  "refs": [
+   "Paris Psalter, David composing psalms (c.900)",
+   "Mosaic of the Virgin and Child, Hagia Sophia (c.867)",
+   "Joshua Roll (c.950)"
+  ],
+  "prompt": "middle byzantine miniature, classicising faces, soft rounded drapery, gospel narrative cycle, ivory undercut, gold ground, macedonian renaissance",
+  "img_q": "Paris Psalter David miniature",
+  "wiki": "Macedonian Renaissance",
+  "related": [],
+  "tags": [
+   "medieval",
+   "byzantine",
+   "revival"
+  ]
+ },
+ {
+  "id": "a1_insular_art",
+  "en": "Insular Art",
+  "zh": "岛屿艺术",
+  "aliases": [
+   "Hiberno-Saxon art"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Medieval",
+  "sub": "Early medieval British Isles",
+  "era": "c.600-900",
+  "origin": "Ireland and Anglo-Saxon Britain",
+  "def_zh": "爱尔兰与盎格鲁-撒克逊不列颠融合的早期中世纪艺术，以福音书插图的密集交织纹、螺旋纹和动物缠绕为标志，几乎没有纵深空间。",
+  "def_en": "Early medieval art of Ireland and Anglo-Saxon Britain, fusing Celtic and Germanic ornament into densely interwoven gospel-book pages of knotwork, spiral and animal interlace with almost no depth.",
+  "cues": [
+   "infinite animal interlace",
+   "tight spiral and trumpet pattern",
+   "carpet page full ornament",
+   "flat unmodelled figures",
+   "dot-outlined contours",
+   "red lead, verdigris, gold"
+  ],
+  "refs": [
+   "Book of Kells (c.800)",
+   "Lindisfarne Gospels, carpet page (c.700)",
+   "Ardagh Chalice (c.750)"
+  ],
+  "prompt": "insular illuminated manuscript, animal interlace, spiral trumpet pattern, carpet page, dot outlined figures, red blue gold, hiberno saxon, flat ornament",
+  "img_q": "Lindisfarne Gospels carpet page",
+  "wiki": "Insular art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "manuscript",
+   "ornament"
+  ]
+ },
+ {
+  "id": "a1_carolingian_art",
+  "en": "Carolingian Art",
+  "zh": "加洛林艺术",
+  "aliases": [
+   "Carolingian Renaissance art"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Medieval",
+  "sub": "Frankish imperial revival",
+  "era": "c.780-900",
+  "origin": "Frankish Empire (Aachen)",
+  "def_zh": "查理曼帝国为复兴罗马而推行的宫廷艺术，重建古典比例与叙事清晰度，同时发展出清晰的小写书法和统一的插图作坊制度。",
+  "def_en": "Court art of Charlemagne's empire, reviving Roman proportion and narrative clarity while developing clear minuscule script and standardised illuminated workshops.",
+  "cues": [
+   "classicising drapery and hands",
+   "clear column-and-arch frames",
+   "evangelist portrait pages",
+   "Caroline minuscule script",
+   "gold and purple imperial pages",
+   "lively pen-line drawing"
+  ],
+  "refs": [
+   "Utrecht Psalter (c.820)",
+   "Lorsch Gospels ivory cover (c.810)",
+   "Palatine Chapel, Aachen (c.800)"
+  ],
+  "prompt": "carolingian manuscript, classicising drapery, evangelist portrait page, column arch frame, caroline minuscule, gold purple, lively pen drawing",
+  "img_q": "Utrecht Psalter illustration",
+  "wiki": "Carolingian art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "imperial",
+   "manuscript"
+  ]
+ },
+ {
+  "id": "a1_ottonian_art",
+  "en": "Ottonian Art",
+  "zh": "奥托艺术",
+  "aliases": [
+   "Ottonian Renaissance"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Medieval",
+  "sub": "Saxon imperial art",
+  "era": "c.950-1050",
+  "origin": "Holy Roman Empire (Saxony)",
+  "def_zh": "萨克森王朝的帝国艺术，比加洛林更强调金色庄严与情感张力，人物手势夸张、眼神直视，常用于豪华福音书与青铜门。",
+  "def_en": "Imperial art of the Saxon dynasty, more golden and emotionally charged than Carolingian, with expressive gestures, direct gazes and lavish gospel books and bronze doors.",
+  "cues": [
+   "burnished gold ground",
+   "exaggerated blessing gestures",
+   "wide staring eyes",
+   "heavy monumental figures",
+   "purple and gold canon tables",
+   "narrative bronze relief"
+  ],
+  "refs": [
+   "Gospel Book of Otto III (c.1000)",
+   "Bronze doors of Hildesheim Cathedral (1015)",
+   "Codex Aureus of Echternach (c.1030)"
+  ],
+  "prompt": "ottonian gospel book, burnished gold ground, staring eyes, exaggerated gesture, heavy monumental figure, purple and gold, imperial manuscript",
+  "img_q": "Ottonian gospel book miniature",
+  "wiki": "Ottonian art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "imperial",
+   "gold"
+  ]
+ },
+ {
+  "id": "a1_romanesque_art",
+  "en": "Romanesque Art",
+  "zh": "罗曼式艺术",
+  "aliases": [
+   "Norman style",
+   "Romanesque"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Medieval",
+  "sub": "Monastic monumental art",
+  "era": "c.1000-1150",
+  "origin": "France, Spain, Italy, England",
+  "def_zh": "11至12世纪西欧的修道院与朝圣艺术，以厚重石砌、半圆拱、桶形穹顶和充满警示意味的雕刻门楣为特征，服务于宗教教化。",
+  "def_en": "Eleventh- to twelfth-century Western European monastic and pilgrimage art, marked by heavy masonry, round arches, barrel vaults and didactic carved tympana serving religious instruction.",
+  "cues": [
+   "round arch and barrel vault",
+   "tympanum with Last Judgment",
+   "elongated stiff drapery",
+   "distorted expressive anatomy",
+   "capital with monstrous beasts",
+   "earth ochre and stone grey"
+  ],
+  "refs": [
+   "Autun Cathedral, Last Judgment tympanum (c.1130)",
+   "Moissac Abbey cloister capitals (c.1100)",
+   "Sainte-Foy, Conques, reliquary statue (c.985)"
+  ],
+  "prompt": "romanesque tympanum relief, last judgment, round arch, elongated stiff drapery, carved monsters, stone grey ochre, monastic portal",
+  "img_q": "Autun Cathedral Last Judgment tympanum",
+  "wiki": "Romanesque art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "sculpture",
+   "monastic"
+  ]
+ },
+ {
+  "id": "a1_gothic_art",
+  "en": "Gothic Art",
+  "zh": "哥特式艺术",
+  "aliases": [
+   "Opus Francigenum",
+   "French style"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Medieval",
+  "sub": "High medieval cathedral art",
+  "era": "c.1140-1500",
+  "origin": "Île-de-France",
+  "def_zh": "起源于巴黎盆地的大教堂艺术，以尖拱、肋架拱顶和飞扶壁实现大面积彩窗，使建筑成为光的容器，雕塑转向自然主义与优雅曲线。",
+  "def_en": "Cathedral art originating in the Île-de-France, using pointed arches, rib vaults and flying buttresses to open walls to stained glass so that architecture becomes a vessel of light, with sculpture turning naturalistic and gracefully curved.",
+  "cues": [
+   "pointed arch and rib vault",
+   "stained glass lancet windows",
+   "flying buttress tracery",
+   "S-curve Marian elegance",
+   "naturalistic foliate capitals",
+   "deep blue and ruby glass"
+  ],
+  "refs": [
+   "Chartres Cathedral, south transept rose (c.1220)",
+   "Amiens Cathedral west façade (c.1230)",
+   "Sainte-Chapelle, Paris (1248)"
+  ],
+  "prompt": "gothic cathedral interior, pointed arch, rib vault, stained glass lancets, flying buttress, luminous blue ruby glass, elegant s-curve sculpture",
+  "img_q": "Chartres Cathedral stained glass",
+  "wiki": "Gothic art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "architecture",
+   "light"
+  ]
+ },
+ {
+  "id": "a1_international_gothic",
+  "en": "International Gothic",
+  "zh": "国际哥特式",
+  "aliases": [
+   "Courtly Gothic",
+   "Weicher Stil"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Medieval",
+  "sub": "Courtly late medieval",
+  "era": "c.1375-1450",
+  "origin": "Burgundy, Bohemia, Lombardy, England",
+  "def_zh": "14世纪末至15世纪初在歐洲宫廷间流动的精致风格，人物修长柔美、衣褶飘动，画面充满金色装饰与世俗叙事细节。",
+  "def_en": "Refined style circulating among European courts around 1400, with slender graceful figures, flowing drapery and surfaces dense with gold ornament and secular narrative detail.",
+  "cues": [
+   "slender swaying figures",
+   "soft sweet facial types",
+   "flowing calligraphic drapery",
+   "gold tooled backgrounds",
+   "minute narrative detail",
+   "heraldic and courtly costume"
+  ],
+  "refs": [
+   "Limbourg brothers, Très Riches Heures du Duc de Berry (c.1415)",
+   "Gentile da Fabriano, Adoration of the Magi (1423)",
+   "Master Theodoric, Chapel of the Holy Cross, Karlštejn (c.1360)"
+  ],
+  "prompt": "international gothic painting, slender swaying figures, flowing drapery, gold tooled background, courtly costume, minute detail, soft sweet faces",
+  "img_q": "Tres Riches Heures du Duc de Berry",
+  "wiki": "International Gothic",
+  "related": [],
+  "tags": [
+   "medieval",
+   "courtly",
+   "gold"
+  ]
+ },
+ {
+  "id": "a1_sienese_school",
+  "en": "Sienese School",
+  "zh": "锡耶纳画派",
+  "aliases": [
+   "Scuola senese"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Medieval",
+  "sub": "Italian trecento painting",
+  "era": "c.1250-1500",
+  "origin": "Siena, Tuscany",
+  "def_zh": "锡耶纳的绘画传统，比佛罗伦萨更重视金色底、装饰性线条与抒情神秘感，以杜乔与西蒙内·马蒂尼的祭坛画为代表。",
+  "def_en": "Painting tradition of Siena, more devoted than Florence to gold grounds, decorative line and lyrical mysticism, exemplified by Duccio and Simone Martini altarpieces.",
+  "cues": [
+   "gold ground with punched tooling",
+   "elegant sinuous contour",
+   "sweet melancholy faces",
+   "flat Byzantine-derived space",
+   "rich lapis and vermilion",
+   "courtly altarpiece polyptych"
+  ],
+  "refs": [
+   "Duccio, Maestà (1311)",
+   "Simone Martini, Annunciation (1333)",
+   "Ambrogio Lorenzetti, Effects of Good Government (1338)"
+  ],
+  "prompt": "sienese trecento altarpiece, gold ground, punched tooling, sinuous contour, sweet melancholy faces, lapis vermilion, byzantine flat space",
+  "img_q": "Duccio Maesta Siena",
+  "wiki": "Sienese School",
+  "related": [],
+  "tags": [
+   "medieval",
+   "italian",
+   "gold"
+  ]
+ },
+ {
+  "id": "a1_italo_byzantine",
+  "en": "Italo-Byzantine Style",
+  "zh": "意大利拜占庭风格",
+  "aliases": [
+   "Maniera greca"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Medieval",
+  "sub": "Italian duecento painting",
+  "era": "c.1200-1350",
+  "origin": "Italy (Tuscany, Venice)",
+  "def_zh": "意大利中部模仿拜占庭圣像的绘画风格，金色底、细长手指、杏仁眼与平面化衣褶，是乔托之前意大利祭坛画的主流语言。",
+  "def_en": "Italian painting style imitating Byzantine icons, with gold grounds, slender fingers, almond eyes and flattened drapery; the dominant language of Italian altarpieces before Giotto.",
+  "cues": [
+   "gold ground",
+   "long slender fingers",
+   "almond eyes, tiny mouth",
+   "gold hatching on drapery",
+   "flat frontal saints",
+   "Greek-influenced icon composition"
+  ],
+  "refs": [
+   "Berlinghiero, Madonna and Child (c.1230)",
+   "Cimabue, Santa Trinita Madonna (c.1280)",
+   "Margaritone d'Arezzo, St Francis (c.1270)"
+  ],
+  "prompt": "italo byzantine icon, gold ground, slender fingers, almond eyes, gold hatching drapery, flat frontal saints, maniera greca, duecento altarpiece",
+  "img_q": "Cimabue Santa Trinita Madonna",
+  "wiki": "Italo-Byzantine",
+  "related": [],
+  "tags": [
+   "medieval",
+   "italian",
+   "icon"
+  ]
+ },
+ {
+  "id": "a1_perpendicular_gothic",
+  "en": "Perpendicular Gothic",
+  "zh": "垂直哥特式",
+  "aliases": [
+   "English Perpendicular"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Medieval",
+  "sub": "English late Gothic",
+  "era": "c.1350-1550",
+  "origin": "England",
+  "def_zh": "英国晚期哥特建筑风格，以贯穿全高的垂直窗棂和密集的水平横档形成网格状屏风，墙面几乎被玻璃与扇状拱顶取代。",
+  "def_en": "English late Gothic architecture whose full-height vertical mullions and dense transoms form a grid-like screen, so that walls dissolve into glass and fan vaults.",
+  "cues": [
+   "full-height vertical mullions",
+   "panel tracery grid",
+   "fan vault ceiling",
+   "rectilinear Perpendicular profile",
+   "large clerestory glazing",
+   "monastic stone screen"
+  ],
+  "refs": [
+   "Gloucester Cathedral choir (c.1350)",
+   "King's College Chapel, Cambridge (1515)",
+   "Henry VII Chapel, Westminster Abbey (1512)"
+  ],
+  "prompt": "perpendicular gothic chapel, vertical mullion grid, fan vault, large stained glass, rectilinear tracery, english stone, luminous interior",
+  "img_q": "King's College Chapel fan vault",
+  "wiki": "Perpendicular Gothic",
+  "related": [],
+  "tags": [
+   "medieval",
+   "english",
+   "architecture"
+  ]
+ },
+ {
+  "id": "a1_mozarabic_art",
+  "en": "Mozarabic Art",
+  "zh": "莫扎拉比艺术",
+  "aliases": [
+   "Arte mozárabe"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Medieval",
+  "sub": "Iberian Christian art under Islamic influence",
+  "era": "c.900-1100",
+  "origin": "Al-Andalus frontier, León",
+  "def_zh": "伊比利亚半岛基督教社群在伊斯兰统治或影响下创作的艺术，融合visigothic结构与伊斯兰装饰，手抄本插图以强烈色块和马形拱著称。",
+  "def_en": "Art made by Christian communities in Iberia under Islamic rule or influence, fusing Visigothic structure with Islamic ornament, its manuscript miniatures marked by bold colour blocks and horseshoe arches.",
+  "cues": [
+   "horseshoe arch",
+   "bold flat colour blocks",
+   "geometric Kufic-like ornament",
+   "stiff frontal figures",
+   "commentary manuscript layout",
+   "red yellow black palette"
+  ],
+  "refs": [
+   "Commentary on the Apocalypse, Beatus of Liébana (c.950)",
+   "San Miguel de Escalada church (913)",
+   "Beatus of Facundus (1047)"
+  ],
+  "prompt": "mozarabic illuminated manuscript, horseshoe arch, bold flat colour blocks, geometric ornament, stiff frontal figures, red yellow black, iberian medieval",
+  "img_q": "Beatus manuscript illumination",
+  "wiki": "Mozarabic art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "iberian",
+   "manuscript"
+  ]
+ },
+ {
+  "id": "a1_mudejar_art",
+  "en": "Mudéjar Art",
+  "zh": "穆德哈尔艺术",
+  "aliases": [
+   "Estilo mudéjar"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Medieval",
+  "sub": "Iberian hybrid ornament",
+  "era": "c.1200-1600",
+  "origin": "Spain and Portugal",
+  "def_zh": "基督教王国境内穆斯林工匠创作的建筑与装饰风格，把伊斯兰几何砖饰、木雕天花和马蹄拱带入教堂与宫殿。",
+  "def_en": "Architecture and ornament made by Muslim craftsmen in Christian Iberia, bringing Islamic geometric tilework, carved wooden ceilings and horseshoe arches into churches and palaces.",
+  "cues": [
+   "geometric azulejo tilework",
+   "carved muqarnas ceiling",
+   "horseshoe and multifoil arch",
+   "latticework screens",
+   "brick and stucco polychromy",
+   "calligraphic band ornament"
+  ],
+  "refs": [
+   "Alcázar of Seville, Mudéjar palace (c.1364)",
+   "Synagogue of Santa María la Blanca, Toledo (c.1250)",
+   "Casa de Pilatos, Seville (c.1483)"
+  ],
+  "prompt": "mudejar architecture, geometric tilework, carved wooden ceiling, horseshoe arch, lattice screen, brick stucco, islamic ornament in christian spain",
+  "img_q": "Mudejar architecture Alcazar Seville",
+  "wiki": "Mudéjar art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "iberian",
+   "hybrid"
+  ]
+ },
+ {
+  "id": "a1_viking_art",
+  "en": "Viking Art",
+  "zh": "维京艺术",
+  "aliases": [
+   "Norse art",
+   "Borre style"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Medieval",
+  "sub": "Scandinavian early medieval ornament",
+  "era": "c.750-1100",
+  "origin": "Scandinavia",
+  "def_zh": "斯堪的纳维亚维京时代的装饰艺术，以动物缠绕、抓握兽和密集曲线填补表面，主要见于木雕、银器、石碑与船葬器物。",
+  "def_en": "Decorative art of Viking-Age Scandinavia, filling surfaces with interlaced animals, gripping beasts and dense curvilinear ornament on wood, silver, runestones and ship burials.",
+  "cues": [
+   "gripping beast motif",
+   "ribbon animal interlace",
+   "asymmetric curving tendrils",
+   "chip-carved metal surface",
+   "runestone with serpent band",
+   "dense surface coverage"
+  ],
+  "refs": [
+   "Oseberg ship burial carvings (c.820)",
+   "Borre style brooch, Norway (c.900)",
+   "Jelling stones, Denmark (c.965)"
+  ],
+  "prompt": "viking age ornament, gripping beast, ribbon animal interlace, chip carved silver, runestone serpent band, dense curvilinear, norse wood carving",
+  "img_q": "Oseberg ship carving Viking",
+  "wiki": "Viking art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "norse",
+   "ornament"
+  ]
+ },
+ {
+  "id": "a1_anglo_saxon_art",
+  "en": "Anglo-Saxon Art",
+  "zh": "盎格鲁-撒克逊艺术",
+  "aliases": [
+   "Old English art"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Medieval",
+  "sub": "Early English medieval",
+  "era": "c.450-1066",
+  "origin": "England",
+  "def_zh": "日耳曼移民至诺曼征服之间的英格兰艺术，结合金属镶嵌工艺与爱尔兰式书法，以珠宝、福音书和刺绣见证一个 literate 的基督教王国。",
+  "def_en": "Art of England from Germanic settlement to the Norman Conquest, combining metalwork garnet cloisonné with Irish-influenced calligraphy in jewellery, gospel books and embroidery.",
+  "cues": [
+   "garnet cloisonné gold",
+   "zoomorphic shoulder clasps",
+   "dense interlace initials",
+   "flat evangelist symbols",
+   "silver wire embroidery",
+   "amber and gold palette"
+  ],
+  "refs": [
+   "Sutton Hoo ship burial helmet (c.620)",
+   "Lindisfarne Gospels, Chi-Rho page (c.700)",
+   "Bayeux Tapestry (c.1077)"
+  ],
+  "prompt": "anglo saxon metalwork, garnet cloisonne, gold shoulder clasp, zoomorphic interlace, illuminated initial, flat symbols, amber gold, early english medieval",
+  "img_q": "Sutton Hoo helmet",
+  "wiki": "Anglo-Saxon art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "english",
+   "metalwork"
+  ]
+ },
+ {
+  "id": "a1_coptic_art",
+  "en": "Coptic Art",
+  "zh": "科普特艺术",
+  "aliases": [
+   "Egyptian Christian art"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Medieval",
+  "sub": "Egyptian Christian visual culture",
+  "era": "c.300-1200",
+  "origin": "Egypt",
+  "def_zh": "埃及基督教社群的宗教艺术，融合法老与希腊化遗产，以粗粝的石雕、鲜艳的织物和直视的大眼圣像为特征。",
+  "def_en": "Religious art of Egypt's Christian communities, fusing pharaonic and Hellenistic legacies in coarse stone carving, vivid textiles and wide-eyed frontal icons.",
+  "cues": [
+   "wide staring eyes",
+   "flat ochre and madder colour",
+   "coarse limestone relief",
+   "woven tapestry medallions",
+   "frontal orant saints",
+   "Coptic inscription bands"
+  ],
+  "refs": [
+   "Coptic icon of the Virgin and Child, Bawit (c.600)",
+   "Monastery of Apa Apollo, Bawit frescoes (c.550)",
+   "Coptic tapestry roundel with hare (c.500)"
+  ],
+  "prompt": "coptic art, wide staring eyes, flat ochre madder colour, coarse limestone relief, woven tapestry roundel, frontal saint, egyptian christian",
+  "img_q": "Coptic textile roundel",
+  "wiki": "Coptic art",
+  "related": [],
+  "tags": [
+   "medieval",
+   "egyptian",
+   "christian"
+  ]
+ },
+ {
+  "id": "a1_russian_icons",
+  "en": "Russian Icon Painting",
+  "zh": "俄罗斯圣像画",
+  "aliases": [
+   "Russkaya ikona",
+   "Novgorod school"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Medieval",
+  "sub": "Orthodox panel painting",
+  "era": "c.1100-1700",
+  "origin": "Kievan Rus, Novgorod, Moscow",
+  "def_zh": "罗斯受洗后发展的木板圣像传统，继承拜占庭金色底与正面性，逐渐形成更明亮的朱红、群青和柔和发光的脸。",
+  "def_en": "Wood-panel icon tradition of Rus after Christianisation, inheriting Byzantine gold grounds and frontality while developing brighter vermilion, ultramarine and softly luminous faces.",
+  "cues": [
+   "gold leaf ground",
+   "warm ochre flesh with highlights",
+   "vermilion and ultramarine",
+   "egg tempera on gessoed panel",
+   "elongated blessing figures",
+   "silver oklad cover"
+  ],
+  "refs": [
+   "Andrei Rublev, Trinity (c.1425)",
+   "Our Lady of Vladimir (c.1130)",
+   "Theophanes the Greek, Transfiguration (c.1403)"
+  ],
+  "prompt": "russian orthodox icon, gold leaf ground, warm ochre faces, vermilion ultramarine, egg tempera panel, elongated blessing figures, byzantine tradition",
+  "img_q": "Andrei Rublev Trinity icon",
+  "wiki": "Russian icons",
+  "related": [],
+  "tags": [
+   "medieval",
+   "orthodox",
+   "icon"
+  ]
+ },
+ {
+  "id": "a1_early_netherlandish_painting",
+  "en": "Early Netherlandish Painting",
+  "zh": "早期尼德兰绘画",
+  "aliases": [
+   "Flemish Primitives",
+   "Vlaamse primitieven"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Renaissance and Mannerism",
+  "sub": "Northern Renaissance panel painting",
+  "era": "c.1420-1550",
+  "origin": "Bruges, Ghent, Brussels",
+  "def_zh": "15世纪低地国家的油画传统，以油彩层层透明罩染获得镜面般的细节与光泽，把宗教场景安置在可触的市民室内。",
+  "def_en": "Fifteenth-century oil-painting tradition of the Low Countries, using translucent oil glazes to achieve mirror-like detail and lustre, setting religious scenes inside tangible bourgeois interiors.",
+  "cues": [
+   "oil glaze luminous detail",
+   "crisp textile and fur texture",
+   "tiled floor and window light",
+   "concealed religious symbolism",
+   "mirror and reflection",
+   "jewel-like local colour"
+  ],
+  "refs": [
+   "Jan van Eyck, Arnolfini Portrait (1434)",
+   "Rogier van der Weyden, Descent from the Cross (c.1435)",
+   "Hans Memling, Last Judgment (c.1471)"
+  ],
+  "prompt": "early netherlandish oil painting, translucent glaze detail, crisp textile texture, tiled interior, window light, concealed symbolism, jewel-like colour",
+  "img_q": "Van Eyck Arnolfini Portrait",
+  "wiki": "Early Netherlandish painting",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "oil",
+   "detail"
+  ]
+ },
+ {
+  "id": "a1_portuguese_renaissance_painting",
+  "en": "Portuguese Renaissance Painting",
+  "zh": "葡萄牙文艺复兴绘画",
+  "aliases": [
+   "Escola de Grão Vasco",
+   "Portuguese Primitives"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Renaissance and Mannerism",
+  "sub": "Iberian renaissance panel painting",
+  "era": "c.1470-1570",
+  "origin": "Portugal (Viseu, Lisbon)",
+  "def_zh": "葡萄牙文艺复兴的祭坛画传统，把佛兰德斯油彩细节与本地剧烈情感、金箔装饰和伊比利亚光影结合，以格朗瓦斯科为核心人物。",
+  "def_en": "Portuguese Renaissance altarpiece tradition fusing Flemish oil detail with local emotional intensity, gold ornament and Iberian light, centred on the workshop of Grão Vasco.",
+  "cues": [
+   "Flemish oil detail with gold leaf",
+   "sombre earthy flesh",
+   "crowded narrative altarpiece",
+   "Iberian landscape background",
+   "monumental seated saints",
+   "restrained warm palette"
+  ],
+  "refs": [
+   "Nuno Gonçalves, Saint Vincent Panels (c.1470)",
+   "Grão Vasco, Pentecost (c.1506)",
+   "Grão Vasco, Saint Peter Enthroned (c.1530)"
+  ],
+  "prompt": "portuguese renaissance altarpiece, flemish oil detail, gold leaf, sombre earthy flesh, crowded narrative, iberian landscape, monumental saints, warm restrained palette",
+  "img_q": "Grao Vasco Pentecost altarpiece",
+  "wiki": "Portuguese Renaissance",
+  "related": [
+   "early_netherlandish_painting",
+   "spanish_baroque"
+  ],
+  "tags": [
+   "renaissance",
+   "portuguese",
+   "altarpiece"
+  ]
+ },
+ {
+  "id": "a1_florentine_renaissance",
+  "en": "Florentine Renaissance",
+  "zh": "佛罗伦萨文艺复兴",
+  "aliases": [
+   "Quattrocento",
+   "Italian Renaissance"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Renaissance and Mannerism",
+  "sub": "Early Italian Renaissance",
+  "era": "c.1400-1500",
+  "origin": "Florence",
+  "def_zh": "以佛罗伦萨为中心的早期意大利文艺复兴，借线性透视、解剖研究与古典母题重建可信的三维空间和人的尊严。",
+  "def_en": "Early Italian Renaissance centred on Florence, rebuilding credible three-dimensional space and human dignity through linear perspective, anatomical study and classical motifs.",
+  "cues": [
+   "one-point linear perspective",
+   "sculptural modelled flesh",
+   "classical column and niche",
+   "pyramidal stable composition",
+   "idealised youthful anatomy",
+   "cool clear daylight"
+  ],
+  "refs": [
+   "Masaccio, Holy Trinity (c.1427)",
+   "Sandro Botticelli, Birth of Venus (c.1485)",
+   "Leonardo da Vinci, Annunciation (c.1472)"
+  ],
+  "prompt": "florentine renaissance painting, one point perspective, sculptural modelled flesh, classical architecture, pyramidal composition, cool clear daylight, quattrocento",
+  "img_q": "Botticelli Birth of Venus",
+  "wiki": "Italian Renaissance painting",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "italian",
+   "perspective"
+  ]
+ },
+ {
+  "id": "a1_high_renaissance",
+  "en": "High Renaissance",
+  "zh": "盛期文艺复兴",
+  "aliases": [
+   "Cinquecento",
+   "Roman High Renaissance"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Renaissance and Mannerism",
+  "sub": "Italian classical peak",
+  "era": "c.1490-1530",
+  "origin": "Rome, Florence, Venice",
+  "def_zh": "以罗马为中心的意大利文艺复兴顶峰，追求绝对平衡的构图、理想化人体与克制的戏剧性，把透视、解剖和光影整合为统一整体。",
+  "def_en": "Roman-centred peak of the Italian Renaissance, pursuing perfectly balanced composition, idealised anatomy and restrained drama, integrating perspective, anatomy and light into a unified whole.",
+  "cues": [
+   "stable triangular composition",
+   "idealised heroic anatomy",
+   "sfumato soft shadow",
+   "monumental centralised space",
+   "restrained gesture and expression",
+   "warm earth and ultramarine"
+  ],
+  "refs": [
+   "Raphael, School of Athens (1511)",
+   "Michelangelo, Sistine Chapel ceiling (1512)",
+   "Titian, Assumption of the Virgin (1518)"
+  ],
+  "prompt": "high renaissance painting, stable triangular composition, idealised heroic anatomy, sfumato, monumental space, restrained gesture, warm earth ultramarine",
+  "img_q": "Raphael School of Athens",
+  "wiki": "High Renaissance",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "italian",
+   "classical"
+  ]
+ },
+ {
+  "id": "a1_venetian_renaissance",
+  "en": "Venetian Renaissance",
+  "zh": "威尼斯文艺复兴",
+  "aliases": [
+   "Venetian school",
+   "Scuola veneta"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Renaissance and Mannerism",
+  "sub": "Colour-based Italian Renaissance",
+  "era": "c.1470-1580",
+  "origin": "Venice",
+  "def_zh": "以威尼斯为中心的绘画传统，重视油画色彩与光线氛围而非佛罗伦萨式素描，画面温暖、感官性强，人物置身于金色空气之中。",
+  "def_en": "Painting tradition centred on Venice, privileging oil colour and atmospheric light over Florentine disegno, producing warm, sensuous images in which figures inhabit golden air.",
+  "cues": [
+   "rich oil glazing",
+   "warm golden atmospheric light",
+   "loose visible brushwork",
+   "sensuous flesh and fabric",
+   "landscape background dissolving in haze",
+   "deep red and ultramarine"
+  ],
+  "refs": [
+   "Titian, Bacchus and Ariadne (1523)",
+   "Giorgione, The Tempest (c.1508)",
+   "Veronese, The Wedding at Cana (1563)"
+  ],
+  "prompt": "venetian renaissance painting, rich oil glazing, golden atmospheric light, loose brushwork, sensuous flesh, hazy landscape, deep red ultramarine",
+  "img_q": "Titian Bacchus and Ariadne",
+  "wiki": "Venetian Renaissance",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "venetian",
+   "colour"
+  ]
+ },
+ {
+  "id": "a1_northern_renaissance",
+  "en": "Northern Renaissance",
+  "zh": "北方文艺复兴",
+  "aliases": [
+   "Northern Renaissance art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Renaissance and Mannerism",
+  "sub": "Transalpine Renaissance",
+  "era": "c.1450-1600",
+  "origin": "Low Countries, Germany, France, England",
+  "def_zh": "阿尔卑斯山以北的文艺复兴，吸收意大利透视与古典形式，但保留强烈的细节写实、道德讽刺与宗教改革后的图像争议。",
+  "def_en": "Renaissance north of the Alps, absorbing Italian perspective and classical form while retaining intense descriptive detail, moral satire and the image controversies of the Reformation.",
+  "cues": [
+   "hyper-detail domestic objects",
+   "cranach-style elongated nudes",
+   "moralising proverb scene",
+   "crisp linear engraving",
+   "rich black and crimson costume",
+   "landscape through window"
+  ],
+  "refs": [
+   "Albrecht Dürer, Melencolia I (1514)",
+   "Pieter Bruegel the Elder, Hunters in the Snow (1565)",
+   "Hans Holbein the Younger, The Ambassadors (1533)"
+  ],
+  "prompt": "northern renaissance painting, hyper detail domestic objects, moralising proverb, crisp engraving line, black crimson costume, window landscape, transalpine",
+  "img_q": "Bruegel Hunters in the Snow",
+  "wiki": "Northern Renaissance",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "northern",
+   "detail"
+  ]
+ },
+ {
+  "id": "a1_german_renaissance",
+  "en": "German Renaissance",
+  "zh": "德国文艺复兴",
+  "aliases": [
+   "Deutsche Renaissance"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Renaissance and Mannerism",
+  "sub": "German print and panel",
+  "era": "c.1490-1550",
+  "origin": "Nuremberg, Augsburg, Cranach's Wittenberg",
+  "def_zh": "德国文艺复兴以版画和木刻为主要媒介，线条锋利、细节密集，宗教改革肖像与讽刺图像同时繁荣。",
+  "def_en": "German Renaissance, centred on printmaking and woodcut, with sharp line, dense detail and a flourishing of Reformation portraiture and satirical imagery.",
+  "cues": [
+   "razor-sharp engraving hatching",
+   "dense cross-hatched shadow",
+   "elongated gothic proportion",
+   "heraldic and allegorical detail",
+   "sombre green and brown",
+   "Reformation portrait bust"
+  ],
+  "refs": [
+   "Albrecht Dürer, Self-Portrait (1500)",
+   "Lucas Cranach the Elder, Judith with the Head of Holofernes (c.1530)",
+   "Hans Baldung, Death and the Maiden (1517)"
+  ],
+  "prompt": "german renaissance engraving, razor sharp hatching, dense crosshatch shadow, elongated proportion, heraldic detail, sombre green brown, reformation portrait",
+  "img_q": "Durer self portrait 1500",
+  "wiki": "German Renaissance",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "german",
+   "print"
+  ]
+ },
+ {
+  "id": "a1_antwerp_mannerism",
+  "en": "Antwerp Mannerism",
+  "zh": "安特卫普风格主义",
+  "aliases": [
+   "Antwerpse maniërisme"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Renaissance and Mannerism",
+  "sub": "Flemish ornamental mannerism",
+  "era": "c.1500-1530",
+  "origin": "Antwerp",
+  "def_zh": "16世纪初安特卫普的过渡风格，把意大利古典母题与晚期哥特装饰混合，人物姿态做作、衣褶繁复、金色装饰密集。",
+  "def_en": "Transitional Antwerp style of the early sixteenth century, mixing Italian classical motifs with late Gothic ornament, affected poses, intricate drapery and dense gold decoration.",
+  "cues": [
+   "affected contrapposto poses",
+   "elaborate fluttering drapery",
+   "dense gold brocade",
+   "crowded architectural stage",
+   "nervous linear rhythm",
+   "acid green and crimson"
+  ],
+  "refs": [
+   "Jan de Beer, Adoration of the Magi (c.1520)",
+   "Master of 1518, Virgin and Child (c.1520)",
+   "Jan Gossaert, Danaë (1527)"
+  ],
+  "prompt": "antwerp mannerism painting, affected contrapposto, fluttering elaborate drapery, gold brocade, crowded stage, nervous line, acid green crimson",
+  "img_q": "Jan Gossaert Danae",
+  "wiki": "Antwerp Mannerism",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "flemish",
+   "ornament"
+  ]
+ },
+ {
+  "id": "a1_romanism",
+  "en": "Romanism",
+  "zh": "罗马主义",
+  "aliases": [
+   "Romanists",
+   "Netherlandish Romanism"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Renaissance and Mannerism",
+  "sub": "Netherlandish Italianism",
+  "era": "c.1500-1580",
+  "origin": "Low Countries",
+  "def_zh": "前往意大利学习后回到低地国家的尼德兰画家风格，刻意采用罗马式人体、古代废墟与透视，与本地细节传统形成张力。",
+  "def_en": "Style of Netherlandish painters who studied in Italy and returned, deliberately adopting Roman anatomy, antique ruins and perspective in tension with local descriptive tradition.",
+  "cues": [
+   "muscular Michelangelesque nudes",
+   "antique ruin backdrop",
+   "cool flesh tones",
+   "mythological allegory",
+   "Italianate architectural setting",
+   "smoky blue distance"
+  ],
+  "refs": [
+   "Jan Gossaert, Neptune and Amphitrite (1516)",
+   "Maarten van Heemskerck, Self-Portrait with Colosseum (1553)",
+   "Frans Floris, The Fall of the Rebel Angels (1554)"
+  ],
+  "prompt": "netherlandish romanist painting, muscular nude, antique ruin backdrop, cool flesh tone, mythological allegory, italianate architecture, smoky blue distance",
+  "img_q": "Maarten van Heemskerck Colosseum",
+  "wiki": "Romanism (art)",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "flemish",
+   "italianism"
+  ]
+ },
+ {
+  "id": "a1_mannerism",
+  "en": "Mannerism",
+  "zh": "风格主义",
+  "aliases": [
+   "Maniera",
+   "Late Renaissance"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Renaissance and Mannerism",
+  "sub": "Late Renaissance anti-classicism",
+  "era": "c.1520-1600",
+  "origin": "Italy, then across Europe",
+  "def_zh": "文艺复兴之后的欧洲风格，故意扭曲古典比例，拉长人体、扭动姿态、使用酸涩色彩与拥挤空间，以「优雅」取代自然模仿。",
+  "def_en": "Post-Renaissance European style that deliberately distorts classical proportion with elongated bodies, twisting poses, acid colour and compressed space, replacing natural imitation with studied grace.",
+  "cues": [
+   "elongated neck and fingers",
+   "serpentine figura serpentinata",
+   "acid pink, mint and violet",
+   "compressed ambiguous space",
+   "elegant artificial gesture",
+   "cold porcelain flesh"
+  ],
+  "refs": [
+   "Parmigianino, Madonna with the Long Neck (1534)",
+   "Pontormo, Deposition (1528)",
+   "Bronzino, Allegory with Venus and Cupid (c.1545)"
+  ],
+  "prompt": "mannerist painting, elongated neck fingers, serpentine twisting pose, acid pink mint violet, compressed space, artificial elegance, cold porcelain flesh",
+  "img_q": "Parmigianino Madonna long neck",
+  "wiki": "Mannerism",
+  "related": [],
+  "tags": [
+   "mannerism",
+   "italian",
+   "distortion"
+  ]
+ },
+ {
+  "id": "a1_tudor_portraiture",
+  "en": "Tudor Portraiture",
+  "zh": "都铎肖像画",
+  "aliases": [
+   "Tudor court portrait"
+  ],
+  "domain": "image",
+  "kind": "genre",
+  "category": "Renaissance and Mannerism",
+  "sub": "English dynastic image",
+  "era": "c.1500-1603",
+  "origin": "England",
+  "def_zh": "都铎王朝的宫廷肖像传统，以平面化的正面坐姿、繁复服饰与徽章道具宣示身份，常见于朝代联姻与王权宣传。",
+  "def_en": "Court portrait tradition of the Tudor dynasty, asserting status through flat frontal seated poses, elaborate costume and emblematic props in dynastic and royal propaganda.",
+  "cues": [
+   "flat frontal seated pose",
+   "elaborate jewelled costume",
+   "heraldic badge and motto",
+   "dark neutral background",
+   "hands resting on ledge",
+   "stiff hieratic dignity"
+  ],
+  "refs": [
+   "Hans Holbein the Younger, Portrait of Henry VIII (c.1537)",
+   "Hans Eworth, Mary Tudor (1554)",
+   "Unknown artist, The Family of Henry VIII (c.1545)"
+  ],
+  "prompt": "tudor court portrait, flat frontal seated pose, jewelled costume, heraldic badge, dark background, hands on ledge, stiff hieratic dignity, english renaissance",
+  "img_q": "Holbein Henry VIII portrait",
+  "wiki": "",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "english",
+   "portrait"
+  ]
+ },
+ {
+  "id": "a1_elizabethan_portrait",
+  "en": "Elizabethan Portrait",
+  "zh": "伊丽莎白时代肖像",
+  "aliases": [
+   "Elizabethan portraiture"
+  ],
+  "domain": "image",
+  "kind": "genre",
+  "category": "Renaissance and Mannerism",
+  "sub": "English emblematic portrait",
+  "era": "c.1570-1603",
+  "origin": "England",
+  "def_zh": "伊丽莎白一世晚期的宫廷肖像，人物如平面徽章般被珠宝、刺绣和象征物（筛子、虹、貂）包围，强调童贞女王的永恒形象。",
+  "def_en": "Late Elizabethan court portraiture in which the queen appears as a flat emblem surrounded by jewels, embroidery and symbolic props such as sieve, rainbow or ermine, constructing an eternal virgin image.",
+  "cues": [
+   "flat mask-like royal face",
+   "encrusted pearl and jewel surface",
+   "emblematic props and motto",
+   "patterned embroidery ground",
+   "miniature oval format",
+   "hard raking light"
+  ],
+  "refs": [
+   "Marcus Gheeraerts the Younger (attrib.), Rainbow Portrait (c.1600)",
+   "Marcus Gheeraerts the Younger, Ditchley Portrait (1592)",
+   "Nicholas Hilliard, Pelican Portrait (c.1575)"
+  ],
+  "prompt": "elizabethan portrait, flat mask face, pearl encrusted costume, emblematic prop, embroidered ground, hard raking light, miniature oval, tudor court",
+  "img_q": "Ditchley Portrait Elizabeth I",
+  "wiki": "Portraiture of Elizabeth I",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "english",
+   "emblem"
+  ]
+ },
+ {
+  "id": "a1_school_of_fontainebleau",
+  "en": "School of Fontainebleau",
+  "zh": "枫丹白露画派",
+  "aliases": [
+   "École de Fontainebleau"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Renaissance and Mannerism",
+  "sub": "French court mannerism",
+  "era": "c.1530-1610",
+  "origin": "Fontainebleau, France",
+  "def_zh": "弗朗索瓦一世在枫丹白露宫召集的意大利与法国艺术家群体，以神话化的女性裸体、拉长比例和繁复灰泥装饰构成法国宫廷风格主义。",
+  "def_en": "Group of Italian and French artists assembled by Francis I at Fontainebleau, producing French court Mannerism with mythologised female nudes, elongation and elaborate stucco ornament.",
+  "cues": [
+   "elongated elegant female nude",
+   "mythological bathing scene",
+   "stucco frame with caryatids",
+   "cool pearly flesh",
+   "ornate grotesque border",
+   "mysterious darkened interior"
+  ],
+  "refs": [
+   "Rosso Fiorentino, Gallery of Francis I (c.1540)",
+   "Primaticcio, The Nymph of Fontainebleau (c.1543)",
+   "Gabrielle d'Estrées and One of Her Sisters (c.1594)"
+  ],
+  "prompt": "school of fontainebleau, elongated female nude, mythological bath, stucco caryatid frame, pearly flesh, grotesque ornament, french mannerism",
+  "img_q": "Gabrielle d'Estrees and sister painting",
+  "wiki": "School of Fontainebleau",
+  "related": [],
+  "tags": [
+   "mannerism",
+   "french",
+   "court"
+  ]
+ },
+ {
+  "id": "a1_danube_school",
+  "en": "Danube School",
+  "zh": "多瑙河画派",
+  "aliases": [
+   "Donauschule"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Renaissance and Mannerism",
+  "sub": "Landscape-centred German Renaissance",
+  "era": "c.1500-1530",
+  "origin": "Danube valley (Regensburg, Passau)",
+  "def_zh": "多瑙河流域的短命画派，把风景本身当作主题，用狂野的笔触描绘森林、岩石与暴风雨，人物常被自然吞没。",
+  "def_en": "Short-lived school of the Danube valley that made landscape itself the subject, painting forest, rock and storm with wild brushwork in which figures are often swallowed by nature.",
+  "cues": [
+   "wild expressive brushwork",
+   "dense forest interior",
+   "jagged rock and twisted tree",
+   "stormy dark sky",
+   "small figures in vast nature",
+   "mossy green and umber"
+  ],
+  "refs": [
+   "Albrecht Altdorfer, The Battle of Alexander at Issus (1529)",
+   "Wolf Huber, Crucifixion (c.1525)",
+   "Lucas Cranach the Elder, Danube Landscape (c.1520)"
+  ],
+  "prompt": "danube school landscape, wild expressive brushwork, dense forest interior, jagged rock twisted tree, stormy sky, tiny figures, mossy green umber",
+  "img_q": "Altdorfer Battle of Alexander",
+  "wiki": "Danube school",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "landscape",
+   "german"
+  ]
+ },
+ {
+  "id": "a1_cologne_school",
+  "en": "Cologne School",
+  "zh": "科隆画派",
+  "aliases": [
+   "Kölner Malerschule"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Renaissance and Mannerism",
+  "sub": "Rhenish late Gothic",
+  "era": "c.1350-1500",
+  "origin": "Cologne",
+  "def_zh": "莱茵河畔科隆的晚期哥特绘画，色彩柔和如珐琅、面容甜美内省，金色底上布满细致的植物纹样。",
+  "def_en": "Late Gothic painting of Cologne on the Rhine, with enamel-soft colour, sweet introspective faces and gold grounds scattered with delicate plant ornament.",
+  "cues": [
+   "enamel-soft muted colour",
+   "sweet inward faces",
+   "gold ground with punchwork",
+   "slender courtly figures",
+   "delicate lily and violet",
+   "shallow devotional space"
+  ],
+  "refs": [
+   "Stefan Lochner, Madonna of the Rose Bower (c.1440)",
+   "Master of the Saint Bartholomew Altarpiece (c.1500)",
+   "Stefan Lochner, Altarpiece of the Patron Saints of Cologne (c.1440)"
+  ],
+  "prompt": "cologne school painting, enamel soft colour, sweet inward face, gold punched ground, slender courtly figures, delicate lily, shallow devotional space",
+  "img_q": "Stefan Lochner Madonna of the Rose Bower",
+  "wiki": "Cologne school",
+  "related": [],
+  "tags": [
+   "gothic",
+   "german",
+   "devotional"
+  ]
+ },
+ {
+  "id": "a1_plateresque",
+  "en": "Plateresque",
+  "zh": "银匠式风格",
+  "aliases": [
+   "Estilo plateresco"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Renaissance and Mannerism",
+  "sub": "Spanish ornamental renaissance",
+  "era": "c.1500-1560",
+  "origin": "Spain",
+  "def_zh": "西班牙文艺复兴早期建筑装饰风格，把繁复的银器般浮雕铺满立面，混合哥特、文艺复兴与伊斯兰母题。",
+  "def_en": "Early Spanish Renaissance architectural ornament covering façades with intricate silversmith-like relief, mixing Gothic, Renaissance and Islamic motifs.",
+  "cues": [
+   "dense silver-filigree relief",
+   "elaborate carved portal",
+   "mixture of Gothic and Renaissance motifs",
+   "heraldic shield ornament",
+   "fine plateresque stucco texture",
+   "golden sandstone façade"
+  ],
+  "refs": [
+   "University of Salamanca façade (c.1530)",
+   "Casa de las Conchas, Salamanca (1500)",
+   "Capilla Real, Granada (1521)"
+  ],
+  "prompt": "plateresque facade, dense silver filigree relief, carved portal, gothic renaissance hybrid, heraldic shield, golden sandstone, spanish ornament",
+  "img_q": "University of Salamanca facade",
+  "wiki": "Plateresque",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "spanish",
+   "ornament"
+  ]
+ },
+ {
+  "id": "a1_manueline",
+  "en": "Manueline",
+  "zh": "曼努埃尔式",
+  "aliases": [
+   "Estilo manuelino"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Renaissance and Mannerism",
+  "sub": "Portuguese late Gothic",
+  "era": "c.1490-1520",
+  "origin": "Portugal",
+  "def_zh": "葡萄牙晚哥特的豪华风格，以航海绳索、浑天仪、珊瑚与海浪纹缠绕石柱，纪念大航海时代的帝国财富。",
+  "def_en": "Sumptuous Portuguese late Gothic that winds maritime rope, armillary sphere, coral and wave motifs around stone columns, commemorating imperial wealth of the Age of Discovery.",
+  "cues": [
+   "rope and cable moulding",
+   "armillary sphere and cross",
+   "coral and seaweed carving",
+   "twisted naturalistic column",
+   "rich limestone texture",
+   "nautical imperial symbolism"
+  ],
+  "refs": [
+   "Jerónimos Monastery, Lisbon (c.1502)",
+   "Belém Tower, Lisbon (1519)",
+   "Window of the Convent of Christ, Tomar (c.1510)"
+  ],
+  "prompt": "manueline architecture, rope cable moulding, armillary sphere, coral seaweed carving, twisted column, limestone, portuguese age of discovery ornament",
+  "img_q": "Jerónimos Monastery Lisbon Manueline",
+  "wiki": "Manueline",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "portuguese",
+   "ornament"
+  ]
+ },
+ {
+  "id": "a1_cretan_school",
+  "en": "Cretan School",
+  "zh": "克里特画派",
+  "aliases": [
+   "Cretan Renaissance",
+   "Scuola cretese"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Renaissance and Mannerism",
+  "sub": "Post-Byzantine icon painting",
+  "era": "c.1450-1700",
+  "origin": "Crete (Venetian ruled)",
+  "def_zh": "威尼斯统治下的克里特岛圣像画派，把拜占庭金色庄严与意大利文艺复兴的透视、解剖和油彩技法结合，供应整个东正教世界。",
+  "def_en": "Icon-painting school of Venetian-ruled Crete, combining Byzantine gold solemnity with Italian Renaissance perspective, anatomy and oil technique for the whole Orthodox world.",
+  "cues": [
+   "gold ground with Italianate modelling",
+   "hybrid Byzantine-Latin space",
+   "fine gold hatching on robes",
+   "El Greco-style elongation in late phase",
+   "egg tempera and oil on panel",
+   "intense blue and crimson"
+  ],
+  "refs": [
+   "Doménikos Theotokopoulos (El Greco), Dormition of the Virgin (1567)",
+   "Michael Damaskinos, Adoration of the Magi (c.1580)",
+   "Georgios Klontzas, Last Judgment (c.1580)"
+  ],
+  "prompt": "cretan school icon, gold ground, italianate modelling, byzantine latin hybrid space, gold hatching robes, egg tempera, intense blue crimson, post byzantine",
+  "img_q": "El Greco Dormition of the Virgin",
+  "wiki": "Cretan School",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "orthodox",
+   "icon"
+  ]
+ },
+ {
+  "id": "a1_ferrarese_school",
+  "en": "Ferrarese School",
+  "zh": "费拉拉画派",
+  "aliases": [
+   "Scuola ferrarese"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Renaissance and Mannerism",
+  "sub": "Northern Italian court painting",
+  "era": "c.1450-1600",
+  "origin": "Ferrara",
+  "def_zh": "埃斯特家族治下的费拉拉画派，以冷峻清晰的线条、宝石般色彩和密集的宫廷叙事细节著称，兼具国际哥特的余韵。",
+  "def_en": "Painting school of Este-ruled Ferrara, known for cool precise line, jewel-like colour and densely packed courtly narrative detail with a lingering International Gothic flavour.",
+  "cues": [
+   "cool crystalline contour",
+   "jewel-like enamel colour",
+   "dense courtly narrative",
+   "fantastical landscape background",
+   "sharp metallic detail",
+   "elongated elegant figures"
+  ],
+  "refs": [
+   "Cosmè Tura, Allegory of September (c.1470)",
+   "Francesco del Cossa, Palazzo Schifanoia frescoes (c.1470)",
+   "Dosso Dossi, Jupiter Painting Butterflies (c.1534)"
+  ],
+  "prompt": "ferrarese painting, cool crystalline contour, jewel enamel colour, dense courtly narrative, fantastical landscape, sharp metallic detail, northern italian renaissance",
+  "img_q": "Cossa Palazzo Schifanoia fresco",
+  "wiki": "Ferrarese School",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "italian",
+   "court"
+  ]
+ },
+ {
+  "id": "a1_paduan_school",
+  "en": "Paduan School",
+  "zh": "帕多瓦画派",
+  "aliases": [
+   "Scuola padovana"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Renaissance and Mannerism",
+  "sub": "North Italian antiquarian painting",
+  "era": "c.1440-1550",
+  "origin": "Padua",
+  "def_zh": "帕多瓦的绘画传统，以考古式的古代遗迹、强烈的线性透视和雕塑般坚硬的人体著称，受多纳泰罗与曼特尼亚影响。",
+  "def_en": "Painting tradition of Padua, known for archaeological antique ruins, forceful linear perspective and hard sculptural anatomy under the influence of Donatello and Mantegna.",
+  "cues": [
+   "steep archaeological perspective",
+   "hard sculptural anatomy",
+   "antique ruin and inscription",
+   "sharp metallic drapery",
+   "cool stone grey and ochre",
+   "low viewpoint monumentality"
+  ],
+  "refs": [
+   "Andrea Mantegna, Camera degli Sposi (1474)",
+   "Andrea Mantegna, Lamentation of Christ (c.1480)",
+   "Andrea Mantegna, Saint Sebastian (c.1480)"
+  ],
+  "prompt": "paduan renaissance painting, steep archaeological perspective, hard sculptural anatomy, antique ruin, sharp metallic drapery, stone grey ochre, low viewpoint",
+  "img_q": "Mantegna Camera degli Sposi",
+  "wiki": "Paduan School",
+  "related": [],
+  "tags": [
+   "renaissance",
+   "italian",
+   "antique"
+  ]
+ }
+]

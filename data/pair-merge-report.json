@@ -1,0 +1,43 @@
+{
+  "before": 1833,
+  "after": 1827,
+  "log": [
+    {
+      "keepEn": "Aboriginal Dot Painting",
+      "dropEn": "Aboriginal Australian Dot Painting",
+      "status": "merged"
+    },
+    {
+      "keepEn": "X-Ray Style",
+      "dropEn": "Aboriginal X-Ray Style",
+      "status": "merged"
+    },
+    {
+      "keepEn": "Sepik Art",
+      "dropEn": "Sepik River Art",
+      "status": "merged"
+    },
+    {
+      "keepEn": "Tapa Cloth",
+      "dropEn": "Tapa Cloth (Ngatu)",
+      "status": "merged"
+    },
+    {
+      "keepEn": "Perpendicular Gothic",
+      "dropEn": "English Perpendicular Gothic",
+      "status": "merged"
+    },
+    {
+      "keepEn": "AI-generated Photography",
+      "dropEn": "AI photography",
+      "status": "merged"
+    },
+    {
+      "keepEn": "Y2K Chrome",
+      "dropEn": "Chrome Y2K",
+      "status": "missing",
+      "keep": false,
+      "drop": true
+    }
+  ]
+}

@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "a2c_indonesian_batik",
+  "en": "Indonesian Batik",
+  "zh": "印尼蜡染",
+  "aliases": [
+   "Batik",
+   "Batik tulis"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Resist-dyed textile",
+  "era": "medieval-present",
+  "origin": "Java, Indonesia",
+  "def_zh": "用蜡在棉布上描绘纹样后染色、再煮去蜡的防染工艺；爪哇宫廷与民间形成 parang、kawung 等几何与花鸟母题，蜡裂产生的细纹是其签名。",
+  "def_en": "Wax-resist dyeing on cotton: draw motifs in hot wax, dye, then boil the wax away; Javanese courts and villages developed parang, kawung and floral repertoires, with wax crackle as the signature.",
+  "cues": [
+   "wax-resist crackle lines",
+   "repeating parang and kawung motifs",
+   "indigo with soga brown",
+   "dense border bands",
+   "hand-drawn or copper-stamped repeat"
+  ],
+  "refs": [
+   "Javanese court batik, Yogyakarta (19th c.)",
+   "Parang rusak motif, Surakarta"
+  ],
+  "prompt": "indonesian batik textile, wax-resist crackle, repeating parang motifs, indigo and soga brown, dense border bands, hand-drawn repeat",
+  "img_q": "Indonesian batik textile",
+  "wiki": "Batik",
+  "related": [
+   "songket",
+   "ikat_indonesia"
+  ],
+  "tags": [
+   "southeast-asia",
+   "textile",
+   "resist-dye"
+  ]
+ },
+ {
+  "id": "a2c_wayang_kulit",
+  "en": "Wayang Kulit",
+  "zh": "爪哇皮影",
+  "aliases": [
+   "Wayang purwa"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Shadow puppet theatre",
+  "era": "c.10th century-present",
+  "origin": "Java and Bali, Indonesia",
+  "def_zh": "用透雕彩绘的水牛皮偶在灯前投影表演的爪哇/巴厘影戏；人物以极细的刀刻镂空、侧面造型与修长比例区分性格。",
+  "def_en": "Javanese and Balinese shadow theatre using intricately pierced and painted water-buffalo hide puppets projected on a lamp-lit screen; character is coded by fine cut-out filigree, strict profile and elongated proportions.",
+  "cues": [
+   "pierced hide filigree",
+   "strict profile silhouette",
+   "elongated tapering limbs",
+   "red, gold and black painting",
+   "articulated joints",
+   "screen-edge shadow"
+  ],
+  "refs": [
+   "Wayang kulit purwa set, Central Java (19th c.)",
+   "Bali shadow puppet performance"
+  ],
+  "prompt": "wayang kulit shadow puppet, pierced hide filigree, profile silhouette, elongated limbs, red gold black painting, lamp-lit screen",
+  "img_q": "Wayang kulit puppet",
+  "wiki": "Wayang kulit",
+  "related": [
+   "indonesian_batik",
+   "khmer_bas_relief"
+  ],
+  "tags": [
+   "southeast-asia",
+   "puppetry",
+   "shadow"
+  ]
+ },
+ {
+  "id": "a2c_thai_ramakien_mural",
+  "en": "Thai Ramakien Mural",
+  "zh": "泰国《拉玛坚》壁画",
+  "aliases": [
+   "Ramakien mural painting"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Temple mural",
+  "era": "late 18th century-present",
+  "origin": "Thailand",
+  "def_zh": "曼谷王朝寺庙回廊中描绘《拉玛坚》史诗的连续壁画；以金箔、朱红与青绿分段构图，人物侧身、火焰状冠饰与密集装饰填满画面。",
+  "def_en": "Continuous temple-gallery murals narrating the Ramakien epic in Bangkok-period style: gold leaf, vermilion and blue-green registers, profile figures with flame finials, and ornamental density filling the field.",
+  "cues": [
+   "gold leaf ground",
+   "vermilion and blue-green registers",
+   "flame-shaped crowns",
+   "profile figures in rows",
+   "continuous narrative bands",
+   "ornate vegetation fill"
+  ],
+  "refs": [
+   "Wat Phra Kaew Ramakien murals, Bangkok (1780s-1830s)",
+   "Emerald Buddha Temple gallery"
+  ],
+  "prompt": "thai temple mural, ramakien epic, gold leaf, vermilion and blue-green registers, flame crowns, ornamental density",
+  "img_q": "Ramakien mural Wat Phra Kaew",
+  "wiki": "Ramakien",
+  "related": [
+   "burmese_nat_painting",
+   "khmer_bas_relief"
+  ],
+  "tags": [
+   "southeast-asia",
+   "mural",
+   "temple"
+  ]
+ },
+ {
+  "id": "a2c_burmese_lacquerware",
+  "en": "Burmese Lacquerware",
+  "zh": "缅甸漆器",
+  "aliases": [
+   "Bagan lacquer",
+   "Yun-de"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Lacquer craft",
+  "era": "11th century-present",
+  "origin": "Bagan, Myanmar",
+  "def_zh": "以竹篾或木胎反复涂刷掸族漆液、阴干后刻划填彩的缅甸工艺；朱红底上的细密刻线（yun-de）与金箔贴饰是其标志。",
+  "def_en": "Burmese craft of coating bamboo or wood with successive thitsi lacquer layers, then incising fine lines and filling them with colour; dense yun-de engraving on vermilion and gold leaf are its signatures.",
+  "cues": [
+   "vermilion lacquer ground",
+   "incised yun-de linework",
+   "gold leaf hatching",
+   "fine green and yellow fill",
+   "rounded vessel silhouettes",
+   "glossy layered surface"
+  ],
+  "refs": [
+   "Bagan lacquer box (19th c.)",
+   "Yun-de betel box, Mandalay"
+  ],
+  "prompt": "burmese lacquerware, vermilion ground, incised yun-de linework, gold leaf hatching, glossy layered surface",
+  "img_q": "Burmese lacquerware",
+  "wiki": "Burmese lacquerware",
+  "related": [
+   "thai_ramakien_mural",
+   "khmer_bas_relief"
+  ],
+  "tags": [
+   "southeast-asia",
+   "lacquer",
+   "craft"
+  ]
+ },
+ {
+  "id": "a2c_khmer_bas_relief",
+  "en": "Khmer Bas-Relief",
+  "zh": "高棉浅浮雕",
+  "aliases": [
+   "Angkor relief"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Temple relief",
+  "era": "9th-15th century",
+  "origin": "Angkor, Cambodia",
+  "def_zh": "吴哥时期砂岩庙墙上的浅浮雕，以连续横带叙述神话与宫廷生活；人物侧身、重叠排列、衣褶与头饰线刻精细。",
+  "def_en": "Angkorian sandstone bas-relief on temple galleries, narrating myth and court life in continuous registers: figures in profile, overlapping ranks, finely incised drapery and headdress.",
+  "cues": [
+   "sandstone register bands",
+   "profile figures in overlapping rows",
+   "incised drapery folds",
+   "tiered crowns",
+   "shallow uniform relief",
+   "lichen-mottled grey"
+  ],
+  "refs": [
+   "Bayon bas-reliefs, Angkor (late 12th c.)",
+   "Angkor Wat Churning of the Ocean gallery"
+  ],
+  "prompt": "khmer bas-relief, sandstone temple wall, profile figures in rows, incised drapery, shallow relief, grey lichen",
+  "img_q": "Angkor Wat bas-relief",
+  "wiki": "Khmer sculpture",
+  "related": [
+   "burmese_lacquerware",
+   "wayang_kulit"
+  ],
+  "tags": [
+   "southeast-asia",
+   "relief",
+   "angkor"
+  ]
+ },
+ {
+  "id": "a2c_vietnamese_silk_painting",
+  "en": "Vietnamese Silk Painting",
+  "zh": "越南绢画",
+  "aliases": [
+   "Tranh lua"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Silk painting",
+  "era": "1930s-present",
+  "origin": "Hanoi, Vietnam",
+  "def_zh": "在绢上以水墨与矿物颜料层层渲染的越南绘画，1930年代印度支那美术学校将其现代化；以柔雾般的色层、留白与朦胧轮廓见长。",
+  "def_en": "Vietnamese painting on silk with ink and mineral colour washed in layers, modernised at the Indochina School of Fine Arts in the 1930s; known for misty washes, reserved white and soft edges.",
+  "cues": [
+   "misty layered washes",
+   "soft undefined edges",
+   "reserved white silk",
+   "muted earth and rose palette",
+   "delicate ink line",
+   "translucent luminosity"
+  ],
+  "refs": [
+   "Nguyen Phan Chanh - Playing O An Quan (1931)",
+   "To Ngoc Van - silk portraits (1940s)"
+  ],
+  "prompt": "vietnamese silk painting, misty layered washes, soft edges, reserved white silk, muted earth palette, delicate ink line",
+  "img_q": "Vietnamese silk painting",
+  "wiki": "Vietnamese art",
+  "related": [
+   "chinese_ink_wash",
+   "thai_ramakien_mural"
+  ],
+  "tags": [
+   "southeast-asia",
+   "silk",
+   "painting"
+  ]
+ },
+ {
+  "id": "a2c_hmong_story_cloth",
+  "en": "Hmong Story Cloth",
+  "zh": "苗族故事布",
+  "aliases": [
+   "Paj ntaub",
+   "Hmong embroidery"
+  ],
+  "domain": "craft",
+  "kind": "tradition",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Embroidery narrative",
+  "era": "1970s-present",
+  "origin": "Laos / Vietnam / Hmong diaspora",
+  "def_zh": "苗族女性以贴布绣与十字绣在布面上记录迁徙、战争与日常生活的叙事织物，1970年代难民营中发展为面向外部的「故事布」。",
+  "def_en": "Narrative textile made by Hmong women using appliqué and cross-stitch to record migration, war and daily life, developed into the outward-facing story cloth in 1970s refugee camps.",
+  "cues": [
+   "appliqué figures in rows",
+   "dense cross-stitch fill",
+   "bright synthetic colour",
+   "bordered narrative bands",
+   "stick-figure processions",
+   "textile grid ground"
+  ],
+  "refs": [
+   "Hmong story cloth, Ban Vinai camp (1980s)",
+   "Paj ntaub flower cloth"
+  ],
+  "prompt": "hmong story cloth, applique figures in rows, dense cross-stitch, bright colour, bordered narrative bands, textile grid",
+  "img_q": "Hmong story cloth embroidery",
+  "wiki": "Hmong textile art",
+  "related": [
+   "hmong_batik",
+   "mola"
+  ],
+  "tags": [
+   "southeast-asia",
+   "textile",
+   "narrative"
+  ]
+ },
+ {
+  "id": "a2c_malay_songket",
+  "en": "Malay Songket",
+  "zh": "马来宋吉锦",
+  "aliases": [
+   "Songket",
+   "Songket Melayu"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Supplementary weft brocade",
+  "era": "14th century-present",
+  "origin": "Malaysia / Sumatra",
+  "def_zh": "以金银线在丝绸或棉布上织出浮纹的马来织锦，纹样多为几何、花卉与星形，金线在深底上闪烁。",
+  "def_en": "Malay brocade weaving supplementary metallic weft into silk or cotton; motifs are geometric, floral and star-shaped, with gold thread glinting against dark grounds.",
+  "cues": [
+   "supplementary gold weft",
+   "floating brocade motifs",
+   "diamond and star repeats",
+   "deep maroon or black ground",
+   "metallic sheen",
+   "serrated motif edges"
+  ],
+  "refs": [
+   "Terengganu songket (19th c.)",
+   "Palembang songket sarong"
+  ],
+  "prompt": "malay songket brocade, supplementary gold weft, floating motifs, diamond repeats, deep maroon ground, metallic sheen",
+  "img_q": "Songket textile",
+  "wiki": "Songket",
+  "related": [
+   "indonesian_batik",
+   "turkmen_carpet"
+  ],
+  "tags": [
+   "southeast-asia",
+   "textile",
+   "brocade"
+  ]
+ },
+ {
+  "id": "a2c_sumba_ikat",
+  "en": "Sumba Ikat",
+  "zh": "松巴伊卡特",
+  "aliases": [
+   "Ikat Sumba",
+   "Hinggi"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Warp ikat",
+  "era": "18th century-present",
+  "origin": "Sumba, Indonesia",
+  "def_zh": "松巴岛以经线扎染再织造的 ikat 织物，hinggi 披肩以蓝靛、朱红与象牙白构成对称的动物、头骨与贵族纹样。",
+  "def_en": "Sumbanese warp ikat: bind and dye the warp before weaving; hinggi cloths build symmetrical animal, skull and aristocratic motifs in indigo, morinda red and ivory.",
+  "cues": [
+   "warp ikat feathered edges",
+   "symmetrical animal motifs",
+   "indigo and morinda red",
+   "ivory ground bands",
+   "skull and deer figures",
+   "handspun uneven texture"
+  ],
+  "refs": [
+   "Sumba hinggi (19th c.)",
+   "Lau hara royal cloth"
+  ],
+  "prompt": "sumba ikat textile, warp ikat feathered edges, symmetrical animal motifs, indigo morinda red, ivory bands, handspun texture",
+  "img_q": "Sumba ikat cloth",
+  "wiki": "Ikat",
+  "related": [
+   "indonesian_batik",
+   "malay_songket"
+  ],
+  "tags": [
+   "southeast-asia",
+   "textile",
+   "ikat"
+  ]
+ },
+ {
+  "id": "a2c_toraja_tau_tau",
+  "en": "Toraja Tau-Tau",
+  "zh": "托拉查塔乌塔乌",
+  "aliases": [
+   "Tau-tau effigy"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Funerary effigy",
+  "era": "19th century-present",
+  "origin": "Sulawesi, Indonesia",
+  "def_zh": "托拉查人为逝者制作的木雕立像，安置在崖壁壁龛中；正面直立、双手下垂、身着彩绘衣物，凝视前方。",
+  "def_en": "Torajan wooden effigies of the dead placed in cliff niches: frontal, upright, arms hanging, dressed in painted garments, staring outward.",
+  "cues": [
+   "frontal upright stance",
+   "carved wooden face",
+   "painted garment panels",
+   "cliff niche setting",
+   "rigid symmetrical pose",
+   "weathered wood grain"
+  ],
+  "refs": [
+   "Tau-tau, Lemo cliff burial site, Tana Toraja",
+   "Sangalla burial effigies"
+  ],
+  "prompt": "toraja tau-tau effigy, frontal wooden figure, painted garment, cliff niche, rigid symmetry, weathered wood",
+  "img_q": "Tau-tau Toraja effigy",
+  "wiki": "Toraja",
+  "related": [
+   "ife_art",
+   "ifugao_bulul"
+  ],
+  "tags": [
+   "southeast-asia",
+   "sculpture",
+   "funerary"
+  ]
+ },
+ {
+  "id": "a2c_ifugao_bulul",
+  "en": "Ifugao Bulul",
+  "zh": "伊富高布卢尔",
+  "aliases": [
+   "Bulul",
+   "Rice guardian figure"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Ancestral carving",
+  "era": "pre-colonial-present",
+  "origin": "Cordillera, Philippines",
+  "def_zh": "伊富高人的稻米守护神木雕，造型极度简化：蹲坐或站立、双臂抱膝、面部仅以刻线示意，包浆深褐。",
+  "def_en": "Ifugao rice-guardian figures carved in highly reduced form: squatting or standing, arms folded to the knees, faces indicated by incised lines, with dark patina.",
+  "cues": [
+   "reduced anatomical form",
+   "arms folded to knees",
+   "incised facial lines",
+   "dark oiled patina",
+   "rough adze facets",
+   "squat proportions"
+  ],
+  "refs": [
+   "Bulul, Ifugao (19th c.)",
+   "Rice granary guardian pair"
+  ],
+  "prompt": "ifugao bulul figure, reduced form, arms folded to knees, incised face, dark patina, rough adze facets",
+  "img_q": "Bulul Ifugao rice figure",
+  "wiki": "Bulul",
+  "related": [
+   "toraja_tau_tau",
+   "asmat_art"
+  ],
+  "tags": [
+   "southeast-asia",
+   "sculpture",
+   "ancestral"
+  ]
+ },
+ {
+  "id": "a2c_filipino_jeepney_art",
+  "en": "Filipino Jeepney Art",
+  "zh": "菲律宾吉普尼彩绘",
+  "aliases": [
+   "Jeepney art",
+   "Manila jeepney"
+  ],
+  "domain": "aesthetic",
+  "kind": "aesthetic",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Vehicle folk art",
+  "era": "1945-present",
+  "origin": "Philippines",
+  "def_zh": "由二战美军吉普车改装的小型巴士，车身以高饱和漆绘、镀铬装饰、手绘标语与层层堆叠的图案覆盖，是马尼拉街头最密集的视觉表面。",
+  "def_en": "Converted WWII jeeps used as minibuses, their bodies covered in saturated enamel painting, chrome ornament, hand-lettered slogans and densely layered motifs — Manila's densest visual surface.",
+  "cues": [
+   "saturated enamel panels",
+   "chrome horses and hood ornaments",
+   "hand-lettered slogans",
+   "layered airbrushed motifs",
+   "mirrored chrome strips",
+   "crowded symmetrical layout"
+  ],
+  "refs": [
+   "Manila jeepney, Quiapo route (1970s-2000s)",
+   "Sarao Motors jeepney body"
+  ],
+  "prompt": "filipino jeepney, saturated enamel painting, chrome ornament, hand-lettered slogans, layered airbrush motifs, crowded symmetry",
+  "img_q": "Jeepney Philippines",
+  "wiki": "Jeepney",
+  "related": [
+   "filipino_jeepney_art",
+   "thai_tuk_tuk_art"
+  ],
+  "tags": [
+   "southeast-asia",
+   "vernacular",
+   "vehicle"
+  ]
+ },
+ {
+  "id": "a2c_thai_bencharong",
+  "en": "Thai Bencharong",
+  "zh": "泰国班彩陶",
+  "aliases": [
+   "Bencharong",
+   "Benjarong"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Enamelled porcelain",
+  "era": "18th-19th century",
+  "origin": "Thailand (Chinese-made)",
+  "def_zh": "暹罗宫廷向景德镇订制的五彩瓷，在瓷胎上以红、绿、黄、蓝、紫五色描绘泰式神像与花饰，口沿与足部常描金。",
+  "def_en": "Siam's court-commissioned polychrome porcelain, painted at Jingdezhen with Thai deities and floral motifs in five enamel colours, often gilt at rim and foot.",
+  "cues": [
+   "five enamel colours",
+   "Thai thepanom figures",
+   "gilt rim and foot",
+   "dense floral scroll",
+   "small covered bowls",
+   "symmetrical banding"
+  ],
+  "refs": [
+   "Bencharong covered bowl (19th c.)",
+   "Rama V bencharong service"
+  ],
+  "prompt": "bencharong porcelain, five enamel colours, thai deity figures, gilt rim, dense floral scroll, symmetrical banding",
+  "img_q": "Bencharong porcelain",
+  "wiki": "Bencharong ware",
+  "related": [
+   "iznik_ware",
+   "chinese_porcelain"
+  ],
+  "tags": [
+   "southeast-asia",
+   "ceramic",
+   "court"
+  ]
+ },
+ {
+  "id": "a2c_lao_silk_weaving",
+  "en": "Lao Silk Weaving",
+  "zh": "老挝丝绸织造",
+  "aliases": [
+   "Lao sinh",
+   "Mudmee"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Lao weaving",
+  "era": "pre-colonial-present",
+  "origin": "Laos",
+  "def_zh": "老挝以手摇织机织造的丝绸，sinh 筒裙的裙摆与 mudmee（扎染经线）纹样多为菱形、象鼻与神话动物，色调偏深而含蓄。",
+  "def_en": "Lao handloom silk: sinh skirt hems and mudmee resist-dyed warps carry diamond, elephant and mythic-animal motifs in deep, restrained colour.",
+  "cues": [
+   "mudmee resist warp",
+   "diamond and hook motifs",
+   "deep indigo and burgundy",
+   "fine silk sheen",
+   "narrow hem bands",
+   "mythic animal figures"
+  ],
+  "refs": [
+   "Lao sinh with mudmee hem (20th c.)",
+   "Luang Prabang court textile"
+  ],
+  "prompt": "lao silk textile, mudmee resist warp, diamond hook motifs, deep indigo burgundy, fine sheen, narrow hem bands",
+  "img_q": "Lao silk weaving",
+  "wiki": "Lao silk",
+  "related": [
+   "thai_bencharong",
+   "malay_songket"
+  ],
+  "tags": [
+   "southeast-asia",
+   "textile",
+   "silk"
+  ]
+ },
+ {
+  "id": "a2c_vietnamese_propaganda_poster",
+  "en": "Vietnamese Propaganda Poster",
+  "zh": "越南宣传画",
+  "aliases": [
+   "Tranh co dong",
+   "Vietnamese poster"
+  ],
+  "domain": "design",
+  "kind": "format",
+  "category": "Southeast Asian visual traditions",
+  "sub": "State poster",
+  "era": "1945-1990",
+  "origin": "Vietnam",
+  "def_zh": "越南民主共和国时期的手绘石版宣传画，以粗黑轮廓、平涂三至四色、英雄农民与士兵形象和斜向构图传递生产与战争动员。",
+  "def_en": "Hand-drawn lithographic posters of the Democratic Republic of Vietnam: heavy black contours, three or four flat colours, heroic peasant and soldier figures, diagonal composition.",
+  "cues": [
+   "heavy black contour",
+   "flat three-colour printing",
+   "heroic worker-soldier figures",
+   "diagonal heroic pose",
+   "stencil lettering",
+   "red and teal palette"
+  ],
+  "refs": [
+   "Vietnamese resistance poster (1960s)",
+   "Hanoi propaganda poster collection"
+  ],
+  "prompt": "vietnamese propaganda poster, heavy black contour, flat colours, heroic figures, diagonal composition, stencil lettering",
+  "img_q": "Vietnamese propaganda poster",
+  "wiki": "Propaganda in Vietnam",
+  "related": [
+   "soviet_constructivist_poster",
+   "chinese_propaganda_poster"
+  ],
+  "tags": [
+   "southeast-asia",
+   "poster",
+   "propaganda"
+  ]
+ },
+ {
+  "id": "a2c_burmese_nat_painting",
+  "en": "Burmese Nat Painting",
+  "zh": "缅甸纳特神像画",
+  "aliases": [
+   "Nat painting"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Devotional painting",
+  "era": "18th-20th century",
+  "origin": "Myanmar",
+  "def_zh": "描绘缅甸纳特（精灵）神系的挂轴或纸本画，神像正面端坐、金面朱衣、周围以宝座与侍从填满，常成套排列。",
+  "def_en": "Devotional paintings of the Burmese nat spirit pantheon: frontal enthroned figures with gilded faces and vermilion robes, surrounded by thrones and attendants, usually in sets.",
+  "cues": [
+   "frontal enthroned figures",
+   "gilded faces",
+   "vermilion robes",
+   "ornate throne back",
+   "attendant pairs",
+   "flat decorative ground"
+  ],
+  "refs": [
+   "Nat painting set (19th c.)",
+   "Mandalay nat shrine paintings"
+  ],
+  "prompt": "burmese nat painting, frontal enthroned figure, gilded face, vermilion robe, ornate throne, flat decorative ground",
+  "img_q": "Nat painting Burma",
+  "wiki": "Nat (spirit)",
+  "related": [
+   "thai_ramakien_mural",
+   "burmese_lacquerware"
+  ],
+  "tags": [
+   "southeast-asia",
+   "painting",
+   "devotional"
+  ]
+ },
+ {
+  "id": "a2c_khmer_sbek_thom",
+  "en": "Khmer Sbek Thom",
+  "zh": "高棉大皮影",
+  "aliases": [
+   "Sbek thom",
+   "Khmer shadow theatre"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Shadow theatre",
+  "era": "pre-Angkorian-present",
+  "origin": "Cambodia",
+  "def_zh": "柬埔寨以整张牛皮雕刻、彩绘的大型影偶，非关节可动，由舞者在幕前操纵；纹样沿用吴哥浮雕的火焰与卷草母题。",
+  "def_en": "Cambodian large shadow figures cut from a single hide and painted, non-articulated and danced in front of the screen; motifs continue Angkorian flame and scroll repertoires.",
+  "cues": [
+   "single hide panel",
+   "cut-out flame scrollwork",
+   "painted red and gold",
+   "large fixed silhouette",
+   "danced in front of screen",
+   "angkorian ornament"
+  ],
+  "refs": [
+   "Sbek thom Reamker figure (20th c.)",
+   "Wat Bo shadow puppet collection"
+  ],
+  "prompt": "khmer shadow puppet, single hide panel, cut-out flame scrollwork, red and gold, large fixed silhouette",
+  "img_q": "Sbek thom shadow puppet",
+  "wiki": "Sbek Thom",
+  "related": [
+   "wayang_kulit",
+   "khmer_bas_relief"
+  ],
+  "tags": [
+   "southeast-asia",
+   "puppetry",
+   "shadow"
+  ]
+ },
+ {
+  "id": "a2c_peranakan_tilework",
+  "en": "Peranakan Tilework",
+  "zh": "娘惹瓷砖",
+  "aliases": [
+   "Straits Chinese tile",
+   "Peranakan tile"
+  ],
+  "domain": "design",
+  "kind": "style",
+  "category": "Southeast Asian visual traditions",
+  "sub": "Architectural tile",
+  "era": "19th-20th century",
+  "origin": "Malacca / Penang / Singapore",
+  "def_zh": "海峡华人店屋与宅邸中铺设的进口彩色瓷砖，以花卉、凤凰与几何边框重复排列，粉绿、钴蓝与赭黄为常见组合。",
+  "def_en": "Imported encaustic tiles laid in Straits Chinese shophouses and villas: repeating floral, phoenix and geometric borders in pink-green, cobalt and ochre.",
+  "cues": [
+   "repeating floral medallion",
+   "phoenix and peony motifs",
+   "encaustic matte surface",
+   "dusty pink and green",
+   "geometric border band",
+   "grid repeat layout"
+  ],
+  "refs": [
+   "Peranakan shophouse tile, Penang (early 20th c.)",
+   "Straits Chinese porcelain tile panel"
+  ],
+  "prompt": "peranakan tilework, repeating floral medallion, phoenix peony, dusty pink green, geometric border, grid repeat",
+  "img_q": "Peranakan tile",
+  "wiki": "Peranakan culture",
+  "related": [
+   "moroccan_zellige",
+   "art_nouveau"
+  ],
+  "tags": [
+   "southeast-asia",
+   "tile",
+   "interior"
+  ]
+ },
+ {
+  "id": "a2c_kazakh_shyrdak",
+  "en": "Kazakh Shyrdak",
+  "zh": "哈萨克毡毯",
+  "aliases": [
+   "Shyrdak",
+   "Kazakh felt rug"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Central Asian visual traditions",
+  "sub": "Felt appliqué",
+  "era": "19th century-present",
+  "origin": "Kazakhstan / Kyrgyzstan",
+  "def_zh": "以染色毛毡剪出对称纹样、再拼接缝制的哈萨克地毯；纹样多为羊角（qoshqar muyiz）与菱形，边缘以白色滚边勾勒。",
+  "def_en": "Kazakh felt rug made by cutting symmetrical motifs from dyed felt and stitching them together; ram-horn and diamond forms outlined with white piping.",
+  "cues": [
+   "felt appliqué mosaic",
+   "ram-horn curl motifs",
+   "symmetrical dual ground",
+   "white piping outline",
+   "bright red and blue",
+   "soft matte surface"
+  ],
+  "refs": [
+   "Kazakh shyrdak (19th c.)",
+   "Almaty museum shyrdak collection"
+  ],
+  "prompt": "kazakh shyrdak felt rug, applique mosaic, ram-horn curls, symmetrical ground, white piping, bright red blue",
+  "img_q": "Kazakh shyrdak felt rug",
+  "wiki": "Shyrdak",
+  "related": [
+   "kyrgyz_ala_kiyiz",
+   "turkmen_carpet"
+  ],
+  "tags": [
+   "central-asia",
+   "felt",
+   "textile"
+  ]
+ },
+ {
+  "id": "a2c_turkmen_carpet",
+  "en": "Turkmen Carpet",
+  "zh": "土库曼地毯",
+  "aliases": [
+   "Turkmen rug",
+   "Gol carpet"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Central Asian visual traditions",
+  "sub": "Carpet weaving",
+  "era": "18th century-present",
+  "origin": "Turkmenistan / Iran borderlands",
+  "def_zh": "土库曼部落地毯以重复的 göl（部落徽记）为主要结构，深红底上以黑、白、蓝构成几何徽章，密密排列成行。",
+  "def_en": "Turkmen tribal carpets structured by repeating göl emblems: geometric medallions in black, white and blue packed in rows on a deep red field.",
+  "cues": [
+   "repeating göl medallions",
+   "deep madder red field",
+   "row-locked repeat",
+   "geometric stepped edges",
+   "black and ivory accents",
+   "dense knot texture"
+  ],
+  "refs": [
+   "Tekke carpet (19th c.)",
+   "Yomut göl main carpet"
+  ],
+  "prompt": "turkmen carpet, repeating gol medallions, deep madder red, stepped geometric edges, row repeat, dense knot",
+  "img_q": "Turkmen carpet",
+  "wiki": "Turkmen rug",
+  "related": [
+   "kazakh_shyrdak",
+   "persian_carpet"
+  ],
+  "tags": [
+   "central-asia",
+   "carpet",
+   "textile"
+  ]
+ },
+ {
+  "id": "a2c_kyrgyz_ala_kiyiz",
+  "en": "Kyrgyz Ala-Kiyiz",
+  "zh": "吉尔吉斯阿拉基伊兹",
+  "aliases": [
+   "Ala kiyiz",
+   "Kyrgyz felt"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Central Asian visual traditions",
+  "sub": "Felt mosaic",
+  "era": "19th century-present",
+  "origin": "Kyrgyzstan",
+  "def_zh": "吉尔吉斯以彩色羊毛压入湿毡形成的镶嵌式毡毯；纹样为对称的羊角、云纹与生命树，色彩对比强烈而边缘柔软。",
+  "def_en": "Kyrgyz felt made by pressing coloured wool into wet felt as a mosaic; symmetrical ram-horn, cloud and tree-of-life motifs with strong contrast and soft edges.",
+  "cues": [
+   "pressed wool mosaic",
+   "ram-horn symmetry",
+   "soft feathered edges",
+   "red blue and cream",
+   "tree-of-life center",
+   "large-scale repeat"
+  ],
+  "refs": [
+   "Ala-kiyiz shyrdak, Naryn (20th c.)",
+   "Kyrgyz felt wall hanging"
+  ],
+  "prompt": "kyrgyz ala-kiyiz felt, pressed wool mosaic, ram-horn symmetry, soft edges, red blue cream, tree of life",
+  "img_q": "Kyrgyz ala kiyiz felt",
+  "wiki": "Felt",
+  "related": [
+   "kazakh_shyrdak",
+   "turkmen_carpet"
+  ],
+  "tags": [
+   "central-asia",
+   "felt",
+   "textile"
+  ]
+ },
+ {
+  "id": "a2c_mongolian_thangka",
+  "en": "Mongolian Thangka",
+  "zh": "蒙古唐卡",
+  "aliases": [
+   "Mongol zurag"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "Central Asian visual traditions",
+  "sub": "Buddhist painting",
+  "era": "17th-20th century",
+  "origin": "Mongolia",
+  "def_zh": "蒙古佛教唐卡与 zurag 挂画，在棉布上以矿物颜料绘制密集神系，构图比藏中唐卡更平面、装饰更几何化，常见深蓝与朱红对比。",
+  "def_en": "Mongolian Buddhist thangka and zurag scroll painting on cotton: dense pantheons in mineral colour, flatter and more geometrically ornamental than central Tibetan thangka, with deep blue against vermilion.",
+  "cues": [
+   "flat mineral colour",
+   "dense deity pantheon",
+   "deep blue and vermilion",
+   "geometric ornament",
+   "gold outline",
+   "textile mount border"
+  ],
+  "refs": [
+   "Mongol zurag of Zanabazar (17th c.)",
+   "Mongolian thangka, Ulaanbaatar museum"
+  ],
+  "prompt": "mongolian thangka, flat mineral colour, dense pantheon, deep blue vermilion, gold outline, geometric ornament",
+  "img_q": "Mongolian thangka",
+  "wiki": "Mongolian art",
+  "related": [
+   "tibetan_thangka",
+   "thai_ramakien_mural"
+  ],
+  "tags": [
+   "central-asia",
+   "painting",
+   "buddhist"
+  ]
+ },
+ {
+  "id": "a2c_tajik_chakan",
+  "en": "Tajik Chakan",
+  "zh": "塔吉克恰坎刺绣",
+  "aliases": [
+   "Chakan embroidery",
+   "Tajik suzani"
+  ],
+  "domain": "craft",
+  "kind": "technique",
+  "category": "Central Asian visual traditions",
+  "sub": "Embroidery",
+  "era": "18th-20th century",
+  "origin": "Tajikistan",
+  "def_zh": "塔吉克女性的恰坎刺绣以红、白、黄丝线在棉布上绣出太阳、花卉与藤蔓，多用于头巾、衣裙与壁挂，构图围绕中心圆盘展开。",
+  "def_en": "Tajik chakan embroidery works sun, floral and vine motifs in red, white and yellow silk on cotton, used for headscarves, dresses and hangings, composed around a central disc.",
+  "cues": [
+   "central sun disc",
+   "curving vine scroll",
+   "red white yellow silk",
+   "dense satin stitch",
+   "symmetrical radial layout",
+   "cotton ground"
+  ],
+  "refs": [
+   "Tajik chakan headscarf (19th c.)",
+   "Kulob embroidery panel"
+  ],
+  "prompt": "tajik chakan embroidery, central sun disc, vine scroll, red white yellow silk, dense satin stitch, radial symmetry",
+  "img_q": "Tajik chakan embroidery",
+  "wiki": "Tajik art",
+  "related": [
+   "suzani",
+   "turkmen_carpet"
+  ],
+  "tags": [
+   "central-asia",
+   "embroidery",
+   "textile"
+  ]
+ },
+ {
+  "id": "a2c_jain_miniature",
+  "en": "Jain Miniature Painting",
+  "zh": "耆那教细密画",
+  "aliases": [
+   "Jain manuscript painting"
+  ],
+  "domain": "image",
+  "kind": "tradition",
+  "category": "South Asian visual traditions",
+  "sub": "Manuscript painting",
+  "era": "11th-19th century",
+  "origin": "Western India (Gujarat / Rajasthan)",
+  "def_zh": "耆那教经卷插图，以朱红与金色为主、人物侧脸大眼、身体僵直正面，常以数字标号与多场景同框叙述。",
+  "def_en": "Jain manuscript illustration dominated by vermilion and gold: large-eyed profile faces, rigid frontal bodies, numbered labels and multiple scenes sharing one field.",
+  "cues": [
+   "vermilion and gold ground",
+   "large elongated eyes",
+   "rigid frontal bodies",
+   "numbered scene labels",
+   "flat unmodelled colour",
+   "ornate border"
+  ],
+  "refs": [
+   "Kalpasutra manuscript, Patan (15th c.)",
+   "Jain Sangrahani Sutra painting"
+  ],
+  "prompt": "jain miniature painting, vermilion gold ground, elongated eyes, rigid frontal bodies, flat colour, ornate border",
+  "img_q": "Jain miniature",
+  "wiki": "Jain art",
+  "related": [
+   "mughal_miniature",
+   "rajput_painting"
+  ],
+  "tags": [
+   "south-asia",
+   "manuscript",
+   "painting"
+  ]
+ },
+ {
+  "id": "a2c_basholi_painting",
+  "en": "Basholi Painting",
+  "zh": "巴索利绘画",
+  "aliases": [
+   "Basohli miniature"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "South Asian visual traditions",
+  "sub": "Pahari miniature",
+  "era": "c.1660-1750",
+  "origin": "Basholi, Jammu hills",
+  "def_zh": "喜马拉雅山麓巴索利画派的早期帕哈里细密画，以炽烈的朱红底、团块状形体、夸张的大眼与镶嵌式构图著称。",
+  "def_en": "Early Pahari miniature from Basholi with blazing vermilion grounds, globular forms, exaggerated large eyes and jewel-like inset composition.",
+  "cues": [
+   "hot vermilion ground",
+   "globular modelling",
+   "exaggerated large eyes",
+   "jewel-like inset framing",
+   "flat beetle-wing green",
+   "heavy ornament"
+  ],
+  "refs": [
+   "Basholi Rasamanjari (c.1660-70)",
+   "Basholi Devi series"
+  ],
+  "prompt": "basholi miniature, hot vermilion ground, globular forms, large eyes, jewel inset framing, flat green",
+  "img_q": "Basholi painting",
+  "wiki": "Basohli painting",
+  "related": [
+   "pahari_painting",
+   "jain_miniature"
+  ],
+  "tags": [
+   "south-asia",
+   "miniature",
+   "pahari"
+  ]
+ }
+]

@@ -1,0 +1,2257 @@
+[
+  {
+    "id": "game_steampunk_game_art",
+    "en": "Steampunk game art",
+    "zh": "蒸汽朋克游戏美术",
+    "aliases": [
+      "steam punk",
+      "Victorian retrofuturism"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Victorian steam technology",
+    "era": "1990s-present",
+    "origin": "United Kingdom / United States",
+    "def_zh": "以维多利亚工业革命为想象基底的游戏美术：黄铜齿轮、铆接铁壳、蒸汽管与皮质护目镜构成机械世界，配色偏煤灰、铜绿与琥珀。",
+    "def_en": "Game art imagining a Victorian industrial future: brass gears, riveted iron shells, steam pipes and leather goggles build the machinery, in coal grey, verdigris and amber.",
+    "cues": [
+      "brass gear clusters",
+      "riveted iron plating",
+      "steam vent plumes",
+      "leather goggles and straps",
+      "sepia coal-smoke palette",
+      "clockwork dial faces"
+    ],
+    "refs": [
+      "Troika Games - Arcanum: Of Steamworks and Magick Obscura (2001)",
+      "Irrational Games - BioShock Infinite (2013)"
+    ],
+    "prompt": "steampunk game art, brass gears, riveted iron, steam vents, leather goggles, coal smoke haze, amber and verdigris palette",
+    "img_q": "steampunk video game environment",
+    "wiki": "Steampunk",
+    "related": [
+      "game_dieselpunk_game_art",
+      "game_retrofuturism"
+    ],
+    "tags": [
+      "retrofit",
+      "industrial",
+      "Victorian"
+    ]
+  },
+  {
+    "id": "game_dieselpunk_game_art",
+    "en": "Dieselpunk game art",
+    "zh": "柴油朋克游戏美术",
+    "aliases": [
+      "diesel punk",
+      "interwar retrofuturism"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Interwar diesel machinery",
+    "era": "2000s-present",
+    "origin": "United States / Poland / Germany",
+    "def_zh": "以两次大战之间的柴油机械、粗钢焊接与装饰艺术为基底的游戏美术：厚重装甲、铆钉、油污与灰绿军械色，比蒸汽朋克更工业化、更阴郁。",
+    "def_en": "Game art grounded in interwar diesel machinery, welded steel and art deco: heavy armour, rivets, oil grime and grey-green ordnance tones, more industrial and bleak than steampunk.",
+    "cues": [
+      "welded steel plates",
+      "thick rivet rows",
+      "oil-stained grey-green metal",
+      "angular deco cockpits",
+      "smokestack haze",
+      "canvas and leather webbing"
+    ],
+    "refs": [
+      "MachineGames - Wolfenstein: The New Order (2014)",
+      "King Art Games - Iron Harvest (2020)"
+    ],
+    "prompt": "dieselpunk game art, welded steel armour, rivet rows, oil grime, grey green military palette, interwar machinery, industrial haze",
+    "img_q": "dieselpunk game environment",
+    "wiki": "Dieselpunk",
+    "related": [
+      "game_steampunk_game_art",
+      "game_atompunk_game_art"
+    ],
+    "tags": [
+      "retrofit",
+      "industrial",
+      "war"
+    ]
+  },
+  {
+    "id": "game_cyberpunk_game_art",
+    "en": "Cyberpunk game art",
+    "zh": "赛博朋克游戏美术",
+    "aliases": [
+      "cyberpunk",
+      "high tech low life"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Corporate dystopia and cybernetics",
+    "era": "1980s-present",
+    "origin": "United States / Japan / Canada",
+    "def_zh": "以跨国企业统治、义体改造与城市密集垂直化为核心的游戏美术：霓虹广告、雨水街道、全息影像与廉价塑料电子并置，形成高科技低生活的层次。",
+    "def_en": "Game art of corporate rule, cybernetic bodies and vertically dense cities: neon advertising, rain-soaked streets, holograms and cheap plastic electronics coexist as high tech and low life.",
+    "cues": [
+      "vertical neon signage",
+      "rain-slick reflective asphalt",
+      "holographic advertisements",
+      "exposed cybernetic limbs",
+      "cluttered cable density",
+      "cyan magenta amber lighting"
+    ],
+    "refs": [
+      "Ion Storm - Deus Ex (2000)",
+      "CD Projekt Red - Cyberpunk 2077 (2020)"
+    ],
+    "prompt": "cyberpunk game art, vertical neon signs, rain slick street, holographic ads, cybernetic limbs, cable clutter, cyan magenta amber light",
+    "img_q": "cyberpunk video game city",
+    "wiki": "Cyberpunk",
+    "related": [
+      "game_neon_noir",
+      "game_biopunk_game_art"
+    ],
+    "tags": [
+      "dystopia",
+      "neon",
+      "urban"
+    ]
+  },
+  {
+    "id": "game_biopunk_game_art",
+    "en": "Biopunk game art",
+    "zh": "生物朋克游戏美术",
+    "aliases": [
+      "biopunk",
+      "organic tech"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Grown technology and body horror",
+    "era": "1990s-present",
+    "origin": "United States / Poland / Japan",
+    "def_zh": "以基因工程、寄生组织与活体建筑为核心的游戏美术：肉膜墙面、脉动血管、湿润黏液与骨骼支架取代金属机械，色彩偏内脏红、病态绿与乳白。",
+    "def_en": "Game art of genetic engineering, parasitic tissue and living architecture: membrane walls, pulsing veins, wet slime and bone scaffolds replace metal, in viscera red, sickly green and milk white.",
+    "cues": [
+      "fleshy membrane walls",
+      "pulsing vein networks",
+      "wet specular slime",
+      "bone rib supports",
+      "viscera red and bile green",
+      "asymmetric organic growth"
+    ],
+    "refs": [
+      "Irrational Games - BioShock (2007)",
+      "Ebb Software - Scorn (2022)"
+    ],
+    "prompt": "biopunk game art, fleshy walls, pulsing veins, wet slime, bone ribs, viscera red, bile green, organic body horror",
+    "img_q": "biopunk game environment",
+    "wiki": "Biopunk",
+    "related": [
+      "game_cyberpunk_game_art",
+      "game_surreal_game_art"
+    ],
+    "tags": [
+      "organic",
+      "horror",
+      "biotech"
+    ]
+  },
+  {
+    "id": "game_solarpunk_game_art",
+    "en": "Solarpunk game art",
+    "zh": "太阳朋克游戏美术",
+    "aliases": [
+      "solarpunk",
+      "green futurism"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Eco-technological optimism",
+    "era": "2010s-present",
+    "origin": "Brazil / United States / Europe",
+    "def_zh": "设想生态修复与清洁能源共存的乐观未来游戏美术：白色陶瓷与竹木结构、垂直花园、太阳能薄膜与明亮漫射光，拒绝锈蚀与霓虹的 dystopia 语法。",
+    "def_en": "Game art imagining an optimistic future where ecological repair and clean energy coexist: white ceramic and bamboo structures, vertical gardens, solar film and bright diffuse light, rejecting rust and neon dystopia.",
+    "cues": [
+      "white ceramic and bamboo structures",
+      "vertical hydroponic gardens",
+      "solar panel canopies",
+      "bright diffuse daylight",
+      "lush green and sky blue palette",
+      "rounded organic architecture"
+    ],
+    "refs": [
+      "Free Lives - Terra Nil (2023)",
+      "Related Designs - Anno 2070 eco faction (2011)"
+    ],
+    "prompt": "solarpunk game art, white ceramic towers, vertical gardens, solar canopies, lush greenery, bright diffuse daylight, eco futuristic city",
+    "img_q": "solarpunk green futuristic city",
+    "wiki": "Solarpunk",
+    "related": [
+      "game_afrofuturism",
+      "game_cozy_game_art"
+    ],
+    "tags": [
+      "eco",
+      "future",
+      "optimism"
+    ]
+  },
+  {
+    "id": "game_atompunk_game_art",
+    "en": "Atompunk game art",
+    "zh": "原子朋克游戏美术",
+    "aliases": [
+      "atompunk",
+      "atomic age retrofuturism"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "1950s atomic optimism",
+    "era": "1990s-present",
+    "origin": "United States",
+    "def_zh": "以1950年代原子能崇拜与太空竞赛为源泉的游戏美术：流线型镀铬、蘑菇状灯具、辐射标志、薄荷绿厨房与巨大圆顶，表面光洁却暗藏末日焦虑。",
+    "def_en": "Game art drawing on 1950s atomic optimism and the space race: streamlined chrome, mushroom lamps, radiation symbols, mint-green kitchens and giant domes, glossy surfaces hiding apocalyptic anxiety.",
+    "cues": [
+      "streamlined chrome trim",
+      "mint green appliances",
+      "mushroom and saucer shapes",
+      "radiation trefoil motifs",
+      "pastel beige and turquoise",
+      "bulbous ray-gun forms"
+    ],
+    "refs": [
+      "Bethesda Game Studios - Fallout 4 (2015)",
+      "Arkane Studios - Prey (2017)"
+    ],
+    "prompt": "atompunk game art, streamlined chrome, mint green appliances, mushroom lamps, radiation motifs, pastel turquoise, 1950s retrofuture",
+    "img_q": "atompunk retro future game",
+    "wiki": "Atompunk",
+    "related": [
+      "game_retrofuturism",
+      "game_cassette_futurism"
+    ],
+    "tags": [
+      "retrofit",
+      "1950s",
+      "atomic"
+    ]
+  },
+  {
+    "id": "game_cassette_futurism",
+    "en": "Cassette futurism",
+    "zh": "卡带未来主义",
+    "aliases": [
+      "cassette futuristic",
+      "analog futurism"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Analog-machine future",
+    "era": "2010s-present",
+    "origin": "United States / Germany / Japan",
+    "def_zh": "想象一个从未数字化的未来：CRT监视器、磁带机、厚塑料按键、点阵文字与工业灰面板构成界面，科技先进但记录介质停留在模拟时代。",
+    "def_en": "A future that never went digital: CRT monitors, cassette decks, thick plastic keys, dot-matrix text and industrial grey panels, advanced technology still recorded on analog media.",
+    "cues": [
+      "beige CRT monitors",
+      "chunky plastic buttons",
+      "dot-matrix green text",
+      "cassette and tape reels",
+      "ribbed cable trunks",
+      "industrial grey panels"
+    ],
+    "refs": [
+      "Creative Assembly - Alien: Isolation (2014)",
+      "rose-engine - Signalis (2022)"
+    ],
+    "prompt": "cassette futurism game, beige CRT monitors, chunky plastic keys, dot matrix text, tape reels, industrial grey panels, analog future",
+    "img_q": "cassette futurism game interface",
+    "wiki": "Cassette futurism",
+    "related": [
+      "game_retrofuturism",
+      "game_retro_crt_filter"
+    ],
+    "tags": [
+      "analog",
+      "retrofit",
+      "interface"
+    ]
+  },
+  {
+    "id": "game_retrofuturism",
+    "en": "Retrofuturism",
+    "zh": "复古未来主义",
+    "aliases": [
+      "retro-futurism",
+      "retro future"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Past visions of the future",
+    "era": "1970s-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "用过去某个年代的技术想象与设计语言描绘未来的游戏美术，关键是时代错位的乐观：流线型火箭、圆角塑料、真空管与乌托邦城市并置。",
+    "def_en": "Game art depicting the future through an earlier era design language, built on period-mismatched optimism: streamlined rockets, rounded plastic, vacuum tubes and utopian cities side by side.",
+    "cues": [
+      "streamlined rocket forms",
+      "rounded bakelite plastic",
+      "utopian dome city",
+      "vacuum tube glow",
+      "period advertising typography",
+      "optimistic sky gradients"
+    ],
+    "refs": [
+      "Interplay Productions - Fallout (1997)",
+      "Obsidian Entertainment - The Outer Worlds (2019)"
+    ],
+    "prompt": "retrofuturist game art, streamlined rockets, rounded plastic, vacuum tubes, utopian domes, period advertising type, optimistic future",
+    "img_q": "retro futuristic game concept art",
+    "wiki": "Retrofuturism",
+    "related": [
+      "game_atompunk_game_art",
+      "game_cassette_futurism"
+    ],
+    "tags": [
+      "future",
+      "nostalgia",
+      "design"
+    ]
+  },
+  {
+    "id": "game_afrofuturism",
+    "en": "Afrofuturism",
+    "zh": "非洲未来主义",
+    "aliases": [
+      "afro-futurism",
+      "African futurism"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "African diasporic futures",
+    "era": "2010s-present",
+    "origin": "Africa / United States",
+    "def_zh": "以非洲与离散族群的历史、神话和材质想象未来的游戏美术：金箔与织锦、几何编发、泥砖与高科技共生，配色浓烈且以金属光泽强调尊严与王权。",
+    "def_en": "Game art imagining futures from African and diasporic history, myth and material culture: gold leaf and woven textile, geometric braiding, mudbrick coexisting with high technology in saturated metallic palettes.",
+    "cues": [
+      "gold and bronze filigree",
+      "woven kente-like patterns",
+      "geometric braided hair",
+      "mudbrick and adobe forms",
+      "saturated indigo and ochre",
+      "ceremonial mask motifs"
+    ],
+    "refs": [
+      "Kiro’o Games - Aurion: Legacy of the Kori-Odan (2016)",
+      "Twin Drums - The Wagadu Chronicles (2023)"
+    ],
+    "prompt": "Afrofuturist game art, gold filigree, woven textile patterns, geometric braids, adobe architecture, indigo and ochre, ceremonial motifs",
+    "img_q": "Afrofuturist game environment",
+    "wiki": "Afrofuturism",
+    "related": [
+      "game_solarpunk_game_art",
+      "game_art_deco_game_art"
+    ],
+    "tags": [
+      "Africa",
+      "future",
+      "decorative"
+    ]
+  },
+  {
+    "id": "game_brutalist_game_art",
+    "en": "Brutalist game art",
+    "zh": "粗野主义游戏美术",
+    "aliases": [
+      "brutalism",
+      "concrete architecture"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Exposed concrete mass",
+    "era": "2010s-present",
+    "origin": "United Kingdom / Europe",
+    "def_zh": "借战后粗野主义建筑语言的游戏美术：裸露清水混凝土、巨大悬挑体块、重复窗格与冷灰单色光，空间空旷且带有机构性压迫。",
+    "def_en": "Game art borrowing postwar brutalist architecture: exposed concrete, massive cantilevers, repeated window grids and cold grey light, producing empty, institutional pressure.",
+    "cues": [
+      "board-marked concrete",
+      "massive cantilever volumes",
+      "repeated grid windows",
+      "cold grey palette",
+      "empty monumental atrium",
+      "harsh directional shadow"
+    ],
+    "refs": [
+      "Remedy Entertainment - Control (2019)",
+      "Playdead - Inside (2016)"
+    ],
+    "prompt": "brutalist game art, exposed concrete, massive cantilevers, grid windows, cold grey light, empty atrium, institutional scale",
+    "img_q": "brutalist architecture game",
+    "wiki": "Brutalist architecture",
+    "related": [
+      "game_minimalist_game_art",
+      "game_liminal_game_art"
+    ],
+    "tags": [
+      "architecture",
+      "concrete",
+      "modernist"
+    ]
+  },
+  {
+    "id": "game_art_deco_game_art",
+    "en": "Art deco game art",
+    "zh": "装饰艺术游戏美术",
+    "aliases": [
+      "art deco",
+      "deco"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Geometric luxury modernism",
+    "era": "2000s-present",
+    "origin": "United States / France",
+    "def_zh": "以1920至30年代装饰艺术的几何奢华装点游戏世界：阶梯状摩天楼、放射太阳纹、黑金配色与抛光木材，秩序感强且带爵士时代享乐气息。",
+    "def_en": "Game worlds furnished with 1920s-30s art deco luxury: stepped skyscrapers, sunburst motifs, black-and-gold palette and polished wood, orderly yet tinged with Jazz Age hedonism.",
+    "cues": [
+      "stepped ziggurat towers",
+      "sunburst fan motifs",
+      "black lacquer and gold",
+      "chevron and fluted columns",
+      "polished wood and chrome",
+      "symmetrical elevator lobbies"
+    ],
+    "refs": [
+      "Irrational Games - BioShock (2007)",
+      "Obsidian Entertainment - Fallout: New Vegas (2010)"
+    ],
+    "prompt": "art deco game art, stepped towers, sunburst motifs, black and gold, chevron patterns, polished chrome, jazz age luxury interior",
+    "img_q": "art deco game environment",
+    "wiki": "Art Deco",
+    "related": [
+      "game_art_nouveau_game_art",
+      "game_nostalgic_game_art"
+    ],
+    "tags": [
+      "decorative",
+      "1920s",
+      "luxury"
+    ]
+  },
+  {
+    "id": "game_art_nouveau_game_art",
+    "en": "Art nouveau game art",
+    "zh": "新艺术游戏美术",
+    "aliases": [
+      "art nouveau",
+      "Jugendstil"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Organic decorative line",
+    "era": "2000s-present",
+    "origin": "France / Belgium / Austria",
+    "def_zh": "以19世纪末新艺术的鞭形曲线与植物纹样构建游戏画面：不对称边框、藤蔓式铁艺、平面海报色与金棕调，人物常被花环与飘带包裹。",
+    "def_en": "Game imagery built from fin-de-siecle art nouveau: whiplash curves, plant ornament, asymmetric borders, flat poster colour and gold-brown tones, with figures wrapped in garlands and ribbons.",
+    "cues": [
+      "whiplash curved lines",
+      "vine and lily ornament",
+      "asymmetric decorative border",
+      "flat poster colour",
+      "gold ochre and olive",
+      "flowing hair and fabric"
+    ],
+    "refs": [
+      "Ubisoft - Child of Light (2014)",
+      "Microids - Syberia (2002)"
+    ],
+    "prompt": "art nouveau game art, whiplash curves, vine ornament, asymmetric border, flat poster colour, gold ochre, flowing fabric, decorative illustration",
+    "img_q": "art nouveau game illustration",
+    "wiki": "Art Nouveau",
+    "related": [
+      "game_art_deco_game_art",
+      "game_storybook_illustration"
+    ],
+    "tags": [
+      "decorative",
+      "19th-century",
+      "ornament"
+    ]
+  },
+  {
+    "id": "game_soviet_retrofuturism",
+    "en": "Soviet retrofuturism",
+    "zh": "苏联复古未来主义",
+    "aliases": [
+      "Sovietwave",
+      "Soviet sci-fi aesthetic"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Socialist space-age vision",
+    "era": "2010s-present",
+    "origin": "Russia / Eastern Europe",
+    "def_zh": "以苏联太空计划、构成主义海报与粗野主义公共建筑为素材的游戏美术：红星标志、厚重控制台、马赛克壁画与灰蓝金属，混合乌托邦宣传与失修感。",
+    "def_en": "Game art drawing on the Soviet space programme, constructivist posters and brutalist civic buildings: red stars, heavy consoles, mosaic murals and blue-grey metal, mixing utopian propaganda with decay.",
+    "cues": [
+      "red star insignia",
+      "constructivist diagonal type",
+      "mosaic wall murals",
+      "heavy analogue consoles",
+      "blue-grey metal panels",
+      "monumental concrete housing"
+    ],
+    "refs": [
+      "Mundfish - Atomic Heart (2023)",
+      "4A Games - Metro 2033 (2010)"
+    ],
+    "prompt": "Soviet retrofuturism game, red star insignia, constructivist type, mosaic murals, heavy consoles, blue grey metal, monumental concrete",
+    "img_q": "Soviet retrofuturistic game environment",
+    "wiki": "Sovietwave",
+    "related": [
+      "game_retrofuturism",
+      "game_brutalist_game_art"
+    ],
+    "tags": [
+      "Soviet",
+      "retrofit",
+      "space age"
+    ]
+  },
+  {
+    "id": "game_japanese_retro_game_art",
+    "en": "Japanese retro game art",
+    "zh": "日式复古游戏美术",
+    "aliases": [
+      "Showa retro",
+      "Japanese city pop aesthetic"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Showa-era urban nostalgia",
+    "era": "2010s-present",
+    "origin": "Japan",
+    "def_zh": "以昭和末期至平成初年的日本街景、家电与广告为素材的游戏美术：密集招牌、荧光灯管、磁带与自动贩卖机，色调暖黄并带轻微褪色。",
+    "def_en": "Game art built from late-Showa and early-Heisei Japanese streets, appliances and advertising: dense signboards, fluorescent tubes, cassettes and vending machines in warm, slightly faded tones.",
+    "cues": [
+      "dense vertical kanban signs",
+      "fluorescent tube glare",
+      "warm faded yellow grade",
+      "retro vending machines",
+      "narrow izakaya alleys",
+      "cassette and boombox props"
+    ],
+    "refs": [
+      "Sega - Yakuza 0 (2015)",
+      "Grasshopper Manufacture - The Silver Case (1999)"
+    ],
+    "prompt": "Japanese retro game art, dense signboards, fluorescent glare, warm faded grade, narrow alley, vending machines, Showa era city",
+    "img_q": "Showa retro Japanese street game",
+    "wiki": "Shōwa era",
+    "related": [
+      "game_ukiyo_e_game_art",
+      "game_nostalgic_game_art"
+    ],
+    "tags": [
+      "Japan",
+      "nostalgia",
+      "urban"
+    ]
+  },
+  {
+    "id": "game_ukiyo_e_game_art",
+    "en": "Ukiyo-e game art",
+    "zh": "浮世绘游戏美术",
+    "aliases": [
+      "ukiyo-e",
+      "Japanese woodblock style"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Edo woodblock print language",
+    "era": "2000s-present",
+    "origin": "Japan",
+    "def_zh": "借江户浮世绘版画语言的游戏美术：平涂色块、墨线轮廓、波浪与云纹图案化、靛蓝与朱红对比，构图常用斜切与画中题签。",
+    "def_en": "Game art using Edo woodblock-print language: flat colour blocks, ink contours, patterned waves and clouds, indigo against vermilion, with diagonal cuts and inscribed cartouches.",
+    "cues": [
+      "flat woodblock colour",
+      "bold ink contour",
+      "patterned wave and cloud bands",
+      "indigo and vermilion contrast",
+      "diagonal composition",
+      "cartouche and seal motifs"
+    ],
+    "refs": [
+      "Capcom - Okami (2006)",
+      "Capcom - Kunitsu-Gami: Path of the Goddess (2024)"
+    ],
+    "prompt": "ukiyo-e game art, flat woodblock colour, bold ink outlines, patterned waves, indigo vermilion contrast, diagonal composition, Japanese print",
+    "img_q": "ukiyo-e style video game",
+    "wiki": "Ukiyo-e",
+    "related": [
+      "game_ink_wash_game_art",
+      "game_japanese_retro_game_art"
+    ],
+    "tags": [
+      "Japan",
+      "print",
+      "Edo"
+    ]
+  },
+  {
+    "id": "game_dark_fantasy_game_art",
+    "en": "Dark fantasy game art",
+    "zh": "黑暗奇幻游戏美术",
+    "aliases": [
+      "dark fantasy",
+      "grim fantasy"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Bleak mythic world",
+    "era": "1990s-present",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "以衰败王国、诅咒与怪物为核心的奇幻游戏美术：低饱和大地色、巨型残破建筑、枯树与雾，英雄渺小于压迫性的垂直空间。",
+    "def_en": "Fantasy game art of decayed kingdoms, curses and monsters: desaturated earth tones, colossal ruined architecture, dead trees and mist, with heroes dwarfed by oppressive vertical space.",
+    "cues": [
+      "desaturated earth palette",
+      "colossal ruined architecture",
+      "dead trees and fog",
+      "small hero against vast scale",
+      "rusted armour",
+      "cold moonlight"
+    ],
+    "refs": [
+      "FromSoftware - Dark Souls (2011)",
+      "CD Projekt Red - The Witcher 3: Wild Hunt (2015)"
+    ],
+    "prompt": "dark fantasy game art, ruined colossal castle, dead trees, fog, desaturated earth tones, tiny hero, cold moonlight, oppressive scale",
+    "img_q": "dark fantasy game landscape",
+    "wiki": "Dark fantasy",
+    "related": [
+      "game_grimdark",
+      "game_gothic_game_art"
+    ],
+    "tags": [
+      "fantasy",
+      "dark",
+      "ruin"
+    ]
+  },
+  {
+    "id": "game_grimdark",
+    "en": "Grimdark",
+    "zh": "灰暗残酷风格",
+    "aliases": [
+      "grimdark",
+      "grim dark"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "No-good-side warfare",
+    "era": "2000s-present",
+    "origin": "United Kingdom",
+    "def_zh": "源于战锤桌游的极端阴郁美学：巨大肩甲、骷髅装饰、锈蚀金属、泥泞战场与宗教哥特建筑，色调近乎无彩，暴力被仪式化。",
+    "def_en": "An extreme bleak aesthetic from Warhammer tabletop: oversized pauldrons, skull ornament, rusted metal, mud-soaked battlefields and religious gothic architecture in nearly achromatic tones, with ritualised violence.",
+    "cues": [
+      "oversized skull-emblazoned pauldrons",
+      "rusted pitted metal",
+      "mud and ash battlefield",
+      "gothic cathedral bulk",
+      "near-achromatic palette",
+      "wax seals and purity tags"
+    ],
+    "refs": [
+      "Relic Entertainment - Warhammer 40,000: Dawn of War (2004)",
+      "Fatshark - Warhammer: Vermintide 2 (2018)"
+    ],
+    "prompt": "grimdark game art, oversized skull pauldrons, rusted metal, muddy battlefield, gothic cathedral, ash grey palette, brutal war",
+    "img_q": "grimdark Warhammer game art",
+    "wiki": "Grimdark",
+    "related": [
+      "game_dark_fantasy_game_art",
+      "game_edgy_game_art"
+    ],
+    "tags": [
+      "war",
+      "bleak",
+      "gothic"
+    ]
+  },
+  {
+    "id": "game_whimsical_game_art",
+    "en": "Whimsical game art",
+    "zh": "奇趣游戏美术",
+    "aliases": [
+      "whimsical",
+      "quirky fantasy"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Playful skewed fantasy",
+    "era": "2000s-present",
+    "origin": "United States / United Kingdom",
+    "def_zh": "以不合物理的歪斜建筑、糖果色与手作质感制造童趣惊喜的游戏美术：透视被故意扭弯，道具比例荒诞，配色明快而不甜腻。",
+    "def_en": "Game art that manufactures childlike surprise through physically impossible tilted buildings, candy colour and handmade texture: perspective is deliberately bent and prop scale absurd, bright without cloying.",
+    "cues": [
+      "tilted non-parallel buildings",
+      "candy-bright accents",
+      "oversized everyday props",
+      "handmade texture seams",
+      "curved bouncy silhouettes",
+      "playful mixed typography"
+    ],
+    "refs": [
+      "Double Fine Productions - Psychonauts (2005)",
+      "Media Molecule - LittleBigPlanet (2008)"
+    ],
+    "prompt": "whimsical game art, tilted buildings, candy bright accents, oversized props, handmade texture, curved bouncy shapes, playful fantasy",
+    "img_q": "whimsical video game world",
+    "wiki": "Whimsy",
+    "related": [
+      "game_cute_game_art",
+      "game_storybook_illustration"
+    ],
+    "tags": [
+      "playful",
+      "fantasy",
+      "handmade"
+    ]
+  },
+  {
+    "id": "game_cozy_game_art",
+    "en": "Cozy game art",
+    "zh": "温馨治愈游戏美术",
+    "aliases": [
+      "cozy",
+      "cosy aesthetic"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Warm low-stakes comfort",
+    "era": "2010s-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "以安全、温暖、低冲突为目标的游戏美术：暖黄灯光、软糯材质、室内植物与壁炉，画面信息密度低，季节与天气被柔化。",
+    "def_en": "Game art aimed at safety, warmth and low conflict: amber lamplight, soft materials, house plants and hearths, low visual density and softened weather and seasons.",
+    "cues": [
+      "warm amber interior light",
+      "soft knitted and wooden textures",
+      "houseplants and bookshelves",
+      "fireplace glow",
+      "gentle rain on windows",
+      "rounded low-stakes shapes"
+    ],
+    "refs": [
+      "ConcernedApe - Stardew Valley (2016)",
+      "adamgryu - A Short Hike (2019)"
+    ],
+    "prompt": "cozy game art, warm amber light, knitted textures, houseplants, fireplace, rain on window, soft rounded shapes, peaceful interior",
+    "img_q": "cozy video game interior",
+    "wiki": "Cozy game",
+    "related": [
+      "game_wholesome_game_art",
+      "game_farming_sim"
+    ],
+    "tags": [
+      "comfort",
+      "domestic",
+      "soft"
+    ]
+  },
+  {
+    "id": "game_wholesome_game_art",
+    "en": "Wholesome game art",
+    "zh": "健康向游戏美术",
+    "aliases": [
+      "wholesome",
+      "family friendly aesthetic"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Gentle non-violent sociability",
+    "era": "2010s-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "强调友善、社区与非暴力的游戏美术：明亮日光、圆润角色、可识别的自然生物与柔和粉彩，冲突以误解或环境问题呈现。",
+    "def_en": "Game art emphasising friendliness, community and non-violence: bright daylight, rounded characters, recognisable wildlife and soft pastels, with conflict framed as misunderstanding or environmental care.",
+    "cues": [
+      "bright daylight",
+      "rounded friendly characters",
+      "pastel flower palette",
+      "recognisable animals",
+      "community festival bunting",
+      "clean uncluttered landscape"
+    ],
+    "refs": [
+      "Nintendo - Animal Crossing (2001)",
+      "ustwo games - Alba: A Wildlife Adventure (2020)"
+    ],
+    "prompt": "wholesome game art, bright daylight, rounded characters, pastel flowers, friendly animals, community bunting, clean peaceful landscape",
+    "img_q": "wholesome video game screenshot",
+    "wiki": "",
+    "related": [
+      "game_cozy_game_art",
+      "game_cute_game_art"
+    ],
+    "tags": [
+      "friendly",
+      "pastel",
+      "community"
+    ]
+  },
+  {
+    "id": "game_weirdcore_game_art",
+    "en": "Weirdcore game art",
+    "zh": "怪诞核游戏美术",
+    "aliases": [
+      "weirdcore",
+      "cursed internet aesthetic"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Art-direction movements",
+    "sub": "Uncanny amateur digital space",
+    "era": "2010s-present",
+    "origin": "United States / Japan / United Kingdom",
+    "def_zh": "模仿早期互联网低质图像与梦境逻辑的美学：失焦的日常空间、错误比例、无意义文字、压缩噪点与突然的卡通脸，制造熟悉又错误的不安。",
+    "def_en": "An aesthetic imitating early-internet low-quality imagery and dream logic: blurred everyday spaces, wrong proportions, meaningless text, compression noise and abrupt cartoon faces produce familiar wrongness.",
+    "cues": [
+      "low-resolution JPEG artefacts",
+      "empty familiar rooms",
+      "misplaced eyes or faces",
+      "nonsensical text overlays",
+      "flash photography glare",
+      "clashing amateur fonts"
+    ],
+    "refs": [
+      "Kikiyama - Yume Nikki (2004)",
+      "OMOCAT - OMORI (2020)"
+    ],
+    "prompt": "weirdcore game art, low resolution JPEG artefacts, empty room, misplaced eyes, nonsensical text, flash glare, uncanny dream space",
+    "img_q": "weirdcore game screenshot",
+    "wiki": "Weirdcore",
+    "related": [
+      "game_liminal_game_art",
+      "game_surreal_game_art"
+    ],
+    "tags": [
+      "uncanny",
+      "internet",
+      "dream"
+    ]
+  },
+  {
+    "id": "game_liminal_game_art",
+    "en": "Liminal space game art",
+    "zh": "阈限空间游戏美术",
+    "aliases": [
+      "liminal space",
+      "backrooms aesthetic"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Art-direction movements",
+    "sub": "Empty transitional architecture",
+    "era": "2010s-present",
+    "origin": "United States",
+    "def_zh": "以无人使用的过渡空间为核心的游戏美术：重复走廊、泳池、停车场与办公层，荧光灯均匀照亮、缺乏出口标识，空旷本身成为威胁。",
+    "def_en": "Game art centred on unoccupied transitional architecture: repeating corridors, pools, car parks and office floors under even fluorescent light, with exits unmarked and emptiness itself threatening.",
+    "cues": [
+      "repeating corridor modules",
+      "even fluorescent glare",
+      "muted beige and aqua",
+      "no windows or clocks",
+      "wet pool tiles",
+      "long vanishing point"
+    ],
+    "refs": [
+      "Kojima Productions - P.T. (2014)",
+      "Anemoiapolis (2023)"
+    ],
+    "prompt": "liminal space game, repeating corridor, fluorescent glare, beige tiles, empty pool, endless vanishing point, uncanny emptiness",
+    "img_q": "liminal space backrooms game",
+    "wiki": "Liminal space (aesthetic)",
+    "related": [
+      "game_weirdcore_game_art",
+      "game_brutalist_game_art"
+    ],
+    "tags": [
+      "uncanny",
+      "empty",
+      "architecture"
+    ]
+  },
+  {
+    "id": "game_surreal_game_art",
+    "en": "Surreal game art",
+    "zh": "超现实游戏美术",
+    "aliases": [
+      "surrealism",
+      "dream logic art"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Dream-logic juxtaposition",
+    "era": "1990s-present",
+    "origin": "United States / France / Japan",
+    "def_zh": "以梦境逻辑重组物体的游戏美术：比例错置、材质互换、漂浮器官与不可能建筑并置，画面细节写实却整体违反因果。",
+    "def_en": "Game art reorganising objects by dream logic: scale displacement, swapped materials, floating organs and impossible architecture, rendered with realistic detail yet violating causality as a whole.",
+    "cues": [
+      "impossible object scale",
+      "material swaps",
+      "floating body parts",
+      "melting architecture",
+      "hyper-real but wrong colour",
+      "theatrical spotlight"
+    ],
+    "refs": [
+      "The Neverhood - The Neverhood (1996)",
+      "Double Fine Productions - Psychonauts (2005)"
+    ],
+    "prompt": "surreal game art, impossible architecture, floating objects, material swaps, dream logic, hyper detailed but wrong, theatrical light",
+    "img_q": "surreal video game environment",
+    "wiki": "Surrealism",
+    "related": [
+      "game_psychedelic_game_art",
+      "game_weirdcore_game_art"
+    ],
+    "tags": [
+      "dream",
+      "uncanny",
+      "experimental"
+    ]
+  },
+  {
+    "id": "game_psychedelic_game_art",
+    "en": "Psychedelic game art",
+    "zh": "迷幻游戏美术",
+    "aliases": [
+      "psychedelia",
+      "trippy aesthetic"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Art-direction movements",
+    "sub": "Perceptual overload",
+    "era": "1990s-present",
+    "origin": "United Kingdom / United States",
+    "def_zh": "用高饱和互补色、脉动几何、隧道透视与视觉残像制造感官过载的游戏美术，图案随音乐或速度呼吸变形。",
+    "def_en": "Game art that overloads the senses with saturated complementary colour, pulsing geometry, tunnel perspective and afterimages, patterns breathing and deforming with music or speed.",
+    "cues": [
+      "saturated complementary colour",
+      "pulsing concentric geometry",
+      "tunnel zoom perspective",
+      "afterimage trails",
+      "kaleidoscopic symmetry",
+      "beat-synced colour shifts"
+    ],
+    "refs": [
+      "Jeff Minter - Tempest 2000 (1994)",
+      "Drool - Thumper (2016)"
+    ],
+    "prompt": "psychedelic game art, saturated complementary colours, pulsing geometry, tunnel perspective, afterimages, kaleidoscope, beat synced shifts",
+    "img_q": "psychedelic video game screenshot",
+    "wiki": "Psychedelic art",
+    "related": [
+      "game_surreal_game_art",
+      "game_neon_game_aesthetic"
+    ],
+    "tags": [
+      "colour",
+      "motion",
+      "overload"
+    ]
+  },
+  {
+    "id": "game_folk_horror",
+    "en": "Folk horror",
+    "zh": "民俗恐怖",
+    "aliases": [
+      "folk horror",
+      "rural horror"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Rural ritual dread",
+    "era": "2010s-present",
+    "origin": "United Kingdom / Europe / Scandinavia",
+    "def_zh": "以偏远乡村、古老仪式与土地神灵为核心的恐怖美术：干草、木雕面具、石圈、雾中牲畜与褪色土布，日常农具被赋予献祭意味。",
+    "def_en": "Horror art of remote countryside, old rituals and land spirits: hay, carved masks, stone circles, livestock in fog and faded homespun cloth, with farm tools charged with sacrificial meaning.",
+    "cues": [
+      "carved wooden masks",
+      "stone circle silhouettes",
+      "hay and mud textures",
+      "faded earth-tone cloth",
+      "fog over pasture",
+      "animal skull talismans"
+    ],
+    "refs": [
+      "Hidden Fields - Mundaun (2021)",
+      "Dimfrost Studio - Bramble: The Mountain King (2023)"
+    ],
+    "prompt": "folk horror game art, carved wooden masks, stone circle, foggy pasture, hay and mud, earth tone cloth, animal skull talisman, rural dread",
+    "img_q": "folk horror game environment",
+    "wiki": "Folk horror",
+    "related": [
+      "game_dark_fantasy_game_art",
+      "game_gothic_game_art"
+    ],
+    "tags": [
+      "horror",
+      "rural",
+      "ritual"
+    ]
+  },
+  {
+    "id": "game_gothic_game_art",
+    "en": "Gothic game art",
+    "zh": "哥特游戏美术",
+    "aliases": [
+      "gothic",
+      "gothic revival"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Vertical medieval gloom",
+    "era": "1990s-present",
+    "origin": "Japan / United Kingdom / United States",
+    "def_zh": "以尖拱、飞扶壁、彩窗与石像鬼构建压迫空间的游戏美术：高耸垂直线、深重阴影、烛光与血色点缀，装饰繁复而阴森。",
+    "def_en": "Game art using pointed arches, flying buttresses, stained glass and gargoyles to build oppressive space: soaring verticals, deep shadow, candlelight and blood-red accents, ornate and sinister.",
+    "cues": [
+      "pointed arch windows",
+      "flying buttress ribs",
+      "stained glass colour shafts",
+      "gargoyle silhouettes",
+      "candlelit stone",
+      "crimson and charcoal palette"
+    ],
+    "refs": [
+      "FromSoftware - Bloodborne (2015)",
+      "Konami - Castlevania: Symphony of the Night (1997)"
+    ],
+    "prompt": "gothic game art, pointed arches, flying buttresses, stained glass shafts, gargoyles, candlelit stone, crimson and charcoal, oppressive verticality",
+    "img_q": "gothic video game architecture",
+    "wiki": "Gothic architecture",
+    "related": [
+      "game_dark_fantasy_game_art",
+      "game_grimdark"
+    ],
+    "tags": [
+      "architecture",
+      "medieval",
+      "horror"
+    ]
+  },
+  {
+    "id": "game_kawaii_game_art",
+    "en": "Kawaii game art",
+    "zh": "卡哇伊游戏美术",
+    "aliases": [
+      "kawaii",
+      "Japanese cute aesthetic"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Art-direction movements",
+    "sub": "Japanese mascot cuteness",
+    "era": "1990s-present",
+    "origin": "Japan",
+    "def_zh": "日本「可爱」审美在游戏中的实现：大头短肢、圆角轮廓、腮红、星星与爱心装饰、粉彩渐变，表情夸张到近乎符号化。",
+    "def_en": "The Japanese kawaii aesthetic in games: oversized heads, stubby limbs, rounded outlines, blush, stars and heart ornaments, pastel gradients and expressions pushed toward symbols.",
+    "cues": [
+      "oversized head small body",
+      "rounded thick outline",
+      "blush cheek dots",
+      "heart and star ornaments",
+      "pastel pink gradient",
+      "sparkle eye highlights"
+    ],
+    "refs": [
+      "HAL Laboratory - Kirby’s Dream Land (1992)",
+      "Compile - Puyo Puyo (1991)"
+    ],
+    "prompt": "kawaii game art, oversized head, stubby limbs, blush cheeks, heart sparkles, pastel pink, thick rounded outline, cute mascot",
+    "img_q": "kawaii video game screenshot",
+    "wiki": "Kawaii",
+    "related": [
+      "game_cute_game_art",
+      "game_bishoujo_aesthetic"
+    ],
+    "tags": [
+      "cute",
+      "Japan",
+      "mascot"
+    ]
+  },
+  {
+    "id": "game_cute_game_art",
+    "en": "Cute game art",
+    "zh": "可爱游戏美术",
+    "aliases": [
+      "cute",
+      "adorable aesthetic"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Art-direction movements",
+    "sub": "Soft rounded appeal",
+    "era": "2000s-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "跨文化的可爱游戏美术：柔软圆润的3D形体、低饱和糖果色、短小比例与笨拙动作，靠材质柔光而非日本符号制造亲和力。",
+    "def_en": "Cross-cultural cute game art: soft rounded 3D forms, low-saturation candy colour, short proportions and clumsy motion, generating appeal through soft materials rather than Japanese iconography.",
+    "cues": [
+      "soft rounded 3D forms",
+      "low-saturation candy palette",
+      "short stubby proportions",
+      "clumsy waddle animation",
+      "plush-like materials",
+      "gentle bounce squash"
+    ],
+    "refs": [
+      "Ghost Town Games - Overcooked (2016)",
+      "House House - Untitled Goose Game (2019)"
+    ],
+    "prompt": "cute game art, soft rounded 3D shapes, candy pastel colours, stubby proportions, plush materials, clumsy animation, gentle squash bounce",
+    "img_q": "cute video game screenshot",
+    "wiki": "Cuteness",
+    "related": [
+      "game_kawaii_game_art",
+      "game_whimsical_game_art"
+    ],
+    "tags": [
+      "cute",
+      "soft",
+      "3D"
+    ]
+  },
+  {
+    "id": "game_edgy_game_art",
+    "en": "Edgy game art",
+    "zh": "叛逆锐利游戏美术",
+    "aliases": [
+      "edgy",
+      "punk aesthetic"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Art-direction movements",
+    "sub": "Aggressive youth-culture surface",
+    "era": "2000s-present",
+    "origin": "Japan / United States",
+    "def_zh": "以攻击性、反叛与血腥为卖点的游戏美术：高对比黑红、涂鸦字体、破损边缘、皮革与金属配件，构图刻意冒犯与失衡。",
+    "def_en": "Game art selling aggression and rebellion: high-contrast black and red, graffiti type, torn edges, leather and metal hardware, deliberately offensive and unbalanced composition.",
+    "cues": [
+      "black and blood red contrast",
+      "torn and scratched edges",
+      "graffiti stencil type",
+      "leather and studs",
+      "tilted aggressive framing",
+      "chromatic aberration"
+    ],
+    "refs": [
+      "Grasshopper Manufacture - No More Heroes (2007)",
+      "Dennaton Games - Hotline Miami (2012)"
+    ],
+    "prompt": "edgy game art, black and blood red, torn edges, graffiti stencil type, leather studs, tilted framing, aggressive punk style",
+    "img_q": "edgy video game art",
+    "wiki": "",
+    "related": [
+      "game_grimdark",
+      "game_glitch_game_art"
+    ],
+    "tags": [
+      "punk",
+      "aggressive",
+      "graphic"
+    ]
+  },
+  {
+    "id": "game_nostalgic_game_art",
+    "en": "Nostalgic game art",
+    "zh": "怀旧游戏美术",
+    "aliases": [
+      "nostalgia",
+      "nostalgic aesthetic"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Art-direction movements",
+    "sub": "Warm remembered past",
+    "era": "2010s-present",
+    "origin": "United States / Europe",
+    "def_zh": "以柔化、泛黄与物件细节唤起对特定年代的记忆的游戏美术：夕阳逆光、拍立得边框、旧玩具与磁带，画面刻意保留过曝与灰尘。",
+    "def_en": "Game art that evokes memory of a specific decade through softening, yellowing and period objects: sunset backlight, Polaroid borders, old toys and tapes, with deliberate overexposure and dust.",
+    "cues": [
+      "sunset backlight haze",
+      "yellowed film fade",
+      "Polaroid white border",
+      "period toys and tapes",
+      "dust and light leaks",
+      "soft focus edges"
+    ],
+    "refs": [
+      "Campo Santo - Firewatch (2016)",
+      "Fullbright - Gone Home (2013)"
+    ],
+    "prompt": "nostalgic game art, sunset haze, yellowed film fade, Polaroid border, old toys, dust and light leaks, soft focus memory",
+    "img_q": "nostalgic video game scene",
+    "wiki": "Nostalgia",
+    "related": [
+      "game_japanese_retro_game_art",
+      "game_sepia_game_art"
+    ],
+    "tags": [
+      "memory",
+      "warm",
+      "period"
+    ]
+  },
+  {
+    "id": "game_neon_noir",
+    "en": "Neon noir",
+    "zh": "霓虹黑色电影",
+    "aliases": [
+      "neon-noir",
+      "cyber noir"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Noir shadow in neon city",
+    "era": "2010s-present",
+    "origin": "United States / Japan",
+    "def_zh": "把黑色电影的硬阴影、百叶窗光条与孤独旁白放进霓虹雨夜的游戏美术：低机位、大面积黑场、青红轮廓光，犯罪感强于科幻感。",
+    "def_en": "Game art placing film-noir hard shadow, venetian-blind light bars and lonely voice-over inside a neon rain night: low angles, large black fields and cyan-red rim light, crime outweighing sci-fi.",
+    "cues": [
+      "venetian blind shadow bars",
+      "low-angle silhouette",
+      "large black negative space",
+      "cyan and red rim light",
+      "rain-soaked asphalt",
+      "smoke and cigarette glow"
+    ],
+    "refs": [
+      "Askiisoft - Katana ZERO (2019)",
+      "IO Interactive - Hitman 3 Chongqing (2021)"
+    ],
+    "prompt": "neon noir game, venetian blind shadows, low angle silhouette, cyan red rim light, rain asphalt, smoke, crime noir atmosphere",
+    "img_q": "neon noir video game scene",
+    "wiki": "Neo-noir",
+    "related": [
+      "game_noir_game_art",
+      "game_neon_game_aesthetic"
+    ],
+    "tags": [
+      "noir",
+      "neon",
+      "crime"
+    ]
+  },
+  {
+    "id": "game_minimalist_game_art",
+    "en": "Minimalist game art",
+    "zh": "极简主义游戏美术",
+    "aliases": [
+      "minimalism",
+      "flat minimal"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Reductive geometric clarity",
+    "era": "2000s-present",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "以最少形状、有限色块与大量负空间组织画面的游戏美术，去掉纹理与装饰，让机制、路径与比例成为唯一视觉内容。",
+    "def_en": "Game art organised with the fewest shapes, limited colour fields and abundant negative space, stripping texture and ornament so mechanism, path and proportion become the only content.",
+    "cues": [
+      "flat untextured planes",
+      "two or three colour fields",
+      "large empty negative space",
+      "precise geometric alignment",
+      "no surface detail",
+      "single strong silhouette"
+    ],
+    "refs": [
+      "ustwo games - Monument Valley (2014)",
+      "Simogo - Device 6 (2013)"
+    ],
+    "prompt": "minimalist game art, flat colour planes, few shapes, vast negative space, precise geometry, no texture, single silhouette",
+    "img_q": "minimalist video game art",
+    "wiki": "Minimalism",
+    "related": [
+      "game_flat_ui",
+      "game_brutalist_game_art"
+    ],
+    "tags": [
+      "minimal",
+      "geometry",
+      "flat"
+    ]
+  },
+  {
+    "id": "game_bishoujo_aesthetic",
+    "en": "Bishoujo aesthetic",
+    "zh": "美少女游戏美术",
+    "aliases": [
+      "bishoujo",
+      "gal game art"
+    ],
+    "domain": "game",
+    "kind": "aesthetic",
+    "category": "Art-direction movements",
+    "sub": "Idealised anime heroine",
+    "era": "1980s-present",
+    "origin": "Japan",
+    "def_zh": "日本美少女游戏与恋爱模拟的角色美术：精细眼部高光、柔软渐变发色、纤细肢体与服装褶皱，背景退居为柔和散景以突出立绘。",
+    "def_en": "Character art of Japanese bishoujo and dating games: detailed eye highlights, soft gradient hair, slender limbs and fabric folds, with backgrounds reduced to gentle bokeh behind the sprite.",
+    "cues": [
+      "layered eye highlights",
+      "gradient glossy hair",
+      "slender proportions",
+      "detailed ribbon and lace",
+      "soft bokeh background",
+      "blush and rim light"
+    ],
+    "refs": [
+      "Konami - Tokimeki Memorial (1994)",
+      "Key - Clannad (2004)"
+    ],
+    "prompt": "bishoujo game art, detailed eye highlights, gradient hair, slender anime heroine, lace ribbons, soft bokeh, gentle rim light",
+    "img_q": "bishoujo game character art",
+    "wiki": "Bishōjo",
+    "related": [
+      "game_anime_game_art",
+      "game_kawaii_game_art"
+    ],
+    "tags": [
+      "anime",
+      "character",
+      "romance"
+    ]
+  },
+  {
+    "id": "game_storybook_illustration",
+    "en": "Storybook illustration",
+    "zh": "绘本插画风格",
+    "aliases": [
+      "storybook style",
+      "children book illustration"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "Art-direction movements",
+    "sub": "Narrative picture-book surface",
+    "era": "2000s-present",
+    "origin": "Europe / United States",
+    "def_zh": "模仿精装儿童绘本的游戏美术：水粉或彩铅质感、手写体说明、装饰性边框与平面化透视，画面像翻开的书页而非可漫游空间。",
+    "def_en": "Game art imitating a hardback children book: gouache or coloured-pencil texture, handwritten captions, decorative borders and flattened perspective, reading as an open page rather than a navigable space.",
+    "cues": [
+      "gouache and pencil grain",
+      "handwritten caption",
+      "decorative page border",
+      "flattened perspective",
+      "muted storybook palette",
+      "visible paper edge"
+    ],
+    "refs": [
+      "Daedalic Entertainment - The Whispered World (2009)",
+      "The Odd Gentlemen - King’s Quest (2015)"
+    ],
+    "prompt": "storybook game art, gouache texture, handwritten caption, decorative border, flat perspective, muted palette, open picture book page",
+    "img_q": "storybook illustration video game",
+    "wiki": "Children’s book illustration",
+    "related": [
+      "game_watercolour_game_art",
+      "game_whimsical_game_art"
+    ],
+    "tags": [
+      "illustration",
+      "narrative",
+      "handmade"
+    ]
+  },
+  {
+    "id": "game_noir_game_art",
+    "en": "Noir game art",
+    "zh": "黑色电影游戏美术",
+    "aliases": [
+      "film noir",
+      "noir"
+    ],
+    "domain": "game",
+    "kind": "movement",
+    "category": "Art-direction movements",
+    "sub": "Hard-shadow crime drama",
+    "era": "2000s-present",
+    "origin": "United States / France",
+    "def_zh": "借1940至50年代黑色电影语言的游戏美术：高对比黑白、百叶窗与霓虹灯条、雨夜街道、低机位与蛇蝎美人剪影，道德阴影可视化。",
+    "def_en": "Game art using 1940s-50s film noir: high-contrast black and white, blind and neon light bars, rain-night streets, low angles and femme-fatale silhouettes, making moral shadow visible.",
+    "cues": [
+      "high-contrast black and white",
+      "venetian blind light bars",
+      "rain-night street",
+      "low-angle fedora silhouette",
+      "smoke-filled room",
+      "hard-edged shadow"
+    ],
+    "refs": [
+      "Remedy Entertainment - Max Payne (2001)",
+      "Team Bondi - L.A. Noire (2011)"
+    ],
+    "prompt": "noir game art, high contrast black and white, venetian blind shadows, rain night street, low angle fedora, smoke, hard shadow",
+    "img_q": "film noir video game scene",
+    "wiki": "Film noir",
+    "related": [
+      "game_neon_noir",
+      "game_monochrome_game_art"
+    ],
+    "tags": [
+      "noir",
+      "crime",
+      "shadow"
+    ]
+  },
+  {
+    "id": "game_diegetic_ui",
+    "en": "Diegetic UI",
+    "zh": "叙事内界面",
+    "aliases": [
+      "diegetic interface",
+      "in-world UI"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "UI and HUD",
+    "sub": "Interface inside fiction",
+    "era": "2000s-present",
+    "origin": "United States / Canada",
+    "def_zh": "把生命值、弹药与地图等信息呈现为角色世界内真实存在的物件或投影，而非贴在屏幕上的图层；玩家与角色看到同一界面。",
+    "def_en": "Presenting health, ammo and maps as objects or projections that exist inside the fiction rather than screen overlays, so player and character perceive the same interface.",
+    "cues": [
+      "holographic forearm display",
+      "in-world glowing bars",
+      "physical map and clipboard",
+      "no screen-fixed HUD",
+      "lens and visor reflections",
+      "object-anchored numbers"
+    ],
+    "refs": [
+      "EA Redwood Shores - Dead Space (2008)",
+      "4A Games - Metro 2033 (2010)"
+    ],
+    "prompt": "diegetic game UI, holographic forearm display, in-world health bars, physical map, no screen HUD, visor reflection, object anchored data",
+    "img_q": "diegetic interface video game",
+    "wiki": "Diegetic interface",
+    "related": [
+      "game_minimal_hud",
+      "game_vr_ui"
+    ],
+    "tags": [
+      "interface",
+      "immersion",
+      "fiction"
+    ]
+  },
+  {
+    "id": "game_minimal_hud",
+    "en": "Minimal HUD",
+    "zh": "极简HUD",
+    "aliases": [
+      "minimal interface",
+      "reduced HUD"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "UI and HUD",
+    "sub": "Sparse on-screen information",
+    "era": "2000s-present",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "只保留必要状态、甚至完全隐藏数值的界面设计，用角色姿态、环境光与音效替代血条和任务箭头，让画面保持电影式完整。",
+    "def_en": "Interface design that keeps only essential state or hides numbers entirely, replacing health bars and quest arrows with posture, ambient light and sound so the frame stays cinematically whole.",
+    "cues": [
+      "no permanent health bar",
+      "contextual button prompt",
+      "environmental wayfinding",
+      "character posture as state",
+      "fade-out HUD after idle",
+      "clean uncrowded frame"
+    ],
+    "refs": [
+      "thatgamecompany - Journey (2012)",
+      "Playdead - Inside (2016)"
+    ],
+    "prompt": "minimal HUD game, no health bar, contextual prompt, environmental wayfinding, clean frame, cinematic composition, subtle feedback",
+    "img_q": "minimal HUD video game",
+    "wiki": "HUD (video gaming)",
+    "related": [
+      "game_diegetic_ui",
+      "game_flat_ui"
+    ],
+    "tags": [
+      "interface",
+      "minimal",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "game_skeuomorphic_ui",
+    "en": "Skeuomorphic UI",
+    "zh": "拟物化界面",
+    "aliases": [
+      "skeuomorphism",
+      "ornate game UI"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "UI and HUD",
+    "sub": "Material imitation interface",
+    "era": "1990s-present",
+    "origin": "United States / Japan",
+    "def_zh": "模仿石头、羊皮纸、金属或木料等真实材质的游戏界面，按钮有厚度与投影，边框雕花，信息面板像实体器物。",
+    "def_en": "Game interfaces imitating stone, parchment, metal or wood, with buttons that have thickness and shadow, carved frames and panels that read as physical objects.",
+    "cues": [
+      "stone slab panels",
+      "parchment texture",
+      "bevelled metal buttons",
+      "carved ornate frame",
+      "drop shadow depth",
+      "leather inventory grid"
+    ],
+    "refs": [
+      "Blizzard North - Diablo II (2000)",
+      "Blizzard Entertainment - World of Warcraft (2004)"
+    ],
+    "prompt": "skeuomorphic game UI, stone panels, parchment texture, bevelled metal buttons, carved frame, leather inventory, physical depth",
+    "img_q": "skeuomorphic game interface",
+    "wiki": "Skeuomorphism",
+    "related": [
+      "game_pc_ui",
+      "game_diegetic_ui"
+    ],
+    "tags": [
+      "interface",
+      "material",
+      "ornate"
+    ]
+  },
+  {
+    "id": "game_flat_ui",
+    "en": "Flat UI",
+    "zh": "扁平化界面",
+    "aliases": [
+      "flat design",
+      "flat interface"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "UI and HUD",
+    "sub": "Colour-field interface",
+    "era": "2010s-present",
+    "origin": "United States / Europe",
+    "def_zh": "去掉渐变、阴影与材质、只用纯色块、细线图标和几何排版的游戏界面，与极简场景融为一体并适配触屏。",
+    "def_en": "Game interface stripped of gradients, shadows and material, using only solid colour fields, line icons and geometric layout, blending with minimalist scenes and suited to touchscreens.",
+    "cues": [
+      "solid colour blocks",
+      "thin line icons",
+      "no bevel or shadow",
+      "generous whitespace",
+      "geometric sans type",
+      "subtle slide transition"
+    ],
+    "refs": [
+      "ustwo games - Monument Valley (2014)",
+      "Snowman - Alto’s Adventure (2015)"
+    ],
+    "prompt": "flat game UI, solid colour blocks, thin line icons, no shadows, generous whitespace, geometric sans type, minimal touch interface",
+    "img_q": "flat design game interface",
+    "wiki": "Flat design",
+    "related": [
+      "game_minimal_hud",
+      "game_mobile_portrait_ui"
+    ],
+    "tags": [
+      "interface",
+      "minimal",
+      "modern"
+    ]
+  },
+  {
+    "id": "game_neon_ui",
+    "en": "Neon UI",
+    "zh": "霓虹界面",
+    "aliases": [
+      "neon HUD",
+      "glow interface"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "UI and HUD",
+    "sub": "Emissive graphic overlay",
+    "era": "2010s-present",
+    "origin": "United States / Japan / Poland",
+    "def_zh": "以高饱和发光线条、透视网格与扫描线构成游戏界面，文字与图标像投影在空气中，深色背景上叠加青、品红、黄三色。",
+    "def_en": "Game interface built from saturated glowing lines, perspective grids and scanlines, with text and icons projected into air, layering cyan, magenta and yellow over dark ground.",
+    "cues": [
+      "glowing wireframe lines",
+      "cyan magenta yellow accents",
+      "perspective grid overlay",
+      "scanline texture",
+      "holographic type",
+      "dark translucent panels"
+    ],
+    "refs": [
+      "CD Projekt Red - Cyberpunk 2077 (2020)",
+      "Reikon Games - Ruiner (2017)"
+    ],
+    "prompt": "neon game UI, glowing wireframe lines, cyan magenta yellow, perspective grid, scanlines, holographic type, dark translucent panels",
+    "img_q": "neon game interface",
+    "wiki": "Neon lighting",
+    "related": [
+      "game_neon_game_aesthetic",
+      "game_cyberpunk_game_art"
+    ],
+    "tags": [
+      "interface",
+      "neon",
+      "futuristic"
+    ]
+  },
+  {
+    "id": "game_pixel_ui",
+    "en": "Pixel UI",
+    "zh": "像素界面",
+    "aliases": [
+      "pixel HUD",
+      "8-bit interface"
+    ],
+    "domain": "game",
+    "kind": "style",
+    "category": "UI and HUD",
+    "sub": "Low-resolution interface",
+    "era": "1980s-present",
+    "origin": "Japan / United States",
+    "def_zh": "按游戏原生低分辨率网格绘制的界面：像素字体、硬边图标、有限色板与整数倍缩放，血条和菜单像游戏世界的一部分。",
+    "def_en": "Interface drawn on the game native low-resolution grid: pixel typefaces, hard-edged icons, limited palettes and integer scaling, so bars and menus feel part of the game world.",
+    "cues": [
+      "pixel bitmap font",
+      "hard-edged icons",
+      "limited palette",
+      "integer-scaled panels",
+      "chunky borders",
+      "no anti-aliased text"
+    ],
+    "refs": [
+      "ConcernedApe - Stardew Valley (2016)",
+      "Toby Fox - Undertale (2015)"
+    ],
+    "prompt": "pixel game UI, bitmap font, hard edged icons, limited palette, chunky borders, integer scaled panels, retro menu",
+    "img_q": "pixel art game interface",
+    "wiki": "Pixel art",
+    "related": [
+      "game_pixel_art",
+      "game_retro_crt_filter"
+    ],
+    "tags": [
+      "interface",
+      "pixel",
+      "retro"
+    ]
+  },
+  {
+    "id": "game_vr_ui",
+    "en": "VR UI",
+    "zh": "VR界面",
+    "aliases": [
+      "spatial UI",
+      "immersive interface"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "UI and HUD",
+    "sub": "World-anchored spatial interface",
+    "era": "2016-present",
+    "origin": "United States / Europe",
+    "def_zh": "为头显与手柄设计的空间化界面：菜单悬浮在世界中、用手直接抓取、以腕表或工具形式附着身体，强调可读距离与舒适角度。",
+    "def_en": "Spatial interface for headsets and tracked controllers: menus float in the world, are grabbed by hand or attached to the wrist as a watch or tool, with legible distance and comfortable angles.",
+    "cues": [
+      "floating world-space panels",
+      "hand-grab interaction",
+      "wrist-mounted menu",
+      "curved radial layout",
+      "depth-layered text",
+      "subtle gaze highlight"
+    ],
+    "refs": [
+      "Valve - Half-Life: Alyx (2020)",
+      "Beat Games - Beat Saber (2019)"
+    ],
+    "prompt": "VR game UI, floating world panels, hand grab interaction, wrist menu, curved radial layout, depth layered text, spatial interface",
+    "img_q": "VR game interface",
+    "wiki": "User interface design",
+    "related": [
+      "game_vr_first_person",
+      "game_diegetic_ui"
+    ],
+    "tags": [
+      "VR",
+      "interface",
+      "spatial"
+    ]
+  },
+  {
+    "id": "game_mobile_portrait_ui",
+    "en": "Mobile portrait UI",
+    "zh": "竖屏手游界面",
+    "aliases": [
+      "portrait UI",
+      "vertical mobile HUD"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "UI and HUD",
+    "sub": "One-handed vertical layout",
+    "era": "2008-present",
+    "origin": "United States / Japan / China",
+    "def_zh": "为单手握持竖向手机设计的界面：主要操作集中在拇指区，信息上下堆叠，按钮大而圆，画面纵向裁切以适应9:16比例。",
+    "def_en": "Interface for a vertically held phone: primary controls sit in thumb reach, information stacks top to bottom, buttons are large and rounded, and the view is cropped for a 9:16 frame.",
+    "cues": [
+      "thumb-zone button cluster",
+      "vertical stacked panels",
+      "9:16 crop",
+      "large rounded tap targets",
+      "bottom-sheet menus",
+      "top status strip"
+    ],
+    "refs": [
+      "Dong Nguyen - Flappy Bird (2013)",
+      "King - Candy Crush Saga (2012)"
+    ],
+    "prompt": "mobile portrait game UI, thumb zone buttons, vertical layout, 9:16 crop, large rounded tap targets, bottom sheet menu, top status bar",
+    "img_q": "portrait mobile game screenshot",
+    "wiki": "Mobile game",
+    "related": [
+      "game_hyper_casual",
+      "game_flat_ui"
+    ],
+    "tags": [
+      "mobile",
+      "interface",
+      "vertical"
+    ]
+  },
+  {
+    "id": "game_mobile_landscape_ui",
+    "en": "Mobile landscape UI",
+    "zh": "横屏手游界面",
+    "aliases": [
+      "landscape mobile HUD",
+      "horizontal mobile UI"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "UI and HUD",
+    "sub": "Two-thumb widescreen layout",
+    "era": "2010s-present",
+    "origin": "China / United States / Japan",
+    "def_zh": "为双手横握手机设计的界面：虚拟摇杆在左下、技能键在右下，边缘留出刘海安全区，视野接近主机但控件半透明。",
+    "def_en": "Interface for a two-handed landscape phone: virtual stick lower left, ability buttons lower right, notch-safe margins, console-like field of view with translucent controls.",
+    "cues": [
+      "virtual joystick lower left",
+      "ability cluster lower right",
+      "translucent control skin",
+      "notch-safe margins",
+      "wide field of view",
+      "compact top status icons"
+    ],
+    "refs": [
+      "Tencent Games - PUBG Mobile (2018)",
+      "miHoYo - Genshin Impact (2020)"
+    ],
+    "prompt": "mobile landscape game UI, virtual joystick, ability buttons, translucent controls, notch safe margins, wide view, two thumb layout",
+    "img_q": "mobile landscape game screenshot",
+    "wiki": "Mobile game",
+    "related": [
+      "game_mobile_portrait_ui",
+      "game_gacha_ui"
+    ],
+    "tags": [
+      "mobile",
+      "interface",
+      "landscape"
+    ]
+  },
+  {
+    "id": "game_console_ui",
+    "en": "Console UI",
+    "zh": "主机界面",
+    "aliases": [
+      "gamepad UI",
+      "TV interface"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "UI and HUD",
+    "sub": "Gamepad-first television layout",
+    "era": "2000s-present",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "为大屏电视与手柄焦点导航设计的界面：选项间距大、焦点框清晰、图标少而圆润，文字在3米观看距离仍可读。",
+    "def_en": "Interface designed for large televisions and gamepad focus navigation: widely spaced options, clear focus rings, few rounded icons and type legible at three metres.",
+    "cues": [
+      "large focus ring",
+      "widely spaced menu items",
+      "few rounded icons",
+      "thick readable type",
+      "radial or tab navigation",
+      "subtle controller-button hints"
+    ],
+    "refs": [
+      "Nintendo - The Legend of Zelda: Breath of the Wild (2017)",
+      "Santa Monica Studio - God of War (2018)"
+    ],
+    "prompt": "console game UI, large focus ring, widely spaced menu, rounded icons, thick readable type, controller hints, TV friendly layout",
+    "img_q": "console game menu screenshot",
+    "wiki": "Game console",
+    "related": [
+      "game_pc_ui",
+      "game_minimal_hud"
+    ],
+    "tags": [
+      "console",
+      "interface",
+      "TV"
+    ]
+  },
+  {
+    "id": "game_pc_ui",
+    "en": "PC UI",
+    "zh": "PC界面",
+    "aliases": [
+      "computer game UI",
+      "mouse and keyboard interface"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "UI and HUD",
+    "sub": "Pointer-dense information layout",
+    "era": "1990s-present",
+    "origin": "United States / Europe",
+    "def_zh": "为鼠标键盘与近距离显示器设计的界面：多窗口、密集快捷键、可拖拽物品栏与悬浮提示，信息密度远高于主机。",
+    "def_en": "Interface for mouse, keyboard and a near display: multiple windows, dense hotkeys, drag-and-drop inventories and tooltips, with far higher information density than consoles.",
+    "cues": [
+      "multi-panel windows",
+      "drag-and-drop inventory",
+      "dense hotkey row",
+      "tooltip on hover",
+      "small legible text",
+      "cursor-driven selection"
+    ],
+    "refs": [
+      "BioWare - Baldur’s Gate II (2000)",
+      "Larian Studios - Baldur’s Gate 3 (2023)"
+    ],
+    "prompt": "PC game UI, multi panel windows, drag and drop inventory, hotkey row, hover tooltip, dense information, cursor selection",
+    "img_q": "PC role playing game interface",
+    "wiki": "Personal computer game",
+    "related": [
+      "game_console_ui",
+      "game_skeuomorphic_ui"
+    ],
+    "tags": [
+      "PC",
+      "interface",
+      "dense"
+    ]
+  },
+  {
+    "id": "game_arcade_ui",
+    "en": "Arcade UI",
+    "zh": "街机界面",
+    "aliases": [
+      "arcade HUD",
+      "coin-op interface"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "UI and HUD",
+    "sub": "Attract-mode coin-op display",
+    "era": "1970s-present",
+    "origin": "United States / Japan",
+    "def_zh": "街机框体的界面语言：巨大分数、剩余生命图标、INSERT COIN闪烁、连击与排行榜，所有信息在站立、远距、数秒内可读。",
+    "def_en": "The interface language of arcade cabinets: huge scores, life icons, flashing INSERT COIN, combos and leaderboards, all readable standing at distance within seconds.",
+    "cues": [
+      "huge seven-segment score",
+      "life icon row",
+      "INSERT COIN flashing",
+      "attract-mode title",
+      "high-score table",
+      "bright bezel graphics"
+    ],
+    "refs": [
+      "Namco - Pac-Man (1980)",
+      "Capcom - Street Fighter II (1991)"
+    ],
+    "prompt": "arcade game UI, huge score, life icons, insert coin flash, attract mode, high score table, bright bezel graphics",
+    "img_q": "arcade game screen HUD",
+    "wiki": "Arcade game",
+    "related": [
+      "game_kart_racer_genre",
+      "game_fighting_game"
+    ],
+    "tags": [
+      "arcade",
+      "interface",
+      "coin-op"
+    ]
+  },
+  {
+    "id": "game_gacha_ui",
+    "en": "Gacha UI",
+    "zh": "抽卡界面",
+    "aliases": [
+      "summon UI",
+      "gacha interface"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "UI and HUD",
+    "sub": "Rarity-reveal mobile layout",
+    "era": "2012-present",
+    "origin": "Japan / China",
+    "def_zh": "围绕随机抽取与稀有度展示设计的界面：召唤动画、十连结果网格、星级光效、概率说明与货币余额同时出现，制造期待与炫耀。",
+    "def_en": "Interface built around random draws and rarity display: summon animation, ten-pull result grid, star burst, probability disclosure and currency balance together manufacture anticipation and display.",
+    "cues": [
+      "summon portal animation",
+      "ten-pull result grid",
+      "star rarity burst",
+      "currency balance top corner",
+      "probability text link",
+      "character card fanfare"
+    ],
+    "refs": [
+      "Delightworks - Fate/Grand Order (2015)",
+      "miHoYo - Genshin Impact (2020)"
+    ],
+    "prompt": "gacha game UI, summon portal, ten pull result grid, rarity star burst, currency balance, probability text, character card fanfare",
+    "img_q": "gacha summon game screen",
+    "wiki": "Gacha game",
+    "related": [
+      "game_mobile_landscape_ui",
+      "game_gacha"
+    ],
+    "tags": [
+      "mobile",
+      "interface",
+      "rarity"
+    ]
+  },
+  {
+    "id": "game_retro_crt_filter",
+    "en": "Retro CRT filter",
+    "zh": "复古CRT滤镜",
+    "aliases": [
+      "CRT shader",
+      "cathode ray filter"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "UI and HUD",
+    "sub": "Cathode-tube simulation",
+    "era": "2000s-present",
+    "origin": "United States / Japan / Europe",
+    "def_zh": "用着色器模拟阴极射线管显示的游戏后处理：扫描线、荫罩栅格、桶形畸变、荧光辉光与色差，让高清画面回到旧电视质感。",
+    "def_en": "A post-process shader simulating cathode-ray displays: scanlines, shadow-mask grid, barrel distortion, phosphor bloom and chromatic fringing return HD imagery to an old television.",
+    "cues": [
+      "scanline overlay",
+      "shadow-mask RGB grid",
+      "barrel distortion",
+      "phosphor bloom",
+      "chromatic fringe",
+      "rounded screen corners"
+    ],
+    "refs": [
+      "Christian Whitehead - Sonic Mania (2017)",
+      "Digital Eclipse - Mega Man Legacy Collection (2015)"
+    ],
+    "prompt": "retro CRT filter, scanlines, shadow mask grid, barrel distortion, phosphor glow, chromatic fringe, curved screen corners",
+    "img_q": "CRT filter retro game",
+    "wiki": "Cathode-ray tube",
+    "related": [
+      "game_scanline",
+      "game_vector_game_art"
+    ],
+    "tags": [
+      "retro",
+      "post-process",
+      "display"
+    ]
+  },
+  {
+    "id": "game_scanline",
+    "en": "Scanline effect",
+    "zh": "扫描线效果",
+    "aliases": [
+      "scanlines",
+      "horizontal line overlay"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "UI and HUD",
+    "sub": "Horizontal line overlay",
+    "era": "2000s-present",
+    "origin": "Japan / United States",
+    "def_zh": "在画面上叠加等距水平暗线以模拟隔行扫描的视觉效果，可单独使用也可作为CRT滤镜的一部分，强化监控、录像与旧屏幕感。",
+    "def_en": "An effect overlaying evenly spaced horizontal dark lines to mimic interlaced scanning, usable alone or inside a CRT filter to reinforce surveillance, video and old-screen cues.",
+    "cues": [
+      "even horizontal dark lines",
+      "interlaced flicker",
+      "slight brightness loss",
+      "visible line pitch",
+      "monitor bezel framing",
+      "video timestamp pairing"
+    ],
+    "refs": [
+      "rose-engine - Signalis (2022)",
+      "M2 - Sega Ages: Out Run (2018)"
+    ],
+    "prompt": "scanline effect game, horizontal dark lines, interlaced flicker, monitor framing, video timestamp, retro display texture",
+    "img_q": "scanline video game effect",
+    "wiki": "Scan line",
+    "related": [
+      "game_retro_crt_filter",
+      "game_vhs_filter"
+    ],
+    "tags": [
+      "retro",
+      "overlay",
+      "display"
+    ]
+  },
+  {
+    "id": "game_vhs_filter",
+    "en": "VHS filter",
+    "zh": "VHS滤镜",
+    "aliases": [
+      "VHS effect",
+      "videotape filter"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "UI and HUD",
+    "sub": "Magnetic tape degradation",
+    "era": "2010s-present",
+    "origin": "United States / Japan",
+    "def_zh": "模拟家用录像带播放缺陷的后处理：跟踪噪声带、画面抖动、色彩渗溢、时间码与录制图标，常用于恐怖与怀旧叙事。",
+    "def_en": "Post-processing that mimics home videotape playback faults: tracking noise bands, image wobble, colour bleed, timecode and REC icons, common in horror and nostalgia narratives.",
+    "cues": [
+      "tracking noise band",
+      "horizontal image wobble",
+      "colour bleed",
+      "timecode and REC icon",
+      "tape dropouts",
+      "soft low-contrast image"
+    ],
+    "refs": [
+      "Puppet Combo - Nun Massacre (2018)",
+      "Sam Barlow - Her Story (2015)"
+    ],
+    "prompt": "VHS filter game, tracking noise band, image wobble, colour bleed, timecode overlay, REC icon, degraded videotape look",
+    "img_q": "VHS effect video game",
+    "wiki": "VHS",
+    "related": [
+      "game_analog_horror",
+      "game_scanline"
+    ],
+    "tags": [
+      "retro",
+      "video",
+      "horror"
+    ]
+  },
+  {
+    "id": "game_film_grain",
+    "en": "Film grain",
+    "zh": "胶片颗粒",
+    "aliases": [
+      "film noise",
+      "grain overlay"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "UI and HUD",
+    "sub": "Photochemical texture",
+    "era": "2000s-present",
+    "origin": "United States / Europe",
+    "def_zh": "在渲染画面上叠加随机银盐颗粒以模拟胶片化学噪声，同时柔化数字边缘、统一色阶，常配轻微闪烁与灰尘划痕。",
+    "def_en": "Random silver-halide-like grain overlaid on rendered images to imitate photochemical noise, softening digital edges and unifying tonal range, often with flicker, dust and scratches.",
+    "cues": [
+      "random luminance grain",
+      "softened digital edges",
+      "slight frame-to-frame flicker",
+      "dust and hair scratches",
+      "lifted black level",
+      "warm highlight rolloff"
+    ],
+    "refs": [
+      "Studio MDHR - Cuphead (2017)",
+      "Team Bondi - L.A. Noire (2011)"
+    ],
+    "prompt": "film grain game, random luminance noise, soft edges, flicker, dust scratches, lifted blacks, warm filmic highlight rolloff",
+    "img_q": "film grain video game screenshot",
+    "wiki": "Film grain",
+    "related": [
+      "game_sepia_game_art",
+      "game_noir_game_art"
+    ],
+    "tags": [
+      "film",
+      "texture",
+      "post-process"
+    ]
+  },
+  {
+    "id": "game_letterbox",
+    "en": "Letterboxing",
+    "zh": "宽银幕黑边",
+    "aliases": [
+      "letterbox bars",
+      "cinematic bars"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "UI and HUD",
+    "sub": "Cinematic frame masking",
+    "era": "2000s-present",
+    "origin": "United States / Europe",
+    "def_zh": "在画面上下加黑边、把可视区域压成宽银幕比例的游戏呈现方式，用于强调电影感、限制视野或统一过场与玩法的画幅。",
+    "def_en": "Presenting a game with black bars above and below to force a widescreen ratio, used for cinematic emphasis, restricted sightlines or matching cutscenes to gameplay framing.",
+    "cues": [
+      "black bars top and bottom",
+      "wide 2.35:1 frame",
+      "reduced vertical sightline",
+      "cutscene and gameplay match",
+      "subtle bar animation",
+      "centred widescreen composition"
+    ],
+    "refs": [
+      "Ready at Dawn - The Order: 1886 (2015)",
+      "Quantic Dream - Beyond: Two Souls (2013)"
+    ],
+    "prompt": "letterboxed game, black bars top bottom, widescreen 2.35 ratio, reduced vertical view, cinematic composition, unified cutscene framing",
+    "img_q": "letterboxed cinematic game",
+    "wiki": "Letterboxing (filming)",
+    "related": [
+      "game_aspect_ratio_aesthetics",
+      "game_noir_game_art"
+    ],
+    "tags": [
+      "cinema",
+      "format",
+      "framing"
+    ]
+  },
+  {
+    "id": "game_aspect_ratio_aesthetics",
+    "en": "Aspect-ratio aesthetics",
+    "zh": "画幅比例美学",
+    "aliases": [
+      "aspect ratio",
+      "4:3 aesthetic"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "UI and HUD",
+    "sub": "Ratio as expressive choice",
+    "era": "1990s-present",
+    "origin": "Japan / United States / Europe",
+    "def_zh": "把4:3、16:9、21:9等画幅比例本身当作风格选择：4:3压缩视野制造幽闭与年代感，宽幅强调地平线与孤独，比例改变构图与玩法信息。",
+    "def_en": "Treating 4:3, 16:9 or 21:9 as a stylistic choice: 4:3 compresses sightlines into claustrophobia and period feel, wide ratios stress horizon and isolation, and the ratio reshapes composition and play information.",
+    "cues": [
+      "4:3 boxy framing",
+      "21:9 panoramic horizon",
+      "pillarbox side bars",
+      "ratio-locked cutscenes",
+      "recomposed HUD margins",
+      "visible frame edge"
+    ],
+    "refs": [
+      "rose-engine - Signalis (2022)",
+      "Capcom - Resident Evil (1996)"
+    ],
+    "prompt": "aspect ratio game art, 4:3 boxy frame, 21:9 panorama, pillarbox bars, ratio locked cutscene, recomposed HUD, expressive framing",
+    "img_q": "4:3 aspect ratio game screenshot",
+    "wiki": "Aspect ratio (image)",
+    "related": [
+      "game_letterbox",
+      "game_ps1_low_poly"
+    ],
+    "tags": [
+      "format",
+      "framing",
+      "cinema"
+    ]
+  },
+  {
+    "id": "game_minimap",
+    "en": "Minimap",
+    "zh": "小地图",
+    "aliases": [
+      "mini-map",
+      "radar map"
+    ],
+    "domain": "game",
+    "kind": "technique",
+    "category": "UI and HUD",
+    "sub": "Corner spatial overview",
+    "era": "1980s-present",
+    "origin": "United States / Japan",
+    "def_zh": "在屏幕角落持续显示玩家周围地形、单位与目标的缩略地图，用旋转或固定朝向、图标颜色与迷雾编码空间信息，是开放世界与多人竞技的核心界面。",
+    "def_en": "A corner overview showing nearby terrain, units and objectives, encoding space through rotating or fixed orientation, icon colour and fog; it anchors open-world and competitive interfaces.",
+    "cues": [
+      "corner circular or square map",
+      "player arrow at centre",
+      "colour-coded blips",
+      "fog-of-war edge",
+      "north indicator",
+      "objective diamond markers"
+    ],
+    "refs": [
+      "Rockstar North - Grand Theft Auto V (2013)",
+      "Bethesda Game Studios - The Elder Scrolls V: Skyrim (2011)"
+    ],
+    "prompt": "game minimap, corner map, player arrow, colour coded blips, fog of war edge, north indicator, objective markers, HUD navigation",
+    "img_q": "minimap game HUD",
+    "wiki": "Minimap",
+    "related": [
+      "game_diegetic_ui",
+      "game_open_world"
+    ],
+    "tags": [
+      "interface",
+      "navigation",
+      "HUD"
+    ]
+  }
+]

@@ -1,0 +1,2156 @@
+[
+  {
+    "id": "a6_gourmet_anime",
+    "en": "Gourmet Anime",
+    "zh": "美食番",
+    "aliases": [
+      "cooking anime",
+      "food anime"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Culinary spectacle",
+    "era": "1980s-present",
+    "origin": "Japan",
+    "def_zh": "以料理对决与美食体验为核心的日本类型，用夸张的味觉反应、食材特写与蒸汽光泽把烹饪变成战斗。",
+    "def_en": "A Japanese genre centred on cooking duels and eating pleasure, turning cuisine into combat through exaggerated taste reactions, ingredient close-ups and glistening steam.",
+    "cues": [
+      "glossy ingredient close-up",
+      "rising steam",
+      "exaggerated tasting reaction",
+      "sizzling pan sounds",
+      "warm kitchen tungsten",
+      "ingredient anatomy diagram"
+    ],
+    "refs": [
+      "Cooking Papa (1992-1995)",
+      "Chuka Ichiban! (1997-1998)",
+      "Food Wars!: Shokugeki no Soma (2015)"
+    ],
+    "prompt": "gourmet anime, glossy ingredient close up, rising steam, exaggerated tasting reaction, sizzling pan, warm kitchen tungsten, food battle, Japanese 2D",
+    "img_q": "food anime cooking",
+    "wiki": "Cooking manga",
+    "related": [
+      "slice_of_life_anime",
+      "shonen_action",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "food",
+      "genre"
+    ]
+  },
+  {
+    "id": "a6_horror_anime",
+    "en": "Horror Anime",
+    "zh": "恐怖动画",
+    "aliases": [
+      "Japanese horror anime",
+      "horror anime"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Dread through drawn distortion",
+    "era": "1960s-present",
+    "origin": "Japan",
+    "def_zh": "日本恐怖动画以身体扭曲、静止长镜、错位音效与突然的黑场制造不安，常借校园怪谈与民俗诅咒。",
+    "def_en": "Japanese horror animation builds dread from body distortion, long static shots, displaced sound and abrupt black frames, often drawing on school ghost stories and folk curses.",
+    "cues": [
+      "distorted anatomy",
+      "static long take",
+      "sudden black frame",
+      "desaturated sickly green",
+      "uncanny doll face",
+      "hand-drawn scratch texture"
+    ],
+    "refs": [
+      "Higurashi When They Cry (2006)",
+      "Another (2012)",
+      "Junji Ito Collection (2018)"
+    ],
+    "prompt": "horror anime, distorted anatomy, static long take, sudden black frame, sickly green desaturation, uncanny doll face, scratched texture, creeping dread",
+    "img_q": "Japanese horror anime",
+    "wiki": "Japanese horror",
+    "related": [
+      "dark_fantasy_anime",
+      "gekiga_anime",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "horror",
+      "genre"
+    ]
+  },
+  {
+    "id": "a6_bl_anime",
+    "en": "BL Anime",
+    "zh": "BL动画",
+    "aliases": [
+      "boys' love",
+      "shōnen-ai",
+      "yaoi"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Male-male romance",
+    "era": "1990s-present",
+    "origin": "Japan",
+    "def_zh": "以男性之间恋爱关系为核心的日本类型，源自少女漫画与同人志，画风常保留细长身形、柔光和情感特写。",
+    "def_en": "A Japanese genre centred on romance between men, rooted in shōjo manga and dōjinshi, often retaining slender figures, soft light and emotional close-ups.",
+    "cues": [
+      "slender tall figures",
+      "soft diffused light",
+      "intense eye contact close-up",
+      "blush and parted lips",
+      "flower or sparkle overlay",
+      "muted romantic palette"
+    ],
+    "refs": [
+      "Gravitation (2000-2001)",
+      "Junjou Romantica (2008)",
+      "Given (2019)"
+    ],
+    "prompt": "BL anime, slender tall figures, soft diffused light, intense eye contact, blush, parted lips, flower overlay, muted romantic palette, male romance",
+    "img_q": "BL anime romance",
+    "wiki": "Boys' love",
+    "related": [
+      "shojo_anime",
+      "gl_anime",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "romance",
+      "genre"
+    ]
+  },
+  {
+    "id": "a6_gl_anime",
+    "en": "GL Anime",
+    "zh": "百合动画",
+    "aliases": [
+      "yuri",
+      "girls' love"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Female-female romance",
+    "era": "1990s-present",
+    "origin": "Japan",
+    "def_zh": "以女性之间情感与恋爱为核心的日本类型，从少女漫画的暗示传统发展为明确的百合叙事，强调凝视与留白。",
+    "def_en": "A Japanese genre of romance and intimacy between women, growing from shōjo manga suggestion into explicit yuri narrative, built on gaze and ellipsis.",
+    "cues": [
+      "two girls in framed composition",
+      "held glance",
+      "soft pastel light",
+      "hands almost touching",
+      "school rooftop setting",
+      "petal and light-leak overlay"
+    ],
+    "refs": [
+      "Revolutionary Girl Utena (1997)",
+      "Sweet Blue Flowers (2009)",
+      "Bloom Into You (2018)"
+    ],
+    "prompt": "yuri anime, two girls framed together, held glance, soft pastel light, almost touching hands, school rooftop, petal overlay, restrained romance",
+    "img_q": "yuri anime romance",
+    "wiki": "Yuri (genre)",
+    "related": [
+      "bl_anime",
+      "shojo_anime",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "romance",
+      "genre"
+    ]
+  },
+  {
+    "id": "a6_web_anime",
+    "en": "Web Anime",
+    "zh": "网络动画",
+    "aliases": [
+      "ONA",
+      "original net animation"
+    ],
+    "domain": "animation",
+    "kind": "style",
+    "category": "Anime styles",
+    "sub": "Streaming-first short anime",
+    "era": "2000s-present",
+    "origin": "Japan",
+    "def_zh": "为网络平台制作、单集短小、更新随意的日本动画，常以低成本、快节奏、梗文化和实验性演出吸引流量。",
+    "def_en": "Japanese animation made for online platforms, with short episodes, irregular schedules and low budgets, using rapid pacing, meme literacy and experimental staging to build audience.",
+    "cues": [
+      "short vertical-friendly framing",
+      "flat cheap colour",
+      "rapid gag cutting",
+      "meme reference",
+      "simple background",
+      "bold on-screen caption"
+    ],
+    "refs": [
+      "Hetalia: Axis Powers (2009)",
+      "Inferno Cop (2012)",
+      "Aggretsuko (2018)"
+    ],
+    "prompt": "web anime, short episode, flat cheap colour, rapid gag cutting, meme reference, simple background, bold caption, streaming anime, internet pacing",
+    "img_q": "web anime ONA",
+    "wiki": "Original net animation",
+    "related": [
+      "isekai",
+      "flash_animation",
+      "japanese_anime"
+    ],
+    "tags": [
+      "anime",
+      "web",
+      "short"
+    ]
+  },
+  {
+    "id": "a6_abstract_animation",
+    "en": "Abstract Animation",
+    "zh": "抽象动画",
+    "aliases": [
+      "absolute film",
+      "non-objective animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Non-representational motion",
+    "era": "1910s-present",
+    "origin": "Germany / France / United States",
+    "def_zh": "不描绘具体物象，只用形状、线条、节奏与明暗运动的动画，1920年代绝对电影与后来计算机图形都以此探索纯视觉音乐。",
+    "def_en": "Animation without depictive subjects, composed only of shapes, lines, rhythm and tonal movement; 1920s absolute film and later computer graphics explored pure visual music through it.",
+    "cues": [
+      "geometric forms only",
+      "no characters or setting",
+      "rhythmic scaling and rotation",
+      "high-contrast black and white",
+      "syncopated timing",
+      "flat graphic space"
+    ],
+    "refs": [
+      "Hans Richter - Rhythmus 21 (1921)",
+      "Viking Eggeling - Symphonie Diagonale (1924)",
+      "Len Lye - Free Radicals (1958)"
+    ],
+    "prompt": "abstract animation, geometric forms, no characters, rhythmic scaling, rotation, high contrast black and white, syncopated timing, flat graphic space",
+    "img_q": "abstract animation Rhythmus 21",
+    "wiki": "Abstract animation",
+    "related": [
+      "visual_music",
+      "direct_on_film",
+      "generative_animation"
+    ],
+    "tags": [
+      "abstract",
+      "experimental",
+      "1920s"
+    ]
+  },
+  {
+    "id": "a6_visual_music",
+    "en": "Visual Music",
+    "zh": "视觉音乐",
+    "aliases": [
+      "colour music",
+      "audiovisual composition"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Image as score",
+    "era": "1920s-present",
+    "origin": "Germany / United States / Canada",
+    "def_zh": "把色彩、形状与运动按音乐结构组织，让画面本身成为可「听」的乐曲，Fischinger与McLaren以手工音轨对位画面。",
+    "def_en": "Organising colour, shape and motion on musical structure so the image itself reads as a score; Fischinger and McLaren drew soundtracks to match their frames.",
+    "cues": [
+      "colour tied to musical pitch",
+      "loop-based rhythm",
+      "glowing abstract forms",
+      "symmetrical expansion",
+      "frame-accurate sound sync",
+      "gradient black field"
+    ],
+    "refs": [
+      "Oskar Fischinger - Komposition in Blau (1935)",
+      "Norman McLaren - Begone Dull Care (1949)",
+      "Walt Disney - Fantasia (1940)"
+    ],
+    "prompt": "visual music, colour tied to pitch, looping rhythm, glowing abstract forms, symmetrical expansion, frame accurate sync, black field, audiovisual composition",
+    "img_q": "visual music Oskar Fischinger",
+    "wiki": "Visual music",
+    "related": [
+      "abstract_animation",
+      "motion_graphics",
+      "vj_performance"
+    ],
+    "tags": [
+      "music",
+      "abstract",
+      "sync"
+    ]
+  },
+  {
+    "id": "a6_kinetic_typography",
+    "en": "Kinetic Typography",
+    "zh": "动态字体",
+    "aliases": [
+      "kinetic type",
+      "moving type"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Type in motion",
+    "era": "1950s-present",
+    "origin": "United States / Europe",
+    "def_zh": "让文字本身运动、变形与排布来传达语气与节奏，常见于片头、广告与歌词影像，Saul Bass奠定电影片头范式。",
+    "def_en": "Moving, deforming and arranging type so the letterforms carry tone and rhythm; used in titles, advertising and lyric videos, with Saul Bass establishing the cinematic model.",
+    "cues": [
+      "letterforms as actors",
+      "cut-paper type",
+      "rhythmic scale jumps",
+      "baseline shifts",
+      "hand-lettered irregularity",
+      "negative space between words"
+    ],
+    "refs": [
+      "Saul Bass - The Man with the Golden Arm titles (1955)",
+      "Maurice Binder - Dr. No titles (1962)",
+      "Kyle Cooper - Se7en titles (1995)"
+    ],
+    "prompt": "kinetic typography, moving letterforms, cut paper type, rhythmic scale jumps, shifting baseline, hand lettered irregularity, negative space, title design",
+    "img_q": "kinetic typography title sequence",
+    "wiki": "Kinetic typography",
+    "related": [
+      "title_sequence",
+      "motion_graphics",
+      "css_animation"
+    ],
+    "tags": [
+      "type",
+      "motion",
+      "titles"
+    ]
+  },
+  {
+    "id": "a6_motion_graphics",
+    "en": "Motion Graphics",
+    "zh": "动态图形",
+    "aliases": [
+      "mograph",
+      "motion design"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Graphic design in time",
+    "era": "1950s-present",
+    "origin": "United States / Europe",
+    "def_zh": "以平面设计元素（字体、图标、色块、数据）在时间中运动为核心的影像设计，服务于品牌、电视包装与界面。",
+    "def_en": "Moving graphic-design elements, type, icons, colour fields and data, designed for screens; it serves branding, broadcast packaging and interfaces rather than character storytelling.",
+    "cues": [
+      "flat vector shapes",
+      "clean grid composition",
+      "brand colour palette",
+      "precise easing curves",
+      "layered 2.5D depth",
+      "logo reveal"
+    ],
+    "refs": [
+      "Saul Bass - Anatomy of a Murder titles (1959)",
+      "John Whitney - Vertigo title graphics (1958)",
+      "Imaginary Forces - Mad Men titles (2007)"
+    ],
+    "prompt": "motion graphics, flat vector shapes, clean grid, brand colours, precise easing, layered 2.5D depth, logo reveal, broadcast design",
+    "img_q": "motion graphics design",
+    "wiki": "Motion graphics",
+    "related": [
+      "kinetic_typography",
+      "vector_animation",
+      "ui_motion"
+    ],
+    "tags": [
+      "design",
+      "motion",
+      "broadcast"
+    ]
+  },
+  {
+    "id": "a6_explainer_video",
+    "en": "Explainer Video",
+    "zh": "解说视频",
+    "aliases": [
+      "explainer animation",
+      "animated explainer"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Experimental and motion",
+    "sub": "Didactic short",
+    "era": "2000s-present",
+    "origin": "United States / United Kingdom",
+    "def_zh": "用动画在数十秒到数分钟内解释一个概念、产品或流程的短片，重视信息层级、旁白同步与简化图示。",
+    "def_en": "A short animation explaining a concept, product or process in under a few minutes, prioritising information hierarchy, voice-over sync and simplified diagrams.",
+    "cues": [
+      "simplified iconography",
+      "voice-over-led pacing",
+      "clean white background",
+      "step-by-step reveal",
+      "single accent colour",
+      "labelled diagram"
+    ],
+    "refs": [
+      "Common Craft - RSS in Plain English (2007)",
+      "Kurzgesagt - In a Nutshell (2013-)",
+      "TED-Ed (2012-)"
+    ],
+    "prompt": "explainer video, simplified icons, voice over pacing, white background, step by step reveal, single accent colour, labelled diagram, clear didactic animation",
+    "img_q": "explainer video animation",
+    "wiki": "Explainer video",
+    "related": [
+      "whiteboard_animation",
+      "infographic_animation",
+      "motion_graphics"
+    ],
+    "tags": [
+      "education",
+      "business",
+      "short"
+    ]
+  },
+  {
+    "id": "a6_infographic_animation",
+    "en": "Infographic Animation",
+    "zh": "信息图动画",
+    "aliases": [
+      "animated infographic",
+      "data animation"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Experimental and motion",
+    "sub": "Data made kinetic",
+    "era": "2000s-present",
+    "origin": "United States / Europe",
+    "def_zh": "把图表、地图、统计与时间线做成动画的短片形式，用增长、对比与空间移动让数据关系可感知。",
+    "def_en": "Animated charts, maps, statistics and timelines in which growth, comparison and spatial movement make data relationships perceptible.",
+    "cues": [
+      "animated bar and line charts",
+      "map zoom transitions",
+      "numbered counters",
+      "colour-coded categories",
+      "timeline scrub",
+      "clean sans-serif labels"
+    ],
+    "refs": [
+      "Hans Rosling - Gapminder TED talk (2006)",
+      "Vox - Strikethrough series (2016-)",
+      "The New York Times - animated graphics (2000s-)"
+    ],
+    "prompt": "infographic animation, animated bar chart, map zoom, number counter, colour coded categories, timeline scrub, clean sans serif labels, data storytelling",
+    "img_q": "animated infographic data",
+    "wiki": "Infographic",
+    "related": [
+      "explainer_video",
+      "motion_graphics",
+      "whiteboard_animation"
+    ],
+    "tags": [
+      "data",
+      "information",
+      "short"
+    ]
+  },
+  {
+    "id": "a6_whiteboard_animation",
+    "en": "Whiteboard Animation",
+    "zh": "白板动画",
+    "aliases": [
+      "video scribing",
+      "scribing"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Experimental and motion",
+    "sub": "Live-drawn explanation",
+    "era": "2000s-present",
+    "origin": "United Kingdom / United States",
+    "def_zh": "镜头俯拍白板，手绘线条与图标随旁白逐步出现，制造「现场讲解」的信任感，多用于培训与公益宣传。",
+    "def_en": "A top-down whiteboard on which a hand draws diagrams and icons in step with narration, creating the feel of a live explanation; common in training and advocacy.",
+    "cues": [
+      "overhead whiteboard view",
+      "visible drawing hand",
+      "marker line appearing",
+      "stepwise icon reveal",
+      "black on white",
+      "simple stick figures"
+    ],
+    "refs": [
+      "Common Craft - Paperworks videos (2007)",
+      "RSA Animate - Changing Paradigms (2010)",
+      "VideoScribe (2012-)"
+    ],
+    "prompt": "whiteboard animation, overhead view, visible drawing hand, marker lines appearing, stepwise icons, black on white, stick figures, live scribing",
+    "img_q": "whiteboard animation scribing",
+    "wiki": "Whiteboard animation",
+    "related": [
+      "explainer_video",
+      "infographic_animation",
+      "motion_graphics"
+    ],
+    "tags": [
+      "drawing",
+      "education",
+      "short"
+    ]
+  },
+  {
+    "id": "a6_kinetic_sculpture",
+    "en": "Kinetic Sculpture",
+    "zh": "动态雕塑",
+    "aliases": [
+      "kinetic art",
+      "moving sculpture"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Physical motion as medium",
+    "era": "1920s-present",
+    "origin": "Europe / United States",
+    "def_zh": "以机械、气流或人力驱动、把运动本身作为雕塑语言的立体作品，考尔德的活动雕塑与廷格利的自毁机器为代表。",
+    "def_en": "Three-dimensional works driven by motors, air or hand where motion itself is the medium, from Calder's hanging mobiles to Tinguely's self-destroying machines.",
+    "cues": [
+      "suspended balanced elements",
+      "slow rotational drift",
+      "wire and sheet metal",
+      "shadow play on gallery wall",
+      "mechanical exposed joints",
+      "monochrome industrial finish"
+    ],
+    "refs": [
+      "Alexander Calder - mobile (1931-)",
+      "Jean Tinguely - Homage to New York (1960)",
+      "Theo Jansen - Strandbeest (1990-)"
+    ],
+    "prompt": "kinetic sculpture, suspended balanced elements, slow rotation, wire and sheet metal, cast shadow on wall, exposed joints, industrial finish, moving artwork",
+    "img_q": "kinetic sculpture Calder mobile",
+    "wiki": "Kinetic art",
+    "related": [
+      "generative_animation",
+      "immersive_installation",
+      "projection_mapping"
+    ],
+    "tags": [
+      "sculpture",
+      "motion",
+      "gallery"
+    ]
+  },
+  {
+    "id": "a6_generative_animation",
+    "en": "Generative Animation",
+    "zh": "生成式动画",
+    "aliases": [
+      "algorithmic animation",
+      "procedural animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Rules producing motion",
+    "era": "1960s-present",
+    "origin": "United States / Germany",
+    "def_zh": "由算法、噪声函数或物理规则自动生成画面与运动的动画，作者设计系统而非逐帧绘制，常呈现无限变化的参数化形态。",
+    "def_en": "Animation whose frames and motion are produced by algorithms, noise functions or physical rules; the author designs a system rather than individual frames, yielding endlessly varying parametric form.",
+    "cues": [
+      "procedural particle fields",
+      "noise-driven organic lines",
+      "recursive branching",
+      "parameter sweeps",
+      "moire interference",
+      "infinite variation"
+    ],
+    "refs": [
+      "John Whitney - Catalog (1961)",
+      "Larry Cuba - Calculated Movements (1985)",
+      "Casey Reas & Ben Fry - Processing (2001)"
+    ],
+    "prompt": "generative animation, procedural particle field, noise driven lines, recursive branching, parameter sweep, moire interference, algorithmic motion, infinite variation",
+    "img_q": "generative art animation",
+    "wiki": "Generative art",
+    "related": [
+      "abstract_animation",
+      "ai_animation",
+      "kinetic_sculpture"
+    ],
+    "tags": [
+      "algorithm",
+      "abstract",
+      "system"
+    ]
+  },
+  {
+    "id": "a6_glitch_animation",
+    "en": "Glitch Animation",
+    "zh": "故障动画",
+    "aliases": [
+      "glitch art animation",
+      "databending"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Error as aesthetic",
+    "era": "1990s-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "故意制造压缩错误、像素位移、色阶断裂与扫描线撕裂，把数字故障当作视觉语言，常用于电子音乐与网络艺术。",
+    "def_en": "Deliberately inducing compression errors, pixel displacement, colour-channel breaks and scanline tearing, treating digital failure as a visual language for electronic music and net art.",
+    "cues": [
+      "blocky pixel displacement",
+      "RGB channel split",
+      "scanline tear",
+      "compression macroblocking",
+      "stuttering loop",
+      "chromatic noise"
+    ],
+    "refs": [
+      "Nam June Paik - Magnet TV (1965)",
+      "Cory Arcangel - Super Mario Clouds (2002)",
+      "Rosa Menkman - Glitch Studies Manifesto (2010)"
+    ],
+    "prompt": "glitch animation, blocky pixel displacement, RGB channel split, scanline tear, macroblocking, stuttering loop, chromatic noise, digital error aesthetic",
+    "img_q": "glitch art animation",
+    "wiki": "Glitch art",
+    "related": [
+      "datamosh",
+      "flicker_film",
+      "vj_performance"
+    ],
+    "tags": [
+      "digital",
+      "error",
+      "noise"
+    ]
+  },
+  {
+    "id": "a6_datamosh",
+    "en": "Datamosh",
+    "zh": "数据摩什",
+    "aliases": [
+      "data moshing",
+      "bloom",
+      "compression glitch"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Motion-vector corruption",
+    "era": "2000s-present",
+    "origin": "United States / Germany",
+    "def_zh": "删除视频中的I帧、只保留P帧运动矢量，让前一画面的颜色被后续运动拖曳涂抹，形成融化般的变形转场。",
+    "def_en": "Removing I-frames from compressed video so P-frame motion vectors smear the previous image's colour into new movement, producing melting, liquid transitions.",
+    "cues": [
+      "pixel smear between shots",
+      "colour dragged along motion",
+      "melting face transition",
+      "no clean cut",
+      "compression block trails",
+      "looping stutter"
+    ],
+    "refs": [
+      "Sven König - Datamosh studies (2007)",
+      "Paul B. Davis - Compression Studies (2005)",
+      "Nabil Elderkin - Kanye West 'Welcome to Heartbreak' (2009)"
+    ],
+    "prompt": "datamosh, pixel smear between shots, colour dragged by motion, melting face transition, compression block trails, no clean cut, glitch video art",
+    "img_q": "datamosh glitch video",
+    "wiki": "Glitch art",
+    "related": [
+      "glitch_animation",
+      "music_video",
+      "vj_performance"
+    ],
+    "tags": [
+      "compression",
+      "glitch",
+      "transition"
+    ]
+  },
+  {
+    "id": "a6_video_art_animation",
+    "en": "Video Art Animation",
+    "zh": "录像艺术动画",
+    "aliases": [
+      "artists' video animation",
+      "gallery video"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Gallery-moving image",
+    "era": "1960s-present",
+    "origin": "South Korea / United States / Europe",
+    "def_zh": "作为当代艺术而非娱乐产品展出的动态影像，常在画廊循环播放，用慢速、重复与监控感拆解电视叙事。",
+    "def_en": "Moving-image works shown as contemporary art rather than entertainment, looping in galleries and using slowness, repetition and surveillance distance to dismantle broadcast narrative.",
+    "cues": [
+      "gallery loop duration",
+      "static surveillance framing",
+      "low-fi analogue signal",
+      "repetition without resolution",
+      "sculptural monitor installation",
+      "ambient room sound"
+    ],
+    "refs": [
+      "Nam June Paik - TV Buddha (1974)",
+      "Bill Viola - The Reflecting Pool (1977-1979)",
+      "Stan VanDerBeek - Poemfield (1966)"
+    ],
+    "prompt": "video art animation, gallery loop, static surveillance framing, low fidelity signal, repetition, monitor installation, ambient sound, contemporary art moving image",
+    "img_q": "video art installation",
+    "wiki": "Video art",
+    "related": [
+      "experimental_animation",
+      "projection_mapping",
+      "flicker_film"
+    ],
+    "tags": [
+      "art",
+      "gallery",
+      "loop"
+    ]
+  },
+  {
+    "id": "a6_projection_mapping",
+    "en": "Projection Mapping",
+    "zh": "投影映射",
+    "aliases": [
+      "video mapping",
+      "3D mapping"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Architecture as screen",
+    "era": "2000s-present",
+    "origin": "France / Canada / Japan",
+    "def_zh": "把动画精确投射到建筑立面或立体表面上，使影像贴合结构转角，让静止建筑产生变形、开裂与重生的错觉。",
+    "def_en": "Projecting animation precisely onto building facades or objects so images align with structural edges, making static architecture appear to deform, crack and regenerate.",
+    "cues": [
+      "facade-aligned geometry",
+      "architectural edges as cue",
+      "large-scale luminance",
+      "anamorphic perspective",
+      "night-time urban setting",
+      "crowd-scale spectacle"
+    ],
+    "refs": [
+      "teamLab - Universe of Water Particles (2013)",
+      "Moment Factory - Aura, Notre-Dame Basilica (2015)",
+      "Refik Anadol - Machine Hallucinations (2019)"
+    ],
+    "prompt": "projection mapping, facade aligned geometry, architectural edges, large scale luminance, anamorphic perspective, night urban setting, building transformation",
+    "img_q": "projection mapping building",
+    "wiki": "Projection mapping",
+    "related": [
+      "immersive_dome",
+      "kinetic_sculpture",
+      "vj_performance"
+    ],
+    "tags": [
+      "projection",
+      "architecture",
+      "spectacle"
+    ]
+  },
+  {
+    "id": "a6_immersive_dome_animation",
+    "en": "Immersive Dome Animation",
+    "zh": "球幕动画",
+    "aliases": [
+      "fulldome",
+      "dome projection"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Experimental and motion",
+    "sub": "Fisheye planetarium frame",
+    "era": "1970s-present",
+    "origin": "United States / Japan",
+    "def_zh": "为半球形银幕制作的动画，画面用鱼眼畸变覆盖观众全部视野，构图必须适应穹顶几何与倾斜座椅。",
+    "def_en": "Animation authored for hemispherical screens, using fisheye distortion to fill the audience's whole field of view, with composition designed for dome geometry and tilted seating.",
+    "cues": [
+      "fisheye dome frame",
+      "horizon wrapping overhead",
+      "immersive peripheral motion",
+      "dark planetarium interior",
+      "scaleless cosmic space",
+      "slow drifting camera"
+    ],
+    "refs": [
+      "Evans & Sutherland - Digistar (1985)",
+      "Hayden Planetarium - Passport to the Universe (2000)",
+      "Denver Museum of Nature & Science - Black Holes: The Other Side of Infinity (2006)"
+    ],
+    "prompt": "fulldome animation, fisheye frame, horizon overhead, immersive peripheral motion, planetarium interior, cosmic scale, slow drifting camera, dome projection",
+    "img_q": "fulldome planetarium projection",
+    "wiki": "Fulldome",
+    "related": [
+      "projection_mapping",
+      "vr_animation",
+      "immersive_installation"
+    ],
+    "tags": [
+      "dome",
+      "immersive",
+      "planetarium"
+    ]
+  },
+  {
+    "id": "a6_vr_animation",
+    "en": "VR Animation",
+    "zh": "VR动画",
+    "aliases": [
+      "virtual reality animation",
+      "360 animation"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Experimental and motion",
+    "sub": "Embodied 360 storytelling",
+    "era": "2014-present",
+    "origin": "United States / France / Canada",
+    "def_zh": "在头显中以360度空间呈现的动画，观众可转头选择视线，导演用灯光、声音与角色注视引导注意力。",
+    "def_en": "Animation presented in 360-degree space through a headset, where viewers choose where to look and directors steer attention with light, sound and character gaze.",
+    "cues": [
+      "360-degree equirectangular frame",
+      "first-person scale",
+      "gaze-directed staging",
+      "spatial audio cue",
+      "soft vignette guiding focus",
+      "hand-drawn world wrapping around viewer"
+    ],
+    "refs": [
+      "Penrose Studios - Allumette (2016)",
+      "Baobab Studios - Invasion! (2016)",
+      "Google Spotlight Stories - Pearl (2016)"
+    ],
+    "prompt": "VR animation, 360 equirectangular frame, first person scale, gaze directed staging, spatial audio, soft vignette, immersive hand drawn world, virtual reality",
+    "img_q": "VR animated film 360",
+    "wiki": "Virtual reality",
+    "related": [
+      "interactive_animation",
+      "immersive_dome",
+      "game_trailer"
+    ],
+    "tags": [
+      "vr",
+      "immersive",
+      "360"
+    ]
+  },
+  {
+    "id": "a6_interactive_animation",
+    "en": "Interactive Animation",
+    "zh": "互动动画",
+    "aliases": [
+      "branching animation",
+      "user-driven animation"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Experimental and motion",
+    "sub": "Viewer as participant",
+    "era": "1980s-present",
+    "origin": "United States / Japan / Europe",
+    "def_zh": "观众的选择、点击或动作会改变动画走向的形式，从激光碟游戏到分支叙事剧集，需要为每个节点设计可衔接的演出。",
+    "def_en": "Animation whose course changes with viewer choice, click or movement; from laserdisc games to branching streaming episodes, every node needs staging that can connect in any order.",
+    "cues": [
+      "branch-point framing",
+      "prompted on-screen choice",
+      "loopable idle animation",
+      "seamless state transition",
+      "cursor or gaze affordance",
+      "multiple endings"
+    ],
+    "refs": [
+      "Don Bluth - Dragon's Lair (1983)",
+      "Netflix - Black Mirror: Bandersnatch (2018)",
+      "Andrew Hussie - Homestuck (2009-2016)"
+    ],
+    "prompt": "interactive animation, branch point framing, on screen choice, loopable idle, seamless state transition, cursor affordance, multiple endings, user driven story",
+    "img_q": "interactive animation branching",
+    "wiki": "Interactive art",
+    "related": [
+      "vr_animation",
+      "web_animation",
+      "visual_novel"
+    ],
+    "tags": [
+      "interactive",
+      "branching",
+      "game"
+    ]
+  },
+  {
+    "id": "a6_web_animation",
+    "en": "Web Animation",
+    "zh": "网页动画",
+    "aliases": [
+      "internet animation",
+      "online animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Browser-native motion",
+    "era": "1995-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "在浏览器中直接播放的动画，受带宽、编解码与DOM限制，形成短、循环、强图形的网络美学，从Flash到Canvas与WebGL。",
+    "def_en": "Animation played directly in a browser, shaped by bandwidth, codecs and the DOM into short, looping, graphic-forward internet aesthetics, from Flash to Canvas and WebGL.",
+    "cues": [
+      "small file size",
+      "seamless loop",
+      "bold graphic shapes",
+      "lower frame rate",
+      "interactive hover state",
+      "pixel-perfect edges"
+    ],
+    "refs": [
+      "Homestar Runner (2000-)",
+      "Newgrounds - Alien Hominid (2002)",
+      "Joshua Davis - Praystation (1999)"
+    ],
+    "prompt": "web animation, small file size, seamless loop, bold graphic shapes, lower frame rate, hover interaction, pixel perfect edges, browser native motion",
+    "img_q": "web animation browser",
+    "wiki": "Web animation",
+    "related": [
+      "flash_animation",
+      "css_animation",
+      "lottie"
+    ],
+    "tags": [
+      "web",
+      "interactive",
+      "loop"
+    ]
+  },
+  {
+    "id": "a6_css_animation",
+    "en": "CSS Animation",
+    "zh": "CSS动画",
+    "aliases": [
+      "CSS keyframes",
+      "web CSS motion"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Declarative style-sheet motion",
+    "era": "2009-present",
+    "origin": "United States / Europe",
+    "def_zh": "用CSS的transition、transform与@keyframes声明式驱动网页元素运动，由浏览器渲染，强调轻量、可访问与响应式。",
+    "def_en": "Declarative motion of web elements via CSS transitions, transforms and @keyframes, rendered by the browser and prized for lightness, accessibility and responsiveness.",
+    "cues": [
+      "eased transform motion",
+      "opacity fades",
+      "hover-triggered state",
+      "GPU-composited layers",
+      "loop with alternate direction",
+      "crisp vector DOM elements"
+    ],
+    "refs": [
+      "Google - Material Design motion spec (2014)",
+      "Roman Cortes - Pure CSS Coca-Cola Can (2010)",
+      "Chris Coyier - CSS-Tricks (2007-)"
+    ],
+    "prompt": "CSS animation, eased transform, opacity fade, hover state, GPU composited layer, alternate loop, crisp DOM elements, lightweight web motion",
+    "img_q": "CSS animation web",
+    "wiki": "CSS animation",
+    "related": [
+      "web_animation",
+      "ui_motion",
+      "lottie"
+    ],
+    "tags": [
+      "web",
+      "code",
+      "ui"
+    ]
+  },
+  {
+    "id": "a6_lottie",
+    "en": "Lottie",
+    "zh": "Lottie动画",
+    "aliases": [
+      "LottieFiles",
+      "Bodymovin JSON animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Vector JSON motion for apps",
+    "era": "2015-present",
+    "origin": "United States",
+    "def_zh": "把After Effects矢量动画导出为JSON、由运行时库在App与网页实时渲染的格式，文件小、可缩放、可编程控制。",
+    "def_en": "A JSON format exporting After Effects vector animation for real-time rendering by app and web runtimes; small, scalable and programmable.",
+    "cues": [
+      "crisp vector shapes",
+      "tiny file size",
+      "loopable micro-interaction",
+      "flat brand colour",
+      "smooth eased curves",
+      "transparent background"
+    ],
+    "refs": [
+      "Airbnb - Lottie (2015)",
+      "Duolingo - Lottie interface animations (2018-)",
+      "LottieFiles - animation library (2018-)"
+    ],
+    "prompt": "Lottie animation, crisp vector shapes, tiny file size, loopable micro interaction, flat brand colour, smooth easing, transparent background, app UI motion",
+    "img_q": "Lottie animation UI",
+    "wiki": "",
+    "related": [
+      "ui_motion",
+      "css_animation",
+      "vector_animation"
+    ],
+    "tags": [
+      "ui",
+      "vector",
+      "app"
+    ]
+  },
+  {
+    "id": "a6_ui_motion",
+    "en": "UI Motion",
+    "zh": "界面动效",
+    "aliases": [
+      "interface motion",
+      "micro-interaction animation"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Feedback through movement",
+    "era": "2007-present",
+    "origin": "United States",
+    "def_zh": "界面元素在状态切换、加载与手势反馈时的运动设计，用时长、缓动与位移传达层级和因果关系。",
+    "def_en": "Motion design for interface state changes, loading and gesture feedback, using duration, easing and displacement to communicate hierarchy and causality.",
+    "cues": [
+      "short 200-400ms durations",
+      "material elevation shadow",
+      "shared-element transition",
+      "springy overshoot",
+      "skeleton loading shimmer",
+      "gesture-following drag"
+    ],
+    "refs": [
+      "Apple - iOS 7 transitions (2013)",
+      "Google - Material Design (2014)",
+      "Apple - Dynamic Island animations (2022)"
+    ],
+    "prompt": "UI motion, short duration, elevation shadow, shared element transition, springy overshoot, skeleton shimmer, gesture drag, interface micro interaction",
+    "img_q": "UI motion design interface",
+    "wiki": "",
+    "related": [
+      "lottie",
+      "css_animation",
+      "motion_graphics"
+    ],
+    "tags": [
+      "ui",
+      "interaction",
+      "design"
+    ]
+  },
+  {
+    "id": "a6_game_trailer",
+    "en": "Game Trailer",
+    "zh": "游戏预告片",
+    "aliases": [
+      "video game trailer",
+      "cinematic trailer"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Experimental and motion",
+    "sub": "Pre-rendered game marketing",
+    "era": "1990s-present",
+    "origin": "United States / Japan / Europe",
+    "def_zh": "用预渲染CG或引擎内镜头剪成的游戏宣传片，靠节奏剪辑、音乐爆点与未玩先看的电影感制造期待。",
+    "def_en": "A game promotion cut from pre-rendered CG or in-engine footage, building anticipation through rhythmic editing, musical drops and cinematic spectacle before play.",
+    "cues": [
+      "pre-rendered cinematic quality",
+      "trailer-hit editing",
+      "slow build to logo",
+      "hero silhouette reveal",
+      "orchestral or synth drop",
+      "letterboxed widescreen"
+    ],
+    "refs": [
+      "Rockstar Games - Grand Theft Auto V trailer (2011)",
+      "Nintendo - Breath of the Wild trailer (2017)",
+      "CD Projekt Red - Cyberpunk 2077 trailer (2018)"
+    ],
+    "prompt": "game trailer, pre rendered cinematic, trailer hit editing, slow build, hero silhouette reveal, orchestral drop, letterboxed widescreen, epic game marketing",
+    "img_q": "video game cinematic trailer",
+    "wiki": "Trailer (promotion)",
+    "related": [
+      "machinima",
+      "3d_cgi",
+      "title_sequence"
+    ],
+    "tags": [
+      "game",
+      "marketing",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "a6_title_sequence",
+    "en": "Title Sequence",
+    "zh": "片头设计",
+    "aliases": [
+      "opening titles",
+      "main title design"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Experimental and motion",
+    "sub": "Film's graphic overture",
+    "era": "1950s-present",
+    "origin": "United States / United Kingdom",
+    "def_zh": "电影或剧集开场的字幕动画，用图形、字体与音乐建立基调并暗示主题，Saul Bass与Maurice Binder奠定现代范式。",
+    "def_en": "The animated credit opening of a film or series, using graphics, type and music to set tone and hint at themes; Saul Bass and Maurice Binder defined the modern form.",
+    "cues": [
+      "stylised typography",
+      "symbolic graphic motif",
+      "music-synced cutting",
+      "silhouette or abstract figure",
+      "limited palette",
+      "final title lockup"
+    ],
+    "refs": [
+      "Maurice Binder - Dr. No titles (1962)",
+      "R/GA - Superman titles (1978)",
+      "Imaginary Forces - Mad Men titles (2007)"
+    ],
+    "prompt": "title sequence, stylised typography, symbolic graphic motif, music synced cutting, silhouette figure, limited palette, final title lockup, opening credits design",
+    "img_q": "film title sequence design",
+    "wiki": "Title sequence",
+    "related": [
+      "kinetic_typography",
+      "motion_graphics",
+      "game_trailer"
+    ],
+    "tags": [
+      "titles",
+      "graphic",
+      "film"
+    ]
+  },
+  {
+    "id": "a6_vj_performance",
+    "en": "VJ Performance",
+    "zh": "VJ影像表演",
+    "aliases": [
+      "VJing",
+      "video jockey",
+      "live visuals"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Live-mixed visuals",
+    "era": "1960s-present",
+    "origin": "United States / United Kingdom / Japan",
+    "def_zh": "在现场音乐中实时混合、变形与叠加影像的表演，靠循环素材、反馈与节拍同步制造集体感官体验。",
+    "def_en": "Real-time mixing, distorting and layering of visuals during live music, using loops, feedback and beat sync to produce a collective sensory event.",
+    "cues": [
+      "feedback loop pattern",
+      "beat-synced cut",
+      "kaleidoscopic mirroring",
+      "high-saturation projection",
+      "abstract loop library",
+      "dark club environment"
+    ],
+    "refs": [
+      "The Joshua Light Show (1967-)",
+      "Emergency Broadcast Network - Telecommunication Breakdown (1991)",
+      "Coldcut & Hexstatic - Timber (1998)"
+    ],
+    "prompt": "VJ performance, feedback loop, beat synced cut, kaleidoscopic mirroring, saturated projection, abstract loops, dark club, live visual mixing",
+    "img_q": "VJ live visuals performance",
+    "wiki": "VJing",
+    "related": [
+      "visual_music",
+      "projection_mapping",
+      "glitch_animation"
+    ],
+    "tags": [
+      "live",
+      "club",
+      "visuals"
+    ]
+  },
+  {
+    "id": "a6_flicker_film",
+    "en": "Flicker Film",
+    "zh": "闪烁电影",
+    "aliases": [
+      "strobe film",
+      "flicker cinema"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Strobe as perceptual event",
+    "era": "1960s-present",
+    "origin": "United States / Austria",
+    "def_zh": "以单格黑白或纯色画面高速交替，制造视网膜残像与频闪生理反应的结构电影，画面几乎不描绘对象。",
+    "def_en": "Structural cinema alternating single frames of black, white or pure colour at high speed to induce retinal afterimages and stroboscopic bodily response, with almost no depicted subject.",
+    "cues": [
+      "single-frame alternation",
+      "pure black and white",
+      "stroboscopic rhythm",
+      "afterimage colour",
+      "no depicted subject",
+      "physiological eyestrain"
+    ],
+    "refs": [
+      "Tony Conrad - The Flicker (1966)",
+      "Peter Kubelka - Arnulf Rainer (1960)",
+      "Paul Sharits - T,O,U,C,H,I,N,G (1968)"
+    ],
+    "prompt": "flicker film, single frame alternation, pure black and white, stroboscopic rhythm, afterimage, no subject, structural cinema, rapid flashing",
+    "img_q": "flicker film experimental cinema",
+    "wiki": "Flicker film",
+    "related": [
+      "abstract_animation",
+      "glitch_animation",
+      "video_art_animation"
+    ],
+    "tags": [
+      "experimental",
+      "strobe",
+      "structural"
+    ]
+  },
+  {
+    "id": "a6_collage_animation",
+    "en": "Collage Animation",
+    "zh": "拼贴动画",
+    "aliases": [
+      "collage film",
+      "cut-paper collage"
+    ],
+    "domain": "animation",
+    "kind": "technique",
+    "category": "Experimental and motion",
+    "sub": "Cut-and-paste image motion",
+    "era": "1930s-present",
+    "origin": "United States / United Kingdom / Poland",
+    "def_zh": "把旧照片、杂志剪报、印刷品与手绘碎片拼贴后逐格移动拍摄，靠异质图像并置制造讽刺与梦境逻辑。",
+    "def_en": "Animating cut fragments of old photographs, magazines, printed matter and drawings, whose heterogeneous juxtaposition produces satire and dream logic.",
+    "cues": [
+      "torn printed fragments",
+      "mixed photographic scales",
+      "visible scissors edges",
+      "halftone newsprint texture",
+      "absurd juxtaposition",
+      "aged paper yellowing"
+    ],
+    "refs": [
+      "Stan VanDerBeek - Science Friction (1959)",
+      "Terry Gilliam - Monty Python animations (1969-1974)",
+      "Lewis Klahr - The Pharaoh's Belt (1993)"
+    ],
+    "prompt": "collage animation, torn printed fragments, mixed photographic scales, scissor edges, halftone newsprint, absurd juxtaposition, aged paper, cut and paste motion",
+    "img_q": "collage animation experimental",
+    "wiki": "Collage film",
+    "related": [
+      "mixed_media_animation",
+      "cutout_animation",
+      "polish_animation_school"
+    ],
+    "tags": [
+      "collage",
+      "print",
+      "surreal"
+    ]
+  },
+  {
+    "id": "a6_animated_feature_film",
+    "en": "Animated Feature Film",
+    "zh": "动画长片",
+    "aliases": [
+      "animated feature",
+      "feature animation"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Theatrical long form",
+    "era": "1917-present",
+    "origin": "Argentina / Germany / United States",
+    "def_zh": "时长通常超过70分钟、面向院线发行的动画电影，需要完整的三幕叙事、长周期制作与跨部门工业化协作。",
+    "def_en": "An animated film usually over 70 minutes for theatrical release, requiring a full three-act narrative, long production cycles and industrial departmental collaboration.",
+    "cues": [
+      "three-act structure",
+      "feature-length shot count",
+      "large painted or rendered sets",
+      "orchestral score",
+      "widescreen composition",
+      "marketing key art"
+    ],
+    "refs": [
+      "Quirino Cristiani - El Apóstol (1917)",
+      "Walt Disney - Snow White and the Seven Dwarfs (1937)",
+      "Hayao Miyazaki - Spirited Away (2001)"
+    ],
+    "prompt": "animated feature film, three act structure, widescreen composition, large detailed sets, orchestral score, cinematic staging, theatrical release, long form animation",
+    "img_q": "animated feature film still",
+    "wiki": "Animated feature",
+    "related": [
+      "short_film",
+      "anthology_film",
+      "hybrid_live_action"
+    ],
+    "tags": [
+      "feature",
+      "cinema",
+      "longform"
+    ]
+  },
+  {
+    "id": "a6_animated_short_film",
+    "en": "Animated Short Film",
+    "zh": "动画短片",
+    "aliases": [
+      "short animation",
+      "animated short"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Festival-scale brevity",
+    "era": "1900s-present",
+    "origin": "France / United States / International",
+    "def_zh": "通常数分钟至三十分钟、以单一概念或情绪为核心的动画形式，是电影节、作者实验与技术创新的主要场域。",
+    "def_en": "Animation usually running a few minutes to half an hour around a single idea or mood; the main arena for festivals, auteur experiment and technical innovation.",
+    "cues": [
+      "single-concept structure",
+      "abrupt or poetic ending",
+      "small crew texture",
+      "bold formal device",
+      "limited dialogue",
+      "festival aspect ratio"
+    ],
+    "refs": [
+      "Norman McLaren - Neighbours (1952)",
+      "Jan Švankmajer - Dimensions of Dialogue (1982)",
+      "Don Hertzfeldt - Rejected (2000)"
+    ],
+    "prompt": "animated short film, single concept, poetic ending, small crew texture, bold formal device, limited dialogue, festival animation, compact storytelling",
+    "img_q": "animated short film still",
+    "wiki": "Short film",
+    "related": [
+      "animated_feature",
+      "experimental_animation",
+      "student_film"
+    ],
+    "tags": [
+      "short",
+      "festival",
+      "auteur"
+    ]
+  },
+  {
+    "id": "a6_animated_series",
+    "en": "Animated Series",
+    "zh": "动画剧集",
+    "aliases": [
+      "animated TV series",
+      "cartoon series"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Episodic television",
+    "era": "1949-present",
+    "origin": "United States / Japan",
+    "def_zh": "按季与集播出、拥有固定角色与世界观的长篇动画，制作上依赖模型表、循环镜头与分工流水线。",
+    "def_en": "Long-form animation broadcast in seasons and episodes with recurring characters and world, produced through model sheets, reused cycles and departmental pipelines.",
+    "cues": [
+      "fixed character model sheet",
+      "recurring establishing shot",
+      "episode title card",
+      "22-minute or 12-minute structure",
+      "reused transformation footage",
+      "consistent colour script"
+    ],
+    "refs": [
+      "Hanna-Barbera - The Flintstones (1960-1966)",
+      "The Simpsons (1989-)",
+      "Adventure Time (2010-2018)"
+    ],
+    "prompt": "animated series, fixed character model, recurring establishing shot, episode title card, episodic structure, reused footage, consistent colour script, TV animation",
+    "img_q": "animated television series",
+    "wiki": "Animated series",
+    "related": [
+      "sitcom_animation",
+      "web_series",
+      "tv_special"
+    ],
+    "tags": [
+      "tv",
+      "episodic",
+      "series"
+    ]
+  },
+  {
+    "id": "a6_original_video_animation_format",
+    "en": "Original Video Animation Format",
+    "zh": "OVA发行格式",
+    "aliases": [
+      "OVA",
+      "OAV",
+      "direct-to-video anime"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Retail anime release",
+    "era": "1983-present",
+    "origin": "Japan",
+    "def_zh": "不先经电视或影院、直接以录像带或光盘发售的日本动画发行形态，长度灵活、题材自由，是粉丝市场的产物。",
+    "def_en": "A Japanese release format selling animation directly on video or disc without prior broadcast or cinema, with flexible length and subject matter aimed at the fan market.",
+    "cues": [
+      "episodic mini-series length",
+      "packaged cover art",
+      "uncensored content",
+      "high-grade animation for collectors",
+      "numbered volume structure",
+      "retail box set"
+    ],
+    "refs": [
+      "Mobile Suit Gundam 0080: War in the Pocket (1989)",
+      "Tenchi Muyo! Ryo-Ohki (1992)",
+      "Hellsing Ultimate (2006-2012)"
+    ],
+    "prompt": "OVA anime release, direct to video, packaged cover art, uncensored content, collector animation quality, numbered volumes, retail box set, Japanese format",
+    "img_q": "anime OVA VHS cover",
+    "wiki": "Original video animation",
+    "related": [
+      "90s_ova",
+      "ona_format",
+      "animated_series"
+    ],
+    "tags": [
+      "format",
+      "video",
+      "japan"
+    ]
+  },
+  {
+    "id": "a6_original_net_animation",
+    "en": "Original Net Animation",
+    "zh": "网络动画发行",
+    "aliases": [
+      "ONA",
+      "web anime release"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Streaming-first release",
+    "era": "2000s-present",
+    "origin": "Japan",
+    "def_zh": "以网络平台为首发渠道的日本动画发行形态，集数与时长灵活，受平台算法与全球同步上线影响。",
+    "def_en": "A Japanese release format premiering on streaming platforms, with flexible episode counts and lengths shaped by platform algorithms and simultaneous global launch.",
+    "cues": [
+      "streaming poster key art",
+      "binge-ready season drop",
+      "subtitle-first international cut",
+      "variable episode length",
+      "vertical thumbnail crop",
+      "platform UI framing"
+    ],
+    "refs": [
+      "Hetalia: Axis Powers (2009)",
+      "Aggretsuko (2018)",
+      "Cyberpunk: Edgerunners (2022)"
+    ],
+    "prompt": "ONA anime, streaming premiere, binge season drop, international subtitles, variable episode length, platform thumbnail, web distribution, Japanese animation format",
+    "img_q": "Netflix anime ONA",
+    "wiki": "Original net animation",
+    "related": [
+      "web_anime",
+      "ova_format",
+      "web_series"
+    ],
+    "tags": [
+      "format",
+      "streaming",
+      "japan"
+    ]
+  },
+  {
+    "id": "a6_animated_tv_special",
+    "en": "Animated TV Special",
+    "zh": "动画电视特别篇",
+    "aliases": [
+      "holiday special",
+      "television special animation"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Seasonal one-off broadcast",
+    "era": "1960s-present",
+    "origin": "United States / Japan / United Kingdom",
+    "def_zh": "为节日或特定事件制作、一次性播出的动画节目，通常长于常规集数，带歌曲、旁白与家庭共赏基调。",
+    "def_en": "A one-off animated broadcast tied to a holiday or event, usually longer than a standard episode and built for family co-viewing with songs and narration.",
+    "cues": [
+      "holiday palette",
+      "narrator voice-over",
+      "original songs",
+      "snow or festive decor",
+      "standalone story",
+      "warm nostalgic glow"
+    ],
+    "refs": [
+      "Rankin/Bass - Rudolph the Red-Nosed Reindeer (1964)",
+      "Bill Melendez - A Charlie Brown Christmas (1965)",
+      "Dianne Jackson - The Snowman (1982)"
+    ],
+    "prompt": "animated TV special, holiday palette, narrator voice over, original songs, snow and festive decor, standalone story, warm nostalgic glow, family broadcast",
+    "img_q": "animated Christmas special",
+    "wiki": "Television special",
+    "related": [
+      "animated_series",
+      "puppet_film",
+      "short_film"
+    ],
+    "tags": [
+      "tv",
+      "holiday",
+      "one-off"
+    ]
+  },
+  {
+    "id": "a6_animated_commercial",
+    "en": "Animated Commercial",
+    "zh": "动画广告",
+    "aliases": [
+      "animated advert",
+      "TV spot animation"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Brand message in 30 seconds",
+    "era": "1940s-present",
+    "origin": "United States / United Kingdom / Japan",
+    "def_zh": "以动画推销产品或品牌的短片，时长15至60秒，必须在极短时间内建立角色、笑点与品牌记忆点。",
+    "def_en": "A short animation selling a product or brand, usually 15-60 seconds, required to establish character, a gag and a memorable brand cue almost instantly.",
+    "cues": [
+      "product hero shot",
+      "mascot character",
+      "logo end card",
+      "catchphrase",
+      "30-second structure",
+      "bright optimistic palette"
+    ],
+    "refs": [
+      "Nick Park - Creature Comforts for Heat Electric (1990)",
+      "Coca-Cola - Holidays Are Coming (1995-)",
+      "John Lewis - The Bear & the Hare (2013)"
+    ],
+    "prompt": "animated commercial, product hero shot, mascot character, logo end card, catchphrase, thirty second structure, bright optimistic palette, brand animation",
+    "img_q": "animated television commercial",
+    "wiki": "Television advertisement",
+    "related": [
+      "psa_animation",
+      "short_film",
+      "motion_graphics"
+    ],
+    "tags": [
+      "advertising",
+      "short",
+      "brand"
+    ]
+  },
+  {
+    "id": "a6_animated_music_video",
+    "en": "Animated Music Video",
+    "zh": "动画音乐录影",
+    "aliases": [
+      "animated music video",
+      "MV animation"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Song-driven visual",
+    "era": "1980s-present",
+    "origin": "United Kingdom / United States / Japan",
+    "def_zh": "以动画为整首歌或主要段落配像的短片，节奏与歌词驱动画面，常成为新技术与新风格的试验场。",
+    "def_en": "A short film animating a song or its major passages, with cutting and imagery driven by rhythm and lyric; often a testing ground for new techniques and styles.",
+    "cues": [
+      "beat-matched cutting",
+      "stylised band or singer",
+      "lyric-synced imagery",
+      "single strong visual concept",
+      "loopable chorus motif",
+      "bold graphic colour"
+    ],
+    "refs": [
+      "Steve Barron - A-ha 'Take On Me' (1985)",
+      "Pete Candeland - Gorillaz 'Clint Eastwood' (2001)",
+      "Kazuhisa Takenouchi - Daft Punk 'One More Time' (2000)"
+    ],
+    "prompt": "animated music video, beat matched cutting, stylised singer, lyric synced imagery, single visual concept, loopable chorus, bold graphic colour, song driven",
+    "img_q": "animated music video",
+    "wiki": "Music video",
+    "related": [
+      "datamosh",
+      "short_film",
+      "vj_performance"
+    ],
+    "tags": [
+      "music",
+      "short",
+      "promo"
+    ]
+  },
+  {
+    "id": "a6_animated_public_service_announcement",
+    "en": "Animated Public Service Announcement",
+    "zh": "公益动画广告",
+    "aliases": [
+      "animated PSA",
+      "public information film"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Social-message spot",
+    "era": "1940s-present",
+    "origin": "United Kingdom / United States",
+    "def_zh": "以动画传达安全、健康或环保信息的公益短片，常用可爱角色包裹警示内容，或用直接图形制造震惊。",
+    "def_en": "A short animation conveying safety, health or environmental messages, often wrapping a warning in cute characters or using blunt graphics for shock.",
+    "cues": [
+      "simple memorable mascot",
+      "warning colour accent",
+      "direct slogan",
+      "before-and-after comparison",
+      "child-friendly shapes",
+      "urgent voice-over"
+    ],
+    "refs": [
+      "Smokey Bear campaigns (1944-)",
+      "Charley Says public information films (1970s)",
+      "Dumb Ways to Die (2012)"
+    ],
+    "prompt": "animated PSA, simple mascot, warning colour accent, direct slogan, before and after comparison, child friendly shapes, urgent voice over, public message",
+    "img_q": "public service announcement animation",
+    "wiki": "Public service announcement",
+    "related": [
+      "animated_commercial",
+      "educational_film",
+      "short_film"
+    ],
+    "tags": [
+      "public",
+      "message",
+      "short"
+    ]
+  },
+  {
+    "id": "a6_animated_educational_film",
+    "en": "Animated Educational Film",
+    "zh": "教育动画片",
+    "aliases": [
+      "instructional animation",
+      "classroom film"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Teaching by diagram",
+    "era": "1940s-present",
+    "origin": "United States / United Kingdom",
+    "def_zh": "用于课堂、培训或科普的动画片，以分解图、剖面、比例对比和重复演示把抽象机制变得可见。",
+    "def_en": "Animation made for classrooms, training or science communication, using cutaways, cross-sections, scale comparison and repeated demonstration to make abstract mechanisms visible.",
+    "cues": [
+      "labelled cutaway diagram",
+      "cross-section view",
+      "scale comparison",
+      "repeated demonstration",
+      "friendly narrator",
+      "plain background"
+    ],
+    "refs": [
+      "Walt Disney - The Story of Menstruation (1946)",
+      "Frank Capra - Our Mr. Sun (1956)",
+      "Schoolhouse Rock! (1973-1985)"
+    ],
+    "prompt": "educational animation, labelled cutaway, cross section, scale comparison, repeated demonstration, friendly narrator, plain background, instructional diagram",
+    "img_q": "educational animation diagram",
+    "wiki": "Educational film",
+    "related": [
+      "explainer_video",
+      "psa_animation",
+      "infographic_animation"
+    ],
+    "tags": [
+      "education",
+      "diagram",
+      "instruction"
+    ]
+  },
+  {
+    "id": "a6_puppet_film",
+    "en": "Puppet Film",
+    "zh": "木偶片",
+    "aliases": [
+      "puppet animation feature",
+      "marionette film"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Performed object cinema",
+    "era": "1910s-present",
+    "origin": "Europe / Soviet Union / United States",
+    "def_zh": "以实体木偶或布偶在搭建布景中演出、逐格拍摄的影片类型，强调舞台调度、材质光线与手工布景的完整世界。",
+    "def_en": "A film format performed by physical puppets on built sets and shot frame by frame, emphasising stage blocking, material lighting and a complete handmade world.",
+    "cues": [
+      "built miniature set",
+      "theatrical blocking",
+      "puppet scale consistency",
+      "practical light sources",
+      "fabric and wood grain",
+      "visible rig or string"
+    ],
+    "refs": [
+      "Ladislas Starevich - The Cameraman's Revenge (1912)",
+      "Jiří Trnka - The Czech Year (1947)",
+      "Rankin/Bass - Rudolph the Red-Nosed Reindeer (1964)"
+    ],
+    "prompt": "puppet film, built miniature set, theatrical blocking, consistent puppet scale, practical lighting, fabric and wood grain, visible strings, stop motion cinema",
+    "img_q": "puppet film set",
+    "wiki": "",
+    "related": [
+      "puppet_animation",
+      "czech_puppet_school",
+      "tv_special"
+    ],
+    "tags": [
+      "puppet",
+      "film",
+      "theatre"
+    ]
+  },
+  {
+    "id": "a6_silhouette_film",
+    "en": "Silhouette Film",
+    "zh": "剪影影片",
+    "aliases": [
+      "shadow film",
+      "silhouette feature"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Black-profile cinema",
+    "era": "1920s-present",
+    "origin": "Germany / France",
+    "def_zh": "全片以背光黑色剪影演出的动画电影类型，无面部表情，靠轮廓姿态、装饰边框与音乐讲述神话与童话。",
+    "def_en": "A film format performed entirely in backlit black silhouette, without facial expression, telling myth and fairy tale through contour, decorative framing and music.",
+    "cues": [
+      "black figure against lit ground",
+      "no facial features",
+      "ornamental intertitles",
+      "storybook framing",
+      "tinted monochrome",
+      "music-led narration"
+    ],
+    "refs": [
+      "Lotte Reiniger - The Adventures of Prince Achmed (1926)",
+      "Michel Ocelot - Princes and Princesses (2000)",
+      "Anthony Lucas - The Mysterious Geographic Explorations of Jasper Morello (2005)"
+    ],
+    "prompt": "silhouette film, black figures on lit ground, no faces, ornamental intertitles, storybook framing, tinted monochrome, music led narration, shadow cinema",
+    "img_q": "silhouette film Prince Achmed",
+    "wiki": "",
+    "related": [
+      "silhouette_animation",
+      "lotte_reiniger",
+      "cutout_film"
+    ],
+    "tags": [
+      "silhouette",
+      "film",
+      "fairy-tale"
+    ]
+  },
+  {
+    "id": "a6_cutout_film",
+    "en": "Cutout Film",
+    "zh": "剪纸片",
+    "aliases": [
+      "paper cutout film",
+      "cut-out feature"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Flat material cinema",
+    "era": "1920s-present",
+    "origin": "Europe / Soviet Union / China",
+    "def_zh": "以剪纸、纸板或布料平面部件逐格移动拍成的影片，画面层次靠前后景叠加，边缘硬朗、色彩平涂。",
+    "def_en": "A film made by moving flat paper, card or cloth pieces frame by frame, building depth from layered planes with hard edges and flat colour.",
+    "cues": [
+      "layered paper planes",
+      "hard cut edges",
+      "flat unshaded colour",
+      "decorative pattern fill",
+      "shallow tabletop depth",
+      "visible fibre texture"
+    ],
+    "refs": [
+      "Yuri Norstein - Hedgehog in the Fog (1975)",
+      "Terry Gilliam - Monty Python animations (1969-1974)",
+      "Trey Parker & Matt Stone - South Park (1997-)"
+    ],
+    "prompt": "cutout film, layered paper planes, hard cut edges, flat colour, decorative pattern, shallow tabletop depth, fibre texture, paper animation cinema",
+    "img_q": "paper cutout animation film",
+    "wiki": "",
+    "related": [
+      "cutout_animation",
+      "silhouette_film",
+      "shanghai_animation_film_studio"
+    ],
+    "tags": [
+      "paper",
+      "film",
+      "flat"
+    ]
+  },
+  {
+    "id": "a6_animated_documentary",
+    "en": "Animated Documentary",
+    "zh": "动画纪录片",
+    "aliases": [
+      "docu-animation",
+      "animated nonfiction"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Nonfiction through drawing",
+    "era": "1990s-present",
+    "origin": "Israel / United States / United Kingdom",
+    "def_zh": "用动画重建访谈、记忆或历史事件的非虚构影片，因动画可呈现主观记忆与不可拍摄场景而获得伦理与表达优势。",
+    "def_en": "Nonfiction film reconstructing interviews, memory or historical events through animation, which can show subjective experience and unrecordable scenes without staged footage.",
+    "cues": [
+      "interview voice-over",
+      "reconstructed memory scene",
+      "stylised witness figure",
+      "documentary audio texture",
+      "subjective colour shift",
+      "archive-absent imagery"
+    ],
+    "refs": [
+      "Ari Folman - Waltz with Bashir (2008)",
+      "Brett Morgen - Chicago 10 (2007)",
+      "Jonas Poher Rasmussen - Flee (2021)"
+    ],
+    "prompt": "animated documentary, interview voice over, reconstructed memory, stylised witness, documentary audio, subjective colour, archival absence, nonfiction animation",
+    "img_q": "animated documentary Waltz with Bashir",
+    "wiki": "Animated documentary",
+    "related": [
+      "short_film",
+      "mixed_media_animation",
+      "educational_film"
+    ],
+    "tags": [
+      "documentary",
+      "memory",
+      "nonfiction"
+    ]
+  },
+  {
+    "id": "a6_adult_animation",
+    "en": "Adult Animation",
+    "zh": "成人动画",
+    "aliases": [
+      "mature animation",
+      "adult cartoon"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Animation for grown-ups",
+    "era": "1970s-present",
+    "origin": "United States / Japan / Europe",
+    "def_zh": "面向成年观众的动画，含暴力、性、毒品或复杂社会议题，用卡通形式反衬沉重内容，常见于深夜档与流媒体。",
+    "def_en": "Animation aimed at adults, containing violence, sex, drugs or complex social issues, using cartoon form to offset heavy content; common in late-night TV and streaming.",
+    "cues": [
+      "crude or satirical character design",
+      "explicit violence",
+      "dark adult humour",
+      "mundane urban setting",
+      "flat TV colour",
+      "bleak punchline"
+    ],
+    "refs": [
+      "Ralph Bakshi - Fritz the Cat (1972)",
+      "Gerald Potterton - Heavy Metal (1981)",
+      "Raphael Bob-Waksberg - BoJack Horseman (2014-2020)"
+    ],
+    "prompt": "adult animation, crude satirical design, explicit violence, dark humour, mundane urban setting, flat TV colour, bleak punchline, mature cartoon",
+    "img_q": "adult animation series",
+    "wiki": "Adult animation",
+    "related": [
+      "sitcom_animation",
+      "dark_fantasy_anime",
+      "animated_series"
+    ],
+    "tags": [
+      "adult",
+      "satire",
+      "tv"
+    ]
+  },
+  {
+    "id": "a6_animated_sitcom",
+    "en": "Animated Sitcom",
+    "zh": "动画情景喜剧",
+    "aliases": [
+      "cartoon sitcom",
+      "animated comedy series"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Domestic comedy in cartoon form",
+    "era": "1960s-present",
+    "origin": "United States",
+    "def_zh": "以固定家庭或职场角色、单元式笑料与罐头笑声结构运作的动画剧集，视觉上偏扁平、对白密集。",
+    "def_en": "An animated series built on a fixed family or workplace cast, episodic gags and sitcom rhythm, visually flat and dialogue-dense.",
+    "cues": [
+      "static living-room set",
+      "fixed cast lineup",
+      "flat even lighting",
+      "medium-shot dialogue staging",
+      "couch or workplace framing",
+      "cutaway gag"
+    ],
+    "refs": [
+      "The Simpsons (1989-)",
+      "Mike Judge - King of the Hill (1997-2010)",
+      "Loren Bouchard - Bob's Burgers (2011-)"
+    ],
+    "prompt": "animated sitcom, static living room set, fixed cast, flat even lighting, dialogue staging, cutaway gag, domestic comedy, TV cartoon",
+    "img_q": "animated sitcom The Simpsons",
+    "wiki": "Animated sitcom",
+    "related": [
+      "adult_animation",
+      "animated_series",
+      "limited_animation"
+    ],
+    "tags": [
+      "sitcom",
+      "comedy",
+      "tv"
+    ]
+  },
+  {
+    "id": "a6_rotoscope_feature",
+    "en": "Rotoscope Feature",
+    "zh": "转描长片",
+    "aliases": [
+      "rotoscoped feature film",
+      "traced feature"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Feature-length traced acting",
+    "era": "1970s-present",
+    "origin": "United States",
+    "def_zh": "整部长片以真人演出为底、逐帧转描或加以绘画处理的电影，保留演员表演却呈现流动的绘画表面。",
+    "def_en": "A feature made by tracing or painting over live-action footage for its whole length, preserving actors' performances while the surface shifts and crawls.",
+    "cues": [
+      "shimmering traced contours",
+      "photographic body proportion",
+      "paint crawling over faces",
+      "real location transformed",
+      "uncanny realistic acting",
+      "wobbly line"
+    ],
+    "refs": [
+      "Ralph Bakshi - Wizards (1977)",
+      "Richard Linklater - Waking Life (2001)",
+      "Richard Linklater - A Scanner Darkly (2006)"
+    ],
+    "prompt": "rotoscope feature, shimmering traced contours, photographic proportions, paint crawling over faces, real location transformed, uncanny acting, wobbly line",
+    "img_q": "rotoscoped feature film",
+    "wiki": "Rotoscoping",
+    "related": [
+      "rotoscoping",
+      "animated_feature",
+      "hybrid_live_action"
+    ],
+    "tags": [
+      "rotoscope",
+      "feature",
+      "hybrid"
+    ]
+  },
+  {
+    "id": "a6_hybrid_live_action_animation",
+    "en": "Hybrid Live-Action Animation",
+    "zh": "真人动画混合",
+    "aliases": [
+      "live-action animation hybrid",
+      "combined film"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Drawn characters in real space",
+    "era": "1920s-present",
+    "origin": "United States / United Kingdom",
+    "def_zh": "真人演员与动画角色共处同一画面的影片形式，靠遮罩、运动匹配与光影统一让两种材质显得同场。",
+    "def_en": "Film in which live actors and animated characters share the frame, unified through mattes, motion matching and matched lighting so two materials seem to coexist.",
+    "cues": [
+      "live plate with drawn character",
+      "matched cast shadows",
+      "interaction contact point",
+      "mixed grain and sharpness",
+      "real props beside cartoon objects",
+      "camera move matched"
+    ],
+    "refs": [
+      "Robert Zemeckis - Who Framed Roger Rabbit (1988)",
+      "Joe Pytka - Space Jam (1996)",
+      "Paul King - Paddington (2014)"
+    ],
+    "prompt": "hybrid live action animation, live plate with drawn character, matched shadows, interaction contact, mixed grain, real props, matched camera move, cartoon in real world",
+    "img_q": "Who Framed Roger Rabbit hybrid",
+    "wiki": "Live-action animated film",
+    "related": [
+      "performance_capture",
+      "rotoscope_feature",
+      "animated_feature"
+    ],
+    "tags": [
+      "hybrid",
+      "live-action",
+      "feature"
+    ]
+  },
+  {
+    "id": "a6_animated_anthology_film",
+    "en": "Animated Anthology Film",
+    "zh": "动画合集电影",
+    "aliases": [
+      "animation anthology",
+      "portmanteau animation"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Segmented multi-director feature",
+    "era": "1940s-present",
+    "origin": "United States / Japan / France",
+    "def_zh": "由多位导演的独立短片以框架叙事或音乐串成的动画长片，各段风格迥异，整体靠主题或主持人统一。",
+    "def_en": "A feature assembled from independent shorts by multiple directors, linked by a framing story or music, with sharply contrasting styles unified by theme or host.",
+    "cues": [
+      "abrupt style change per segment",
+      "framing narrator",
+      "varied aspect ratio",
+      "title card between episodes",
+      "contrasting palettes",
+      "musical or thematic bridge"
+    ],
+    "refs": [
+      "Walt Disney - Fantasia (1940)",
+      "Gerald Potterton - Heavy Metal (1981)",
+      "The Wachowskis - The Animatrix (2003)"
+    ],
+    "prompt": "animated anthology film, abrupt style change, framing narrator, varied aspect ratio, segment title card, contrasting palettes, multi director, portmanteau animation",
+    "img_q": "animation anthology film",
+    "wiki": "Anthology film",
+    "related": [
+      "animated_feature",
+      "short_film",
+      "visual_music"
+    ],
+    "tags": [
+      "anthology",
+      "feature",
+      "multi-director"
+    ]
+  },
+  {
+    "id": "a6_animated_web_series",
+    "en": "Animated Web Series",
+    "zh": "网络动画剧集",
+    "aliases": [
+      "web cartoon series",
+      "online animated series"
+    ],
+    "domain": "animation",
+    "kind": "format",
+    "category": "Formats",
+    "sub": "Self-published episodic animation",
+    "era": "2000s-present",
+    "origin": "United States / United Kingdom / Japan",
+    "def_zh": "由个人或小团队在网络平台自主发布、按集更新的动画剧集，制作周期短、与观众互动紧密、风格高度作者化。",
+    "def_en": "An episodic animation self-published online by an individual or small team, with short production cycles, direct audience feedback and a strongly personal style.",
+    "cues": [
+      "small-team line quality",
+      "irregular episode length",
+      "direct-address opening",
+      "recurring in-joke",
+      "flat digital colour",
+      "rough background art"
+    ],
+    "refs": [
+      "Homestar Runner (2000-)",
+      "Rooster Teeth - Red vs. Blue (2003-)",
+      "Vivienne Medrano - Hazbin Hotel (2019)"
+    ],
+    "prompt": "animated web series, small team line quality, irregular episode length, direct address opening, recurring in joke, flat digital colour, rough background, indie animation",
+    "img_q": "animated web series",
+    "wiki": "Web series",
+    "related": [
+      "web_anime",
+      "web_animation",
+      "animated_series"
+    ],
+    "tags": [
+      "web",
+      "indie",
+      "series"
+    ]
+  }
+]

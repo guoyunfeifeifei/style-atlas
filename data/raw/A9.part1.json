@@ -1,0 +1,1828 @@
+[
+ {
+  "id": "a9_digital_painting",
+  "en": "Digital painting",
+  "zh": "数字绘画",
+  "aliases": [
+   "digital illustration",
+   "digital oil"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Digital 2D",
+  "sub": "Painting",
+  "era": "1980s-present",
+  "origin": "United States / global",
+  "def_zh": "数字绘画是用压感笔与绘画软件在像素画布上模拟传统媒材的创作方式，1980年代随 Quantel Paintbox 等系统成熟，核心是笔刷引擎与图层混合。",
+  "def_en": "Digital painting uses pressure-sensitive styli and raster software to emulate traditional media; it matured with systems such as the Quantel Paintbox in the 1980s and depends on brush engines and layer blending.",
+  "cues": [
+   "visible brush-engine stamps",
+   "pressure-driven opacity",
+   "layered colour blending",
+   "painted rim light",
+   "canvas texture overlay",
+   "dodge-and-burn glow"
+  ],
+  "refs": [
+   "Android Jones - 'Union' (2012)",
+   "David Hockney - 'The Arrival of Spring' iPad drawings (2011)"
+  ],
+  "prompt": "digital painting, visible brush-engine stamps, pressure-driven opacity, layered colour blending, painted rim light, canvas texture overlay, dodge-and-burn glow",
+  "img_q": "Digital painting visible brush-engine stamps reference",
+  "wiki": "Digital painting",
+  "related": [
+   "a9_digital_collage",
+   "a9_hand_painted_textures"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_vector_art",
+  "en": "Vector art",
+  "zh": "矢量艺术",
+  "aliases": [
+   "vector graphics",
+   "bezier illustration"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Digital 2D",
+  "sub": "Graphics",
+  "era": "1963-present",
+  "origin": "United States / global",
+  "def_zh": "矢量艺术以贝塞尔曲线和填充路径定义图形，1963年 Ivan Sutherland 的 Sketchpad 奠定交互式绘图基础，作品可无限缩放而边缘始终锐利。",
+  "def_en": "Vector art defines forms with Bezier curves and filled paths, building on Ivan Sutherland's Sketchpad (1963); because geometry is mathematical, edges stay crisp at any scale.",
+  "cues": [
+   "crisp bezier contours",
+   "flat uniform fills",
+   "geometric simplification",
+   "scalable line weight",
+   "limited spot palette",
+   "gradient-mesh shading"
+  ],
+  "refs": [
+   "Ivan Sutherland - Sketchpad demonstration (1963)",
+   "Shepard Fairey - 'Hope' poster (2008)",
+   "Malika Favre - New Yorker covers (2010s)"
+  ],
+  "prompt": "vector art, crisp bezier contours, flat uniform fills, geometric simplification, scalable line weight, limited spot palette, gradient-mesh shading",
+  "img_q": "Vector art crisp bezier contours reference",
+  "wiki": "Vector graphics",
+  "related": [
+   "a9_flat_design",
+   "a9_pixel_art"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_pixel_art",
+  "en": "Pixel art",
+  "zh": "像素艺术",
+  "aliases": [
+   "8-bit art",
+   "dot art",
+   "pixel graphics"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "Digital 2D",
+  "sub": "Game graphics",
+  "era": "1970s-present",
+  "origin": "Japan / United States / global",
+  "def_zh": "像素艺术以低分辨率网格上的方形色块作画，兴起于1970年代街机与家用电脑，靠有限色板、抖动与簇状像素塑造形体。",
+  "def_en": "Pixel art is drawn on a low-resolution grid of square pixels, emerging with 1970s arcade and home-computer graphics; limited palettes, dithering and clustered pixels carry the form.",
+  "cues": [
+   "hard aliased edges",
+   "limited indexed palette",
+   "checkerboard dithering",
+   "grid-aligned clusters",
+   "sprite outline",
+   "low-resolution canvas"
+  ],
+  "refs": [
+   "Namco - Pac-Man sprites (1980)",
+   "Jordan Mechner - Prince of Persia (1989)",
+   "eBoy - isometric pixel cityscapes (1997-present)"
+  ],
+  "prompt": "pixel art, hard aliased edges, limited indexed palette, checkerboard dithering, grid-aligned clusters, sprite outline, low-resolution canvas",
+  "img_q": "Pixel art hard aliased edges reference",
+  "wiki": "Pixel art",
+  "related": [
+   "a9_vector_art",
+   "a9_oekaki"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_ascii_art",
+  "en": "ASCII art",
+  "zh": "ASCII艺术",
+  "aliases": [
+   "text art",
+   "character art"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Digital 2D",
+  "sub": "Text graphics",
+  "era": "1960s-present",
+  "origin": "United States / global",
+  "def_zh": "ASCII 艺术只用等宽字符的密度与形状构成图像，1960年代源于行式打印机实验，后在网络论坛与终端文化中成为独立的图形语言。",
+  "def_en": "ASCII art builds images from the density and shape of monospaced characters; it began in 1960s line-printer experiments and became a graphical language of terminals and online forums.",
+  "cues": [
+   "monospaced character grid",
+   "tonal density by glyph weight",
+   "slash-built diagonals",
+   "no colour or minimal ANSI",
+   "dithered shading bands",
+   "fixed character-cell proportions"
+  ],
+  "refs": [
+   "Kenneth Knowlton - 'Studies in Perception I' (1966)",
+   "Vuk Cosic - 'ASCII History of Moving Images' (1998)",
+   "Joan Stark - ASCII art archive (1990s)"
+  ],
+  "prompt": "ascii art, monospaced character grid, tonal density by glyph weight, slash-built diagonals, no colour or minimal ANSI, dithered shading bands, fixed character-cell proportions",
+  "img_q": "ASCII art monospaced character grid reference",
+  "wiki": "ASCII art",
+  "related": [
+   "a9_vector_art",
+   "a9_ansi_art"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_ansi_art",
+  "en": "ANSI art",
+  "zh": "ANSI艺术",
+  "aliases": [
+   "BBS art",
+   "block art",
+   "CP437 art"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "Digital 2D",
+  "sub": "BBS graphics",
+  "era": "1988-present",
+  "origin": "United States / Europe",
+  "def_zh": "ANSI 艺术在 MS-DOS 的16色文本模式中用 CP437 字符与色块绘制，1988年后成为 BBS 与场景社团的视觉招牌，带有强烈的低分辨率块面感。",
+  "def_en": "ANSI art is drawn in the 16-colour MS-DOS text mode using CP437 glyphs and colour blocks; after 1988 it became the visual signature of BBS culture and the scene, with a chunky low-resolution surface.",
+  "cues": [
+   "16-colour DOS palette",
+   "blocky shade characters",
+   "CP437 box glyphs",
+   "gradient lettering logos",
+   "black background",
+   "scrolling screen composition"
+  ],
+  "refs": [
+   "ACiD Productions - ANSI art packs (1990s)",
+   "Blocktronics - ANSI collaborations (2010s)"
+  ],
+  "prompt": "ansi art, 16-colour DOS palette, blocky shade characters, CP437 box glyphs, gradient lettering logos, black background, scrolling screen composition",
+  "img_q": "ANSI art 16-colour DOS palette reference",
+  "wiki": "ANSI art",
+  "related": [
+   "a9_vector_art",
+   "a9_ascii_art"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_demoscene",
+  "en": "Demoscene",
+  "zh": "演示场景",
+  "aliases": [
+   "demo",
+   "64k intro",
+   "megademo"
+  ],
+  "domain": "digital",
+  "kind": "movement",
+  "category": "Digital 2D",
+  "sub": "Real-time graphics",
+  "era": "1980s-present",
+  "origin": "Northern Europe / global",
+  "def_zh": "演示场景是1980年代从破解团体发展出的实时图形亚文化，作品在严格容量限制内用代码生成音乐同步的几何、等离子与标志动画。",
+  "def_en": "The demoscene is a real-time graphics subculture that grew out of 1980s cracker groups; demos generate music-synced geometry, plasma and logo animation inside strict size limits.",
+  "cues": [
+   "procedural geometry",
+   "copper-bar gradients",
+   "plasma fields",
+   "raster sync effects",
+   "bitmap logo lettering",
+   "low-resolution full-screen composition"
+  ],
+  "refs": [
+   "Future Crew - 'Second Reality' (1993)",
+   "Spaceballs - 'State of the Art' (1992)",
+   "Farbrausch - 'fr-08: .the .product' (2000)"
+  ],
+  "prompt": "demoscene, procedural geometry, copper-bar gradients, plasma fields, raster sync effects, bitmap logo lettering, low-resolution full-screen composition",
+  "img_q": "Demoscene procedural geometry reference",
+  "wiki": "Demoscene",
+  "related": [
+   "a9_ansi_art",
+   "a9_pixel_art"
+  ],
+  "tags": [
+   "movement",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_fractal_art",
+  "en": "Fractal art",
+  "zh": "分形艺术",
+  "aliases": [
+   "Mandelbrot art",
+   "fractal flame"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Digital 2D",
+  "sub": "Mathematical imagery",
+  "era": "1975-present",
+  "origin": "United States / global",
+  "def_zh": "分形艺术以曼德博集合、朱利亚集等自相似数学结构生成图像，1975年后随计算机绘图普及，靠迭代着色与无限缩放制造繁复纹理。",
+  "def_en": "Fractal art generates imagery from self-similar mathematical sets such as Mandelbrot and Julia; from 1975 onward it used iterative colouring and infinite zoom to produce intricate texture.",
+  "cues": [
+   "self-similar detail at every scale",
+   "infinite zoom",
+   "banded escape-time colouring",
+   "spiral filaments",
+   "neon gradient palettes",
+   "ornamental complexity"
+  ],
+  "refs": [
+   "Benoit Mandelbrot - Mandelbrot set plots (1980)",
+   "Loren Carpenter - 'Vol Libre' (1980)",
+   "Scott Draves - 'Electric Sheep' (1999)"
+  ],
+  "prompt": "fractal art, self-similar detail at every scale, infinite zoom, banded escape-time colouring, spiral filaments, neon gradient palettes, ornamental complexity",
+  "img_q": "Fractal art self-similar detail at every scale reference",
+  "wiki": "Fractal art",
+  "related": [
+   "a9_vector_art",
+   "a9_ansi_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_generative_art",
+  "en": "Generative art",
+  "zh": "生成艺术",
+  "aliases": [
+   "algorithmic art",
+   "procedural art"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Digital 2D",
+  "sub": "Algorithmic",
+  "era": "1960s-present",
+  "origin": "Germany / global",
+  "def_zh": "生成艺术把创作权部分交给规则或算法，1960年代 Georg Nees、Vera Molnar 等以绘图仪实践，今天常用代码、噪声与参数系统产生不可完全预知的构图。",
+  "def_en": "Generative art delegates part of authorship to rules or algorithms; pioneered by Georg Nees and Vera Molnar with plotters in the 1960s, it now uses code, noise and parameter systems to yield partly unpredictable compositions.",
+  "cues": [
+   "rule-based repetition",
+   "parametric variation",
+   "plotter-like lines",
+   "noise fields",
+   "emergent pattern",
+   "seed-determined layout"
+  ],
+  "refs": [
+   "Georg Nees - 'Schotter' (1968)",
+   "Vera Molnar - 'Interruptions' (1968)",
+   "Casey Reas - 'Process Compendium' (2004)"
+  ],
+  "prompt": "generative art, rule-based repetition, parametric variation, plotter-like lines, noise fields, emergent pattern, seed-determined layout, high detail, cinematic composition",
+  "img_q": "Generative art rule-based repetition reference",
+  "wiki": "Generative art",
+  "related": [
+   "a9_procedural_modelling",
+   "a9_net_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_net_art",
+  "en": "Net art",
+  "zh": "网络艺术",
+  "aliases": [
+   "internet art",
+   "web art"
+  ],
+  "domain": "digital",
+  "kind": "movement",
+  "category": "Digital 2D",
+  "sub": "Internet",
+  "era": "1990s-present",
+  "origin": "Europe / United States",
+  "def_zh": "网络艺术是1990年代以互联网本身为媒介与题材的艺术，使用原始 HTML、链接、GIF 与浏览器界面，强调网络传播、作者身份与观看条件的政治性。",
+  "def_en": "Net art uses the internet itself as medium and subject; from the 1990s it employed raw HTML, links, GIFs and browser chrome to interrogate networks, authorship and viewing conditions.",
+  "cues": [
+   "raw HTML layout",
+   "visible browser chrome",
+   "hyperlink fragments",
+   "low-res animated GIFs",
+   "broken tables",
+   "monochrome terminal text"
+  ],
+  "refs": [
+   "Olia Lialina - 'My Boyfriend Came Back from the War' (1996)",
+   "JODI - 'wwwwwwwww.jodi.org' (1995)",
+   "Heath Bunting - 'King's Cross' (1990s)"
+  ],
+  "prompt": "net art, raw HTML layout, visible browser chrome, hyperlink fragments, low-res animated GIFs, broken tables, monochrome terminal text",
+  "img_q": "Net art raw HTML layout reference",
+  "wiki": "Internet art",
+  "related": [
+   "a9_webcore",
+   "a9_airbrush_art"
+  ],
+  "tags": [
+   "movement",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_glitch_art",
+  "en": "Glitch art",
+  "zh": "故障艺术",
+  "aliases": [
+   "glitch aesthetic",
+   "data corruption art"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "Digital 2D",
+  "sub": "Error aesthetics",
+  "era": "1990s-present",
+  "origin": "Netherlands / United States / global",
+  "def_zh": "故障艺术有意利用压缩错误、数据损坏与显示失败，把数字系统的崩溃瞬间转成视觉语言，常以像素错位、色 channel 分离与扫描线撕裂为特征。",
+  "def_en": "Glitch art deliberately exploits compression errors, data corruption and display failure, turning moments of system breakdown into visual language through pixel displacement, channel splits and torn scanlines.",
+  "cues": [
+   "RGB channel separation",
+   "databending bands",
+   "pixel-sorting streaks",
+   "compression macroblocks",
+   "scanline tearing",
+   "corrupted text overlay"
+  ],
+  "refs": [
+   "JODI - 'Untitled Game' (1996)",
+   "Cory Arcangel - 'Super Mario Clouds' (2002)",
+   "Rosa Menkman - 'Glitch Studies Manifesto' (2010)"
+  ],
+  "prompt": "glitch art, RGB channel separation, databending bands, pixel-sorting streaks, compression macroblocks, scanline tearing, corrupted text overlay",
+  "img_q": "Glitch art RGB channel separation reference",
+  "wiki": "Glitch art",
+  "related": [
+   "a9_pixel_art",
+   "a9_ascii_art"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_datamosh",
+  "en": "Datamosh",
+  "zh": "数据摩什",
+  "aliases": [
+   "data mosh",
+   "compression smear"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Digital 2D",
+  "sub": "Video corruption",
+  "era": "2000s-present",
+  "origin": "United States / Japan",
+  "def_zh": "数据摩什是一种视频故障技术，删除关键帧后让运动矢量继续作用于新画面，使不同镜头互相融化、拖尾与块状崩解。",
+  "def_en": "Datamoshing is a video-glitch technique that removes I-frames so motion vectors keep warping the next shot, melting separate scenes into smears and blocky decay.",
+  "cues": [
+   "motion-vector smearing",
+   "image bleeding across cuts",
+   "blocky residue",
+   "organic melt transitions",
+   "ghosted previous frame",
+   "compressed colour banding"
+  ],
+  "refs": [
+   "Takeshi Murata - 'Monster Movie' (2005)",
+   "Nabil Elderkin - Kanye West 'Welcome to Heartbreak' video (2009)"
+  ],
+  "prompt": "datamosh, motion-vector smearing, image bleeding across cuts, blocky residue, organic melt transitions, ghosted previous frame, compressed colour banding",
+  "img_q": "Datamosh motion-vector smearing reference",
+  "wiki": "Datamoshing",
+  "related": [
+   "a9_ansi_art",
+   "a9_corporate_memphis"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_photo_manipulation",
+  "en": "Photo manipulation",
+  "zh": "照片合成",
+  "aliases": [
+   "compositing retouch",
+   "photomanipulation"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Digital 2D",
+  "sub": "Photographic",
+  "era": "1860s-present",
+  "origin": "United States / Europe",
+  "def_zh": "照片合成通过蒙版、图层与调色把多张照片缝成一张可信的新现实，数字时代自1990年代普及，核心是光照、透视与阴影的无缝匹配。",
+  "def_en": "Photo manipulation stitches multiple photographs into one credible new reality using masks, layers and grading; widespread digitally from the 1990s, its core is seamless matching of light, perspective and shadow.",
+  "cues": [
+   "layer-mask seams hidden",
+   "impossible scale shifts",
+   "matched directional light",
+   "composited skies",
+   "retouched skin",
+   "integrated cast shadows"
+  ],
+  "refs": [
+   "Jerry Uelsmann - composite photographs (1960s)",
+   "Erik Johansson - 'Full Moon Service' (2016)"
+  ],
+  "prompt": "photo manipulation, layer-mask seams hidden, impossible scale shifts, matched directional light, composited skies, retouched skin, integrated cast shadows",
+  "img_q": "Photo manipulation layer-mask seams hidden reference",
+  "wiki": "Photo manipulation",
+  "related": [
+   "a9_digital_collage",
+   "a9_skeuomorphism"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_digital_collage",
+  "en": "Digital collage",
+  "zh": "数字拼贴",
+  "aliases": [
+   "photoshop collage",
+   "cut-out collage"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Digital 2D",
+  "sub": "Collage",
+  "era": "1990s-present",
+  "origin": "United States / Europe",
+  "def_zh": "数字拼贴把扫描或下载的图像碎片在软件中剪切重组，继承达达与波普拼贴，却以硬边蒙版、投影与无限图层制造当代媒介噪声。",
+  "def_en": "Digital collage cuts and recomposes scanned or downloaded image fragments in software, inheriting Dada and Pop collage while using hard masks, drop shadows and endless layers to produce contemporary media noise.",
+  "cues": [
+   "hard cut-out edges",
+   "visible source fragments",
+   "floating drop shadows",
+   "scale incongruity",
+   "mixed resolution",
+   "layered printed texture"
+  ],
+  "refs": [
+   "David Carson - Ray Gun magazine layouts (1992-95)",
+   "Richard Hamilton - 'Just what is it...' (1956)"
+  ],
+  "prompt": "digital collage, hard cut-out edges, visible source fragments, floating drop shadows, scale incongruity, mixed resolution, layered printed texture",
+  "img_q": "Digital collage hard cut-out edges reference",
+  "wiki": "Collage",
+  "related": [
+   "a9_digital_painting",
+   "a9_pixel_art"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_airbrush_art",
+  "en": "Airbrush art",
+  "zh": "喷笔画",
+  "aliases": [
+   "airbrush illustration",
+   "chrome airbrush"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "Digital 2D",
+  "sub": "Illustration",
+  "era": "1890s-present",
+  "origin": "United States / Germany",
+  "def_zh": "喷笔画用压缩空气把颜料雾化喷到画面，1890年代起源于工具改良，20世纪成为海报、汽车涂装与科幻插画的主力，数字喷枪延续其无笔触的柔和渐变。",
+  "def_en": "Airbrush art atomises pigment with compressed air; developed from 1890s tool improvements, it dominated posters, custom cars and science-fiction illustration, and digital airbrushes continue its brushless soft gradients.",
+  "cues": [
+   "smooth gradient shading",
+   "feathered edges",
+   "chrome specular reflections",
+   "no visible brush marks",
+   "glossy highlights",
+   "soft volumetric form"
+  ],
+  "refs": [
+   "Alberto Vargas - Esquire pin-ups (1940s)",
+   "Hajime Sorayama - 'Sexy Robot' (1983)"
+  ],
+  "prompt": "airbrush art, smooth gradient shading, feathered edges, chrome specular reflections, no visible brush marks, glossy highlights, soft volumetric form",
+  "img_q": "Airbrush art smooth gradient shading reference",
+  "wiki": "Airbrush",
+  "related": [
+   "a9_vector_art",
+   "a9_net_art"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_oekaki",
+  "en": "Oekaki",
+  "zh": "涂鸦板",
+  "aliases": [
+   "oekaki board",
+   "Shi-Painter"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Digital 2D",
+  "sub": "Amateur web art",
+  "era": "1990s-present",
+  "origin": "Japan",
+  "def_zh": "Oekaki 是1990年代日本网络出现的在线涂鸦板文化，用户在浏览器小画布上用鼠标或数位板作画并即时发布，形成粗糙、亲密、带社区留言的绘画格式。",
+  "def_en": "Oekaki is a Japanese online doodle-board culture from the 1990s; users draw on a small browser canvas with mouse or tablet and post instantly, producing rough, intimate images embedded in community threads.",
+  "cues": [
+   "small canvas",
+   "mouse-drawn wobble",
+   "aliased pencil strokes",
+   "bucket-fill flats",
+   "screentone dithering",
+   "visible community comments"
+  ],
+  "refs": [
+   "Shi-Painter oekaki applet (1998)",
+   "2channel oekaki boards (2000s)"
+  ],
+  "prompt": "oekaki, small canvas, mouse-drawn wobble, aliased pencil strokes, bucket-fill flats, screentone dithering, visible community comments",
+  "img_q": "Oekaki small canvas reference",
+  "wiki": "Oekaki",
+  "related": [
+   "a9_ms_paint_aesthetic",
+   "a9_pixel_art"
+  ],
+  "tags": [
+   "format",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_ms_paint_aesthetic",
+  "en": "MS Paint aesthetic",
+  "zh": "MS画图美学",
+  "aliases": [
+   "Paint art",
+   "Microsoft Paint art"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "Digital 2D",
+  "sub": "Software vernacular",
+  "era": "1985-present",
+  "origin": "United States / global",
+  "def_zh": "MS Paint 美学源自 Windows 自带画图程序的极简工具集，以锯齿铅笔线、默认色板与填色漏洞为特征，2010年代被重新评价为真诚、粗粝的民间数字艺术。",
+  "def_en": "The MS Paint aesthetic comes from the minimal toolset of Windows Paint: aliased pencil lines, default palette and leaky fills; in the 2010s it was revalued as a sincere, crude vernacular digital art.",
+  "cues": [
+   "aliased pencil tool",
+   "default 16-colour palette",
+   "fill-bucket gaps",
+   "white canvas",
+   "clumsy symmetry",
+   "pixelated text"
+  ],
+  "refs": [
+   "Hal Lasko - MS Paint paintings (2000s)",
+   "Jim'll Paint It - MS Paint commissions (2010s)"
+  ],
+  "prompt": "ms paint aesthetic, aliased pencil tool, default 16-colour palette, fill-bucket gaps, white canvas, clumsy symmetry, pixelated text",
+  "img_q": "MS Paint aesthetic aliased pencil tool reference",
+  "wiki": "Microsoft Paint",
+  "related": [
+   "a9_oekaki",
+   "a9_pixel_art"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_webcore",
+  "en": "Webcore",
+  "zh": "网络核心",
+  "aliases": [
+   "early web aesthetic",
+   "Y2K web"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "Digital 2D",
+  "sub": "Internet nostalgia",
+  "era": "2010s-present",
+  "origin": "United States / global",
+  "def_zh": "Webcore 是2010年代对1995至2005年早期网页的怀旧再创作，重用瓷砖背景、访客计数器、marquee 滚动字与低分辨率剪贴画，赞美粗糙的个人网页文化。",
+  "def_en": "Webcore is a 2010s nostalgia practice recreating early web pages from roughly 1995-2005, reusing tiled backgrounds, hit counters, marquee text and low-resolution clip art to celebrate crude personal homepages.",
+  "cues": [
+   "tiled star background",
+   "beveled buttons",
+   "Comic Sans headings",
+   "marquee scrolling text",
+   "guestbook forms",
+   "low-res clip art"
+  ],
+  "refs": [
+   "Cameron Askin - 'Cameron's World' (2015)",
+   "Neocities - personal homepages (2013-present)"
+  ],
+  "prompt": "webcore, tiled star background, beveled buttons, Comic Sans headings, marquee scrolling text, guestbook forms, low-res clip art",
+  "img_q": "Webcore tiled star background reference",
+  "wiki": "",
+  "related": [
+   "a9_net_art",
+   "a9_ansi_art"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_vaporwave",
+  "en": "Vaporwave",
+  "zh": "蒸汽波",
+  "aliases": [
+   "vaporwave aesthetic",
+   "mallsoft visual"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "Digital 2D",
+  "sub": "Internet nostalgia",
+  "era": "2010-2012",
+  "origin": "United States / Japan",
+  "def_zh": "蒸汽波是2010年前后兴起的网络音乐与视觉美学，把1980至90年代消费广告、Windows 界面、希腊雕像与日文置于粉绿渐变和 VHS 噪声中，表达资本怀旧的空洞感。",
+  "def_en": "Vaporwave is an internet music and visual aesthetic that emerged around 2010, placing 1980s-90s consumer advertising, Windows UI, classical busts and Japanese text inside pink-teal gradients and VHS noise to stage a hollow capitalist nostalgia.",
+  "cues": [
+   "pink-teal gradient",
+   "marble bust",
+   "Japanese katakana",
+   "perspective grid",
+   "VHS tracking noise",
+   "Windows 95 windows"
+  ],
+  "refs": [
+   "Macintosh Plus - 'Floral Shoppe' (2011)",
+   "Chuck Person - 'Eccojams Vol. 1' (2010)"
+  ],
+  "prompt": "vaporwave, pink-teal gradient, marble bust, Japanese katakana, perspective grid, VHS tracking noise, Windows 95 windows",
+  "img_q": "Vaporwave pink-teal gradient reference",
+  "wiki": "Vaporwave",
+  "related": [
+   "a9_synthwave",
+   "a9_vector_art"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_frutiger_aero",
+  "en": "Frutiger Aero",
+  "zh": "弗鲁提格航空",
+  "aliases": [
+   "Frutiger Aero aesthetic",
+   "Web 2.0 gloss"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "Digital 2D",
+  "sub": "Corporate interface",
+  "era": "2004-2013",
+  "origin": "Europe / United States",
+  "def_zh": "Frutiger Aero 指2004至2013年前后流行的界面与广告视觉，以玻璃高光、气泡、蓝天绿地与拟物化图标构成乐观的技术乌托邦，名称由2000年代末网络文化追溯命名。",
+  "def_en": "Frutiger Aero names the glossy interface and advertising look of roughly 2004-2013, built from glass highlights, bubbles, blue skies, green fields and skeuomorphic icons to project an optimistic tech utopia.",
+  "cues": [
+   "aqua glass gradients",
+   "floating bubbles",
+   "glossy skeuomorphic icons",
+   "sky-blue and grass green",
+   "lens flare",
+   "tropical fish motifs"
+  ],
+  "refs": [
+   "Microsoft - Windows Vista Aero interface (2006)",
+   "Nintendo - Wii Menu (2006)"
+  ],
+  "prompt": "frutiger aero, aqua glass gradients, floating bubbles, glossy skeuomorphic icons, sky-blue and grass green, lens flare, tropical fish motifs",
+  "img_q": "Frutiger Aero aqua glass gradients reference",
+  "wiki": "Frutiger Aero",
+  "related": [
+   "a9_y2k_aesthetic",
+   "a9_flat_design"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_y2k_aesthetic",
+  "en": "Y2K aesthetic",
+  "zh": "千禧年美学",
+  "aliases": [
+   "Y2K",
+   "millennium aesthetic"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "Digital 2D",
+  "sub": "Turn-of-millennium tech",
+  "era": "1997-2004",
+  "origin": "United States / Japan",
+  "def_zh": "Y2K 美学是1997至2004年围绕千年与技术乐观主义的视觉潮流，以银色金属、透明塑料、气泡字体与蓝紫镜头光晕想象一个光滑的数码未来。",
+  "def_en": "The Y2K aesthetic is the 1997-2004 look of millennial techno-optimism: silver metal, translucent plastic, bubble typography and blue-violet lens flares imagining a sleek digital future.",
+  "cues": [
+   "chrome bubble type",
+   "translucent blue plastic",
+   "metallic silver",
+   "blurred lens flare",
+   "inflatable organic shapes",
+   "microchip motifs"
+  ],
+  "refs": [
+   "Apple - iMac G3 (1998)",
+   "Sony - AIBO ERS-110 (1999)",
+   "The Wachowskis - 'The Matrix' (1999)"
+  ],
+  "prompt": "y2k aesthetic, chrome bubble type, translucent blue plastic, metallic silver, blurred lens flare, inflatable organic shapes, microchip motifs",
+  "img_q": "Y2K aesthetic chrome bubble type reference",
+  "wiki": "Y2K aesthetic",
+  "related": [
+   "a9_frutiger_aero",
+   "a9_synthwave"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_cyberpunk",
+  "en": "Cyberpunk",
+  "zh": "赛博朋克",
+  "aliases": [
+   "cyberpunk aesthetic",
+   "high tech low life"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "Digital 2D",
+  "sub": "Science fiction",
+  "era": "1980s-present",
+  "origin": "United States / Japan",
+  "def_zh": "赛博朋克是1980年代形成的科幻视觉体系，把高技术与低生活并置：雨夜霓虹都市、亚洲招牌、义体与全息广告，色彩以青蓝与洋红对撞。",
+  "def_en": "Cyberpunk is a science-fiction visual system formed in the 1980s that juxtaposes high technology with low life: rain-soaked neon cities, Asian signage, cybernetics and holographic ads in clashing cyan and magenta.",
+  "cues": [
+   "neon signage reflections",
+   "rain-slick asphalt",
+   "dense vertical city",
+   "holographic advertising",
+   "cyan-magenta contrast",
+   "cables and implants"
+  ],
+  "refs": [
+   "Ridley Scott - 'Blade Runner' (1982)",
+   "Masamune Shirow - 'Ghost in the Shell' (1989)",
+   "CD Projekt Red - 'Cyberpunk 2077' (2020)"
+  ],
+  "prompt": "cyberpunk, neon signage reflections, rain-slick asphalt, dense vertical city, holographic advertising, cyan-magenta contrast, cables and implants",
+  "img_q": "Cyberpunk neon signage reflections reference",
+  "wiki": "Cyberpunk",
+  "related": [
+   "a9_fractal_art",
+   "a9_airbrush_art"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_synthwave",
+  "en": "Synthwave",
+  "zh": "合成波",
+  "aliases": [
+   "retrowave",
+   "outrun aesthetic"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "Digital 2D",
+  "sub": "Music visual",
+  "era": "2006-present",
+  "origin": "France / United States",
+  "def_zh": "合成波是2006年后伴随复古电子音乐兴起的视觉风格，以紫橙落日、霓虹网格、镀铬字体与 VHS 扫描线重演1980年代高速公路与街机幻想。",
+  "def_en": "Synthwave is a visual style tied to retro electronic music after 2006, restaging 1980s highway and arcade fantasies with purple-orange sunsets, neon grids, chrome type and VHS scanlines.",
+  "cues": [
+   "neon sunset grid",
+   "chrome italic type",
+   "purple-orange gradient",
+   "palm-tree silhouette",
+   "VHS scanlines",
+   "retro sports car"
+  ],
+  "refs": [
+   "Kavinsky - 'OutRun' (2013)",
+   "Nicolas Winding Refn - 'Drive' (2011)",
+   "The Midnight - 'Endless Summer' (2016)"
+  ],
+  "prompt": "synthwave, neon sunset grid, chrome italic type, purple-orange gradient, palm-tree silhouette, VHS scanlines, retro sports car",
+  "img_q": "Synthwave neon sunset grid reference",
+  "wiki": "Synthwave",
+  "related": [
+   "a9_vaporwave",
+   "a9_fractal_art"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_corporate_memphis",
+  "en": "Corporate Memphis",
+  "zh": "企业孟菲斯",
+  "aliases": [
+   "Big Tech art",
+   "Alegria style"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "Digital 2D",
+  "sub": "Corporate illustration",
+  "era": "2017-present",
+  "origin": "United States",
+  "def_zh": "企业孟菲斯是2017年后科技公司营销插画的统称，用无五官的扁平人物、夸张四肢与粉彩几何块营造无害的多元感，因 Facebook 的 Alegria 系统而命名。",
+  "def_en": "Corporate Memphis names the flat vector illustration style of post-2017 tech marketing: faceless figures, oversized limbs and pastel geometric blocks projecting harmless diversity, named after Facebook's Alegria system.",
+  "cues": [
+   "flat vector figures",
+   "oversized limbs",
+   "no facial features",
+   "pastel colour blocks",
+   "floating abstract props",
+   "rounded geometric shapes"
+  ],
+  "refs": [
+   "Facebook - Alegria illustration system (2017)",
+   "Slack - marketing illustrations (2018)"
+  ],
+  "prompt": "corporate memphis, flat vector figures, oversized limbs, no facial features, pastel colour blocks, floating abstract props, rounded geometric shapes",
+  "img_q": "Corporate Memphis flat vector figures reference",
+  "wiki": "Corporate Memphis",
+  "related": [
+   "a9_vector_art",
+   "a9_flat_design"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_flat_design",
+  "en": "Flat design",
+  "zh": "扁平化设计",
+  "aliases": [
+   "flat UI",
+   "Metro design"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "Digital 2D",
+  "sub": "Interface",
+  "era": "2006-2013",
+  "origin": "United States / global",
+  "def_zh": "扁平化设计是2006年后兴起、2012至2013年进入主流操作系统的界面风格，去除渐变、阴影与纹理，只用纯色、简洁图标和大留白传达信息。",
+  "def_en": "Flat design is an interface style that rose after 2006 and entered mainstream operating systems in 2012-2013; it removes gradients, shadows and texture, communicating through solid colour, simple icons and generous whitespace.",
+  "cues": [
+   "no gradients",
+   "solid colour fills",
+   "simple geometric icons",
+   "generous whitespace",
+   "sharp corners",
+   "limited typefaces"
+  ],
+  "refs": [
+   "Microsoft - Windows 8 Metro interface (2012)",
+   "Apple - iOS 7 (2013)"
+  ],
+  "prompt": "flat design, no gradients, solid colour fills, simple geometric icons, generous whitespace, sharp corners, limited typefaces",
+  "img_q": "Flat design no gradients reference",
+  "wiki": "Flat design",
+  "related": [
+   "a9_vector_art",
+   "a9_corporate_memphis"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_material_design",
+  "en": "Material Design",
+  "zh": "材料设计",
+  "aliases": [
+   "Material You",
+   "Google Material"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "Digital 2D",
+  "sub": "Interface",
+  "era": "2014-present",
+  "origin": "United States",
+  "def_zh": "材料设计是 Google 于2014年发布的跨平台界面语言，把界面元素想象成有厚度与阴影的纸片，以网格、主色、海拔阴影和涟漪反馈统一交互。",
+  "def_en": "Material Design is Google's 2014 cross-platform interface language that treats UI elements as sheets of paper with thickness and shadow, unified by grids, primary colour, elevation and ripple feedback.",
+  "cues": [
+   "paper-sheet layers",
+   "elevation shadows",
+   "bold primary colour",
+   "ripple touch feedback",
+   "card-based layout",
+   "8-point grid"
+  ],
+  "refs": [
+   "Google - Material Design guidelines (2014)",
+   "Google - Android 5.0 Lollipop (2014)"
+  ],
+  "prompt": "material design, paper-sheet layers, elevation shadows, bold primary colour, ripple touch feedback, card-based layout, 8-point grid",
+  "img_q": "Material Design paper-sheet layers reference",
+  "wiki": "Material Design",
+  "related": [
+   "a9_flat_design",
+   "a9_ascii_art"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_skeuomorphism",
+  "en": "Skeuomorphism",
+  "zh": "拟物化",
+  "aliases": [
+   "skeuomorphic design",
+   "realism UI"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "Digital 2D",
+  "sub": "Interface",
+  "era": "1980s-2012",
+  "origin": "United States",
+  "def_zh": "拟物化界面用皮革缝线、木纹、金属与玻璃等真实材质隐喻数字功能，1980年代随桌面隐喻普及，在2012年前后的 iOS 中达到高峰后被扁平化取代。",
+  "def_en": "Skeuomorphic interfaces use real-material metaphors such as stitched leather, wood grain, metal and glass to signal digital functions; spread by the 1980s desktop metaphor, it peaked in iOS before being displaced by flat design around 2012.",
+  "cues": [
+   "stitched leather",
+   "glossy gel buttons",
+   "wood-grain shelves",
+   "felt tabletop",
+   "photo-real textures",
+   "deep drop shadows"
+  ],
+  "refs": [
+   "Susan Kare - Macintosh icons (1984)",
+   "Apple - iOS 6 interface (2012)"
+  ],
+  "prompt": "skeuomorphism, stitched leather, glossy gel buttons, wood-grain shelves, felt tabletop, photo-real textures, deep drop shadows",
+  "img_q": "Skeuomorphism stitched leather reference",
+  "wiki": "Skeuomorph",
+  "related": [
+   "a9_photo_manipulation",
+   "a9_digital_collage"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_isometric_illustration",
+  "en": "Isometric illustration",
+  "zh": "等距插画",
+  "aliases": [
+   "isometric art",
+   "axonometric illustration"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "Digital 2D",
+  "sub": "Illustration",
+  "era": "2010s-present",
+  "origin": "United States / Europe",
+  "def_zh": "等距插画以30度轴测网格搭建无透视灭点的小世界，2010年代在科技插画与独立游戏中流行，靠等比例方块、阶梯平台和微小人物制造可读的场景。",
+  "def_en": "Isometric illustration builds small worlds on a 30-degree axonometric grid without vanishing points; popular in 2010s tech illustration and indie games, it uses equal-scale blocks, stepped platforms and tiny figures for readable scenes.",
+  "cues": [
+   "30-degree axes",
+   "no vanishing point",
+   "tile-grid platforms",
+   "tiny scale figures",
+   "pastel block palette",
+   "clean vector edges"
+  ],
+  "refs": [
+   "eBoy - isometric pixel cityscapes (1997-present)",
+   "ustwo games - 'Monument Valley' (2014)"
+  ],
+  "prompt": "isometric illustration, 30-degree axes, no vanishing point, tile-grid platforms, tiny scale figures, pastel block palette, clean vector edges",
+  "img_q": "Isometric illustration 30-degree axes reference",
+  "wiki": "Isometric projection",
+  "related": [
+   "a9_pixel_art",
+   "a9_corporate_memphis"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_afrofuturism",
+  "en": "Afrofuturism",
+  "zh": "非洲未来主义",
+  "aliases": [
+   "Afro-futurism",
+   "Black futurism"
+  ],
+  "domain": "digital",
+  "kind": "aesthetic",
+  "category": "Digital 2D",
+  "sub": "Diaspora futurism",
+  "era": "1960s-present",
+  "origin": "United States / Africa",
+  "def_zh": "非洲未来主义把非洲与离散黑人的历史、神话和装饰传统同科技、太空与未来想象结合，1960年代由 Sun Ra 等人奠基，视觉上混合金属质感、非洲纹样与宇宙场景。",
+  "def_en": "Afrofuturism fuses African and Black diasporic history, myth and ornament with technology, space and futuristic imagination; seeded by Sun Ra and others in the 1960s, it visually mixes metallic surfaces, African patterns and cosmic settings.",
+  "cues": [
+   "kente and adinkra patterns",
+   "chrome and gold surfaces",
+   "cosmic star fields",
+   "Egyptian and Nigerian motifs",
+   "afro-futuristic regalia",
+   "high-saturation jewel tones"
+  ],
+  "refs": [
+   "Sun Ra - 'Space Is the Place' film (1974)",
+   "Janelle Monae - 'Dirty Computer' (2018)",
+   "Ryan Coogler - 'Black Panther' (2018)"
+  ],
+  "prompt": "afrofuturism, kente and adinkra patterns, chrome and gold surfaces, cosmic star fields, Egyptian and Nigerian motifs, afro-futuristic regalia, high-saturation jewel tones",
+  "img_q": "Afrofuturism kente and adinkra patterns reference",
+  "wiki": "Afrofuturism",
+  "related": [
+   "a9_y2k_aesthetic",
+   "a9_demoscene"
+  ],
+  "tags": [
+   "aesthetic",
+   "digital",
+   "digital-2d"
+  ]
+ },
+ {
+  "id": "a9_photoreal_cgi",
+  "en": "Photoreal CGI",
+  "zh": "照片级CG",
+  "aliases": [
+   "photoreal rendering",
+   "realistic CGI"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "3D/CGI",
+  "sub": "Rendering",
+  "era": "1990s-present",
+  "origin": "United States / global",
+  "def_zh": "照片级CG以物理准确的材质、光照与镜头模拟为目标，1990年代随《侏罗纪公园》等影片进入主流，靠测量材质、区域光与微表面细节消除塑料感。",
+  "def_en": "Photoreal CGI aims at physically accurate materials, lighting and camera simulation; mainstreamed by films such as 'Jurassic Park' in the 1990s, it removes plasticness through measured materials, area lights and micro-surface detail.",
+  "cues": [
+   "measured material response",
+   "soft area-light shadows",
+   "subtle lens aberration",
+   "micro-surface texture",
+   "accurate real-world scale",
+   "filmic tone mapping"
+  ],
+  "refs": [
+   "Industrial Light & Magic - 'Jurassic Park' dinosaurs (1993)",
+   "Digital Domain - 'Titanic' (1997)",
+   "Weta Digital - 'Avatar' (2009)"
+  ],
+  "prompt": "photoreal cgi, measured material response, soft area-light shadows, subtle lens aberration, micro-surface texture, accurate real-world scale, filmic tone mapping",
+  "img_q": "Photoreal CGI measured material response reference",
+  "wiki": "Photorealistic rendering",
+  "related": [
+   "a9_stylised_3d",
+   "a9_pbr_texturing"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_stylised_3d",
+  "en": "Stylised 3D",
+  "zh": "风格化三维",
+  "aliases": [
+   "stylized 3D",
+   "cartoon 3D"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "3D/CGI",
+  "sub": "Rendering",
+  "era": "1990s-present",
+  "origin": "United States",
+  "def_zh": "风格化三维有意偏离物理真实，以夸张比例、简化材质和高饱和色彩换取表现力，是皮克斯式动画长片与风格化游戏的主要渲染路径。",
+  "def_en": "Stylised 3D deliberately departs from physical realism, using exaggerated proportions, simplified materials and saturated colour for expressiveness; it is the main path of Pixar-style feature animation and stylised games.",
+  "cues": [
+   "exaggerated proportions",
+   "simplified shader response",
+   "saturated palette",
+   "soft global illumination",
+   "graphic silhouette",
+   "clean surface shading"
+  ],
+  "refs": [
+   "Pixar - 'Toy Story' (1995)",
+   "Nintendo - 'The Legend of Zelda: Breath of the Wild' (2017)",
+   "Riot Games and Fortiche - 'Arcane' (2021)"
+  ],
+  "prompt": "stylised 3d, exaggerated proportions, simplified shader response, saturated palette, soft global illumination, graphic silhouette, clean surface shading",
+  "img_q": "Stylised 3D exaggerated proportions reference",
+  "wiki": "Non-photorealistic rendering",
+  "related": [
+   "a9_hand_painted_textures",
+   "a9_photoreal_cgi"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_low_poly_3d",
+  "en": "Low-poly 3D",
+  "zh": "低多边形三维",
+  "aliases": [
+   "low poly",
+   "lowpoly"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "3D/CGI",
+  "sub": "Modelling",
+  "era": "1990s-present",
+  "origin": "United States / global",
+  "def_zh": "低多边形三维用较少三角面构建形体，早期是硬件限制的产物，2010年代被独立游戏与插画重新采用为棱面清晰、色彩平涂的美学。",
+  "def_en": "Low-poly 3D builds forms from few triangular faces; once a hardware limitation, it was readopted in the 2010s by indie games and illustration as an aesthetic of crisp facets and flat colour.",
+  "cues": [
+   "visible triangular facets",
+   "flat shading",
+   "low vertex count",
+   "angular silhouettes",
+   "limited texture detail",
+   "sharp shadow edges"
+  ],
+  "refs": [
+   "Nintendo - 'Star Fox' (1993)",
+   "Thatgamecompany - 'Journey' (2012)",
+   "Ubisoft - 'Grow Home' (2015)"
+  ],
+  "prompt": "low-poly 3d, visible triangular facets, flat shading, low vertex count, angular silhouettes, limited texture detail, sharp shadow edges",
+  "img_q": "Low-poly 3D visible triangular facets reference",
+  "wiki": "Low poly",
+  "related": [
+   "a9_high_poly",
+   "a9_voxel_art"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_high_poly",
+  "en": "High-poly modelling",
+  "zh": "高模",
+  "aliases": [
+   "high poly",
+   "dense mesh"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Modelling",
+  "era": "1990s-present",
+  "origin": "United States / New Zealand",
+  "def_zh": "高模指面数以万计至数百万的精细三维模型，用于影视特写与次世代游戏，常由雕刻或细分生成，再烘焙法线到低模。",
+  "def_en": "High-poly modelling creates extremely dense meshes, from tens of thousands to millions of polygons, for film close-ups and next-generation games; sculpts or subdivision surfaces are baked down to game-ready low meshes.",
+  "cues": [
+   "dense mesh topology",
+   "smooth curved silhouettes",
+   "fine displacement detail",
+   "no visible facets",
+   "pore-level surface",
+   "subsurface scattering"
+  ],
+  "refs": [
+   "Weta Digital - 'King Kong' (2005)",
+   "Naughty Dog - 'The Last of Us Part II' (2020)"
+  ],
+  "prompt": "high-poly modelling, dense mesh topology, smooth curved silhouettes, fine displacement detail, no visible facets, pore-level surface, subsurface scattering",
+  "img_q": "High-poly modelling dense mesh topology reference",
+  "wiki": "Polygonal modeling",
+  "related": [
+   "a9_low_poly_3d",
+   "a9_organic_modelling"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_voxel_art",
+  "en": "Voxel art",
+  "zh": "体素艺术",
+  "aliases": [
+   "voxel graphics",
+   "block art"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "3D/CGI",
+  "sub": "Modelling",
+  "era": "1990s-present",
+  "origin": "Sweden / global",
+  "def_zh": "体素艺术用统一立方体网格搭建三维图像，2011年《Minecraft》使其大众化，视觉上保留方块阶梯、网格接缝与体积感光照。",
+  "def_en": "Voxel art builds 3D imagery from a uniform grid of cubes; popularised by 'Minecraft' in 2011, it retains blocky stair-steps, grid seams and volumetric lighting.",
+  "cues": [
+   "cubic blocks",
+   "visible grid seams",
+   "stepped diagonals",
+   "chunky silhouettes",
+   "limited material palette",
+   "crevice ambient occlusion"
+  ],
+  "refs": [
+   "Markus Persson - 'Minecraft' (2011)",
+   "Pixowl - 'The Sandbox' (2012)"
+  ],
+  "prompt": "voxel art, cubic blocks, visible grid seams, stepped diagonals, chunky silhouettes, limited material palette, crevice ambient occlusion",
+  "img_q": "Voxel art cubic blocks reference",
+  "wiki": "Voxel",
+  "related": [
+   "a9_low_poly_3d",
+   "a9_hand_painted_textures"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_isometric_3d",
+  "en": "Isometric 3D",
+  "zh": "等距三维",
+  "aliases": [
+   "isometric game art",
+   "axonometric 3D"
+  ],
+  "domain": "digital",
+  "kind": "style",
+  "category": "3D/CGI",
+  "sub": "Game art",
+  "era": "1990s-present",
+  "origin": "United States / Japan",
+  "def_zh": "等距三维以正交相机呈现无透视缩放的立体场景，1990年代用于模拟经营与策略游戏，画面像可旋转的微缩模型。",
+  "def_en": "Isometric 3D renders scenes with an orthographic camera that removes perspective convergence; used in 1990s simulation and strategy games, it makes the world read as a rotatable miniature model.",
+  "cues": [
+   "orthographic camera",
+   "no perspective convergence",
+   "tile-aligned ground",
+   "equal-scale objects",
+   "clean readable tops",
+   "diorama framing"
+  ],
+  "refs": [
+   "Will Wright - 'SimCity 2000' (1993)",
+   "Chris Sawyer - 'RollerCoaster Tycoon' (1999)"
+  ],
+  "prompt": "isometric 3d, orthographic camera, no perspective convergence, tile-aligned ground, equal-scale objects, clean readable tops, diorama framing",
+  "img_q": "Isometric 3D orthographic camera reference",
+  "wiki": "Isometric video game graphics",
+  "related": [
+   "a9_architectural_visualisation",
+   "a9_isometric_illustration"
+  ],
+  "tags": [
+   "style",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_product_visualisation",
+  "en": "Product visualisation",
+  "zh": "产品可视化",
+  "aliases": [
+   "product CGI",
+   "product render"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "3D/CGI",
+  "sub": "Commercial",
+  "era": "1990s-present",
+  "origin": "United States / Europe",
+  "def_zh": "产品可视化是为广告与电商制作的产品CG，强调精确比例、标签可读性与棚拍式控光，通常以无缝背景和 Heroes 角度呈现。",
+  "def_en": "Product visualisation is CGI made for advertising and e-commerce, stressing accurate proportions, readable labels and studio lighting, usually framed on a seamless backdrop in a hero angle.",
+  "cues": [
+   "seamless studio backdrop",
+   "controlled specular strips",
+   "accurate label typography",
+   "soft contact shadow",
+   "hero three-quarter angle",
+   "pristine surfaces"
+  ],
+  "refs": [
+   "Apple - iPhone product renders (2000s-2010s)",
+   "Nike - Air Max CGI campaigns (2010s)"
+  ],
+  "prompt": "product visualisation, seamless studio backdrop, controlled specular strips, accurate label typography, soft contact shadow, hero three-quarter angle, pristine surfaces",
+  "img_q": "Product visualisation seamless studio backdrop reference",
+  "wiki": "Product visualization",
+  "related": [
+   "a9_architectural_visualisation",
+   "a9_ray_tracing"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_architectural_visualisation",
+  "en": "Architectural visualisation",
+  "zh": "建筑可视化",
+  "aliases": [
+   "archviz",
+   "architectural rendering"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "3D/CGI",
+  "sub": "Commercial",
+  "era": "1990s-present",
+  "origin": "Europe / United States",
+  "def_zh": "建筑可视化用三维场景预演建筑、室内与景观，为竞赛、营销和审批提供照片级或风格化图像，核心是透视、材质与人物尺度。",
+  "def_en": "Architectural visualisation previews buildings, interiors and landscapes in 3D for competitions, marketing and approvals; its core is perspective, material samples and human scale cues.",
+  "cues": [
+   "two-point perspective",
+   "scale figures",
+   "physically based materials",
+   "landscape context",
+   "soft daylight",
+   "clean geometric composition"
+  ],
+  "refs": [
+   "MIR - architectural visualisations (2010s)",
+   "DBOX - '432 Park Avenue' renderings (2014)"
+  ],
+  "prompt": "architectural visualisation, two-point perspective, scale figures, physically based materials, landscape context, soft daylight, clean geometric composition",
+  "img_q": "Architectural visualisation two-point perspective reference",
+  "wiki": "Architectural rendering",
+  "related": [
+   "a9_environment_design",
+   "a9_isometric_3d"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_character_cg",
+  "en": "Character CG",
+  "zh": "角色CG",
+  "aliases": [
+   "CG character",
+   "3D character"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "3D/CGI",
+  "sub": "Character",
+  "era": "1990s-present",
+  "origin": "Japan / United States",
+  "def_zh": "角色CG是用三维管线制作的可动画人物，涵盖建模、绑定、面部捕捉、毛发与布料，追求解剖可信与表演可读之间的平衡。",
+  "def_en": "Character CG is an animatable 3D person built through modelling, rigging, facial capture, hair and cloth, balancing anatomical credibility with readable performance.",
+  "cues": [
+   "anatomical proportion",
+   "detailed eye shaders",
+   "groomed hair cards",
+   "cloth fold simulation",
+   "expressive facial rig",
+   "skin pore detail"
+  ],
+  "refs": [
+   "Square Enix - 'Final Fantasy VII: Advent Children' (2005)",
+   "Naughty Dog - 'Uncharted 4' (2016)",
+   "Disney - 'Encanto' (2021)"
+  ],
+  "prompt": "character cg, anatomical proportion, detailed eye shaders, groomed hair cards, cloth fold simulation, expressive facial rig, skin pore detail",
+  "img_q": "Character CG anatomical proportion reference",
+  "wiki": "Character animation",
+  "related": [
+   "a9_cg_creatures",
+   "a9_high_poly"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_creature_design",
+  "en": "Creature design",
+  "zh": "生物设计",
+  "aliases": [
+   "creature concept",
+   "monster design"
+  ],
+  "domain": "digital",
+  "kind": "genre",
+  "category": "3D/CGI",
+  "sub": "Character",
+  "era": "1990s-present",
+  "origin": "United States / New Zealand",
+  "def_zh": "生物设计为影视与游戏创造虚构动物或怪物，以现实解剖为起点做杂交与夸张，兼顾轮廓识别、运动逻辑与情绪表演。",
+  "def_en": "Creature design invents fictional animals and monsters for film and games, starting from real anatomy and pushing hybrid exaggeration while keeping silhouette, motion logic and emotional performance readable.",
+  "cues": [
+   "hybrid anatomy",
+   "asymmetric silhouette",
+   "contrasting surface textures",
+   "readable eye placement",
+   "scale reference",
+   "functional joints"
+  ],
+  "refs": [
+   "Stan Winston Studio - 'Jurassic Park' (1993)",
+   "Weta Workshop - 'The Lord of the Rings' (2001)",
+   "Guillermo del Toro - 'Pan's Labyrinth' (2006)"
+  ],
+  "prompt": "creature design, hybrid anatomy, asymmetric silhouette, contrasting surface textures, readable eye placement, scale reference, functional joints",
+  "img_q": "Creature design hybrid anatomy reference",
+  "wiki": "Creature design",
+  "related": [
+   "a9_prop_design",
+   "a9_photoreal_cgi"
+  ],
+  "tags": [
+   "genre",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_hard_surface_modelling",
+  "en": "Hard-surface modelling",
+  "zh": "硬表面建模",
+  "aliases": [
+   "hard surface",
+   "mechanical modelling"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Modelling",
+  "era": "1990s-present",
+  "origin": "United States / global",
+  "def_zh": "硬表面建模制作机械、武器、载具与工业产品，强调倒角、面板接缝和部件逻辑，使高密度细节在渲染中保持清晰。",
+  "def_en": "Hard-surface modelling builds machines, weapons, vehicles and industrial products, emphasising bevels, panel seams and part logic so dense detail stays readable in render.",
+  "cues": [
+   "bevelled panel lines",
+   "mechanical joints",
+   "layered armour plates",
+   "greeble detail",
+   "crisp normal edges",
+   "industrial materials"
+  ],
+  "refs": [
+   "Industrial Light & Magic - 'Star Wars' prequel vehicles (1999-2005)",
+   "343 Industries - 'Halo 4' (2012)"
+  ],
+  "prompt": "hard-surface modelling, bevelled panel lines, mechanical joints, layered armour plates, greeble detail, crisp normal edges, industrial materials",
+  "img_q": "Hard-surface modelling bevelled panel lines reference",
+  "wiki": "3D modeling",
+  "related": [
+   "a9_high_poly",
+   "a9_low_poly_3d"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_organic_modelling",
+  "en": "Organic modelling",
+  "zh": "有机建模",
+  "aliases": [
+   "organic 3D",
+   "biological modelling"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Modelling",
+  "era": "1990s-present",
+  "origin": "United States / global",
+  "def_zh": "有机建模制作生物、植物、地形等非规则形体，以流动拓扑和不对称生长逻辑代替机械硬边，常用于生物与奇幻场景。",
+  "def_en": "Organic modelling shapes creatures, plants and terrain, replacing mechanical hard edges with flowing topology and asymmetric growth logic for biological and fantasy scenes.",
+  "cues": [
+   "flowing topology",
+   "irregular asymmetry",
+   "branching growth",
+   "subsurface translucency",
+   "soft surface normals",
+   "sculpted wrinkles"
+  ],
+  "refs": [
+   "Weta Digital - 'Avatar' flora and fauna (2009)",
+   "Weta Digital - 'King Kong' (2005)"
+  ],
+  "prompt": "organic modelling, flowing topology, irregular asymmetry, branching growth, subsurface translucency, soft surface normals, sculpted wrinkles",
+  "img_q": "Organic modelling flowing topology reference",
+  "wiki": "3D modeling",
+  "related": [
+   "a9_high_poly",
+   "a9_hard_surface_modelling"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_digital_sculpting",
+  "en": "Digital sculpting",
+  "zh": "数字雕刻",
+  "aliases": [
+   "3D sculpting",
+   "ZBrush sculpt"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Modelling",
+  "era": "1999-present",
+  "origin": "United States",
+  "def_zh": "数字雕刻用笔刷在虚拟黏土上推拉塑形，1999年 ZBrush 将其带入主流，能快速堆积毛孔、皱纹与硬边平面，再转为动画拓扑。",
+  "def_en": "Digital sculpting pushes and pulls virtual clay with brushes; ZBrush brought it to the mainstream in 1999, enabling fast buildup of pores, wrinkles and hard planes before retopology for animation.",
+  "cues": [
+   "clay-like surface",
+   "chunky planar forms",
+   "alpha-stamped skin detail",
+   "matcap shading",
+   "high-frequency wrinkles",
+   "visible tool marks"
+  ],
+  "refs": [
+   "Pixologic - ZBrush (1999)",
+   "Rafael Grassetti - 'God of War' character sculpts (2018)"
+  ],
+  "prompt": "digital sculpting, clay-like surface, chunky planar forms, alpha-stamped skin detail, matcap shading, high-frequency wrinkles, visible tool marks",
+  "img_q": "Digital sculpting clay-like surface reference",
+  "wiki": "Digital sculpting",
+  "related": [
+   "a9_high_poly",
+   "a9_low_poly_3d"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_pbr_texturing",
+  "en": "PBR texturing",
+  "zh": "基于物理的贴图",
+  "aliases": [
+   "physically based rendering",
+   "PBR materials"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Texturing",
+  "era": "2000s-present",
+  "origin": "United States / global",
+  "def_zh": "PBR 贴图按物理规律拆分反照率、粗糙度、金属度与法线，使同一材质在不同光照下保持一致，2010年代成为游戏与影视的标准管线。",
+  "def_en": "PBR texturing separates albedo, roughness, metalness and normals so a material responds consistently under different lighting; it became the standard game and film pipeline in the 2010s.",
+  "cues": [
+   "consistent specular response",
+   "roughness variation",
+   "metal conductivity",
+   "micro-scratches",
+   "edge wear",
+   "tileable surface detail"
+  ],
+  "refs": [
+   "Adobe - Substance Painter (2014)",
+   "Allegorithmic - Substance Designer (2010)",
+   "Quixel - Megascans (2010s)"
+  ],
+  "prompt": "pbr texturing, consistent specular response, roughness variation, metal conductivity, micro-scratches, edge wear, tileable surface detail",
+  "img_q": "PBR texturing consistent specular response reference",
+  "wiki": "Physically based rendering",
+  "related": [
+   "a9_photoreal_cgi",
+   "a9_stylised_3d"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_hand_painted_textures",
+  "en": "Hand-painted textures",
+  "zh": "手绘贴图",
+  "aliases": [
+   "hand-painted style",
+   "painterly game textures"
+  ],
+  "domain": "digital",
+  "kind": "technique",
+  "category": "3D/CGI",
+  "sub": "Texturing",
+  "era": "2000s-present",
+  "origin": "United States / South Korea",
+  "def_zh": "手绘贴图直接在 UV 画布上画出光影与材质，不依赖照片，常见于《魔兽世界》式 MMO 与风格化游戏，笔触和色块本身成为造型语言。",
+  "def_en": "Hand-painted textures paint light and material directly onto UV maps without photographic sources; common in 'World of Warcraft'-style MMOs and stylised games, visible brushwork and colour patches become the form language.",
+  "cues": [
+   "painted-in highlights",
+   "stylised colour gradients",
+   "visible brush strokes",
+   "baked ambient light",
+   "saturated palette",
+   "simplified material breaks"
+  ],
+  "refs": [
+   "Blizzard - 'World of Warcraft' (2004)",
+   "Riot Games - 'League of Legends' (2009)",
+   "Supergiant Games - 'Hades' (2020)"
+  ],
+  "prompt": "hand-painted textures, painted-in highlights, stylised colour gradients, visible brush strokes, baked ambient light, saturated palette, simplified material breaks",
+  "img_q": "Hand-painted textures painted-in highlights reference",
+  "wiki": "Texture mapping",
+  "related": [
+   "a9_stylised_3d",
+   "a9_voxel_art"
+  ],
+  "tags": [
+   "technique",
+   "digital",
+   "3d-cgi"
+  ]
+ },
+ {
+  "id": "a9_wireframe_render",
+  "en": "Wireframe render",
+  "zh": "线框渲染",
+  "aliases": [
+   "wireframe",
+   "wire-frame graphics"
+  ],
+  "domain": "digital",
+  "kind": "render",
+  "category": "3D/CGI",
+  "sub": "Rendering",
+  "era": "1960s-present",
+  "origin": "United States",
+  "def_zh": "线框渲染只绘制多边形边线而不填充表面，源自1960年代早期三维显示，既是建模调试视图，也成为复古科技与赛博视觉的图形语言。",
+  "def_en": "Wireframe rendering draws only polygon edges without surfaces; rooted in 1960s early 3D display, it serves as a modelling debug view and a graphic language for retro-tech and cyber visuals.",
+  "cues": [
+   "thin polygon edges",
+   "transparent surfaces",
+   "neon lines on black",
+   "hidden-line removal",
+   "geometric abstraction",
+   "grid-like density"
+  ],
+  "refs": [
+   "Ivan Sutherland - Sketchpad (1963)",
+   "Steven Lisberger - 'Tron' (1982)"
+  ],
+  "prompt": "wireframe render, thin polygon edges, transparent surfaces, neon lines on black, hidden-line removal, geometric abstraction, grid-like density",
+  "img_q": "Wireframe render thin polygon edges reference",
+  "wiki": "Wire-frame model",
+  "related": [
+   "a9_hard_surface_modelling",
+   "a9_photoreal_cgi"
+  ],
+  "tags": [
+   "render",
+   "digital",
+   "3d-cgi"
+  ]
+ }
+]

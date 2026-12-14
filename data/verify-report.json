@@ -1,0 +1,64 @@
+{
+  "entries": 1827,
+  "with_image": 1741,
+  "image_coverage": 95.3,
+  "images_missing_on_disk": 0,
+  "images_under_6kb": 2,
+  "total_image_mb": 121.7,
+  "duplicate_en": 0,
+  "duplicate_zh": 2,
+  "content_problems": 0,
+  "csv_rows": 1827,
+  "csv_matches": true,
+  "htmlChecks": {
+    "has_placeholder": false,
+    "has_data": true,
+    "script_tags": 2
+  },
+  "domains": [
+    "image",
+    "video",
+    "animation",
+    "game",
+    "design",
+    "architecture",
+    "craft",
+    "digital",
+    "aesthetic",
+    "lexicon"
+  ],
+  "no_image_by_domain": {
+    "image": 26,
+    "video": 13,
+    "animation": 4,
+    "game": 8,
+    "design": 9,
+    "architecture": 2,
+    "craft": 2,
+    "digital": 5,
+    "aesthetic": 11,
+    "lexicon": 6
+  },
+  "problems": [],
+  "missingFiles": [],
+  "smallFiles": [
+    [
+      "game_idle",
+      4882
+    ],
+    [
+      "af2_new_media",
+      5507
+    ]
+  ],
+  "dupZh": [
+    [
+      "大地艺术",
+      2
+    ],
+    [
+      "网络艺术",
+      2
+    ]
+  ]
+}

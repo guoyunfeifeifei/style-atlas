@@ -1,0 +1,682 @@
+[
+ {
+  "id": "af2_assemblage",
+  "en": "Assemblage",
+  "zh": "集合艺术",
+  "aliases": [
+   "Combine painting"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Postwar art",
+  "era": "c.1950-1970",
+  "origin": "Europe / United States",
+  "def_zh": "把现成物、废料与绘画拼装为三维作品的战后形态，介于雕塑与绘画之间，强调材料本身的粗糙与现实感。",
+  "def_en": "Postwar three-dimensional works built from found objects, scrap and paint, hovering between sculpture and painting and foregrounding raw materiality.",
+  "cues": [
+   "found-object accumulation",
+   "rough welded joins",
+   "paint over salvaged wood",
+   "dense vertical stacking",
+   "industrial debris",
+   "anti-illusionistic surface"
+  ],
+  "refs": [
+   "Jean Dubuffet - Collages (1950s)",
+   "Robert Rauschenberg - Monogram (1955-59)"
+  ],
+  "prompt": "assemblage sculpture, found objects, scrap metal, paint on salvaged wood, rough joins, dense accumulation",
+  "img_q": "assemblage art found objects",
+  "wiki": "Assemblage (art)",
+  "related": [
+   "collage",
+   "neo_dada"
+  ],
+  "tags": [
+   "postwar",
+   "sculpture",
+   "found-object"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_earthworks",
+  "en": "Earthworks",
+  "zh": "大地艺术",
+  "aliases": [
+   "Land art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Postwar art",
+  "era": "1960s-1970s",
+  "origin": "United States / United Kingdom",
+  "def_zh": "在荒漠、盐湖与田野中用土地、岩石与机械开挖构成的大尺度作品，脱离美术馆，以照片与影像流通。",
+  "def_en": "Large-scale works cut and built into deserts, salt flats and fields using earth, rock and machinery, existing outside the gallery and circulated through photographs.",
+  "cues": [
+   "vast horizontal scale",
+   "raw excavated earth",
+   "geometric cuts in terrain",
+   "aerial photographic viewpoint",
+   "industrial machinery marks",
+   "erosion over time"
+  ],
+  "refs": [
+   "Robert Smithson - Spiral Jetty (1970)",
+   "Michael Heizer - Double Negative (1969)"
+  ],
+  "prompt": "land art earthwork, excavated terrain, geometric cut, vast desert scale, aerial viewpoint, raw earth",
+  "img_q": "Spiral Jetty earthwork",
+  "wiki": "Land art",
+  "related": [
+   "minimalism",
+   "installation_art"
+  ],
+  "tags": [
+   "postwar",
+   "landscape",
+   "site-specific"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_body_art",
+  "en": "Body Art",
+  "zh": "身体艺术",
+  "aliases": [
+   "Body works"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Postwar art",
+  "era": "1960s-1970s",
+  "origin": "Europe / United States",
+  "def_zh": "以艺术家自己的身体作为媒介的行为与记录形式，常伴随疼痛、束缚与极端姿态，通过照片与录像留存。",
+  "def_en": "Performance and documentation practices using the artist's own body as medium, often involving pain, restraint and extreme posture, preserved through photography and video.",
+  "cues": [
+   "direct bodily presence",
+   "documentary photography",
+   "staged endurance",
+   "raw flash lighting",
+   "minimal props",
+   "confrontational framing"
+  ],
+  "refs": [
+   "Chris Burden - Shoot (1971)",
+   "Marina Abramovic - Rhythm 0 (1974)"
+  ],
+  "prompt": "body art performance documentation, direct bodily presence, raw flash, minimal props, confrontational framing",
+  "img_q": "body art performance",
+  "wiki": "Body art",
+  "related": [
+   "performance_art",
+   "video_art"
+  ],
+  "tags": [
+   "postwar",
+   "performance",
+   "documentation"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_neo_dada",
+  "en": "Neo-Dada",
+  "zh": "新达达",
+  "aliases": [
+   "Neo-Dadaism"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Postwar art",
+  "era": "c.1955-1965",
+  "origin": "United States / Japan",
+  "def_zh": "以现成物、拼贴与荒诞并置回应达达的战后流派，用日常废弃物对抗抽象表现主义的崇高性。",
+  "def_en": "A postwar current answering Dada with readymades, collage and absurd juxtaposition, using everyday refuse against the sublimity of Abstract Expressionism.",
+  "cues": [
+   "readymade objects",
+   "absurd juxtaposition",
+   "monochrome paint fields",
+   "newspaper collage",
+   "everyday debris",
+   "deadpan presentation"
+  ],
+  "refs": [
+   "Jasper Johns - Flag (1954-55)",
+   "Robert Rauschenberg - Bed (1955)"
+  ],
+  "prompt": "neo-dada collage, readymade objects, newspaper scraps, deadpan monochrome ground, absurd juxtaposition",
+  "img_q": "neo-dada collage Rauschenberg",
+  "wiki": "Neo-Dada",
+  "related": [
+   "assemblage",
+   "pop_art"
+  ],
+  "tags": [
+   "postwar",
+   "collage",
+   "readymade"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_hard_edge",
+  "en": "Hard-edge Painting",
+  "zh": "硬边绘画",
+  "aliases": [
+   "Hard-edge abstraction"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Modern and contemporary",
+  "era": "1950s-1960s",
+  "origin": "United States",
+  "def_zh": "以清晰锐利的色块边界、平涂无笔触与整块几何形体为特征的抽象绘画，与抽象表现主义的笔触性相对。",
+  "def_en": "Abstract painting defined by crisp colour-block edges, flat uninflected fills and whole geometric shapes, set against the gestural handling of Abstract Expressionism.",
+  "cues": [
+   "razor-sharp edges",
+   "flat unmodulated colour",
+   "large simple geometry",
+   "no visible brushwork",
+   "high chromatic contrast",
+   "symmetrical balance"
+  ],
+  "refs": [
+   "Ellsworth Kelly - Red Blue Green (1963)",
+   "Frank Stella - Die Fahne Hoch! (1959)"
+  ],
+  "prompt": "hard-edge abstraction, razor-sharp colour boundaries, flat unmodulated fields, simple geometry, no brushwork",
+  "img_q": "hard edge painting abstract",
+  "wiki": "Hard-edge painting",
+  "related": [
+   "color_field",
+   "minimalism"
+  ],
+  "tags": [
+   "abstraction",
+   "flat-colour",
+   "1960s"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_postminimalism",
+  "en": "Postminimalism",
+  "zh": "后极简主义",
+  "aliases": [
+   "Post-minimal art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "era": "1966-1975",
+  "origin": "United States",
+  "def_zh": "在极简主义之后引入柔软材料、过程性、身体尺度与偶然性的艺术，形式仍简，但允许下垂、渗漏与手工痕迹。",
+  "def_en": "Art after Minimalism that keeps reduced form while admitting soft materials, process, bodily scale and accident, with sagging, seepage and hand traces.",
+  "cues": [
+   "soft sagging materials",
+   "process residue",
+   "industrial felt and latex",
+   "scattered floor layout",
+   "anti-monumental scale",
+   "visible labour marks"
+  ],
+  "refs": [
+   "Eva Hesse - Hang Up (1966)",
+   "Robert Morris - Untitled Felt (1967-68)"
+  ],
+  "prompt": "postminimal sculpture, soft sagging felt, latex residue, scattered floor arrangement, anti-monumental scale",
+  "img_q": "Eva Hesse postminimal sculpture",
+  "wiki": "Postminimalism",
+  "related": [
+   "minimalism",
+   "arte_povera"
+  ],
+  "tags": [
+   "process",
+   "soft-material",
+   "1960s"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_lowbrow",
+  "en": "Lowbrow",
+  "zh": "低眉艺术",
+  "aliases": [
+   "Pop surrealism"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Contemporary art",
+  "era": "1970s-present",
+  "origin": "Los Angeles, United States",
+  "def_zh": "从漫画、朋克、热杆车文化与地下插画生长出的具象绘画，技术写实而题材怪诞，带有黑色幽默与卡通基因。",
+  "def_en": "Figurative painting grown from comics, punk, hot-rod culture and underground illustration: technically polished, grotesque in subject, with black humour and cartoon DNA.",
+  "cues": [
+   "polished rendering",
+   "cartoon proportions",
+   "macabre humour",
+   "hot-rod and tiki motifs",
+   "saturated candy colour",
+   "meticulous detail"
+  ],
+  "refs": [
+   "Mark Ryden - The Creatrix (2005)",
+   "Todd Schorr - The Cannibal's Picnic (1988)"
+  ],
+  "prompt": "lowbrow pop surrealism, polished rendering, cartoon proportions, macabre whimsy, candy colour, meticulous detail",
+  "img_q": "pop surrealism lowbrow painting",
+  "wiki": "Lowbrow (art movement)",
+  "related": [
+   "pop_art",
+   "superflat"
+  ],
+  "tags": [
+   "contemporary",
+   "illustration",
+   "subculture"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_visionary",
+  "en": "Visionary Art",
+  "zh": "幻视艺术",
+  "aliases": [
+   "Visionary painting"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Contemporary art",
+  "era": "20th century-present",
+  "origin": "Global",
+  "def_zh": "描绘冥想、神秘体验与非普通意识状态的具象绘画，常以极细笔触、对称曼陀罗结构与发光色彩构建完整宇宙。",
+  "def_en": "Figurative painting of meditative, mystical and non-ordinary states, typically in ultra-fine brushwork, mandala symmetry and luminous colour building whole cosmologies.",
+  "cues": [
+   "ultra-fine brushwork",
+   "mandala symmetry",
+   "luminous non-natural colour",
+   "dense symbolic iconography",
+   "cosmic scale",
+   "glowing edges"
+  ],
+  "refs": [
+   "Ernst Fuchs - Die Philosophie der Erloesung (1980s)",
+   "Alex Grey - Theologue (1986)"
+  ],
+  "prompt": "visionary art, ultra-fine brushwork, mandala symmetry, luminous colour, dense symbolic iconography, cosmic scale",
+  "img_q": "visionary art painting mandala",
+  "wiki": "Visionary art",
+  "related": [
+   "fantastic_realism",
+   "surrealism"
+  ],
+  "tags": [
+   "contemporary",
+   "mystical",
+   "symmetry"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_fantastic_realism",
+  "en": "Fantastic Realism",
+  "zh": "奇幻现实主义",
+  "aliases": [
+   "Phantastischer Realismus"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Postwar art",
+  "era": "1945-1970s",
+  "origin": "Austria / Germany",
+  "def_zh": "维也纳奇幻现实主义画派以古典油画的精密技法描绘梦境、废墟与变形人体，秩序感与怪诞并置。",
+  "def_en": "The Vienna school of fantastic realism renders dream, ruin and metamorphosed bodies in precise old-master oil technique, ordering the grotesque with classical discipline.",
+  "cues": [
+   "precise old-master glazing",
+   "ruined architecture",
+   "metamorphic bodies",
+   "cool muted palette",
+   "crisp draughtsmanship",
+   "dream logic space"
+  ],
+  "refs": [
+   "Ernst Fuchs - The Unicorn (1950s)",
+   "Arik Brauer - Die Erschaffung der Welt (1960s)"
+  ],
+  "prompt": "fantastic realism, old-master glazing, ruined architecture, metamorphic figures, cool muted palette, dream logic",
+  "img_q": "fantastic realism painting Vienna",
+  "wiki": "Fantastic realism",
+  "related": [
+   "visionary",
+   "surrealism"
+  ],
+  "tags": [
+   "austria",
+   "postwar",
+   "dream"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_stuckism",
+  "en": "Stuckism",
+  "zh": "僵局主义",
+  "aliases": [
+   "Stuckists"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Contemporary art",
+  "era": "1999-present",
+  "origin": "United Kingdom",
+  "def_zh": "1999年由 Billy Childish 与 Charles Thomson 发起的反概念艺术运动，主张回归具象绘画、情感真诚与手工笔触。",
+  "def_en": "A 1999 anti-conceptual movement founded by Billy Childish and Charles Thomson, arguing for figurative painting, emotional sincerity and visible handmade brushwork.",
+  "cues": [
+   "visible loaded brushwork",
+   "figurative immediacy",
+   "raw colour",
+   "autobiographical subject",
+   "anti-digital surface",
+   "deliberate awkwardness"
+  ],
+  "refs": [
+   "Billy Childish - Acme Attractions (2005)",
+   "Charles Thomson - Sir Nicholas Serota Makes an Acquisitions Decision (2000)"
+  ],
+  "prompt": "stuckist painting, loaded brushwork, raw colour, figurative immediacy, autobiographical subject, handmade surface",
+  "img_q": "stuckist painting",
+  "wiki": "Stuckism",
+  "related": [
+   "neo_expressionism",
+   "lowbrow"
+  ],
+  "tags": [
+   "contemporary",
+   "figurative",
+   "anti-conceptual"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_relational",
+  "en": "Relational Aesthetics",
+  "zh": "关系美学",
+  "aliases": [
+   "Relational art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Contemporary art",
+  "era": "1990s-2000s",
+  "origin": "Europe",
+  "def_zh": "以人际互动、共餐、对话与社群服务作为作品本体的艺术实践，视觉产物往往只是活动留下的痕迹与装置。",
+  "def_en": "Art whose medium is human interaction, shared meals, dialogue, services and social situations, with visual residue left as installation traces.",
+  "cues": [
+   "social situation as medium",
+   "communal table setting",
+   "documentary residue",
+   "institutional interior",
+   "minimal props",
+   "participatory signage"
+  ],
+  "refs": [
+   "Rirkrit Tiravanija - Untitled Free (1992)",
+   "Liam Gillick - Discussion Island (1997)"
+  ],
+  "prompt": "relational aesthetics installation, communal table, participatory setting, documentary residue, minimal props, institutional interior",
+  "img_q": "relational aesthetics installation",
+  "wiki": "Relational art",
+  "related": [
+   "social_practice",
+   "installation_art"
+  ],
+  "tags": [
+   "contemporary",
+   "participatory",
+   "social"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_social_practice",
+  "en": "Social Practice",
+  "zh": "社会实践艺术",
+  "aliases": [
+   "Community art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Contemporary art",
+  "era": "1990s-present",
+  "origin": "Global",
+  "def_zh": "以社区参与、教育、行动主义与长期介入为核心的艺术形态，作品是关系与过程，而非可收藏物件。",
+  "def_en": "Art centred on community participation, pedagogy, activism and long-term engagement, where the work is relation and process rather than collectible object.",
+  "cues": [
+   "participatory workshop",
+   "handmade signage",
+   "community archive",
+   "documentary photo grid",
+   "public space intervention",
+   "process over object"
+  ],
+  "refs": [
+   "Suzanne Lacy - The Crystal Quilt (1987)",
+   "Rick Lowe - Project Row Houses (1993-)"
+  ],
+  "prompt": "social practice art, community workshop, handmade signage, documentary grid, public intervention, participatory process",
+  "img_q": "community art project",
+  "wiki": "Social practice",
+  "related": [
+   "relational",
+   "performance_art"
+  ],
+  "tags": [
+   "contemporary",
+   "participatory",
+   "activism"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_new_media",
+  "en": "New Media Art",
+  "zh": "新媒体艺术",
+  "aliases": [
+   "Media art"
+  ],
+  "domain": "digital",
+  "kind": "movement",
+  "category": "Contemporary art",
+  "era": "1990s-present",
+  "origin": "Global",
+  "def_zh": "以数字技术、网络、软件与交互系统为媒介的艺术，作品常以装置、投影与实时数据呈现。",
+  "def_en": "Art using digital technology, networks, software and interactive systems as medium, realised as installation, projection and live data.",
+  "cues": [
+   "screen-based imagery",
+   "real-time data feed",
+   "interactive sensor",
+   "projection on architecture",
+   "code-generated graphics",
+   "glitch artefacts"
+  ],
+  "refs": [
+   "TeamLab - Borderless (2018)",
+   "Rafael Lozano-Hemmer - Pulse Room (2006)"
+  ],
+  "prompt": "new media art installation, screen-based imagery, real-time data, interactive sensors, projection mapping, generative graphics",
+  "img_q": "new media art installation",
+  "wiki": "New media art",
+  "related": [
+   "internet_art",
+   "generative_art"
+  ],
+  "tags": [
+   "digital",
+   "interactive",
+   "installation"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_internet_art",
+  "en": "Internet Art",
+  "zh": "网络艺术",
+  "aliases": [
+   "Net art"
+  ],
+  "domain": "digital",
+  "kind": "movement",
+  "category": "Contemporary art",
+  "era": "1994-present",
+  "origin": "Global",
+  "def_zh": "以互联网本身为创作场域与传播渠道的艺术，形式包括网站、浏览器篡改、超文本与在线社群行动。",
+  "def_en": "Art made for and circulated through the internet itself: websites, browser interventions, hypertext and online collective action.",
+  "cues": [
+   "browser-window frame",
+   "raw HTML layout",
+   "hyperlink structure",
+   "low-res web graphics",
+   "network intervention",
+   "ephemeral URL"
+  ],
+  "refs": [
+   "JODI - wwwwwwwww.jodi.org (1995)",
+   "Olia Lialina - My Boyfriend Came Back from the War (1996)"
+  ],
+  "prompt": "net art, raw HTML layout, browser window frame, hyperlink structure, low-res web graphics, early web aesthetic",
+  "img_q": "net art website",
+  "wiki": "Internet art",
+  "related": [
+   "new_media",
+   "webcore"
+  ],
+  "tags": [
+   "digital",
+   "web",
+   "1990s"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_nft",
+  "en": "NFT Art",
+  "zh": "NFT 艺术",
+  "aliases": [
+   "Crypto art"
+  ],
+  "domain": "digital",
+  "kind": "format",
+  "category": "Contemporary art",
+  "era": "2017-present",
+  "origin": "Global",
+  "def_zh": "以区块链代币确权的数字图像、生成艺术与动画，形式上常回归高饱和 3D、像素与角色系列化。",
+  "def_en": "Digital images, generative works and animation tokenised on blockchains, often returning to saturated 3D, pixel art and serialised character sets.",
+  "cues": [
+   "serial character variants",
+   "saturated 3D render",
+   "pixel avatar grid",
+   "rarity-tier colourways",
+   "crypto iconography",
+   "flat marketplace framing"
+  ],
+  "refs": [
+   "Beeple - Everydays The First 5000 Days (2021)",
+   "CryptoPunks (2017)"
+  ],
+  "prompt": "nft crypto art, serial character variants, saturated 3D render, pixel avatar, rarity colourways, flat marketplace framing",
+  "img_q": "crypto art nft",
+  "wiki": "Non-fungible token",
+  "related": [
+   "generative_art",
+   "new_media"
+  ],
+  "tags": [
+   "digital",
+   "blockchain",
+   "2020s"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_modern_sculpture",
+  "en": "Modern Sculpture",
+  "zh": "现代雕塑",
+  "aliases": [
+   "Modernist sculpture"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "era": "c.1880-1960",
+  "origin": "Europe / United States",
+  "def_zh": "从罗丹之后脱离学院纪念碑传统的雕塑，经由布朗库西的简化、构成主义的组装到亨利·摩尔的孔洞与体量，转向材料与空间本身。",
+  "def_en": "Sculpture after Rodin that breaks from academic monument: Brancusi's reduction, Constructivist assembly and Henry Moore's holes and mass turn to material and space themselves.",
+  "cues": [
+   "simplified organic mass",
+   "negative space holes",
+   "direct carving marks",
+   "bronze patina",
+   "assembled planes",
+   "monumental but abstract"
+  ],
+  "refs": [
+   "Constantin Brancusi - Bird in Space (1923)",
+   "Henry Moore - Reclining Figure (1951)"
+  ],
+  "prompt": "modern sculpture, simplified organic mass, negative space, direct carving, bronze patina, abstract volume",
+  "img_q": "modern sculpture Brancusi",
+  "wiki": "Modern sculpture",
+  "related": [
+   "minimalism",
+   "constructivism"
+  ],
+  "tags": [
+   "modern",
+   "sculpture",
+   "volume"
+  ],
+  "sub": ""
+ },
+ {
+  "id": "af2_modernism",
+  "en": "Modernism",
+  "zh": "现代主义",
+  "aliases": [
+   "Modern art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "era": "c.1860-1970",
+  "origin": "Europe / United States",
+  "def_zh": "19世纪中叶至20世纪中期的艺术总潮，以自我批判、媒介自觉、形式实验与对学院规则的拒绝为核心，涵盖从印象派到极简主义的整条谱系。",
+  "def_en": "The broad current from the mid-19th to mid-20th century centred on self-criticism, medium specificity, formal experiment and rejection of academic rule, spanning Impressionism to Minimalism.",
+  "cues": [
+   "medium specificity",
+   "formal experiment",
+   "flattened perspective",
+   "visible facture",
+   "manifesto-driven rupture",
+   "autonomy of the artwork"
+  ],
+  "refs": [
+   "Edouard Manet - Olympia (1863)",
+   "Piet Mondrian - Composition with Red Blue and Yellow (1930)"
+  ],
+  "prompt": "modernist painting, formal experiment, flattened perspective, visible facture, medium specificity, autonomous composition",
+  "img_q": "modernism painting",
+  "wiki": "Modernism",
+  "related": [
+   "impressionism",
+   "abstract_expressionism"
+  ],
+  "tags": [
+   "modern",
+   "canon",
+   "formalism"
+  ],
+  "sub": ""
+ }
+]

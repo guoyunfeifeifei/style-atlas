@@ -1,0 +1,2180 @@
+[
+  {
+    "id": "a2_persian_miniature",
+    "en": "Persian Miniature",
+    "zh": "波斯细密画",
+    "aliases": [
+      "Negargari",
+      "Islamic miniature",
+      "Herat school",
+      "Tabriz school"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Persian manuscript painting",
+    "era": "c.1300-1700",
+    "origin": "Iran (Tabriz, Herat, Isfahan)",
+    "def_zh": "伊朗伊利汗至萨法维时期的书籍细密画，为史诗与抒情诗集作插图；以高视点平面构图、细如发丝的线、矿物色与金箔、无阴影的人物和装饰性花园著称。",
+    "def_en": "Book painting of Ilkhanid to Safavid Iran, illustrating epics and lyric anthologies; a high flat viewpoint, hair-fine drawing, mineral colour and gold, shadowless figures and ornamental gardens define the page.",
+    "cues": [
+      "high flat viewpoint",
+      "hair-fine contour",
+      "gold sky and halo",
+      "mineral lapis and vermilion",
+      "shadowless figures",
+      "ornamental garden and terrace",
+      "illuminated frame"
+    ],
+    "refs": [
+      "Kamal al-Din Bihzad - The Seduction of Yusuf (1488)",
+      "Sultan Muhammad - The Court of Gayumars (c.1525)",
+      "Mir Sayyid Ali - Night Encampment (c.1540)"
+    ],
+    "prompt": "persian miniature painting, high flat viewpoint, hair fine contour, gold sky, lapis and vermilion, shadowless figures, ornamental garden, illuminated frame",
+    "img_q": "Persian miniature Shahnameh painting",
+    "wiki": "Persian miniature",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "manuscript",
+      "persian",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_arabesque",
+    "en": "Arabesque",
+    "zh": "阿拉伯式花纹",
+    "aliases": [
+      "Islimi",
+      "Rumi",
+      "Arabesk"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Islamic ornament",
+    "era": "c.9th century-present",
+    "origin": "Abbasid Near East",
+    "def_zh": "伊斯兰装饰中无限延展的藤蔓卷草纹样，以数学化重复、正负形互换和连续分叉构成；规避具象，用于建筑、书籍装帧、地毯与器物表面。",
+    "def_en": "Islamic ornament of endlessly ramifying scrollwork, built on mathematical repetition, figure-ground reversal and continuous bifurcation; aniconic by convention, it covers architecture, bindings, carpets and objects.",
+    "cues": [
+      "infinite scroll repeat",
+      "split-leaf palmette",
+      "figure-ground reversal",
+      "symmetrical bifurcation",
+      "dense interlace no focal point",
+      "gold on blue field"
+    ],
+    "refs": [
+      "Anonymous - Great Mosque of Cordoba stucco (10th c.)",
+      "Anonymous - Fatimid wood panel (11th c.)",
+      "Anonymous - Timurid album illumination (15th c.)"
+    ],
+    "prompt": "arabesque ornament, infinite scroll repeat, split leaf palmette, figure ground reversal, dense interlace, gold on blue, islamic surface pattern",
+    "img_q": "Arabesque islamic ornament stucco",
+    "wiki": "Arabesque",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ornament",
+      "pattern",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_girih",
+    "en": "Girih",
+    "zh": "吉里赫几何纹",
+    "aliases": [
+      "Girih tiles",
+      "Islamic geometric pattern",
+      "Gereh"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Islamic geometric strapwork",
+    "era": "c.10th-17th century",
+    "origin": "Iran / Central Asia",
+    "def_zh": "伊斯兰建筑与书籍中的几何星形花窗式线网，由五种正多边形「吉里赫砖」拼合；线条在交点处交叉成十角星与六角星，可无限延展。",
+    "def_en": "Islamic geometric strapwork assembled from five tile shapes into star-and-polygon networks; lines cross at nodes to generate decagonal and hexagonal stars that extend indefinitely across a plane.",
+    "cues": [
+      "ten-point star rosette",
+      "interlaced straight strapwork",
+      "fivefold quasi-periodic symmetry",
+      "turquoise and brick ground",
+      "wide empty field between lines",
+      "sharp geometric intersection"
+    ],
+    "refs": [
+      "Anonymous - Friday Mosque of Isfahan (11th c.)",
+      "Anonymous - Darb-e Imam shrine (1453)",
+      "Anonymous - Quran frontispiece (14th c.)"
+    ],
+    "prompt": "girih islamic geometric pattern, ten point star, interlaced strapwork, fivefold symmetry, turquoise and brick, sharp lines, architectural tilework",
+    "img_q": "Girih geometric pattern Isfahan",
+    "wiki": "Girih",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "geometry",
+      "pattern",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_arabic_calligraphy",
+    "en": "Arabic Calligraphy",
+    "zh": "阿拉伯书法",
+    "aliases": [
+      "Khatt",
+      "Thuluth",
+      "Naskh",
+      "Kufic"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Islamic scriptural art",
+    "era": "c.7th century-present",
+    "origin": "Arabia / Near East",
+    "def_zh": "以芦苇笔书写阿拉伯字母的艺术，兼具语言与图像功能；库法体棱角刚硬，三一体与誊抄体圆转流畅，比例由字母点位系统严格规定。",
+    "def_en": "Art of writing Arabic script with a cut reed, at once language and image; angular Kufic and fluid Thuluth and Naskh are governed by a strict system of letter proportions and dot measurements.",
+    "cues": [
+      "reed-pen stroke contrast",
+      "measured letter proportion",
+      "angular kufic or fluid thuluth",
+      "gold ink on indigo",
+      "interlaced ascenders",
+      "illuminated marginal roundel"
+    ],
+    "refs": [
+      "Anonymous - Blue Quran (9th-10th c.)",
+      "Yaqut al-Musta'simi - Quran (13th c.)",
+      "Imad al-Hasani - Safavid calligraphy (17th c.)"
+    ],
+    "prompt": "arabic calligraphy, reed pen stroke contrast, measured proportion, gold ink on indigo, interlaced ascenders, kufic angularity, illuminated margin",
+    "img_q": "Arabic calligraphy Quran manuscript page",
+    "wiki": "Arabic calligraphy",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "calligraphy",
+      "islamic",
+      "manuscript"
+    ]
+  },
+  {
+    "id": "a2_calligraphic_abstraction",
+    "en": "Calligraphic Abstraction",
+    "zh": "书法抽象",
+    "aliases": [
+      "Hurufiyya",
+      "Hurufism",
+      "Lettrist art"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Modern Arab art movement",
+    "era": "c.1948-1980",
+    "origin": "Iraq / Lebanon / Sudan",
+    "def_zh": "20世纪中叶阿拉伯现代艺术运动，把字母从可读文本中解放为纯粹笔势与符号；马达·贾达里、朱厄德·萨利姆等将书法笔画与抽象表现主义结合。",
+    "def_en": "Mid-20th-century Arab modernism that frees the letter from legibility into pure gesture and sign; Madiha Omar, Jamil Hamoudi and Jewad Selim fuse calligraphic stroke with abstract expressionist surface.",
+    "cues": [
+      "isolated oversized letterform",
+      "gestural black brushstroke",
+      "earth or ochre ground",
+      "sign-like repetition",
+      "texture scraped and layered",
+      "readability deliberately broken"
+    ],
+    "refs": [
+      "Madiha Omar - Untitled (1949)",
+      "Jewad Selim - Freedom Monument (1961)",
+      "Saloua Raouda Choucair - Poem (1960s)"
+    ],
+    "prompt": "hurufiyya calligraphic abstraction, isolated oversized letter, gestural black stroke, ochre ground, sign repetition, scraped texture, arab modernism",
+    "img_q": "Hurufiyya calligraphic abstraction painting",
+    "wiki": "Hurufiyya",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "modern",
+      "arab",
+      "abstraction"
+    ]
+  },
+  {
+    "id": "a2_ottoman_iznik",
+    "en": "Iznik Ware",
+    "zh": "伊兹尼克陶",
+    "aliases": [
+      "Iznik pottery",
+      "Ottoman tile"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Ottoman ceramic art",
+    "era": "c.1480-1700",
+    "origin": "Iznik, Anatolia",
+    "def_zh": "奥斯曼伊兹尼克窑场的釉下彩陶与瓷砖，16世纪中叶形成标志性风格；白地之上绘郁金香、康乃馨、风信子与葡萄藤，配以钴蓝、湖绿和番茄红釉。",
+    "def_en": "Ottoman underglaze-painted pottery and tiles from Iznik, defined by a mid-16th-century style; tulips, carnations, hyacinths and vine scrolls in cobalt, turquoise and raised tomato-red sit on a bright white slip.",
+    "cues": [
+      "white slip ground",
+      "raised tomato red",
+      "cobalt blue and turquoise",
+      "tulip and carnation motif",
+      "saz leaf serration",
+      "symmetrical tile panel"
+    ],
+    "refs": [
+      "Anonymous - Iznik dish with tulips (c.1570)",
+      "Anonymous - Suleymaniye Mosque tiles (1550s)",
+      "Anonymous - Iznik jug (16th c.)"
+    ],
+    "prompt": "iznik ottoman ceramic, white ground, raised tomato red, cobalt and turquoise, tulip and carnation, saz leaf, symmetrical tile panel",
+    "img_q": "Iznik pottery tile tulip",
+    "wiki": "İznik pottery",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ceramic",
+      "ottoman",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_qajar_painting",
+    "en": "Qajar Painting",
+    "zh": "卡扎尔绘画",
+    "aliases": [
+      "Qajar art",
+      "Persian oil painting"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Persian court painting",
+    "era": "c.1785-1925",
+    "origin": "Iran",
+    "def_zh": "卡扎尔王朝的宫廷绘画，融合波斯细密画传统与欧洲油画透视；以拉长的理想化人物、浓黑眉发、玫瑰色脸颊、华丽地毯与镜面装饰描绘王室与美人。",
+    "def_en": "Court painting of the Qajar dynasty, fusing Persian miniature heritage with European oil perspective; elongated idealised figures, heavy black brows and hair, rose cheeks, ornate carpets and mirrorwork portray royalty and beauties.",
+    "cues": [
+      "elongated idealised figure",
+      "heavy black monobrow",
+      "rose cheek and kohl eye",
+      "ornate carpet and mirrorwork",
+      "oil on canvas shading",
+      "royal jewel encrustation"
+    ],
+    "refs": [
+      "Mirza Baba - Fath-Ali Shah (c.1800)",
+      "Abu'l-Hasan Sani al-Molk - Two Lovers (1850s)",
+      "Kamal-ol-Molk - Hall of Mirrors (1890s)"
+    ],
+    "prompt": "qajar persian painting, elongated figure, heavy black monobrow, rose cheek, ornate carpet, mirrorwork, oil shading, royal jewels",
+    "img_q": "Qajar painting Fath Ali Shah",
+    "wiki": "Qajar art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "court",
+      "oil",
+      "iranian"
+    ]
+  },
+  {
+    "id": "a2_moroccan_zellige",
+    "en": "Moroccan Zellige",
+    "zh": "摩洛哥泽利吉马赛克",
+    "aliases": [
+      "Zellij",
+      "Zelij",
+      "Moroccan tilework"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Maghrebi ceramic mosaic",
+    "era": "c.12th century-present",
+    "origin": "Morocco / Al-Andalus",
+    "def_zh": "摩洛哥与安达卢西亚建筑立面的手工切割釉面陶片镶嵌，每片形状单独凿出；以八角星、十字与菱形拼成无边连续几何网络，釉色略有手工不均。",
+    "def_en": "Hand-cut glazed terracotta mosaic cladding the walls of Morocco and al-Andalus; individually chiselled pieces form star-and-cross tessellations that repeat without a fixed centre, with subtly uneven glaze.",
+    "cues": [
+      "hand-cut irregular tile edge",
+      "star and cross tessellation",
+      "deep cobalt and emerald glaze",
+      "matte plaster ground",
+      "no central focal point",
+      "slight glaze pooling"
+    ],
+    "refs": [
+      "Anonymous - Alhambra tile panel (14th c.)",
+      "Anonymous - Bou Inania Madrasa (1350s)",
+      "Anonymous - Qarawiyyin fountain (17th c.)"
+    ],
+    "prompt": "moroccan zellige mosaic, hand cut tile, star and cross tessellation, cobalt and emerald glaze, matte plaster, continuous geometric wall",
+    "img_q": "Moroccan zellige tilework",
+    "wiki": "Zellige",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "mosaic",
+      "maghreb",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_haft_rang_tile",
+    "en": "Haft Rang Tile",
+    "zh": "七色釉砖",
+    "aliases": [
+      "Haft-rangi",
+      "Seven-colour tile",
+      "Persian tilework"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Persian architectural ceramic",
+    "era": "c.17th-19th century",
+    "origin": "Isfahan, Iran",
+    "def_zh": "萨法维晚期波斯建筑使用的「七色」釉上彩方砖技术，以模具压印轮廓、一次烧成；常见大幅花卉、瓶饰与人物场景覆盖清真寺与浴室墙面。",
+    "def_en": "Late Safavid Persian technique of overglaze-painted square tiles fired once, with moulded outlines; large floral sprays, vases and figure scenes clad mosque and bathhouse walls in seven colours.",
+    "cues": [
+      "square tile grid",
+      "moulded relief outline",
+      "seven-colour overglaze",
+      "large floral spray",
+      "pale yellow and aubergine",
+      "panel covering whole wall"
+    ],
+    "refs": [
+      "Anonymous - Sheikh Lotfollah Mosque (1600s)",
+      "Anonymous - Chehel Sotoun panel (17th c.)",
+      "Anonymous - Qajar bathhouse tile (19th c.)"
+    ],
+    "prompt": "haft rang persian tile, square grid, moulded outline, seven colour overglaze, large floral spray, pale yellow aubergine, architectural panel",
+    "img_q": "Persian haft rangi tile panel",
+    "wiki": "",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ceramic",
+      "safavid",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_tezhip",
+    "en": "Tezhip",
+    "zh": "泰兹希普泥金装饰",
+    "aliases": [
+      "Tadhhib",
+      "Illumination",
+      "Tezhib"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Ottoman manuscript illumination",
+    "era": "c.15th-19th century",
+    "origin": "Ottoman Empire (Istanbul)",
+    "def_zh": "奥斯曼与波斯手抄本的泥金装饰艺术，环绕文本绘制金色卷草、花头与云带；以金箔研磨的颜料和细如针尖的笔触构成对称的页边光晕。",
+    "def_en": "Ottoman and Persian manuscript illumination framing text with gold scrollwork, blossoms and cloud bands; ground gold leaf and needle-fine brushwork build symmetrical margins that seem to glow.",
+    "cues": [
+      "burnished gold ground",
+      "needle-fine scrollwork",
+      "symmetrical margin frame",
+      "lapis and turquoise accent",
+      "cloud-band motif",
+      "tiny white dot highlights"
+    ],
+    "refs": [
+      "Anonymous - Suleymaniye Quran illumination (16th c.)",
+      "Kara Memi - Divan illumination (16th c.)",
+      "Anonymous - Muraqqa frontispiece (16th c.)"
+    ],
+    "prompt": "tezhip illumination, burnished gold ground, needle fine scrollwork, symmetrical margin, lapis turquoise accent, cloud band, manuscript border",
+    "img_q": "Ottoman tezhip manuscript illumination",
+    "wiki": "Tezhip",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "illumination",
+      "gold",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_tughra",
+    "en": "Tughra",
+    "zh": "图格拉花押",
+    "aliases": [
+      "Tuğra",
+      "Tughra"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Ottoman chancery emblem",
+    "era": "c.14th-20th century",
+    "origin": "Ottoman Empire",
+    "def_zh": "奥斯曼苏丹的书法式花押，置于敕令顶端；由三条竖笔、两个椭圆环与延展的尾笔组成，既是签名也是权力徽记，金蓝装饰填满负形。",
+    "def_en": "Calligraphic emblem of the Ottoman sultan placed at the head of decrees; three vertical strokes, two oval loops and a trailing stroke form both signature and sovereign device, with gold and blue filling the negative shapes.",
+    "cues": [
+      "three vertical strokes",
+      "two nested oval loops",
+      "long trailing tail",
+      "gold and lapis fill",
+      "symmetric axis",
+      "illuminated crest surround"
+    ],
+    "refs": [
+      "Anonymous - Tughra of Suleiman the Magnificent (c.1555)",
+      "Anonymous - Tughra of Abdülhamid II (19th c.)",
+      "Anonymous - Tughra of Murad III (16th c.)"
+    ],
+    "prompt": "ottoman tughra calligraphy, three vertical strokes, nested oval loops, long tail, gold and lapis, illuminated crest, imperial signature",
+    "img_q": "Ottoman tughra Suleiman",
+    "wiki": "Tughra",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "calligraphy",
+      "emblem",
+      "ottoman"
+    ]
+  },
+  {
+    "id": "a2_lustreware",
+    "en": "Lustreware",
+    "zh": "光泽陶",
+    "aliases": [
+      "Lustre pottery",
+      "Lusterware",
+      "Lustre painting"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Islamic ceramic technique",
+    "era": "c.9th-17th century",
+    "origin": "Iraq / Iran / Spain",
+    "def_zh": "伊斯兰陶工发明的釉上金属光泽装饰，以银铜化合物在还原焰中烧出虹彩薄膜；阿拔斯、法蒂玛、卡尚与西班牙穆德哈尔窑口各有面貌。",
+    "def_en": "Islamic ceramic technique applying silver-copper compounds over the glaze and firing in reduction to leave an iridescent metallic film; Abbasid, Fatimid, Kashan and Hispano-Moresque workshops each developed a distinct version.",
+    "cues": [
+      "iridescent gold-copper sheen",
+      "monochrome lustre painting",
+      "opaque white or turquoise glaze",
+      "brown-gold floral scroll",
+      "dense small-scale motif",
+      "metallic reflection shift"
+    ],
+    "refs": [
+      "Anonymous - Fatimid lustre jar (11th c.)",
+      "Anonymous - Kashan lustre mihrab (1226)",
+      "Anonymous - Hispano-Moresque lustre dish (15th c.)"
+    ],
+    "prompt": "islamic lustreware ceramic, iridescent gold copper sheen, monochrome lustre painting, white glaze, floral scroll, metallic reflection",
+    "img_q": "Islamic lustreware bowl",
+    "wiki": "Lustreware",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ceramic",
+      "glaze",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_mosul_brass",
+    "en": "Mosul Brass Inlay",
+    "zh": "摩苏尔黄铜嵌银",
+    "aliases": [
+      "Inlaid brass",
+      "Damascene metalwork"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Islamic metalwork",
+    "era": "c.12th-15th century",
+    "origin": "Mosul / Damascus / Cairo",
+    "def_zh": "美索不达米亚与叙利亚的黄铜器嵌银嵌铜工艺；器表满铺圆形徽章、行星符号、宫廷宴饮与猎骑图，银线在深色铜地上形成细密的图画带。",
+    "def_en": "Brass vessels of Mosul, Damascus and Cairo inlaid with silver and copper; roundels, planetary signs, court banquets and horsemen cover the surface, silver wire drawing fine picture bands on dark metal.",
+    "cues": [
+      "silver wire on brass",
+      "roundel medallion layout",
+      "court banquet and hunt scene",
+      "dense epigraphic band",
+      "dark patinated metal",
+      "fine engraved detail"
+    ],
+    "refs": [
+      "Anonymous - Blacas Ewer (1232)",
+      "Anonymous - Baptistère de Saint Louis (14th c.)",
+      "Anonymous - Mosul basin (13th c.)"
+    ],
+    "prompt": "inlaid brass metalwork, silver wire on brass, roundel medallion, court banquet scene, epigraphic band, dark patina, fine engraving",
+    "img_q": "Mosul inlaid brass ewer",
+    "wiki": "",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "metalwork",
+      "inlay",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_persian_carpet",
+    "en": "Persian Carpet",
+    "zh": "波斯地毯",
+    "aliases": [
+      "Persian rug",
+      "Qali",
+      "Farsh"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Persian textile design",
+    "era": "c.16th century-present",
+    "origin": "Iran (Tabriz, Kashan, Kerman)",
+    "def_zh": "伊朗手工打结羊毛或丝毯，萨法维宫廷作坊确立经典设计；以中央徽章、四角象限、藤蔓底纹和多重边框构成对称的「花园」式平面。",
+    "def_en": "Hand-knotted Iranian wool or silk carpet whose classic design was fixed by Safavid court workshops; a central medallion, corner quadrants, vine ground and multiple borders compose a symmetrical walled-garden plane.",
+    "cues": [
+      "central medallion",
+      "corner spandrels",
+      "dense vine ground",
+      "multiple guard borders",
+      "madder red and indigo",
+      "silk highlight sheen"
+    ],
+    "refs": [
+      "Anonymous - Ardabil Carpet (1539-40)",
+      "Anonymous - Safavid hunting carpet (16th c.)",
+      "Anonymous - Vase carpet of Kerman (17th c.)"
+    ],
+    "prompt": "persian carpet design, central medallion, corner spandrels, dense vine ground, multiple borders, madder red indigo, silk sheen",
+    "img_q": "Ardabil carpet Persian",
+    "wiki": "Persian carpet",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "carpet",
+      "persian"
+    ]
+  },
+  {
+    "id": "a2_suzani",
+    "en": "Suzani",
+    "zh": "苏扎尼刺绣",
+    "aliases": [
+      "Suzani",
+      "Suzani embroidery"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Central Asian embroidery",
+    "era": "c.18th-20th century",
+    "origin": "Uzbekistan / Tajikistan",
+    "def_zh": "中亚乌兹别克与塔吉克妇女的丝线刺绣挂毯，作为嫁妆；以链式针脚绣出巨大的石榴、太阳圆盘与藤蔓，红蓝对比强烈，边缘常留白。",
+    "def_en": "Silk-embroidered wall hangings made by Uzbek and Tajik women as dowry; chain stitch renders oversized pomegranates, sun discs and vines in strong red-blue contrast, often on a plain cotton ground.",
+    "cues": [
+      "oversized pomegranate motif",
+      "satin-stitch colour block",
+      "red and blue on cream",
+      "radial sun disc",
+      "freehand irregular symmetry",
+      "blank cotton ground"
+    ],
+    "refs": [
+      "Anonymous - Suzani with pomegranates (19th c.)",
+      "Anonymous - Nurata suzani (19th c.)",
+      "Anonymous - Bukhara suzani (18th c.)"
+    ],
+    "prompt": "suzani embroidery, oversized pomegranate, satin stitch blocks, red and blue on cream, radial sun disc, freehand symmetry, central asian textile",
+    "img_q": "Suzani embroidery pomegranate",
+    "wiki": "Suzani",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "embroidery",
+      "central-asian"
+    ]
+  },
+  {
+    "id": "a2_ikat",
+    "en": "Ikat",
+    "zh": "伊卡特扎经染色",
+    "aliases": [
+      "Abrbandi",
+      "Atlas silk",
+      "Resist-dyed warp"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Central Asian textile technique",
+    "era": "c.18th-20th century",
+    "origin": "Uzbekistan (Margilan, Bukhara)",
+    "def_zh": "中亚扎经防染织造，先捆绑纱线染色再上机；图案边缘因纱线位移而呈羽状抖动，形成标志性的模糊锯齿轮廓，乌兹别克阿特拉斯绸最为典型。",
+    "def_en": "Central Asian warp-resist weaving in which bundles of yarn are bound and dyed before loom set-up; thread displacement blurs every motif edge into a feathered zigzag, epitomised by Uzbek atlas silk.",
+    "cues": [
+      "feathered blurred motif edge",
+      "warp-aligned zigzag",
+      "bright magenta and yellow",
+      "large bold abstract motif",
+      "silk sheen",
+      "irregular hand-dye bleeding"
+    ],
+    "refs": [
+      "Anonymous - Uzbek atlas ikat (19th c.)",
+      "Anonymous - Bukhara ikat panel (19th c.)",
+      "Anonymous - Margilan ikat robe (20th c.)"
+    ],
+    "prompt": "ikat textile, feathered blurred edge, warp aligned zigzag, bright magenta yellow, bold abstract motif, silk sheen, resist dye irregularity",
+    "img_q": "Uzbek ikat silk textile",
+    "wiki": "Ikat",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "resist-dye",
+      "central-asian"
+    ]
+  },
+  {
+    "id": "a2_naqqali_painting",
+    "en": "Coffee-House Painting",
+    "zh": "波斯咖啡馆画",
+    "aliases": [
+      "Naqqashi-ye qahveh-khaneh",
+      "Pardeh-khani",
+      "Coffee-house painting"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Iranian popular narrative painting",
+    "era": "c.19th-20th century",
+    "origin": "Iran",
+    "def_zh": "伊朗茶馆与集市中供说书人使用的巨幅叙事画布，描绘列王纪英雄、卡尔巴拉战役与宗教故事；色彩浓烈、人物并列、无透视纵深，兼作幕布。",
+    "def_en": "Large narrative canvases in Iranian tea-houses and bazaars, used as backdrops by reciters; Shahnameh heroes, the battle of Karbala and religious epics are painted in strong colour with side-by-side figures and no deep perspective.",
+    "cues": [
+      "large canvas backdrop",
+      "side-by-side episodes",
+      "strong primary colour",
+      "no perspective depth",
+      "heroic single combat",
+      "hand-painted curtain edge"
+    ],
+    "refs": [
+      "Hossein Qollar-Aghasi - Rustam and Sohrab (20th c.)",
+      "Anonymous - Pardeh of Karbala (19th c.)",
+      "Abbas Boloukifar - Shahnameh scene (20th c.)"
+    ],
+    "prompt": "iranian coffee house painting, large canvas backdrop, side by side episodes, strong primary colour, heroic combat, no perspective, popular narrative",
+    "img_q": "Iranian coffee house painting Shahnameh",
+    "wiki": "Coffeehouse painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "popular",
+      "narrative",
+      "iranian"
+    ]
+  },
+  {
+    "id": "a2_persian_lacquer",
+    "en": "Persian Lacquer",
+    "zh": "波斯漆画",
+    "aliases": [
+      "Papier-mâché lacquer",
+      "Qalam-zani",
+      "Lacquer pen box"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Persian decorative painting",
+    "era": "c.17th-20th century",
+    "origin": "Iran (Isfahan, Shiraz)",
+    "def_zh": "波斯纸浆胎漆器装饰，以多层漆与金箔在笔盒、镜盒、棋盘上绘细密画；题材有狩猎、花园、欧洲化人物，表面打磨至镜面光泽。",
+    "def_en": "Persian papier-mâché lacquerwork in which miniature scenes are painted in layered lacquer and gold on pen boxes, mirror cases and boards; hunting, garden and Europeanising figure subjects are sanded to a mirror finish.",
+    "cues": [
+      "high-gloss black lacquer",
+      "miniature hunting scene",
+      "gold leaf detail",
+      "small curved object format",
+      "dense floral border",
+      "crackled age craquelure"
+    ],
+    "refs": [
+      "Anonymous - Qajar lacquer pen box (19th c.)",
+      "Mohammad Sadegh - Lacquer mirror case (19th c.)",
+      "Anonymous - Safavid lacquer binding (17th c.)"
+    ],
+    "prompt": "persian lacquer painting, glossy black lacquer, miniature hunting scene, gold detail, floral border, small ornate box, fine brushwork",
+    "img_q": "Persian lacquer pen box Qajar",
+    "wiki": "",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "lacquer",
+      "decorative",
+      "iranian"
+    ]
+  },
+  {
+    "id": "a2_minai_ware",
+    "en": "Minai Ware",
+    "zh": "米奈彩陶",
+    "aliases": [
+      "Mīnā'ī ware",
+      "Enamelled ware",
+      "Seven-colour ware"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Persian ceramic technique",
+    "era": "c.1150-1250",
+    "origin": "Kashan, Iran",
+    "def_zh": "塞尔柱至蒙古早期的波斯釉上彩陶，先高温烧青绿釉，再以红、白、金等低温彩绘人物场景二次烧成；常见骑手、宴饮与列王纪插图。",
+    "def_en": "Persian overglaze-enamelled ware of the Seljuk to early Mongol period, fired twice: a turquoise glaze first, then red, white and gold figural scenes at low temperature, often horsemen, banquets and Shahnameh episodes.",
+    "cues": [
+      "turquoise glaze ground",
+      "overglaze red and white figure",
+      "horseman and banquet scene",
+      "gold leaf accent",
+      "small bowl format",
+      "slight enamel wear"
+    ],
+    "refs": [
+      "Anonymous - Minai bowl with horsemen (13th c.)",
+      "Anonymous - Minai bowl with Bahram Gur (12th c.)",
+      "Anonymous - Minai ewer (12th c.)"
+    ],
+    "prompt": "minai persian ceramic, turquoise glaze, overglaze red and white figures, horseman banquet, gold accent, small bowl, seljuk period",
+    "img_q": "Minai ware bowl horsemen",
+    "wiki": "Mina'i ware",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ceramic",
+      "seljuk",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_saz_style",
+    "en": "Saz Style",
+    "zh": "萨兹风格",
+    "aliases": [
+      "Saz yolu",
+      "Ottoman saz",
+      "Saz leaf style"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "Islamic and Persian visual traditions",
+    "sub": "Ottoman ornament",
+    "era": "c.1520-1600",
+    "origin": "Istanbul, Ottoman Empire",
+    "def_zh": "16世纪奥斯曼宫廷装饰风格，以长而弯的羽状锯齿叶、哈塔伊花头与缠结交错的藤蔓构成；原为画师沙阿·库利的笔法，后用于瓷砖、织物与书籍。",
+    "def_en": "16th-century Ottoman court ornament of long feathered serrated leaves, hatayi blossoms and writhing interlaced stems; originating in the brushwork of Shah Quli, it spread to tiles, textiles and bindings.",
+    "cues": [
+      "long serrated feather leaf",
+      "curling tip spiral",
+      "hatayi palmette blossom",
+      "interlaced stem tangle",
+      "ink-black outline on gold",
+      "rhythmic asymmetry"
+    ],
+    "refs": [
+      "Shah Quli - Saz leaf drawing (c.1530)",
+      "Anonymous - Iznik saz dish (16th c.)",
+      "Anonymous - Saz-style album page (16th c.)"
+    ],
+    "prompt": "ottoman saz style, long serrated feather leaf, curling spiral tip, hatayi blossom, interlaced stems, black outline on gold, rhythmic asymmetry",
+    "img_q": "Ottoman saz style illumination",
+    "wiki": "Saz style",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ornament",
+      "ottoman",
+      "islamic"
+    ]
+  },
+  {
+    "id": "a2_ancient_egyptian_painting",
+    "en": "Ancient Egyptian Painting",
+    "zh": "古埃及绘画",
+    "aliases": [
+      "Tomb painting",
+      "Egyptian fresco"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "Nile Valley funerary art",
+    "era": "c.3000-30 BCE",
+    "origin": "Egypt",
+    "def_zh": "尼罗河谷墓葬与神庙壁画，以矿物颜料绘于石膏底上；人物按身份比例、头部侧面而肩胸正面，用规则网格排布，配以象形文字说明。",
+    "def_en": "Tomb and temple wall painting of the Nile Valley, mineral pigment on gesso; figures follow hierarchical scale and a mixed profile-frontal view, laid out on a strict grid and annotated with hieroglyphs.",
+    "cues": [
+      "profile head frontal shoulders",
+      "hierarchical scale",
+      "mineral red ochre and blue",
+      "flat no shading",
+      "horizontal register bands",
+      "hieroglyph captions"
+    ],
+    "refs": [
+      "Anonymous - Tomb of Nebamun (c.1350 BCE)",
+      "Anonymous - Book of the Dead of Hunefer (c.1275 BCE)",
+      "Anonymous - Tomb of Menna (c.1390 BCE)"
+    ],
+    "prompt": "ancient egyptian tomb painting, profile head frontal shoulders, hierarchical scale, red ochre and blue, flat colour, register bands, hieroglyphs",
+    "img_q": "Tomb of Nebamun Egyptian painting",
+    "wiki": "Ancient Egyptian art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "antiquity",
+      "funerary",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_nubian_fresco",
+    "en": "Nubian Fresco",
+    "zh": "努比亚壁画",
+    "aliases": [
+      "Faras frescoes",
+      "Nubian Christian painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "Christian Nubian painting",
+    "era": "c.8th-12th century",
+    "origin": "Faras, Nubia (Sudan)",
+    "def_zh": "下努比亚法拉斯大教堂等地的基督教壁画，以本地矿物色在泥灰上绘制；人物大眼、正面直立，拜占庭图式与深色肤色、非洲服饰融合。",
+    "def_en": "Christian wall painting from Faras cathedral and other Lower Nubian churches, mineral pigment on plaster; frontal standing figures with large eyes fuse Byzantine iconography with dark-skinned African physiognomy and dress.",
+    "cues": [
+      "frontal standing figure",
+      "large almond eye",
+      "dark brown skin tone",
+      "flat mineral colour",
+      "gold halo",
+      "white garment with dark folds"
+    ],
+    "refs": [
+      "Anonymous - Bishop Petros, Faras (c.975)",
+      "Anonymous - Nativity, Faras (11th c.)",
+      "Anonymous - Archangel Michael, Faras (9th c.)"
+    ],
+    "prompt": "nubian christian fresco, frontal standing figure, large almond eyes, dark skin, flat mineral colour, gold halo, white garment, sudanese church",
+    "img_q": "Faras cathedral fresco Nubian",
+    "wiki": "Faras",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "christian",
+      "medieval",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_coptic_art",
+    "en": "Coptic Art",
+    "zh": "科普特艺术",
+    "aliases": [
+      "Coptic painting",
+      "Coptic icon"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "Egyptian Christian art",
+    "era": "c.4th-12th century",
+    "origin": "Egypt",
+    "def_zh": "埃及基督教（科普特）视觉艺术，涵盖修道院壁画、木板圣像与织物；以正面大眼人物、几何化衣褶和鲜明的红蓝配色为特征。",
+    "def_en": "Visual art of Egyptian Christianity, spanning monastic wall painting, panel icons and textiles; frontal large-eyed figures, geometric drapery and strong red-blue colour define the idiom.",
+    "cues": [
+      "frontal wide-eyed face",
+      "geometric drapery fold",
+      "red and blue flat colour",
+      "gold or ochre halo",
+      "monastic fresco texture",
+      "Coptic inscription border"
+    ],
+    "refs": [
+      "Anonymous - Christ icon, Sinai (6th c.)",
+      "Anonymous - Apa Apollo monastery painting (6th c.)",
+      "Anonymous - Coptic textile roundel (5th c.)"
+    ],
+    "prompt": "coptic christian art, frontal wide eyed face, geometric drapery, red and blue flat colour, ochre halo, monastery fresco, egyptian christian",
+    "img_q": "Coptic icon Christ monastery",
+    "wiki": "Coptic art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "christian",
+      "egypt",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_ethiopian_illuminated_manuscript",
+    "en": "Ethiopian Illuminated Manuscript",
+    "zh": "埃塞俄比亚泥金写本",
+    "aliases": [
+      "Ethiopian manuscript painting",
+      "Gondarine illumination"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "Ethiopian Christian book art",
+    "era": "c.6th-19th century",
+    "origin": "Ethiopia",
+    "def_zh": "埃塞俄比亚正教会的羊皮纸写本插图，加里马福音书为最早代表；以粗黑轮廓、平涂原色、正面圣徒与几何化衣纹构成鲜明的地方风格。",
+    "def_en": "Parchment book illumination of the Ethiopian Orthodox church, earliest in the Garima Gospels; thick black outline, flat primaries, frontal saints and geometric drapery form a strongly local style.",
+    "cues": [
+      "thick black outline",
+      "flat primary colour",
+      "frontal saint with large eyes",
+      "geometric patterned robe",
+      "parchment warm ground",
+      "canon-table arcade"
+    ],
+    "refs": [
+      "Anonymous - Garima Gospels (6th c.)",
+      "Anonymous - Gondarine Gospel illumination (18th c.)",
+      "Anonymous - Kebra Nagast frontispiece (18th c.)"
+    ],
+    "prompt": "ethiopian illuminated manuscript, thick black outline, flat primary colour, frontal saint, geometric robe, parchment ground, canon table",
+    "img_q": "Ethiopian illuminated manuscript Gospel",
+    "wiki": "Ethiopian illuminated manuscripts",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "christian",
+      "manuscript",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_san_rock_art",
+    "en": "San Rock Art",
+    "zh": "桑人岩画",
+    "aliases": [
+      "Bushman rock art",
+      "San painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "Southern African rock painting",
+    "era": "c.10000 BP-19th century",
+    "origin": "Southern Africa (Drakensberg, Tsodilo)",
+    "def_zh": "南部非洲桑人狩猎采集者的岩棚彩绘，以赭石、氧化铁与动物血调色；描绘羚羊、象与人兽混合形象，常与萨满迷狂体验和雨兽信仰相关。",
+    "def_en": "Painted rock shelters of San hunter-gatherers in southern Africa, using ochre, iron oxide and animal blood; eland, elephant and therianthrope figures relate to trance experience and rain-animal belief.",
+    "cues": [
+      "red ochre monochrome",
+      "eland antelope profile",
+      "therianthrope human-animal figure",
+      "superimposed layers",
+      "rock grain showing through",
+      "small dancing group"
+    ],
+    "refs": [
+      "Anonymous - Game Pass shelter painting (c.1000 BP)",
+      "Anonymous - Brandberg White Lady (prehistoric, c.2000 BP)",
+      "Anonymous - Tsodilo Hills rock painting (prehistoric, c.1000 BP)"
+    ],
+    "prompt": "san rock art, red ochre, eland antelope profile, human animal therianthrope, dancing group, rock shelter texture, layered painting",
+    "img_q": "San rock art Drakensberg",
+    "wiki": "San rock art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "prehistoric",
+      "rock-art",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_ife_art",
+    "en": "Ife Art",
+    "zh": "伊费艺术",
+    "aliases": [
+      "Ife bronze",
+      "Ife terracotta",
+      "Yoruba naturalism"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "Yoruba court art",
+    "era": "c.11th-15th century",
+    "origin": "Ife, Nigeria",
+    "def_zh": "尼日利亚伊费城的约鲁巴宫廷艺术，以失蜡法铸铜与陶塑头像著称；面部比例写实、皮肤光滑、唇线精细，与仪式王权观念相连。",
+    "def_en": "Yoruba court art of Ife, Nigeria, renowned for lost-wax brass and terracotta heads; naturalistic facial proportion, smooth skin and finely incised lips embody royal and ritual authority.",
+    "cues": [
+      "naturalistic facial proportion",
+      "smooth polished surface",
+      "incised lip and eye line",
+      "scarification stripe",
+      "frontal serene expression",
+      "dark brass or terracotta"
+    ],
+    "refs": [
+      "Anonymous - Ife bronze head of a king (12th-14th c.)",
+      "Anonymous - Ife terracotta head (12th-15th c.)",
+      "Anonymous - Ife seated figure (13th c.)"
+    ],
+    "prompt": "ife yoruba bronze head, naturalistic face, smooth polished surface, incised lips, scarification, serene frontal expression, dark brass",
+    "img_q": "Ife bronze head Nigeria",
+    "wiki": "Ife",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "sculpture",
+      "yoruba",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_benin_bronze",
+    "en": "Benin Bronze",
+    "zh": "贝宁青铜",
+    "aliases": [
+      "Benin brass",
+      "Edo court art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "Edo court art",
+    "era": "c.15th-19th century",
+    "origin": "Benin City, Nigeria",
+    "def_zh": "西非贝宁王国宫廷的铸铜浮雕与圆雕，用于祭坛与宫殿；以失蜡法铸造，表面细密刻纹，描绘奥巴、武士、豹与葡萄牙商人，构图平面化、层次分明。",
+    "def_en": "Cast brass reliefs and heads of the Benin kingdom used on palace and altar; lost-wax casting with dense surface incising depicts the Oba, warriors, leopards and Portuguese traders in flattened, clearly layered composition.",
+    "cues": [
+      "lost-wax brass relief",
+      "dense incised surface pattern",
+      "front-facing Oba hierarchy",
+      "leopard and warrior motif",
+      "coral bead collar",
+      "dark patina highlight"
+    ],
+    "refs": [
+      "Anonymous - Queen Idia ivory mask (16th c.)",
+      "Anonymous - Benin plaque of warriors (16th-17th c.)",
+      "Anonymous - Benin bronze head (18th c.)"
+    ],
+    "prompt": "benin bronze plaque, lost wax brass, dense incised pattern, front facing oba, warrior and leopard, coral bead collar, dark patina",
+    "img_q": "Benin bronze plaque Nigeria",
+    "wiki": "Benin Bronzes",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "sculpture",
+      "edo",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_nkisi",
+    "en": "Nkisi",
+    "zh": "恩基西权力像",
+    "aliases": [
+      "Nkisi nkondi",
+      "Kongo power figure",
+      "Minkisi"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "Kongo ritual sculpture",
+    "era": "c.18th-20th century",
+    "origin": "Congo Basin",
+    "def_zh": "刚果河流域的恩基西仪式雕像，木雕人像腹部嵌镜或树脂，表面钉入铁钉与刀片以见证誓约；姿态警觉，常张口露齿、一手前指。",
+    "def_en": "Kongo ritual figures of the Congo basin, wood carved with a mirror or resin-filled belly and studded with nails and blades as oath witnesses; the pose is alert, mouth open, one hand pointing.",
+    "cues": [
+      "nail-studded wood surface",
+      "mirror or resin belly",
+      "alert crouching stance",
+      "open mouth bared teeth",
+      "pointing hand",
+      "dark oily patina"
+    ],
+    "refs": [
+      "Anonymous - Nkisi nkondi (19th c.)",
+      "Anonymous - Kongo power figure (18th c.)",
+      "Anonymous - Nkisi of the Yombe (19th c.)"
+    ],
+    "prompt": "kongo nkisi power figure, nail studded wood, mirror belly, alert stance, open mouth teeth, pointing hand, dark oily patina, ritual sculpture",
+    "img_q": "Nkisi nkondi Kongo power figure",
+    "wiki": "Nkisi",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "ritual",
+      "sculpture",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_makonde_sculpture",
+    "en": "Makonde Sculpture",
+    "zh": "马孔德雕刻",
+    "aliases": [
+      "Makonde carving",
+      "Shetani",
+      "Ujamaa sculpture"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "East African wood sculpture",
+    "era": "c.19th century-present",
+    "origin": "Tanzania / Mozambique",
+    "def_zh": "坦桑尼亚与莫桑比克马孔德族的乌木雕刻，分实用器、地图科面具与「谢塔尼」精灵柱；人物拉长、相互攀附成柱，表面抛光并保留刀痕。",
+    "def_en": "Ebony carving of the Makonde of Tanzania and Mozambique, ranging from utensils and mapiko masks to shetani spirit columns; elongated figures climb over one another into a pillar, polished but retaining tool marks.",
+    "cues": [
+      "polished black ebony",
+      "stacked interlocking figures",
+      "elongated limbs",
+      "spirit face with distortion",
+      "knife-mark texture",
+      "vertical column composition"
+    ],
+    "refs": [
+      "Anonymous - Makonde mapiko mask (19th c.)",
+      "Anonymous - Shetani figure (20th c.)",
+      "Anonymous - Ujamaa carving (20th c.)"
+    ],
+    "prompt": "makonde ebony carving, polished black wood, stacked interlocking figures, elongated limbs, distorted spirit face, knife marks, vertical column",
+    "img_q": "Makonde ebony carving Tanzania",
+    "wiki": "Makonde art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "sculpture",
+      "wood",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_shona_stone_sculpture",
+    "en": "Shona Stone Sculpture",
+    "zh": "绍纳石雕",
+    "aliases": [
+      "Shona sculpture",
+      "Zimbabwe stone sculpture"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "African visual traditions",
+    "sub": "Zimbabwean sculpture",
+    "era": "c.1950s-present",
+    "origin": "Zimbabwe",
+    "def_zh": "津巴布韦绍纳族当代石雕，20世纪50年代由哈拉雷工作室推动；以蛇纹石、皂石打磨出圆润抽象的人兽合体，保留石材天然色带与高抛光对比。",
+    "def_en": "Contemporary Zimbabwean stone sculpture promoted from the 1950s at the Harare workshop; serpentine and soapstone are polished into rounded abstract human-animal forms, contrasting high sheen with the stone's natural colour bands.",
+    "cues": [
+      "high polished serpentine",
+      "rounded abstract mass",
+      "stone colour banding",
+      "human-animal hybrid",
+      "negative space carved through",
+      "matte tooled area"
+    ],
+    "refs": [
+      "Anonymous - Zimbabwe Bird (c.1200-1450)",
+      "Nicholas Mukomberanwa - Untitled (1980s)",
+      "Tapfuma Gutsa - Untitled (1990s)"
+    ],
+    "prompt": "shona stone sculpture, polished serpentine, rounded abstract mass, stone colour banding, human animal hybrid, carved negative space, zimbabwe",
+    "img_q": "Shona stone sculpture Zimbabwe",
+    "wiki": "Shona sculpture",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "sculpture",
+      "stone",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_dogon_sculpture",
+    "en": "Dogon Sculpture",
+    "zh": "多贡雕刻",
+    "aliases": [
+      "Dogon art",
+      "Dogon figure",
+      "Tellem"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "Malian sculpture",
+    "era": "c.14th-20th century",
+    "origin": "Bandiagara, Mali",
+    "def_zh": "马里多贡族的木雕人像与面具，常为祖先或神祇；人物双臂上举、躯干拉长、性别特征夸张，表面覆以牺牲祭祀形成的硬壳包浆。",
+    "def_en": "Wood figures and masks of the Dogon of Mali, representing ancestors and deities; arms raised, torsos elongated and sexual features exaggerated, surfaces encrusted by sacrificial offerings.",
+    "cues": [
+      "raised arms pose",
+      "elongated torso",
+      "encrusted sacrificial patina",
+      "geometric facial plane",
+      "kanaga cross mask",
+      "dark wood erosion"
+    ],
+    "refs": [
+      "Anonymous - Dogon Tellem figure (16th c.)",
+      "Anonymous - Dogon Kanaga mask (20th c.)",
+      "Anonymous - Dogon door lock (19th c.)"
+    ],
+    "prompt": "dogon wood sculpture, raised arms, elongated torso, encrusted patina, geometric face, kanaga mask, eroded dark wood, mali",
+    "img_q": "Dogon sculpture Mali figure",
+    "wiki": "Dogon art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "sculpture",
+      "mali",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_ndebele_house_painting",
+    "en": "Ndebele House Painting",
+    "zh": "恩德贝莱房屋彩绘",
+    "aliases": [
+      "Ndebele mural",
+      "Amandebele wall art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "South African mural art",
+    "era": "c.19th century-present",
+    "origin": "South Africa (Mpumalanga)",
+    "def_zh": "南非恩德贝莱族妇女在土屋外墙绘制的几何壁画，用鸡毛或手指涂刷；以黑、白、赭红、黄绿勾边的大块几何形与阶梯边框构成，随家族身份变化。",
+    "def_en": "Geometric wall painting by Ndebele women on earthen house exteriors in South Africa, applied with chicken feathers or fingers; black-outlined blocks of white, ochre, red and green form stepped borders that encode family identity.",
+    "cues": [
+      "black outlined colour block",
+      "stepped triangular border",
+      "flat earth pigment",
+      "white lime ground",
+      "symmetrical facade design",
+      "hand-painted wobble"
+    ],
+    "refs": [
+      "Esther Mahlangu - Ndebele mural (1980s)",
+      "Anonymous - Ndebele wall painting (20th c.)",
+      "Anonymous - Ndebele homestead (19th c.)"
+    ],
+    "prompt": "ndebele house painting, black outlined colour blocks, stepped border, flat earth pigment, white lime ground, symmetrical facade, south african mural",
+    "img_q": "Ndebele house painting South Africa",
+    "wiki": "Ndebele house painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "mural",
+      "ndebele",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_ndebele_beadwork",
+    "en": "Ndebele Beadwork",
+    "zh": "恩德贝莱珠饰",
+    "aliases": [
+      "Ndebele beadwork",
+      "Amandebele beads"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "African visual traditions",
+    "sub": "South African bead art",
+    "era": "c.19th century-present",
+    "origin": "South Africa",
+    "def_zh": "南非恩德贝莱妇女的珠绣服饰与围裙，以玻璃珠密排成几何色带；白珠为底，红、蓝、绿、黄构成阶梯与三角图案，兼作年龄与婚姻标识。",
+    "def_en": "Beaded garments and aprons of Ndebele women, densely strung from glass seed beads; white grounds with red, blue, green and yellow step and triangle patterns also signal age and marital status.",
+    "cues": [
+      "dense seed-bead field",
+      "white bead ground",
+      "geometric step pattern",
+      "red blue green stripe",
+      "fringed bead tassel",
+      "rigid flat panel"
+    ],
+    "refs": [
+      "Anonymous - Ndebele beaded apron (20th c.)",
+      "Anonymous - Ndebele marriage blanket (20th c.)",
+      "Anonymous - Ndebele bead collar (20th c.)"
+    ],
+    "prompt": "ndebele beadwork, dense seed beads, white ground, geometric step pattern, red blue green stripe, fringed tassel, south african textile",
+    "img_q": "Ndebele beadwork South Africa",
+    "wiki": "",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "beadwork",
+      "ndebele",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_adinkra",
+    "en": "Adinkra",
+    "zh": "阿丁克拉印布",
+    "aliases": [
+      "Adinkra cloth",
+      "Adinkra symbols"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "African visual traditions",
+    "sub": "Akan symbolic textile",
+    "era": "c.19th century-present",
+    "origin": "Ghana (Ashanti)",
+    "def_zh": "加纳阿肯人的印花丧服，以葫芦或木印章蘸黑色树皮染料在布上排列符号；每个符号（如 Gye Nyame、Sankofa）都有谚语含义，网格间距规整。",
+    "def_en": "Akan funeral cloth of Ghana printed with calabash or wooden stamps dipped in black bark dye; each symbol, such as Gye Nyame or Sankofa, carries a proverb, set out in a regular grid.",
+    "cues": [
+      "black stamp motif on cloth",
+      "grid spacing",
+      "proverb symbol repertoire",
+      "hand-stamped irregularity",
+      "earthy ground colour",
+      "border stripe band"
+    ],
+    "refs": [
+      "Anonymous - Adinkra cloth (19th c.)",
+      "Anonymous - Gye Nyame cloth (20th c.)",
+      "Anonymous - Sankofa adinkra (20th c.)"
+    ],
+    "prompt": "adinkra cloth, black stamped symbols, grid layout, gye nyame motif, earthy ground, border stripes, ghanaian textile",
+    "img_q": "Adinkra cloth Ghana symbols",
+    "wiki": "Adinkra symbols",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "symbol",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_kente",
+    "en": "Kente",
+    "zh": "肯特织布",
+    "aliases": [
+      "Kente cloth",
+      "Ashanti kente",
+      "Ewe kente"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "African visual traditions",
+    "sub": "Akan strip-woven textile",
+    "era": "c.17th century-present",
+    "origin": "Ghana / Togo",
+    "def_zh": "加纳阿散蒂与埃维人的窄幅条纹手工织布，多条拼合成袍；以红黄绿黑金的高对比经线织出块状与锯齿几何，图案各有命名与等级含义。",
+    "def_en": "Narrow-strip hand-woven cloth of the Asante and Ewe, sewn into robes; high-contrast warp stripes in red, yellow, green, black and gold build block and zigzag geometry, each pattern named and ranked.",
+    "cues": [
+      "narrow strip seams",
+      "block and zigzag weave",
+      "red yellow green black gold",
+      "high contrast weft float",
+      "geometric named pattern",
+      "raw silk sheen"
+    ],
+    "refs": [
+      "Anonymous - Asante kente cloth (19th c.)",
+      "Anonymous - Ewe kente (20th c.)",
+      "Anonymous - Adinkra kente robe (20th c.)"
+    ],
+    "prompt": "kente cloth, narrow strip weave, block and zigzag pattern, red yellow green black gold, high contrast, sewn strips, ghanaian royal textile",
+    "img_q": "Kente cloth Ghana",
+    "wiki": "Kente cloth",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "weaving",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_bogolan",
+    "en": "Bogolanfini",
+    "zh": "博戈兰泥染布",
+    "aliases": [
+      "Bogolan",
+      "Mud cloth",
+      "Bamana mud cloth"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "African visual traditions",
+    "sub": "Malian resist-dyed textile",
+    "era": "c.12th century-present",
+    "origin": "Mali (Bamana)",
+    "def_zh": "马里班巴拉人的泥染棉布，先以树叶汁描画防染，再用发酵泥浆涂布氧化成深褐；图案为几何网格、蛇纹与工具符号，呈土褐与米白对比。",
+    "def_en": "Bamana mud cloth of Mali: leaf-juice resist outlines are painted over, then fermented mud is applied and oxidised to deep brown, leaving geometric grids, snake patterns and tool symbols in brown on off-white.",
+    "cues": [
+      "mud brown on off-white",
+      "hand-painted resist line",
+      "geometric grid and zigzag",
+      "irregular dye bleed",
+      "matte cotton texture",
+      "symbolic tool motif"
+    ],
+    "refs": [
+      "Anonymous - Bamana mud cloth (19th c.)",
+      "Anonymous - Bogolanfini wrapper (20th c.)",
+      "Anonymous - Bogolan ritual cloth (20th c.)"
+    ],
+    "prompt": "bogolan mud cloth, brown on off white, hand painted resist line, geometric grid, zigzag, matte cotton, malian textile",
+    "img_q": "Bogolan mud cloth Mali",
+    "wiki": "Bogolanfini",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "resist-dye",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_kuba_textile",
+    "en": "Kuba Textile",
+    "zh": "库巴织锦",
+    "aliases": [
+      "Kuba cloth",
+      "Shoowa",
+      "Kasai velvet"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "African visual traditions",
+    "sub": "Central African raffia textile",
+    "era": "c.17th-20th century",
+    "origin": "Democratic Republic of Congo",
+    "def_zh": "刚果库巴王国的拉菲草织物，男子织平纹、女子刺绣与割绒；以几何块面、黑白对比和长短绒面交替形成如浮雕般的「天鹅绒」表面。",
+    "def_en": "Raffia textile of the Kuba kingdom in Congo, woven by men and embroidered or cut-pile by women; geometric blocks, black-white contrast and alternating pile heights give a relief-like velvet surface.",
+    "cues": [
+      "cut-pile raffia relief",
+      "black and white geometry",
+      "interlocking block pattern",
+      "raw raffia fringe",
+      "matte fibrous texture",
+      "asymmetric border"
+    ],
+    "refs": [
+      "Anonymous - Kuba shoowa cut-pile cloth (19th c.)",
+      "Anonymous - Kuba raffia skirt (20th c.)",
+      "Anonymous - Kuba embroidered panel (19th c.)"
+    ],
+    "prompt": "kuba raffia textile, cut pile relief, black and white geometry, interlocking blocks, raffia fringe, fibrous matte texture, congolese cloth",
+    "img_q": "Kuba cloth raffia Congo",
+    "wiki": "Kuba textiles",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "raffia",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_kanga",
+    "en": "Kanga",
+    "zh": "坎加花布",
+    "aliases": [
+      "Kanga",
+      "Leso",
+      "Khanga"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "African visual traditions",
+    "sub": "East African printed textile",
+    "era": "c.1880-present",
+    "origin": "Zanzibar / East Africa",
+    "def_zh": "东非斯瓦希里妇女的矩形印花棉布，四周有边框、中央为图案，底部印斯瓦希里谚语；常成对穿着，图案从花卉到政治口号无所不包。",
+    "def_en": "Rectangular printed cotton wrap worn by Swahili women of East Africa, with a border, a central motif and a Swahili proverb along the bottom; sold in pairs, its imagery runs from flowers to political slogans.",
+    "cues": [
+      "rectangular bordered format",
+      "central repeating motif",
+      "Swahili proverb text",
+      "bright multicolour print",
+      "paired panel layout",
+      "cotton wax-print texture"
+    ],
+    "refs": [
+      "Anonymous - Kanga cloth (20th c.)",
+      "Anonymous - Kanga with proverb (20th c.)",
+      "Anonymous - Leso from Zanzibar (20th c.)"
+    ],
+    "prompt": "kanga east african textile, rectangular bordered format, central repeating motif, swahili proverb text, bright multicolour print, cotton wrap",
+    "img_q": "Kanga cloth Tanzania",
+    "wiki": "Kanga (African garment)",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "swahili",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_kitenge_wax_print",
+    "en": "Kitenge Wax Print",
+    "zh": "基滕盖蜡染花布",
+    "aliases": [
+      "Ankara",
+      "Dutch wax",
+      "African wax print"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "African visual traditions",
+    "sub": "West African printed textile",
+    "era": "c.1890-present",
+    "origin": "Netherlands / West Africa",
+    "def_zh": "工业蜡染法生产的棉布，原由荷兰工厂为印尼市场开发，转销西非后成为「安卡拉」；以细密蜡裂冰纹、饱和色块和重复花鸟几何为特征。",
+    "def_en": "Industrial wax-resist cotton developed by Dutch mills for the Indonesian market and re-exported to West Africa as ankara; fine crackle veining, saturated colour blocks and repeating floral-geometric motifs define it.",
+    "cues": [
+      "wax crackle vein line",
+      "saturated colour block",
+      "repeating floral geometric motif",
+      "hard industrial print edge",
+      "six-yard panel",
+      "indigo and magenta contrast"
+    ],
+    "refs": [
+      "Anonymous - Dutch wax print (20th c.)",
+      "Vlisco - Wax print design (20th c.)",
+      "Anonymous - Ankara cloth (20th c.)"
+    ],
+    "prompt": "african wax print, wax crackle veining, saturated colour blocks, repeating floral geometric motif, hard print edge, six yard cloth, ankara",
+    "img_q": "African wax print Ankara fabric",
+    "wiki": "African wax prints",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "print",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_tingatinga",
+    "en": "Tingatinga",
+    "zh": "廷加廷加画",
+    "aliases": [
+      "Tingatinga painting",
+      "Tanzanian naive painting"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "African visual traditions",
+    "sub": "Tanzanian popular painting",
+    "era": "c.1960s-present",
+    "origin": "Dar es Salaam, Tanzania",
+    "def_zh": "坦桑尼亚画家爱德华·廷加廷加1960年代创立的旅游画派；以自行车漆在硬板上画浓艳动物、市场与村落，黑底或白底上平涂高饱和色，造型稚拙。",
+    "def_en": "Tanzanian popular painting school founded by Edward Saidi Tingatinga in the 1960s; bicycle enamel on hardboard depicts animals, markets and villages in flat high-saturation colour on black or white ground with naive form.",
+    "cues": [
+      "bicycle enamel gloss",
+      "flat saturated colour",
+      "black or white outline ground",
+      "naive animal silhouette",
+      "repeated border motif",
+      "tourist souvenir size"
+    ],
+    "refs": [
+      "Edward Saidi Tingatinga - Untitled (1960s)",
+      "Anonymous - Tingatinga panel (1970s)",
+      "Anonymous - Tingatinga elephant (1980s)"
+    ],
+    "prompt": "tingatinga painting, bicycle enamel gloss, flat saturated colour, naive animal silhouette, black ground, repeated border, tanzanian popular art",
+    "img_q": "Tingatinga painting Tanzania",
+    "wiki": "Tingatinga",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "popular",
+      "painting",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_senegal_reverse_glass",
+    "en": "Senegalese Reverse-Glass Painting",
+    "zh": "塞内加尔反玻璃画",
+    "aliases": [
+      "Souwère",
+      "Reverse glass painting",
+      "Verre églomisé"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "African visual traditions",
+    "sub": "West African popular painting",
+    "era": "c.1950s-present",
+    "origin": "Senegal (Thiès, Dakar)",
+    "def_zh": "塞内加尔流行的反玻璃画，在玻璃背面反向描绘再正面观看；题材有苏菲圣徒、Mami Wata 水神与市井生活，色彩浓艳、轮廓粗重、背景常为花纹墙纸。",
+    "def_en": "Senegalese popular art painted in reverse on glass and viewed from the front; Sufi saints, the water spirit Mami Wata and urban life appear in hot colour, heavy outline and patterned wallpaper backgrounds.",
+    "cues": [
+      "reverse-painted glass sheen",
+      "heavy black outline",
+      "hot saturated colour",
+      "patterned wallpaper ground",
+      "symmetrical iconic portrait",
+      "floral border frame"
+    ],
+    "refs": [
+      "Gora Mbengue - Mami Wata (1970s)",
+      "Anonymous - Senegalese reverse glass painting (1970s)",
+      "Anonymous - Sufi saint portrait (1980s)"
+    ],
+    "prompt": "senegalese reverse glass painting, glossy glass, heavy black outline, hot colour, patterned wallpaper, iconic portrait, mami wata",
+    "img_q": "Senegal reverse glass painting",
+    "wiki": "Reverse glass painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "popular",
+      "glass",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_congolese_popular_painting",
+    "en": "Congolese Popular Painting",
+    "zh": "刚果流行绘画",
+    "aliases": [
+      "Kinshasa school",
+      "Peinture populaire",
+      "Chéri Samba style"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "African visual traditions",
+    "sub": "Congolese urban painting",
+    "era": "c.1970s-present",
+    "origin": "Kinshasa, DR Congo",
+    "def_zh": "金沙萨城市绘画流派，以谢里·桑巴、Moke 为代表；画面色彩鲜亮、人物正面、常配手写法文或林加拉文说明文字，讽刺社会与政治现实。",
+    "def_en": "Kinshasa school of urban painting led by Cheri Samba and Moke; bright colour, frontal figures and handwritten French or Lingala captions combine to satirise social and political reality.",
+    "cues": [
+      "bright flat colour",
+      "frontal self-portrait",
+      "handwritten caption text",
+      "comic-strip clarity",
+      "urban street subject",
+      "black outline"
+    ],
+    "refs": [
+      "Chéri Samba - Untitled self-portrait (1980s)",
+      "Moke - Kinshasa street scene (1980s)",
+      "Bodo - Untitled (1970s)"
+    ],
+    "prompt": "congolese popular painting, bright flat colour, frontal figure, handwritten caption, comic clarity, urban street, black outline, kinshasa",
+    "img_q": "Cheri Samba Congolese painting",
+    "wiki": "Chéri Samba",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "popular",
+      "painting",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_african_studio_photography",
+    "en": "African Studio Photography",
+    "zh": "非洲影楼摄影",
+    "aliases": [
+      "Malick Sidibé style",
+      "Seydou Keïta style",
+      "Studio portrait"
+    ],
+    "domain": "image",
+    "kind": "style",
+    "category": "African visual traditions",
+    "sub": "West African portrait photography",
+    "era": "c.1950s-1980s",
+    "origin": "Mali / Burkina Faso",
+    "def_zh": "西非独立前后兴起的黑白影楼人像，Keïta 与 Sidibé 为代表；被摄者摆姿自信，背景为花纹布幕，用直闪和手工冲印形成高反差、略带划痕的银盐质感。",
+    "def_en": "Black-and-white studio portraiture of post-independence West Africa, exemplified by Seydou Keita and Malick Sidibe; confident posing against patterned backdrops, direct flash and hand printing produce high-contrast, scratched silver-gelatin surfaces.",
+    "cues": [
+      "high-contrast black and white",
+      "patterned cloth backdrop",
+      "direct flash shadow",
+      "confident frontal pose",
+      "silver-gelatin scratches",
+      "1950s fashion detail"
+    ],
+    "refs": [
+      "Malick Sidibé - Nuit de Noël (1963)",
+      "Seydou Keïta - Untitled portrait (1950s)",
+      "Samuel Fosso - Self-Portrait (1970s)"
+    ],
+    "prompt": "african studio photography, black and white, patterned backdrop, direct flash, frontal confident pose, silver gelatin grain, 1960s mali",
+    "img_q": "Malick Sidibe studio portrait",
+    "wiki": "Malick Sidibé",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "photography",
+      "portrait",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_contemporary_african_portrait",
+    "en": "Contemporary African Portraiture",
+    "zh": "当代非洲肖像",
+    "aliases": [
+      "New African portraiture",
+      "Afro-contemporary portrait"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "African visual traditions",
+    "sub": "Contemporary painting",
+    "era": "c.2005-present",
+    "origin": "Africa / diaspora",
+    "def_zh": "21世纪初崛起的非洲及离散艺术家肖像实践，以大面积图案布料、平面色块与心理化凝视重构殖民时期的肖像类型；常把身体置于装饰性室内空间。",
+    "def_en": "Portrait practice by African and diasporic artists from the 2000s, reworking colonial portrait genres through patterned fabric fields, flat colour and a psychologically charged gaze, often setting the body in decorative interiors.",
+    "cues": [
+      "patterned fabric field",
+      "flat bold colour",
+      "direct confrontational gaze",
+      "collaged interior space",
+      "decorative domestic object",
+      "skin as textured paint"
+    ],
+    "refs": [
+      "Kehinde Wiley - Napoleon Leading the Army over the Alps (2005)",
+      "Njideka Akunyili Crosby - The Beautyful Ones (2012)",
+      "Amoako Boafo - Untitled (2019)"
+    ],
+    "prompt": "contemporary african portraiture, patterned fabric field, flat bold colour, confrontational gaze, collaged interior, textured skin paint, diaspora",
+    "img_q": "Contemporary African portrait painting",
+    "wiki": "Contemporary African art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "contemporary",
+      "portrait",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_amazigh_carpet",
+    "en": "Amazigh Carpet",
+    "zh": "柏柏尔地毯",
+    "aliases": [
+      "Berber carpet",
+      "Beni Ourain",
+      "Azilal"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "African visual traditions",
+    "sub": "North African textile",
+    "era": "c.19th century-present",
+    "origin": "Morocco (Atlas Mountains)",
+    "def_zh": "摩洛哥阿特拉斯山区柏柏尔（阿马齐格）妇女手织羊毛毯，不依图纸；以米白底、深褐菱形网格、锯齿边和不对称「错误」线构成抽象几何。",
+    "def_en": "Hand-woven wool carpets of Amazigh women in the Moroccan Atlas, made without a drawn plan; ivory ground, dark brown diamond lattices, zigzag edges and deliberately asymmetric 'errors' build abstract geometry.",
+    "cues": [
+      "ivory wool ground",
+      "dark brown diamond lattice",
+      "zigzag edge",
+      "asymmetric deliberate error",
+      "loose pile texture",
+      "sparse symbolic motif"
+    ],
+    "refs": [
+      "Anonymous - Beni Ourain carpet (20th c.)",
+      "Anonymous - Azilal carpet (20th c.)",
+      "Anonymous - Boucherouite rug (20th c.)"
+    ],
+    "prompt": "amazigh berber carpet, ivory wool ground, dark brown diamond lattice, zigzag edge, asymmetric motif, loose pile, moroccan textile",
+    "img_q": "Beni Ourain Berber carpet",
+    "wiki": "Berber carpet",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "carpet",
+      "african"
+    ]
+  },
+  {
+    "id": "a2_lubok",
+    "en": "Lubok",
+    "zh": "俄罗斯木版画",
+    "aliases": [
+      "Lubki",
+      "Russian popular print",
+      "лубок"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Folk, naive and self-taught",
+    "sub": "Russian popular print",
+    "era": "c.17th-19th century",
+    "origin": "Russia",
+    "def_zh": "俄国17世纪至19世纪民间木版或铜版印画，贴于农舍与市集；题材含宗教寓言、英雄故事与讽刺时事，以粗黑轮廓、平涂色块和下方配文为特征。",
+    "def_en": "Russian popular prints of the 17th to 19th centuries, woodcut or copperplate, pasted in peasant huts and sold at fairs; religious parable, heroic tale and satire appear in coarse black outline, flat colour and a caption band below.",
+    "cues": [
+      "coarse black woodcut outline",
+      "flat hand-coloured patch",
+      "caption text band",
+      "crowded narrative compartments",
+      "satirical animal caricature",
+      "cheap grey paper"
+    ],
+    "refs": [
+      "Anonymous - The Mice Burying the Cat (18th c.)",
+      "Anonymous - Adam and Eve lubok (18th c.)",
+      "Anonymous - Battle of Kulikovo lubok (19th c.)"
+    ],
+    "prompt": "russian lubok print, coarse black outline, flat hand colour, caption band, crowded narrative, satirical animal, cheap grey paper, folk woodcut",
+    "img_q": "Russian lubok popular print",
+    "wiki": "Lubok",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "folk",
+      "print",
+      "russian"
+    ]
+  },
+  {
+    "id": "a2_naive_art",
+    "en": "Naive Art",
+    "zh": "稚拙艺术",
+    "aliases": [
+      "Naïve art",
+      "Primitivism (naive)",
+      "Hlebine school"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Folk, naive and self-taught",
+    "sub": "Self-taught painting",
+    "era": "c.1880-present",
+    "origin": "Europe / global",
+    "def_zh": "未受正规学院训练者创作的绘画，20世纪初由卢梭确立声誉；以平面透视、清晰轮廓、饱和色和细节均匀分配为特征，常被现代主义视为原始活力。",
+    "def_en": "Painting by artists without academic training, legitimised by Henri Rousseau around 1900; flat perspective, crisp contour, saturated colour and evenly distributed detail are read by modernism as raw vitality.",
+    "cues": [
+      "flat tilted perspective",
+      "crisp equal-focus detail",
+      "saturated unmixed colour",
+      "front-facing symmetrical composition",
+      "foliage as repeated scallop",
+      "dreamlike scale mismatch"
+    ],
+    "refs": [
+      "Henri Rousseau - The Dream (1910)",
+      "Ivan Generalić - Funeral in Sombor (1960s)",
+      "Grandma Moses - Sugaring Off (1943)"
+    ],
+    "prompt": "naive art painting, flat tilted perspective, crisp detail, saturated colour, front facing composition, scalloped foliage, dreamlike scale, self taught",
+    "img_q": "Henri Rousseau naive painting",
+    "wiki": "Naïve art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "naive",
+      "self-taught",
+      "painting"
+    ]
+  },
+  {
+    "id": "a2_outsider_art",
+    "en": "Outsider Art",
+    "zh": "界外艺术",
+    "aliases": [
+      "Art brut",
+      "Raw art",
+      "Outsider art"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Folk, naive and self-taught",
+    "sub": "Marginal art",
+    "era": "1945-present",
+    "origin": "France / Europe",
+    "def_zh": "杜布菲1945年提出「原生艺术」，指未受艺术体制影响的创作者（精神病患、囚徒、灵媒）作品；罗杰·卡迪纳1972年译作 outsider art，强调私密符号系统与强迫性重复。",
+    "def_en": "Jean Dubuffet's 1945 'art brut' names work by creators outside the art system, including psychiatric patients, prisoners and mediums; Roger Cardinal's 1972 'outsider art' stresses private symbol systems and compulsive repetition.",
+    "cues": [
+      "obsessive repeated mark",
+      "private invented script",
+      "dense unbroken filling",
+      "found or salvaged support",
+      "unconventional scale",
+      "visionary diagrammatic space"
+    ],
+    "refs": [
+      "Adolf Wölfli - Untitled (1910s)",
+      "Henry Darger - The Story of the Vivian Girls (1940s)",
+      "Bill Traylor - Untitled (1940s)"
+    ],
+    "prompt": "outsider art, obsessive repeated mark, private invented script, dense filling, salvaged support, visionary diagram, raw self taught",
+    "img_q": "Adolf Wolfli outsider art",
+    "wiki": "Outsider art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "self-taught",
+      "marginal",
+      "painting"
+    ]
+  },
+  {
+    "id": "a2_memory_painting",
+    "en": "Memory Painting",
+    "zh": "记忆画",
+    "aliases": [
+      "Memory painting",
+      "Reminiscence painting"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Folk, naive and self-taught",
+    "sub": "American self-taught genre",
+    "era": "c.1930s-1970s",
+    "origin": "United States",
+    "def_zh": "美国自学画家凭记忆重绘童年乡村生活的绘画类型，以摩西奶奶、克莱门汀·亨特为代表；场景平铺、季节循环并列，劳动细节密集，带有挽歌式怀旧。",
+    "def_en": "American self-taught genre in which artists reconstruct childhood rural life from memory, as in Grandma Moses and Clementine Hunter; scenes spread flat, seasons sit side by side and labour detail is dense with elegiac nostalgia.",
+    "cues": [
+      "bird's-eye village view",
+      "seasonal vignette juxtaposition",
+      "tiny busy figures",
+      "flat white snow ground",
+      "domestic and farm labour detail",
+      "nostalgic warm palette"
+    ],
+    "refs": [
+      "Grandma Moses - The Quilting Bee (1950)",
+      "Clementine Hunter - Cotton Picking (1950s)",
+      "Grandma Moses - Early Springtime on the Farm (1945)"
+    ],
+    "prompt": "memory painting, bird's eye village, seasonal vignettes, tiny busy figures, flat snow ground, farm labour detail, nostalgic folk palette",
+    "img_q": "Grandma Moses memory painting farm",
+    "wiki": "Grandma Moses",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "self-taught",
+      "rural",
+      "american"
+    ]
+  },
+  {
+    "id": "a2_ex_voto",
+    "en": "Ex-Voto",
+    "zh": "还愿画",
+    "aliases": [
+      "Ex voto",
+      "Votive painting",
+      "Tavolette votive"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Folk, naive and self-taught",
+    "sub": "European votive painting",
+    "era": "c.15th-20th century",
+    "origin": "Italy / Iberia / Latin Europe",
+    "def_zh": "天主教地区信徒为答谢神迹而献的小型木板或金属画，绘事故、病愈或海难场景，上方为圣母子或圣人显现；下方常写日期、地点与还愿文。",
+    "def_en": "Small votive panels offered in Catholic Europe in thanks for a miracle, showing the accident, illness or shipwreck below and the Virgin or saint appearing above, with date, place and vow inscribed beneath.",
+    "cues": [
+      "small arched panel",
+      "disaster scene below",
+      "saint apparition in cloud",
+      "inscription band bottom",
+      "naive perspective",
+      "darkened varnish"
+    ],
+    "refs": [
+      "Anonymous - Ex voto of a shipwreck (18th c.)",
+      "Anonymous - Madonna del Buon Consiglio ex voto (19th c.)",
+      "Anonymous - Tavolette votive, Madonna dell'Arco (19th c.)"
+    ],
+    "prompt": "ex voto painting, small arched panel, disaster scene, saint apparition in cloud, inscription band, naive perspective, darkened varnish, votive",
+    "img_q": "Ex voto painting miracle",
+    "wiki": "Votive offering",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "votive",
+      "religious",
+      "folk"
+    ]
+  },
+  {
+    "id": "a2_fraktur",
+    "en": "Fraktur",
+    "zh": "弗拉克图民间文书",
+    "aliases": [
+      "Pennsylvania German fraktur",
+      "Fraktur script",
+      "Taufschein"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Folk, naive and self-taught",
+    "sub": "Pennsylvania German folk art",
+    "era": "c.1740-1860",
+    "origin": "Pennsylvania, United States",
+    "def_zh": "宾夕法尼亚德裔移民的彩绘文书，用于出生、洗礼与结婚证书；以哥特花体字、水彩郁金香、心形、鸟与几何边框环绕文本，色彩明快、构图对称。",
+    "def_en": "Painted certificates of the Pennsylvania Germans for birth, baptism and marriage; Gothic fraktur lettering is framed by watercolour tulips, hearts, birds and geometric borders in bright symmetrical layout.",
+    "cues": [
+      "gothic blackletter script",
+      "watercolour tulip and heart",
+      "symmetric illuminated border",
+      "bird and vine motif",
+      "cream paper ground",
+      "naive figure drawing"
+    ],
+    "refs": [
+      "Anonymous - Taufschein (c.1790)",
+      "Anonymous - Fraktur birth certificate (1810)",
+      "Anonymous - Mennonite fraktur (18th c.)"
+    ],
+    "prompt": "fraktur pennsylvania german certificate, gothic blackletter, watercolour tulip, heart and bird, symmetrical border, cream paper, folk illumination",
+    "img_q": "Pennsylvania German fraktur certificate",
+    "wiki": "Fraktur (folk art)",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "folk",
+      "calligraphy",
+      "american"
+    ]
+  }
+]

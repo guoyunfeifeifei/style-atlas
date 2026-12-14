@@ -1,0 +1,1875 @@
+[
+  {
+    "id": "a11_modular_construction",
+    "en": "Modular Construction",
+    "zh": "模块化建造",
+    "aliases": [
+      "Volumetric modular",
+      "Prefabricated modules"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Contemporary architecture",
+    "sub": "Factory-built volumetric building",
+    "era": "c.1950–present",
+    "origin": "Europe / Japan / North America",
+    "def_zh": "在工厂预制完整三维房间模块、运至现场吊装叠合的建造方式，外观呈现清晰接缝、重复盒体与快速装配的工业化逻辑。",
+    "def_en": "Construction method prefabricating complete three-dimensional room modules in a factory and stacking them on site, legible as clean joints, repeated boxes and rapid industrial assembly.",
+    "cues": [
+      "stacked box module",
+      "visible joint line",
+      "repeated unit",
+      "crane-lifted volume",
+      "crisp industrial finish",
+      "short construction time"
+    ],
+    "refs": [
+      "Habitat 67, Montreal (1967)",
+      "Murray Grove, London (1999)",
+      "Kampung Admiralty, Singapore (2017)"
+    ],
+    "prompt": "Modular building, stacked box modules, visible joints, repeated units, crane assembly, crisp industrial finish, efficient contemporary architecture",
+    "img_q": "Habitat 67 Montreal modules",
+    "wiki": "Modular building",
+    "related": [
+      "container_architecture",
+      "plattenbau",
+      "3d_printed_architecture"
+    ],
+    "tags": [
+      "prefab",
+      "industrial",
+      "efficient"
+    ]
+  },
+  {
+    "id": "a11_3d_printed_architecture",
+    "en": "3D-Printed Architecture",
+    "zh": "3D 打印建筑",
+    "aliases": [
+      "Construction 3D printing",
+      "Additive architecture"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Contemporary architecture",
+    "sub": "Additive construction",
+    "era": "c.2010–present",
+    "origin": "Global",
+    "def_zh": "用大型机械臂挤出混凝土或黏土逐层堆积成墙体的建造技术，表面留下明显的水平打印肋纹和圆角流动接缝。",
+    "def_en": "Construction technique extruding concrete or clay in layers with large robotic arms, leaving visible horizontal bead lines and rounded flowing joints.",
+    "cues": [
+      "horizontal printed bead lines",
+      "layered wall texture",
+      "rounded flowing corner",
+      "single continuous shell",
+      "raw grey or earth material",
+      "robotic precision"
+    ],
+    "refs": [
+      "Apis Cor house, Stupino (2017)",
+      "ICON – Community First! Village homes, Austin (2019–2020)",
+      "MX3D Bridge, Amsterdam (2021)"
+    ],
+    "prompt": "3D-printed house, horizontal bead lines, layered concrete texture, rounded flowing corner, continuous shell, robotic construction, raw material",
+    "img_q": "3D printed house construction",
+    "wiki": "Construction 3D printing",
+    "related": [
+      "modular_construction",
+      "parametric_facade"
+    ],
+    "tags": [
+      "digital",
+      "fabrication",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a11_parametric_facade",
+    "en": "Parametric Facade",
+    "zh": "参数化立面",
+    "aliases": [
+      "Computational facade",
+      "Responsive skin"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Contemporary architecture",
+    "sub": "Algorithmically differentiated envelope",
+    "era": "c.2000–present",
+    "origin": "Global",
+    "def_zh": "由参数脚本控制每块遮阳板、面板或开口的角度与尺寸，使立面从重复构件变成连续渐变、可随日照优化的表皮。",
+    "def_en": "Envelope whose panels, louvers or openings are individually sized and angled by a parametric script, turning repetition into a continuously graded skin tuned to sun and view.",
+    "cues": [
+      "gradient panel rotation",
+      "dense repeated fins",
+      "continuous surface variation",
+      "metallic or terracotta skin",
+      "shadow pattern",
+      "no two identical modules"
+    ],
+    "refs": [
+      "Institut du Monde Arabe, Paris (1981–1987)",
+      "Al Bahar Towers, Abu Dhabi (2012)"
+    ],
+    "prompt": "Parametric facade, gradient panel rotation, dense fins, continuous surface variation, metallic skin, shifting shadow pattern, computational architecture",
+    "img_q": "Al Bahar Towers facade",
+    "wiki": "",
+    "related": [
+      "parametricism",
+      "kinetic_architecture"
+    ],
+    "tags": [
+      "computational",
+      "facade",
+      "shading"
+    ]
+  },
+  {
+    "id": "a11_kinetic_architecture",
+    "en": "Kinetic Architecture",
+    "zh": "动态建筑",
+    "aliases": [
+      "Moving architecture",
+      "Responsive architecture"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Contemporary architecture",
+    "sub": "Moving and adaptive structures",
+    "era": "c.1990–present",
+    "origin": "Global",
+    "def_zh": "构件或整体可随光线、天气与使用需求移动旋转的建筑，立面在开合之间改变图案、遮阳与空间边界。",
+    "def_en": "Architecture whose parts or whole move in response to light, weather or use, with facades that change pattern, shading and spatial boundary as they open and close.",
+    "cues": [
+      "moving louvre",
+      "rotating panel",
+      "sliding volume",
+      "mechanical joint",
+      "changing shadow pattern",
+      "open and closed state"
+    ],
+    "refs": [
+      "Institut du Monde Arabe, Paris (1981–1987)",
+      "Kiefer Technic Showroom, Bad Gleichenberg (2007)",
+      "Sliding House, Suffolk (2009)"
+    ],
+    "prompt": "Kinetic architecture, moving louvres, rotating panels, sliding volume, mechanical joints, changing shadow pattern, responsive facade",
+    "img_q": "Institut du Monde Arabe mashrabiya",
+    "wiki": "Kinetic architecture",
+    "related": [
+      "parametric_facade",
+      "smart_home"
+    ],
+    "tags": [
+      "responsive",
+      "movement",
+      "technology"
+    ]
+  },
+  {
+    "id": "a11_smart_home",
+    "en": "Smart Home",
+    "zh": "智能家居",
+    "aliases": [
+      "Home automation",
+      "Connected home"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Contemporary architecture",
+    "sub": "Automated domestic environment",
+    "era": "c.1990–present",
+    "origin": "United States / Europe / Asia",
+    "def_zh": "把照明、遮阳、气候、安防与影音接入统一控制系统的住宅，视觉上表现为隐藏面板、无开关墙面、感应照明与大面积暗色玻璃。",
+    "def_en": "Dwelling integrating lighting, shading, climate, security and media into one control system, visually marked by hidden panels, switch-free walls, sensor lighting and dark glazing.",
+    "cues": [
+      "hidden touch panel",
+      "switch-free wall",
+      "motorised blind",
+      "sensor-triggered light",
+      "dark reflective glazing",
+      "minimal visible technology"
+    ],
+    "refs": [
+      "Xanadu 2.0, Medina, Washington (1990s)",
+      "The Edge, Amsterdam (2015)"
+    ],
+    "prompt": "Smart home interior, hidden touch panel, switch-free wall, motorised blinds, sensor lighting, dark glazing, seamless technology, calm modern",
+    "img_q": "smart home control panel interior",
+    "wiki": "Home automation",
+    "related": [
+      "net_zero_building",
+      "kinetic_architecture"
+    ],
+    "tags": [
+      "automation",
+      "domestic",
+      "technology"
+    ]
+  },
+  {
+    "id": "a11_net_zero_building",
+    "en": "Net-Zero Building",
+    "zh": "净零建筑",
+    "aliases": [
+      "Zero-energy building",
+      "Net zero carbon"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Contemporary architecture",
+    "sub": "Balanced-energy architecture",
+    "era": "c.2000–present",
+    "origin": "Europe / North America",
+    "def_zh": "全年产生的可再生能源与消耗能量相抵的建筑，外形常表现为紧凑体量、满铺光伏屋面、深遮阳和大量可见的绿色技术构件。",
+    "def_en": "Building producing as much renewable energy as it consumes annually, typically compact in form with photovoltaic roofs, deep shading and visibly integrated green technology.",
+    "cues": [
+      "photovoltaic roof array",
+      "compact insulated form",
+      "deep external shading",
+      "green roof",
+      "visible metering",
+      "timber or recycled cladding"
+    ],
+    "refs": [
+      "BedZED, London (2000–2002)",
+      "Bullitt Center, Seattle (2011–2013)",
+      "Powerhouse Kjørbo, Norway (2014)"
+    ],
+    "prompt": "Net-zero building, photovoltaic roof, compact insulated form, deep shading, green roof, timber cladding, visible sustainability technology",
+    "img_q": "Bullitt Center Seattle",
+    "wiki": "Zero-energy building",
+    "related": [
+      "passive_house",
+      "biophilic_design"
+    ],
+    "tags": [
+      "energy",
+      "sustainability",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a11_landscape_urbanism",
+    "en": "Landscape Urbanism",
+    "zh": "景观都市主义",
+    "aliases": [
+      "Landscape urbanism"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Contemporary architecture",
+    "sub": "Landscape as urban infrastructure",
+    "era": "c.1995–present",
+    "origin": "United States / Europe",
+    "def_zh": "把景观而非建筑作为城市组织框架的规划理论，用湿地、绿道、地形和雨洪基础设施塑造城市形态与公共生活。",
+    "def_en": "Planning theory using landscape rather than buildings as the urban framework, shaping city form and public life through wetlands, greenways, topography and stormwater infrastructure.",
+    "cues": [
+      "engineered wetland",
+      "continuous green corridor",
+      "undulating landform",
+      "boardwalk path",
+      "native planting matrix",
+      "water as infrastructure"
+    ],
+    "refs": [
+      "Fresh Kills Park, Staten Island (2001–)",
+      "Queen Elizabeth Olympic Park, London (2007–2012)",
+      "Buffalo Bayou Park, Houston (2015)"
+    ],
+    "prompt": "Landscape urbanism park, engineered wetland, green corridor, undulating landform, boardwalk, native planting, water infrastructure, ecological design",
+    "img_q": "Freshkills Park landscape",
+    "wiki": "Landscape urbanism",
+    "related": [
+      "new_urbanism",
+      "biophilic_design",
+      "xeriscape"
+    ],
+    "tags": [
+      "landscape",
+      "urbanism",
+      "ecology"
+    ]
+  },
+  {
+    "id": "a11_tactical_urbanism",
+    "en": "Tactical Urbanism",
+    "zh": "战术都市主义",
+    "aliases": [
+      "DIY urbanism",
+      "Guerrilla urbanism"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Contemporary architecture",
+    "sub": "Low-cost citizen interventions",
+    "era": "c.2005–present",
+    "origin": "United States / global",
+    "def_zh": "市民以低成本、快速、可逆的方式改造街道的实践，用油漆、木制花箱、临时座椅和彩绘斑马线把停车位变成公共空间。",
+    "def_en": "Citizen practice of low-cost, rapid, reversible street interventions — paint, timber planters, temporary seating, painted crosswalks — turning parking into public space.",
+    "cues": [
+      "painted street graphic",
+      "wooden planter box",
+      "temporary bench",
+      "parklet platform",
+      "chalk and tape marking",
+      "bright accent colour"
+    ],
+    "refs": [
+      "Park(ing) Day, San Francisco (2005–)",
+      "Pavement to Plazas, New York (2009–)",
+      "Ciclovía, Bogotá (1974–)"
+    ],
+    "prompt": "Tactical urbanism parklet, painted street graphic, wooden planters, temporary seating, bright accents, community-built, everyday street",
+    "img_q": "parklet street seating",
+    "wiki": "Tactical urbanism",
+    "related": [
+      "new_urbanism",
+      "informal_settlement"
+    ],
+    "tags": [
+      "grassroots",
+      "street",
+      "temporary"
+    ]
+  },
+  {
+    "id": "a11_informal_settlement",
+    "en": "Informal Settlement",
+    "zh": "非正规聚落",
+    "aliases": [
+      "Shanty town",
+      "Self-built settlement",
+      "Slum"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Contemporary architecture",
+    "sub": "Self-built urban housing",
+    "era": "c.1950–present",
+    "origin": "Global South",
+    "def_zh": "居民未经规划许可、以回收材料自行建造的聚居区，密集的低层砖砌与波纹铁皮屋顶、狭窄巷道和逐户加建形成不断变形的城市肌理。",
+    "def_en": "Settlement built without formal planning from reclaimed materials, its dense low brick and corrugated-iron roofs, narrow lanes and incremental extensions forming a constantly morphing urban fabric.",
+    "cues": [
+      "corrugated iron roof",
+      "exposed brick and block",
+      "narrow irregular lane",
+      "incremental extension",
+      "reclaimed material patchwork",
+      "dense low-rise fabric"
+    ],
+    "refs": [
+      "Rocinha, Rio de Janeiro (1920s–)",
+      "Kibera, Nairobi (20th c.–)",
+      "Makoko, Lagos (19th c.–)"
+    ],
+    "prompt": "informal settlement, corrugated iron roofs, exposed brick, narrow lanes, incremental extensions, reclaimed materials, dense self-built city",
+    "img_q": "Kibera informal settlement",
+    "wiki": "Shanty town",
+    "related": [
+      "adaptive_reuse",
+      "tactical_urbanism"
+    ],
+    "tags": [
+      "self-built",
+      "urban",
+      "global-south"
+    ]
+  },
+  {
+    "id": "a11_vertical_forest",
+    "en": "Vertical Forest",
+    "zh": "垂直森林",
+    "aliases": [
+      "Bosco Verticale",
+      "Vertical greening tower"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Contemporary architecture",
+    "sub": "Planted residential high-rise",
+    "era": "c.2009–present",
+    "origin": "Milan, Italy",
+    "def_zh": "把大型乔木与灌木直接种植在高层住宅阳台上的建筑类型，树冠随季相变化，使塔楼成为垂直的森林立面而非玻璃幕墙。",
+    "def_en": "High-rise residential type planting full-sized trees and shrubs on stacked balconies, so seasonal canopies turn the tower into a vertical forest rather than a glass curtain wall.",
+    "cues": [
+      "tree on balcony",
+      "layered planted terrace",
+      "irregular canopy silhouette",
+      "concrete balcony slab",
+      "seasonal colour change",
+      "green facade depth"
+    ],
+    "refs": [
+      "Bosco Verticale, Milan (2009–2014)",
+      "One Central Park, Sydney (2013)"
+    ],
+    "prompt": "Vertical forest tower, trees on balconies, layered planted terraces, irregular canopy, concrete slabs, seasonal green, dense urban skyline",
+    "img_q": "Bosco Verticale Milan towers",
+    "wiki": "Bosco Verticale",
+    "related": [
+      "biophilic_design",
+      "eco_brutalism"
+    ],
+    "tags": [
+      "green",
+      "high-rise",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a11_japandi",
+    "en": "Japandi",
+    "zh": "日式北欧风",
+    "aliases": [
+      "Japandi style",
+      "Japanese-Scandinavian"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Japanese-Scandinavian interior fusion",
+    "era": "c.2015–present",
+    "origin": "Europe / Japan (design media)",
+    "def_zh": "融合日式极简与北欧功能的室内风格，以低矮家具、浅色木、白墙、亚麻织物和少量手工陶器构成安静、留白的居住空间。",
+    "def_en": "Interior fusion of Japanese minimalism and Scandinavian function: low furniture, pale wood, white walls, linen textiles and a few hand-thrown ceramics in a quiet, pared-back room.",
+    "cues": [
+      "low profile furniture",
+      "pale oak and ash",
+      "white plaster wall",
+      "linen and wool textile",
+      "single ceramic object",
+      "negative space"
+    ],
+    "refs": [
+      "MUJI Hut (2017)",
+      "Kanaal, Wijnegem, interiors by Axel Vervoordt (2010s)"
+    ],
+    "prompt": "Japandi interior, low furniture, pale oak, white walls, linen textiles, handmade ceramics, negative space, soft diffused daylight",
+    "img_q": "Japandi interior minimal wood",
+    "wiki": "",
+    "related": [
+      "scandinavian_interior",
+      "wabi_sabi",
+      "zen_interior"
+    ],
+    "tags": [
+      "interior",
+      "minimal",
+      "fusion"
+    ]
+  },
+  {
+    "id": "a11_wabi_sabi",
+    "en": "Wabi-Sabi",
+    "zh": "侘寂",
+    "aliases": [
+      "Wabisabi",
+      "侘び寂び"
+    ],
+    "domain": "architecture",
+    "kind": "aesthetic",
+    "category": "Interior styles",
+    "sub": "Japanese aesthetics of imperfection",
+    "era": "c.15th century–present",
+    "origin": "Japan",
+    "def_zh": "日本茶道孕育的审美，欣赏不完美、无常与朴素：粗陶的釉泪、原木节疤、草庵茶室的歪斜柱与苔痕都被视为美。",
+    "def_en": "Japanese tea-culture aesthetic finding beauty in imperfection, transience and austerity: glaze runs on coarse pottery, knots in raw timber, the leaning post of a thatched teahouse, moss stains.",
+    "cues": [
+      "rough unglazed ceramic",
+      "exposed timber knot",
+      "uneven hand-formed wall",
+      "moss and weathering",
+      "muted earth palette",
+      "asymmetric rustic detail"
+    ],
+    "refs": [
+      "Taian Teahouse, Kyoto (1582)",
+      "Katsura Imperial Villa, Kyoto (1620–1663)"
+    ],
+    "prompt": "wabi-sabi interior, rough unglazed ceramics, exposed timber, uneven clay wall, moss, muted earth tones, weathered imperfection, quiet shadow",
+    "img_q": "Japanese teahouse wabi sabi",
+    "wiki": "Wabi-sabi",
+    "related": [
+      "zen_interior",
+      "japandi",
+      "japanese_zen_garden"
+    ],
+    "tags": [
+      "japanese",
+      "imperfection",
+      "austerity"
+    ]
+  },
+  {
+    "id": "a11_scandinavian_interior",
+    "en": "Scandinavian Interior",
+    "zh": "北欧室内风格",
+    "aliases": [
+      "Nordic interior",
+      "Scandi style"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Nordic domestic interior",
+    "era": "c.1930–present",
+    "origin": "Sweden / Denmark / Finland / Norway",
+    "def_zh": "北欧住宅室内以浅色木地板、白墙、功能主义家具、羊毛织物和烛光补足长夜，追求明亮、平等而实用的日常舒适。",
+    "def_en": "Nordic domestic interior of pale wood floors, white walls, functional furniture, wool textiles and candlelight against long winters, aiming at bright, egalitarian everyday comfort.",
+    "cues": [
+      "pale wood floor",
+      "white wall",
+      "functional low furniture",
+      "wool throw",
+      "candlelight",
+      "uncluttered daylight room"
+    ],
+    "refs": [
+      "Villa Mairea interior, Noormarkku (1939)",
+      "Finn Juhl's own house, Ordrup (1942)"
+    ],
+    "prompt": "Scandinavian interior, pale wood floor, white walls, functional furniture, wool throw, candles, bright northern daylight, cosy simplicity",
+    "img_q": "Scandinavian interior pale wood",
+    "wiki": "Scandinavian design",
+    "related": [
+      "japandi",
+      "mid_century_interior",
+      "scandinavian_modern"
+    ],
+    "tags": [
+      "nordic",
+      "domestic",
+      "functional"
+    ]
+  },
+  {
+    "id": "a11_bohemian_interior",
+    "en": "Bohemian Interior",
+    "zh": "波西米亚室内风格",
+    "aliases": [
+      "Boho style",
+      "Bohemian chic"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Artistic layered interior",
+    "era": "c.1900–present",
+    "origin": "Europe / United States",
+    "def_zh": "艺术家与游牧趣味的混搭室内，以层叠地毯、印花织物、藤编、异域旅行纪念品和低矮坐垫营造不守规矩的温暖杂乱。",
+    "def_en": "Artistic, nomadic interior mixing layered rugs, printed textiles, rattan, travel souvenirs and low cushions into a warm, deliberately unruly clutter.",
+    "cues": [
+      "layered patterned rug",
+      "printed textile drape",
+      "rattan chair",
+      "travel souvenir cluster",
+      "low floor cushion",
+      "warm saturated colour"
+    ],
+    "refs": [
+      "Omega Workshops rooms, London (1913)",
+      "Charleston Farmhouse, Sussex (1916–1978)"
+    ],
+    "prompt": "bohemian interior, layered patterned rugs, printed textiles, rattan furniture, travel souvenirs, low cushions, warm saturated colour, artistic clutter",
+    "img_q": "bohemian interior layered rugs",
+    "wiki": "",
+    "related": [
+      "maximalist_interior",
+      "eclectic_interior",
+      "cottagecore"
+    ],
+    "tags": [
+      "interior",
+      "layered",
+      "artistic"
+    ]
+  },
+  {
+    "id": "a11_shabby_chic",
+    "en": "Shabby Chic",
+    "zh": "破旧别致风",
+    "aliases": [
+      "Shabby chic style"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Distressed romantic interior",
+    "era": "c.1989–present",
+    "origin": "United Kingdom / United States",
+    "def_zh": "1980年代末兴起的室内风格，用做旧白漆家具、褪色碎花布、荷叶边罩布和略微磨损的表面制造温柔、怀旧的英式乡村浪漫。",
+    "def_en": "Interior style from the late 1980s using distressed white-painted furniture, faded floral fabric, ruffled slipcovers and gently worn surfaces for soft, nostalgic English-country romance.",
+    "cues": [
+      "distressed white paint",
+      "faded floral chintz",
+      "ruffled slipcover",
+      "worn painted floorboard",
+      "vintage mirror",
+      "soft pastel palette"
+    ],
+    "refs": [
+      "Rachel Ashwell – Shabby Chic (1989)",
+      "The Prairie, Round Top, Texas (2000s)"
+    ],
+    "prompt": "shabby chic interior, distressed white furniture, faded floral fabric, ruffled slipcovers, worn floorboards, vintage mirror, soft pastel romance",
+    "img_q": "shabby chic interior floral",
+    "wiki": "Shabby chic",
+    "related": [
+      "cottagecore",
+      "french_country",
+      "english_country"
+    ],
+    "tags": [
+      "interior",
+      "romantic",
+      "vintage"
+    ]
+  },
+  {
+    "id": "a11_modern_farmhouse",
+    "en": "Modern Farmhouse",
+    "zh": "现代农舍风",
+    "aliases": [
+      "Modern farmhouse style",
+      "Fixer Upper style"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "American rural-modern interior",
+    "era": "c.2013–present",
+    "origin": "United States",
+    "def_zh": "美国2010年代流行的室内风格，以白色护墙板、黑色窗框、 reclaimed 木梁、农舍水槽和开放式厨房构成干净化的乡村想象。",
+    "def_en": "American 2010s interior pairing white shiplap, black window frames, reclaimed timber beams, a farmhouse sink and open kitchen into a sanitised rural idyll.",
+    "cues": [
+      "white shiplap wall",
+      "black window frame",
+      "reclaimed timber beam",
+      "farmhouse sink",
+      "open shelving",
+      "neutral grey and white"
+    ],
+    "refs": [
+      "Magnolia Market at the Silos, Waco (2015)",
+      "Magnolia Table, Waco (2018)"
+    ],
+    "prompt": "modern farmhouse interior, white shiplap, black window frames, reclaimed beams, farmhouse sink, open shelving, bright neutral kitchen",
+    "img_q": "modern farmhouse kitchen shiplap",
+    "wiki": "",
+    "related": [
+      "cottagecore",
+      "english_country"
+    ],
+    "tags": [
+      "american",
+      "rural",
+      "interior"
+    ]
+  },
+  {
+    "id": "a11_french_country",
+    "en": "French Country",
+    "zh": "法式乡村风",
+    "aliases": [
+      "French provincial",
+      "Provence style"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Provençal rural interior",
+    "era": "c.1700–present",
+    "origin": "Provence / France",
+    "def_zh": "法国南部乡村住宅的室内，以石灰墙、陶土地砖、雕花木柜、薰衣草与橄榄枝、铜锅和黄铜细节构成温暖粗粝的田园感。",
+    "def_en": "Interior of rural southern France: limewashed walls, terracotta floors, carved wooden armoires, lavender and olive branches, copper pans and brass details, warm and slightly rough.",
+    "cues": [
+      "limewashed plaster wall",
+      "terracotta floor tile",
+      "carved wooden armoire",
+      "copper cookware",
+      "lavender bunch",
+      "wrought-iron detail"
+    ],
+    "refs": [
+      "La Pitchoune, Provence (1963)",
+      "Château du Jonchet, restoration by Hubert de Givenchy (1970s)"
+    ],
+    "prompt": "French country interior, limewashed walls, terracotta floor, carved armoire, copper pans, lavender, warm rustic Provençal light",
+    "img_q": "French country kitchen Provence",
+    "wiki": "",
+    "related": [
+      "english_country",
+      "shabby_chic",
+      "cottage_garden"
+    ],
+    "tags": [
+      "french",
+      "rural",
+      "interior"
+    ]
+  },
+  {
+    "id": "a11_english_country",
+    "en": "English Country",
+    "zh": "英式乡村室内",
+    "aliases": [
+      "English country house style",
+      "Colefax and Fowler style"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "British country-house interior",
+    "era": "c.1900–present",
+    "origin": "England",
+    "def_zh": "英国乡间宅邸的室内传统，以印花棉布、深色木家具、壁炉、旧地毯、狗与花枝的随意并置营造世代累积的舒适感。",
+    "def_en": "British country-house interior tradition layering chintz, dark wood furniture, open fires, worn carpets and casual flowers into a sense of inherited, lived-in comfort.",
+    "cues": [
+      "floral chintz",
+      "dark wood furniture",
+      "open fireplace",
+      "worn oriental rug",
+      "overstuffed armchair",
+      "garden flowers in vase"
+    ],
+    "refs": [
+      "Standen House, Sussex (1891–1894)",
+      "Sissinghurst Castle interiors, Kent (1930s)"
+    ],
+    "prompt": "English country interior, floral chintz, dark wood, open fire, worn rug, overstuffed chair, garden flowers, layered comfortable heritage",
+    "img_q": "English country house drawing room",
+    "wiki": "English country house",
+    "related": [
+      "french_country",
+      "cottagecore",
+      "arts_and_crafts_movement"
+    ],
+    "tags": [
+      "english",
+      "heritage",
+      "interior"
+    ]
+  },
+  {
+    "id": "a11_hollywood_regency",
+    "en": "Hollywood Regency",
+    "zh": "好莱坞摄政风格",
+    "aliases": [
+      "Hollywood Regency style",
+      "Regency Moderne"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "American glamour interior",
+    "era": "c.1930–1970",
+    "origin": "Los Angeles, United States",
+    "def_zh": "好莱坞黄金时代的室内风格，以高光漆面、镀金镜框、动物纹地毯、饱和色天鹅绒和戏剧性对称制造银幕式奢华。",
+    "def_en": "Interior style of Hollywood's golden age: high-gloss lacquer, gilded mirrors, animal-print rugs, saturated velvet and theatrical symmetry producing screen-star luxury.",
+    "cues": [
+      "high-gloss lacquer",
+      "gilded mirror frame",
+      "animal-print rug",
+      "saturated velvet",
+      "theatrical symmetry",
+      "brass and crystal detail"
+    ],
+    "refs": [
+      "Dorothy Draper – Greenbrier Hotel, White Sulphur Springs (1946–1948)",
+      "Tony Duquette – Dawnridge, Beverly Hills (1949–)"
+    ],
+    "prompt": "Hollywood Regency interior, high-gloss lacquer, gilded mirror, animal-print rug, saturated velvet, brass detail, dramatic glamorous symmetry",
+    "img_q": "Greenbrier Hotel Dorothy Draper interior",
+    "wiki": "Hollywood Regency",
+    "related": [
+      "art_deco_interior",
+      "maximalist_interior"
+    ],
+    "tags": [
+      "hollywood",
+      "glamour",
+      "interior"
+    ]
+  },
+  {
+    "id": "a11_mid_century_interior",
+    "en": "Mid-Century Interior",
+    "zh": "世纪中期现代室内",
+    "aliases": [
+      "MCM interior",
+      "Fifties modern interior"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Post-war modern domestic interior",
+    "era": "c.1945–1969",
+    "origin": "United States / Scandinavia",
+    "def_zh": "战后现代住宅的室内，以低矮沙发、锥形木腿、帕拉斯柚木、芥末黄与孔雀蓝、抽象图案和落地灯构成轻松乐观的开放起居空间。",
+    "def_en": "Post-war modern domestic interior of low sofas, tapered wooden legs, teak and rosewood, mustard and peacock accents, abstract pattern and floor lamps in relaxed open living space.",
+    "cues": [
+      "low tapered-leg sofa",
+      "teak and rosewood",
+      "mustard and peacock accent",
+      "abstract patterned textile",
+      "arc floor lamp",
+      "open living space"
+    ],
+    "refs": [
+      "Eames House interior, Los Angeles (1949)",
+      "Miller House, Columbus (1953–1957)"
+    ],
+    "prompt": "mid-century modern interior, low tapered-leg sofa, teak wood, mustard and peacock accents, abstract textile, arc lamp, open optimistic 1950s living",
+    "img_q": "mid-century modern living room",
+    "wiki": "Mid-century modern",
+    "related": [
+      "mid_century_modern",
+      "scandinavian_interior"
+    ],
+    "tags": [
+      "postwar",
+      "interior",
+      "optimistic"
+    ]
+  },
+  {
+    "id": "a11_memphis_interior",
+    "en": "Memphis Interior",
+    "zh": "孟菲斯室内",
+    "aliases": [
+      "Memphis Group interior",
+      "Memphis Milano"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Italian postmodern design",
+    "era": "c.1981–1990",
+    "origin": "Milan, Italy",
+    "def_zh": "1981年米兰孟菲斯小组的室内与家具，以不对称几何、糖果色层压板、黑白图案和塑料饰面故意打破好品味。",
+    "def_en": "Interiors and furniture of the 1981 Milan Memphis Group, using asymmetric geometry, candy-coloured laminate, black-and-white pattern and plastic surfaces to break good taste deliberately.",
+    "cues": [
+      "asymmetric geometric shape",
+      "candy-colour laminate",
+      "black-and-white pattern",
+      "plastic surface",
+      "playful oversized motif",
+      "clashing primaries"
+    ],
+    "refs": [
+      "Ettore Sottsass – Carlton Room Divider (1981)",
+      "Ettore Sottsass – Tahiti Lamp (1981)"
+    ],
+    "prompt": "Memphis interior, asymmetric geometry, candy-coloured laminate, black and white pattern, plastic surfaces, playful clashing primaries, 1980s postmodern",
+    "img_q": "Memphis Group Carlton room divider",
+    "wiki": "Memphis Group",
+    "related": [
+      "postmodern_architecture",
+      "maximalist_interior"
+    ],
+    "tags": [
+      "italian",
+      "postmodern",
+      "playful"
+    ]
+  },
+  {
+    "id": "a11_bauhaus_interior",
+    "en": "Bauhaus Interior",
+    "zh": "包豪斯室内",
+    "aliases": [
+      "Bauhaus interior design",
+      "Weimar-Dessau modern interior"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "German modernist domestic interior",
+    "era": "c.1923–1933",
+    "origin": "Germany",
+    "def_zh": "包豪斯学校的室内实验，用钢管家具、几何织物、原色点缀、白墙和可变的开放平面把住宅变成理性、可批量生产的实验室。",
+    "def_en": "Bauhaus domestic experiments using tubular-steel furniture, geometric textiles, primary-colour accents, white walls and flexible open plans as a rational, reproducible laboratory.",
+    "cues": [
+      "tubular steel chair",
+      "geometric woven textile",
+      "primary red yellow blue accent",
+      "white wall",
+      "flexible open plan",
+      "functional built-in storage"
+    ],
+    "refs": [
+      "Haus am Horn, Weimar (1923)",
+      "Master Houses, Dessau (1925–1926)"
+    ],
+    "prompt": "Bauhaus interior, tubular steel furniture, geometric textiles, primary colour accents, white walls, flexible plan, rational modern laboratory",
+    "img_q": "Haus am Horn interior",
+    "wiki": "Bauhaus",
+    "related": [
+      "bauhaus",
+      "international_style",
+      "mid_century_interior"
+    ],
+    "tags": [
+      "german",
+      "modernist",
+      "interior"
+    ]
+  },
+  {
+    "id": "a11_brutalist_interior",
+    "en": "Brutalist Interior",
+    "zh": "粗野主义室内",
+    "aliases": [
+      "Concrete interior",
+      "Brutalist interior design"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Exposed-concrete interior",
+    "era": "c.1955–1980",
+    "origin": "Europe / United States",
+    "def_zh": "把建筑外部混凝土直接带入室内的做法，以木模板印痕、粗骨料、沉重楼梯、天窗光束和极少的软装形成洞穴式公共空间。",
+    "def_en": "Interior manner bringing raw structural concrete inside, using formwork grain, exposed aggregate, heavy stairs, shafted skylight and minimal soft furnishing for cavernous public space.",
+    "cues": [
+      "board-marked concrete wall",
+      "exposed aggregate",
+      "heavy concrete stair",
+      "shaft of skylight",
+      "minimal soft furnishing",
+      "grey monochrome"
+    ],
+    "refs": [
+      "Boston City Hall interiors, Boston (1968)",
+      "Barbican Estate interiors, London (1976)"
+    ],
+    "prompt": "brutalist interior, board-marked concrete, exposed aggregate, heavy stair, shaft of skylight, minimal furniture, grey monochrome, cavernous space",
+    "img_q": "Barbican interior concrete",
+    "wiki": "Brutalist architecture",
+    "related": [
+      "brutalism",
+      "industrial_loft"
+    ],
+    "tags": [
+      "concrete",
+      "interior",
+      "monumental"
+    ]
+  },
+  {
+    "id": "a11_art_deco_interior",
+    "en": "Art Deco Interior",
+    "zh": "装饰艺术室内",
+    "aliases": [
+      "Art Déco interior",
+      "Streamline interior"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Interwar glamour interior",
+    "era": "c.1920–1939",
+    "origin": "France / United States",
+    "def_zh": "两次大战之间的豪华室内，以几何镶木、鲨鱼皮与象牙、镀铬管、阶梯式镜面和对称的日光放射图案制造机器时代的精致。",
+    "def_en": "Interwar luxury interior using geometric parquetry, shagreen and ivory, chrome tubing, stepped mirrors and symmetrical sunburst motifs to stage machine-age refinement.",
+    "cues": [
+      "geometric parquet floor",
+      "chrome tubing",
+      "stepped mirror",
+      "sunburst motif",
+      "shagreen and lacquer",
+      "symmetrical glamour"
+    ],
+    "refs": [
+      "Radio City Music Hall, New York (1932)",
+      "SS Normandie dining room (1935)",
+      "Villa Cavrois, Croix (1929–1932)"
+    ],
+    "prompt": "Art Deco interior, geometric parquet, chrome tubing, stepped mirrors, sunburst motif, lacquer and shagreen, symmetrical 1930s glamour",
+    "img_q": "Radio City Music Hall interior",
+    "wiki": "Art Deco",
+    "related": [
+      "art_deco",
+      "hollywood_regency",
+      "streamline_moderne"
+    ],
+    "tags": [
+      "deco",
+      "interior",
+      "glamour"
+    ]
+  },
+  {
+    "id": "a11_maximalist_interior",
+    "en": "Maximalist Interior",
+    "zh": "极繁主义室内",
+    "aliases": [
+      "Maximalism",
+      "More-is-more interior"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Dense layered interior",
+    "era": "c.1970–present",
+    "origin": "Europe / United States",
+    "def_zh": "以密度对抗极简的室内策略：满墙图案、成组挂画、饱和色碰撞、成堆书籍与收藏品，让空间几乎没有视觉空白。",
+    "def_en": "Interior strategy opposing minimalism with density: pattern on every surface, salon hangs, clashing saturated colour, stacked books and collections leaving almost no visual rest.",
+    "cues": [
+      "pattern on every surface",
+      "salon-style picture wall",
+      "clashing saturated colour",
+      "stacked books and objects",
+      "layered textile",
+      "no empty wall"
+    ],
+    "refs": [
+      "Graceland Jungle Room, Memphis (1976)",
+      "Villa Casa Casuarina, Miami (1992)"
+    ],
+    "prompt": "maximalist interior, pattern on every surface, salon picture wall, clashing saturated colours, stacked books, layered textiles, dense collecting",
+    "img_q": "maximalist interior pattern",
+    "wiki": "Maximalism",
+    "related": [
+      "eclectic_interior",
+      "hollywood_regency",
+      "memphis_interior"
+    ],
+    "tags": [
+      "interior",
+      "density",
+      "colour"
+    ]
+  },
+  {
+    "id": "a11_eclectic_interior",
+    "en": "Eclectic Interior",
+    "zh": "折衷主义室内",
+    "aliases": [
+      "Eclectic style",
+      "Mix-and-match interior"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Deliberate period mixing",
+    "era": "c.1800–present",
+    "origin": "Europe / United States",
+    "def_zh": "有意混合不同时代、地域与风格家具的室内，以共同色调或比例维持统一，靠并置而非成套来制造个人叙事。",
+    "def_en": "Interior deliberately mixing furniture from different periods and regions, held together by shared colour or proportion, using juxtaposition rather than suites to tell a personal story.",
+    "cues": [
+      "mixed-period furniture",
+      "shared accent colour",
+      "antique next to modern",
+      "varied object scale",
+      "collected art hang",
+      "layered but composed"
+    ],
+    "refs": [
+      "Isabella Stewart Gardner Museum, Boston (1903)",
+      "Peggy Guggenheim Collection interiors, Venice (1949–)"
+    ],
+    "prompt": "eclectic interior, mixed-period furniture, antique beside modern, shared colour palette, collected art, layered composition, personal narrative",
+    "img_q": "eclectic interior mixed furniture",
+    "wiki": "",
+    "related": [
+      "maximalist_interior",
+      "bohemian_interior"
+    ],
+    "tags": [
+      "interior",
+      "mixing",
+      "personal"
+    ]
+  },
+  {
+    "id": "a11_zen_interior",
+    "en": "Zen Interior",
+    "zh": "禅意室内",
+    "aliases": [
+      "Zen style interior",
+      "Japanese Zen interior"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Interior styles",
+    "sub": "Japanese contemplative interior",
+    "era": "c.1400–present",
+    "origin": "Japan",
+    "def_zh": "源自禅寺书院的室内，以榻榻米模数、障子纸窗、床之间壁龛、低矮家具和克制材料营造可冥想的有序空无。",
+    "def_en": "Interior derived from Zen temple studies: tatami modules, shoji paper screens, a tokonoma alcove, low furniture and restrained materials producing ordered emptiness for meditation.",
+    "cues": [
+      "tatami mat grid",
+      "shoji paper screen",
+      "tokonoma alcove",
+      "low wooden table",
+      "single branch arrangement",
+      "muted natural materials"
+    ],
+    "refs": [
+      "Daisen-in, Daitoku-ji, Kyoto (1509–1513)",
+      "Ginkaku-ji Tōgu-dō, Kyoto (1482–1490)"
+    ],
+    "prompt": "Zen interior, tatami grid, shoji screens, tokonoma alcove, low table, single branch, muted natural materials, contemplative quiet",
+    "img_q": "Japanese shoin room tatami",
+    "wiki": "Japanese architecture",
+    "related": [
+      "wabi_sabi",
+      "japandi",
+      "japanese_zen_garden"
+    ],
+    "tags": [
+      "japanese",
+      "zen",
+      "interior"
+    ]
+  },
+  {
+    "id": "a11_feng_shui",
+    "en": "Feng Shui",
+    "zh": "风水",
+    "aliases": [
+      "Fengshui",
+      "Chinese geomancy"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Interior styles",
+    "sub": "Chinese spatial divination",
+    "era": "c.400 BCE–present",
+    "origin": "China",
+    "def_zh": "中国以方位、气流与五行安排建筑与室内的传统，用入口屏风、镜面、水景、八卦图和家具朝向调整空间的吉凶与流动。",
+    "def_en": "Chinese tradition arranging buildings and rooms by orientation, qi flow and five phases, using entrance screens, mirrors, water features, bagua charts and furniture placement to adjust fortune and flow.",
+    "cues": [
+      "entrance screen wall",
+      "bagua octagon motif",
+      "round mirror",
+      "small water feature",
+      "paired symmetrical objects",
+      "red and gold accent"
+    ],
+    "refs": [
+      "Yin Yu Tang house, Anhui (c.1800, relocated 2003)",
+      "Bank of China Tower, Hong Kong (1989)"
+    ],
+    "prompt": "feng shui interior, entrance screen, bagua mirror, water feature, paired objects, red and gold accents, balanced orientation, calm flow",
+    "img_q": "bagua mirror feng shui",
+    "wiki": "Feng shui",
+    "related": [
+      "zen_interior",
+      "chinese_classical_garden"
+    ],
+    "tags": [
+      "chinese",
+      "spatial",
+      "tradition"
+    ]
+  },
+  {
+    "id": "a11_cyberpunk_interior",
+    "en": "Cyberpunk Interior",
+    "zh": "赛博朋克室内",
+    "aliases": [
+      "Cyberpunk interior design",
+      "High-tech low-life interior"
+    ],
+    "domain": "architecture",
+    "kind": "aesthetic",
+    "category": "Interior styles",
+    "sub": "Dystopian techno-interior",
+    "era": "c.1982–present",
+    "origin": "North America / Japan (science fiction)",
+    "def_zh": "赛博朋克科幻的室内视觉：拥挤的电子设备、缠绕电缆、霓虹招牌、潮湿混凝土、百叶窗光带与杂乱生活痕迹并存。",
+    "def_en": "Interior look of cyberpunk science fiction: crowded electronics, tangled cables, neon signage, damp concrete, venetian-blind light bars and traces of messy everyday life.",
+    "cues": [
+      "tangled cable bundle",
+      "neon sign glow",
+      "venetian blind light bar",
+      "damp concrete wall",
+      "crammed electronic device",
+      "holographic advertisement"
+    ],
+    "refs": [
+      "Blade Runner – Deckard's apartment (1982)",
+      "Kowloon Walled City, Hong Kong (demolished 1994)"
+    ],
+    "prompt": "cyberpunk interior, tangled cables, neon sign glow, venetian blind light, damp concrete, crowded electronics, dystopian high-tech low-life",
+    "img_q": "cyberpunk interior neon",
+    "wiki": "Cyberpunk",
+    "related": [
+      "steampunk_interior",
+      "y2k_interior",
+      "vaporwave_interior"
+    ],
+    "tags": [
+      "scifi",
+      "neon",
+      "dystopian"
+    ]
+  },
+  {
+    "id": "a11_steampunk_interior",
+    "en": "Steampunk Interior",
+    "zh": "蒸汽朋克室内",
+    "aliases": [
+      "Steampunk interior design"
+    ],
+    "domain": "architecture",
+    "kind": "aesthetic",
+    "category": "Interior styles",
+    "sub": "Victorian retro-futurist interior",
+    "era": "c.1987–present",
+    "origin": "United States / Britain (literary subculture)",
+    "def_zh": "蒸汽朋克将维多利亚工业美学与幻想机械结合：黄铜管、齿轮、皮革沙发、爱迪生灯泡、压力表与深色胡桃木。",
+    "def_en": "Steampunk fuses Victorian industrial aesthetics with imagined machinery: brass pipes, exposed gears, leather chesterfields, Edison bulbs, pressure gauges and dark walnut.",
+    "cues": [
+      "brass pipework",
+      "exposed gear",
+      "leather chesterfield",
+      "Edison filament bulb",
+      "pressure gauge",
+      "dark walnut and copper"
+    ],
+    "refs": [
+      "The Edison, Los Angeles (2007)",
+      "Steampunk Tree House, Burning Man (2007)"
+    ],
+    "prompt": "steampunk interior, brass pipes, exposed gears, leather chesterfield, Edison bulbs, pressure gauges, dark walnut, Victorian retro-futurism",
+    "img_q": "steampunk interior brass gears",
+    "wiki": "Steampunk",
+    "related": [
+      "cyberpunk_interior",
+      "dark_academia"
+    ],
+    "tags": [
+      "retro-futurist",
+      "victorian",
+      "interior"
+    ]
+  },
+  {
+    "id": "a11_cottagecore",
+    "en": "Cottagecore",
+    "zh": "田园牧歌风",
+    "aliases": [
+      "Cottagecore aesthetic",
+      "Cottage core"
+    ],
+    "domain": "architecture",
+    "kind": "aesthetic",
+    "category": "Interior styles",
+    "sub": "Internet rural romanticism",
+    "era": "c.2018–present",
+    "origin": "Internet culture (Britain / United States)",
+    "def_zh": "2018年前后兴起的网络审美，把英式乡村小屋、碎花、搪瓷、烤面包、干花与藤蔓想象成逃离现代性的温柔田园，室内强调旧木与手作。",
+    "def_en": "Internet aesthetic from around 2018 romanticising the English country cottage — florals, enamelware, baking, dried flowers, climbing roses — as a gentle escape from modernity, with old timber and handicraft indoors.",
+    "cues": [
+      "floral print fabric",
+      "chipped enamelware",
+      "old wooden table",
+      "dried flower bunch",
+      "climbing rose",
+      "soft honey light"
+    ],
+    "refs": [
+      "Hill Top Farm, Near Sawrey (1905–1913)",
+      "Kelmscott Manor, Oxfordshire (1871–1896)"
+    ],
+    "prompt": "cottagecore interior, floral print, chipped enamelware, old wooden table, dried flowers, climbing rose, honey light, rural romanticism",
+    "img_q": "English cottage garden interior",
+    "wiki": "Cottagecore",
+    "related": [
+      "cottage_garden",
+      "english_country",
+      "shabby_chic"
+    ],
+    "tags": [
+      "internet",
+      "rural",
+      "romantic"
+    ]
+  },
+  {
+    "id": "a11_dark_academia",
+    "en": "Dark Academia",
+    "zh": "暗黑学院风",
+    "aliases": [
+      "Dark academia aesthetic"
+    ],
+    "domain": "architecture",
+    "kind": "aesthetic",
+    "category": "Interior styles",
+    "sub": "Internet scholarly romanticism",
+    "era": "c.2015–present",
+    "origin": "Internet culture (Tumblr / TikTok)",
+    "def_zh": "以古典文学、旧图书馆与寄宿学校为原型的网络审美，室内用深色木护墙板、绿罩台灯、皮面书、哥特窗与烛光营造阴郁求知气氛。",
+    "def_en": "Internet aesthetic modelled on classical literature, old libraries and boarding schools: dark panelling, green banker's lamps, leather books, Gothic windows and candlelight for a moody scholarly atmosphere.",
+    "cues": [
+      "dark wood panelling",
+      "green banker's lamp",
+      "stacked leather books",
+      "Gothic window",
+      "candlelight",
+      "muted brown and forest green"
+    ],
+    "refs": [
+      "Bodleian Library, Oxford (1602)",
+      "Trinity College Long Room, Dublin (1712–1732)"
+    ],
+    "prompt": "dark academia interior, dark wood panelling, green banker's lamp, leather books, Gothic window, candlelight, moody scholarly atmosphere",
+    "img_q": "Trinity College Long Room library",
+    "wiki": "Dark academia",
+    "related": [
+      "steampunk_interior",
+      "english_country"
+    ],
+    "tags": [
+      "internet",
+      "scholarly",
+      "moody"
+    ]
+  },
+  {
+    "id": "a11_y2k_interior",
+    "en": "Y2K Interior",
+    "zh": "千禧年室内风格",
+    "aliases": [
+      "Y2K aesthetic interior",
+      "Millennium interior"
+    ],
+    "domain": "architecture",
+    "kind": "aesthetic",
+    "category": "Interior styles",
+    "sub": "Turn-of-millennium techno-optimism",
+    "era": "c.1997–2004",
+    "origin": "United States / Japan / global",
+    "def_zh": "1990年代末至2000年代初的室内趣味，以半透明糖果色塑料、银色金属、充气家具、磨砂玻璃和圆润未来感造型表现科技乐观。",
+    "def_en": "Late-1990s to early-2000s interior taste for translucent candy-coloured plastic, silver metal, inflatable furniture, frosted glass and rounded future-optimistic shapes.",
+    "cues": [
+      "translucent candy plastic",
+      "brushed silver metal",
+      "inflatable chair",
+      "frosted glass",
+      "rounded blob shape",
+      "electric blue and lime"
+    ],
+    "refs": [
+      "Apple iMac G3 (1998)",
+      "The Fifth Element – production design by Dan Weil (1997)"
+    ],
+    "prompt": "Y2K interior, translucent candy plastic, brushed silver, inflatable chair, frosted glass, rounded shapes, electric blue, millennium techno optimism",
+    "img_q": "Y2K interior translucent plastic",
+    "wiki": "Y2K aesthetic",
+    "related": [
+      "vaporwave_interior",
+      "cyberpunk_interior",
+      "memphis_interior"
+    ],
+    "tags": [
+      "y2k",
+      "retro-futurist",
+      "interior"
+    ]
+  },
+  {
+    "id": "a11_vaporwave_interior",
+    "en": "Vaporwave Interior",
+    "zh": "蒸汽波室内",
+    "aliases": [
+      "Vaporwave aesthetic",
+      "Vaporwave room"
+    ],
+    "domain": "architecture",
+    "kind": "aesthetic",
+    "category": "Interior styles",
+    "sub": "Internet retro-digital aesthetic",
+    "era": "c.2010–present",
+    "origin": "Internet culture",
+    "def_zh": "蒸汽波以1980至90年代商业空间为素材：粉紫渐变、罗马柱、棕榈剪影、棋盘格地面、旧电脑窗口与日文招牌，制造怀旧又空假的消费乌托邦。",
+    "def_en": "Vaporwave recycles 1980s–90s commercial space: pink-to-purple gradients, Roman columns, palm silhouettes, checkerboard floors, old computer windows and Japanese signage for a fake-nostalgic consumer utopia.",
+    "cues": [
+      "pink and purple gradient",
+      "Roman column",
+      "palm silhouette",
+      "checkerboard floor",
+      "old computer window",
+      "neon Japanese sign"
+    ],
+    "refs": [
+      "Macintosh Plus – Floral Shoppe album art (2011)",
+      "Windows 95 desktop interface (1995)"
+    ],
+    "prompt": "vaporwave interior, pink purple gradient, Roman columns, palm silhouette, checkerboard floor, retro computer window, neon Japanese sign",
+    "img_q": "vaporwave aesthetic pink",
+    "wiki": "Vaporwave",
+    "related": [
+      "y2k_interior",
+      "liminal_space",
+      "cyberpunk_interior"
+    ],
+    "tags": [
+      "internet",
+      "retro",
+      "digital"
+    ]
+  },
+  {
+    "id": "a11_liminal_space",
+    "en": "Liminal Space",
+    "zh": "阈限空间",
+    "aliases": [
+      "Liminal space aesthetic",
+      "Backrooms"
+    ],
+    "domain": "architecture",
+    "kind": "aesthetic",
+    "category": "Interior styles",
+    "sub": "Internet uncanny spatial aesthetic",
+    "era": "c.2019–present",
+    "origin": "Internet culture (4chan / Reddit)",
+    "def_zh": "以空无一人的过渡空间为主题的网路审美：日光灯下的走廊、无窗泳池、关闭的商场与重复门洞，用熟悉却错置的场所制造不安。",
+    "def_en": "Internet aesthetic of depopulated transitional places — fluorescent corridors, windowless pools, closed malls, repeating doorways — making unease from familiar but displaced space.",
+    "cues": [
+      "empty fluorescent corridor",
+      "repeating doorway",
+      "windowless pool room",
+      "low-resolution glow",
+      "institutional carpet",
+      "no people"
+    ],
+    "refs": [
+      "The Backrooms (2019)",
+      "The Shining – Overlook corridors (1980)"
+    ],
+    "prompt": "liminal space, empty fluorescent corridor, repeating doorways, windowless pool, low-resolution glow, institutional carpet, eerie silence",
+    "img_q": "liminal space empty corridor",
+    "wiki": "Liminal space",
+    "related": [
+      "vaporwave_interior",
+      "brutalist_interior"
+    ],
+    "tags": [
+      "internet",
+      "uncanny",
+      "empty"
+    ]
+  },
+  {
+    "id": "a11_french_formal_garden",
+    "en": "French Formal Garden",
+    "zh": "法式规整园林",
+    "aliases": [
+      "Jardin à la française",
+      "André Le Nôtre style"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Landscape & garden design",
+    "sub": "Baroque axial garden",
+    "era": "c.1650–1750",
+    "origin": "France",
+    "def_zh": "17世纪法国巴洛克园林，以建筑轴线统摄全园，用修剪树篱、刺绣花坛、运河与透视消失点把自然置于几何秩序之下。",
+    "def_en": "Seventeenth-century French Baroque garden organising the whole site on an architectural axis, subjecting nature to geometry through clipped hedges, parterres, canals and vanishing points.",
+    "cues": [
+      "single long axial vista",
+      "clipped hedge wall",
+      "broderie parterre",
+      "rectangular canal",
+      "gravel allée",
+      "statue at vanishing point"
+    ],
+    "refs": [
+      "Vaux-le-Vicomte (1656–1661)",
+      "Gardens of Versailles (1661–1715)"
+    ],
+    "prompt": "French formal garden, long axial vista, clipped hedges, broderie parterre, rectangular canal, gravel allée, geometric order, hazy afternoon",
+    "img_q": "Versailles gardens parterre",
+    "wiki": "French formal garden",
+    "related": [
+      "italian_renaissance_garden",
+      "persian_paradise_garden"
+    ],
+    "tags": [
+      "french",
+      "baroque",
+      "geometry"
+    ]
+  },
+  {
+    "id": "a11_english_landscape_garden",
+    "en": "English Landscape Garden",
+    "zh": "英式风景园",
+    "aliases": [
+      "English landscape park",
+      "Jardin anglais",
+      "Capability Brown style"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Landscape & garden design",
+    "sub": "Picturesque informal garden",
+    "era": "c.1730–1820",
+    "origin": "England",
+    "def_zh": "18世纪英国反几何的园林，用起伏草坡、蜿蜒湖岸、成组树丛与仿古废墟制造如画的自然景致，隐藏边界与轴线。",
+    "def_en": "Eighteenth-century English garden rejecting geometry, composing rolling lawn, serpentine lakes, clumped trees and sham ruins into picturesque scenery with hidden boundaries and axes.",
+    "cues": [
+      "rolling lawn",
+      "serpentine lake",
+      "clumped specimen tree",
+      "ha-ha ditch",
+      "sham ruin",
+      "winding path"
+    ],
+    "refs": [
+      "Stourhead, Wiltshire (1741–1780)",
+      "Blenheim Palace park, Oxfordshire (1764–1774)"
+    ],
+    "prompt": "English landscape garden, rolling lawn, serpentine lake, clumped trees, ha-ha, sham ruin, winding path, misty pastoral atmosphere",
+    "img_q": "Stourhead landscape garden",
+    "wiki": "English landscape garden",
+    "related": [
+      "cottage_garden",
+      "french_formal_garden"
+    ],
+    "tags": [
+      "english",
+      "picturesque",
+      "landscape"
+    ]
+  },
+  {
+    "id": "a11_japanese_zen_garden",
+    "en": "Japanese Zen Garden",
+    "zh": "日本枯山水",
+    "aliases": [
+      "Karesansui",
+      "Dry landscape garden"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Landscape & garden design",
+    "sub": "Japanese dry landscape",
+    "era": "c.1400–present",
+    "origin": "Japan",
+    "def_zh": "禅寺中以砂、石与苔构成的枯山水庭园，用耙出的水纹、置石组与借景框出静观宇宙，几乎不用真水与开花植物。",
+    "def_en": "Zen temple dry garden of sand, stone and moss, using raked water patterns, rock groupings and borrowed scenery to frame a contemplative cosmos without real water or flowering plants.",
+    "cues": [
+      "raked sand ripple",
+      "isolated rock group",
+      "moss island",
+      "enclosing earthen wall",
+      "borrowed scenery frame",
+      "grey and green restraint"
+    ],
+    "refs": [
+      "Ryōan-ji, Kyoto (c.1500)",
+      "Ginkaku-ji, Kyoto (1482–1490)"
+    ],
+    "prompt": "Japanese zen garden, raked sand ripples, isolated rocks, moss islands, earthen wall, borrowed scenery, grey and green, silent contemplation",
+    "img_q": "Ryoanji rock garden",
+    "wiki": "Japanese rock garden",
+    "related": [
+      "chinese_classical_garden",
+      "zen_interior",
+      "wabi_sabi"
+    ],
+    "tags": [
+      "japanese",
+      "zen",
+      "dry-garden"
+    ]
+  },
+  {
+    "id": "a11_chinese_classical_garden",
+    "en": "Chinese Classical Garden",
+    "zh": "中国古典园林",
+    "aliases": [
+      "Suzhou garden",
+      "Literati garden",
+      "Yuanlin"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Landscape & garden design",
+    "sub": "Chinese literati garden",
+    "era": "c.1000–1900",
+    "origin": "Jiangnan, China",
+    "def_zh": "中国文人私家园林，以叠石假山、曲廊、月洞门、水面倒影与「借景」「框景」手法在有限墙内制造无尽游走的山水体验。",
+    "def_en": "Chinese literati garden using rockery mountains, zigzag galleries, moon gates, water reflections and borrowed or framed views to create endless landscape wandering inside a walled plot.",
+    "cues": [
+      "Taihu rockery",
+      "zigzag covered gallery",
+      "moon gate",
+      "reflecting pond",
+      "lattice window frame",
+      "white wall and grey tile"
+    ],
+    "refs": [
+      "Humble Administrator's Garden, Suzhou (1509)",
+      "Master of the Nets Garden, Suzhou (1140, rebuilt 1770)"
+    ],
+    "prompt": "Chinese classical garden, Taihu rockery, zigzag gallery, moon gate, reflecting pond, lattice window, white wall grey tile, misty literati mood",
+    "img_q": "Humble Administrator Garden Suzhou",
+    "wiki": "Chinese garden",
+    "related": [
+      "japanese_zen_garden",
+      "feng_shui"
+    ],
+    "tags": [
+      "chinese",
+      "literati",
+      "garden"
+    ]
+  },
+  {
+    "id": "a11_mughal_charbagh",
+    "en": "Mughal Charbagh",
+    "zh": "莫卧儿四分园",
+    "aliases": [
+      "Charbagh",
+      "Char Bagh"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Landscape & garden design",
+    "sub": "Islamic quadrant garden",
+    "era": "c.1526–1858",
+    "origin": "Indian subcontinent / Persia",
+    "def_zh": "莫卧儿园林以十字水渠把矩形园地分为四块，中央设水池或陵墓，象征《古兰经》中的天堂四河，强调对称与倒影。",
+    "def_en": "Mughal garden dividing a rectangular plot into four quadrants by cross axes of water, with a central pool or tomb, symbolising the four rivers of paradise and stressing symmetry and reflection.",
+    "cues": [
+      "cross axial water channel",
+      "four quadrant plot",
+      "central reflecting pool",
+      "raised walkway",
+      "cypress avenue",
+      "red sandstone edging"
+    ],
+    "refs": [
+      "Taj Mahal garden, Agra (1632–1653)",
+      "Shalimar Bagh, Lahore (1641)",
+      "Humayun's Tomb garden, Delhi (1565–1572)"
+    ],
+    "prompt": "Mughal charbagh garden, cross water channels, four quadrants, central pool, cypress avenue, red sandstone, symmetrical paradise garden",
+    "img_q": "Taj Mahal charbagh garden",
+    "wiki": "Charbagh",
+    "related": [
+      "persian_paradise_garden",
+      "mughal_architecture"
+    ],
+    "tags": [
+      "mughal",
+      "islamic",
+      "garden"
+    ]
+  },
+  {
+    "id": "a11_persian_paradise_garden",
+    "en": "Persian Paradise Garden",
+    "zh": "波斯天堂园",
+    "aliases": [
+      "Pairidaeza",
+      "Iranian garden",
+      "Bagh"
+    ],
+    "domain": "architecture",
+    "kind": "tradition",
+    "category": "Landscape & garden design",
+    "sub": "Iranian walled garden",
+    "era": "c.550 BCE–present",
+    "origin": "Iranian plateau",
+    "def_zh": "波斯以围墙、水渠、树荫与亭阁构成的天堂园，水沿中轴分层跌落，把干旱环境转成四元素俱全的封闭绿洲。",
+    "def_en": "Iranian walled garden of water channels, shade trees and pavilions, its water descending in tiers along the axis to turn arid land into an enclosed oasis of the four elements.",
+    "cues": [
+      "axial water rill",
+      "tiered fountain",
+      "walled enclosure",
+      "plane tree shade",
+      "pavilion at axis",
+      "turquoise tile detail"
+    ],
+    "refs": [
+      "Fin Garden, Kashan (1590)",
+      "Chehel Sotoun, Isfahan (1647)",
+      "Eram Garden, Shiraz (19th c.)"
+    ],
+    "prompt": "Persian paradise garden, axial water channel, tiered fountains, walled enclosure, plane trees, pavilion, turquoise tile, arid light",
+    "img_q": "Fin Garden Kashan",
+    "wiki": "Persian gardens",
+    "related": [
+      "mughal_charbagh",
+      "italian_renaissance_garden"
+    ],
+    "tags": [
+      "persian",
+      "islamic",
+      "oasis"
+    ]
+  },
+  {
+    "id": "a11_italian_renaissance_garden",
+    "en": "Italian Renaissance Garden",
+    "zh": "意大利文艺复兴园林",
+    "aliases": [
+      "Giardino all'italiana"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Landscape & garden design",
+    "sub": "Italian villa garden",
+    "era": "c.1450–1600",
+    "origin": "Tuscany / Lazio, Italy",
+    "def_zh": "意大利文艺复兴别墅园林，顺应坡地做台地，以绿篱迷宫、石阶、水风琴与雕塑喷泉把几何秩序与地形高差结合。",
+    "def_en": "Italian Renaissance villa garden terracing the slope, combining geometric order with level change through hedge mazes, stone stairs, water organs and sculptural fountains.",
+    "cues": [
+      "terraced level",
+      "stone balustrade stair",
+      "hedge maze",
+      "sculptural fountain",
+      "cypress avenue",
+      "grotto"
+    ],
+    "refs": [
+      "Villa d'Este, Tivoli (1550–1572)",
+      "Boboli Gardens, Florence (1550s–)"
+    ],
+    "prompt": "Italian Renaissance garden, terraced levels, stone stair, hedge maze, sculptural fountain, cypress avenue, grotto, warm Tuscan light",
+    "img_q": "Villa d'Este Tivoli fountains",
+    "wiki": "Italian Renaissance garden",
+    "related": [
+      "french_formal_garden",
+      "persian_paradise_garden"
+    ],
+    "tags": [
+      "italian",
+      "renaissance",
+      "terrace"
+    ]
+  },
+  {
+    "id": "a11_cottage_garden",
+    "en": "Cottage Garden",
+    "zh": "村舍花园",
+    "aliases": [
+      "English cottage garden"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Landscape & garden design",
+    "sub": "Informal flowering garden",
+    "era": "c.1870–present",
+    "origin": "England",
+    "def_zh": "起源于英国村舍、后经工艺美术运动美化的非正式花园，以密集混植的宿根花卉、自播植物、藤架与轻微失序填满小院。",
+    "def_en": "Informal English garden originating in rural cottages and refined by the Arts and Crafts movement, filling small plots with densely mixed perennials, self-seeding plants and trelliswork.",
+    "cues": [
+      "dense mixed perennial bed",
+      "self-seeding flower",
+      "climbing rose trellis",
+      "gravel path",
+      "weathered timber fence",
+      "slight overcrowding"
+    ],
+    "refs": [
+      "Hidcote Manor Garden, Gloucestershire (1907–)",
+      "Sissinghurst Castle Garden, Kent (1930s)",
+      "Great Dixter, East Sussex (1910–)"
+    ],
+    "prompt": "cottage garden, dense mixed perennials, self-seeding flowers, climbing roses, gravel path, weathered fence, informal abundant colour",
+    "img_q": "English cottage garden flowers",
+    "wiki": "Cottage garden",
+    "related": [
+      "english_landscape_garden",
+      "cottagecore"
+    ],
+    "tags": [
+      "english",
+      "flowers",
+      "informal"
+    ]
+  },
+  {
+    "id": "a11_xeriscape",
+    "en": "Xeriscape",
+    "zh": "旱生景观",
+    "aliases": [
+      "Xeriscaping",
+      "Dry garden"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Landscape & garden design",
+    "sub": "Water-conserving landscape",
+    "era": "c.1981–present",
+    "origin": "Denver, Colorado, United States",
+    "def_zh": "1981年丹佛水务提出的节水造园方法，以耐旱植物、砾石覆盖、微地形集水与滴灌取代草坪，形成银灰绿与土色的干燥景观。",
+    "def_en": "Water-conserving landscape method coined by Denver Water in 1981, replacing lawn with drought-tolerant plants, gravel mulch, micro-basins and drip irrigation in silver-green and earth tones.",
+    "cues": [
+      "gravel mulch bed",
+      "silver-green succulent",
+      "micro basin earthwork",
+      "drip irrigation line",
+      "rock outcrop",
+      "sparse arid planting"
+    ],
+    "refs": [
+      "Denver Water Xeriscape Demonstration Garden (1981)",
+      "Living Desert Zoo and Gardens, Palm Desert (1970s–)"
+    ],
+    "prompt": "xeriscape garden, gravel mulch, silver-green succulents, micro basins, rock outcrops, sparse arid planting, dry warm light",
+    "img_q": "xeriscape garden gravel succulents",
+    "wiki": "Xeriscaping",
+    "related": [
+      "landscape_urbanism",
+      "biophilic_design"
+    ],
+    "tags": [
+      "water",
+      "arid",
+      "sustainable"
+    ]
+  },
+  {
+    "id": "a11_burle_marx_garden",
+    "en": "Burle Marx Garden",
+    "zh": "布雷·马克思园林",
+    "aliases": [
+      "Modernist Brazilian garden",
+      "Roberto Burle Marx landscape"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Landscape & garden design",
+    "sub": "Brazilian modernist landscape",
+    "era": "c.1935–1994",
+    "origin": "Brazil",
+    "def_zh": "巴西景观建筑师布雷·马克思的现代主义园林，用曲线花坛、大面积单色植物块、本土棕榈与黑白马赛克铺地，把绘画转成可步入的地景。",
+    "def_en": "Modernist landscape of Roberto Burle Marx: curving planting beds, vast single-colour plant masses, native palms and black-and-white mosaic paving turning painting into walkable terrain.",
+    "cues": [
+      "curving planting bed",
+      "single-colour plant mass",
+      "black-and-white mosaic paving",
+      "native palm cluster",
+      "bold organic plan",
+      "tropical luminance"
+    ],
+    "refs": [
+      "Copacabana Beach promenade, Rio de Janeiro (1970)",
+      "Sítio Roberto Burle Marx, Barra de Guaratiba (1949–)",
+      "Ibirapuera Park, São Paulo (1954)"
+    ],
+    "prompt": "Burle Marx garden, curving planting beds, single-colour plant masses, black and white mosaic paving, native palms, bold organic plan, tropical light",
+    "img_q": "Copacabana promenade Burle Marx",
+    "wiki": "Roberto Burle Marx",
+    "related": [
+      "landscape_urbanism",
+      "biophilic_design"
+    ],
+    "tags": [
+      "brazilian",
+      "modernist",
+      "landscape"
+    ]
+  }
+]

@@ -1,0 +1,2011 @@
+[
+ {
+  "id": "a1_fauvism",
+  "en": "Fauvism",
+  "zh": "野兽派",
+  "aliases": [
+   "Fauves",
+   "Les Fauves"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "French colour liberation",
+  "era": "c.1905-1908",
+  "origin": "Paris, Collioure",
+  "def_zh": "20世纪初法国短暂画派，把纯色直接从管中挤出、不依对象固有色使用，以刺目的色彩对比和粗放笔触取代印象派的光色分析。",
+  "def_en": "Brief early twentieth-century French movement that squeezed pure colour straight from the tube, ignoring local colour and replacing Impressionist analysis with jarring colour contrast and coarse brushwork.",
+  "cues": [
+   "unmixed saturated colour",
+   "arbitrary non-local hue",
+   "coarse visible brushwork",
+   "coloured contour line",
+   "flat energetic surface",
+   "hot orange vs cold blue clash"
+  ],
+  "refs": [
+   "Henri Matisse, Woman with a Hat (1905)",
+   "André Derain, Charing Cross Bridge (1906)",
+   "Maurice de Vlaminck, The River Seine at Chatou (1906)"
+  ],
+  "prompt": "fauvism painting, unmixed saturated colour, arbitrary non local hue, coarse brushwork, coloured contour, flat energetic surface, hot orange cold blue clash",
+  "img_q": "Matisse Woman with a Hat",
+  "wiki": "Fauvism",
+  "related": [],
+  "tags": [
+   "modern",
+   "colour",
+   "french"
+  ]
+ },
+ {
+  "id": "a1_die_brucke",
+  "en": "Die Brücke",
+  "zh": "桥社",
+  "aliases": [
+   "The Bridge",
+   "Brücke"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "German expressionism",
+  "era": "c.1905-1913",
+  "origin": "Dresden, Berlin",
+  "def_zh": "德国表现主义团体，以粗刻木版般的锐利线条、冲突色彩和扭曲人体表达都市焦虑与原始生命力。",
+  "def_en": "German Expressionist group expressing urban anxiety and primal vitality through jagged woodcut-like line, clashing colour and distorted bodies.",
+  "cues": [
+   "jagged angular contour",
+   "clashing acid colour",
+   "distorted elongated body",
+   "rough woodcut texture",
+   "compressed urban crowd",
+   "harsh black shadow"
+  ],
+  "refs": [
+   "Ernst Ludwig Kirchner, Street, Berlin (1913)",
+   "Karl Schmidt-Rottluff, Self-Portrait (1906)",
+   "Emil Nolde, Dance Around the Golden Calf (1910)"
+  ],
+  "prompt": "die brucke expressionism, jagged angular contour, clashing acid colour, distorted body, rough woodcut texture, compressed crowd, harsh black shadow",
+  "img_q": "Kirchner Street Berlin",
+  "wiki": "Die Brücke",
+  "related": [],
+  "tags": [
+   "modern",
+   "german",
+   "expressionism"
+  ]
+ },
+ {
+  "id": "a1_der_blaue_reiter",
+  "en": "Der Blaue Reiter",
+  "zh": "青骑士",
+  "aliases": [
+   "The Blue Rider"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "German spiritual abstraction",
+  "era": "c.1911-1914",
+  "origin": "Munich",
+  "def_zh": "慕尼黑的艺术家团体，追求色彩与形式的精神共鸣，从民间艺术与音乐中提取抽象语言，走向非具象绘画。",
+  "def_en": "Munich artist circle seeking spiritual resonance in colour and form, drawing abstract language from folk art and music and moving toward non-objective painting.",
+  "cues": [
+   "glowing prismatic colour",
+   "dissolving representational form",
+   "folk and glass-painting reference",
+   "blue horse motif",
+   "musical compositional rhythm",
+   "soft radiant halo"
+  ],
+  "refs": [
+   "Wassily Kandinsky, Composition VII (1913)",
+   "Franz Marc, Blue Horses (1911)",
+   "August Macke, Promenade (1913)"
+  ],
+  "prompt": "der blaue reiter, glowing prismatic colour, dissolving form, blue horse motif, folk glass painting reference, musical rhythm, soft radiant halo, spiritual abstraction",
+  "img_q": "Franz Marc Blue Horses",
+  "wiki": "Der Blaue Reiter",
+  "related": [],
+  "tags": [
+   "modern",
+   "german",
+   "abstraction"
+  ]
+ },
+ {
+  "id": "a1_cubism",
+  "en": "Cubism",
+  "zh": "立体主义",
+  "aliases": [
+   "Cubisme"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Analytic reconstruction of space",
+  "era": "c.1907-1925",
+  "origin": "Paris",
+  "def_zh": "毕加索与布拉克开创的运动，把对象拆解为多个视点并在同一平面重组，以几何切面取代文艺复兴透视。",
+  "def_en": "Movement pioneered by Picasso and Braque that dismantles objects into multiple viewpoints and reassembles them on one plane, replacing Renaissance perspective with geometric facets.",
+  "cues": [
+   "multiple simultaneous viewpoints",
+   "faceted geometric planes",
+   "muted brown and grey",
+   "collapsed figure-ground",
+   "stencilled lettering",
+   "fragmented still-life objects"
+  ],
+  "refs": [
+   "Pablo Picasso, Les Demoiselles d'Avignon (1907)",
+   "Georges Braque, Houses at l'Estaque (1908)",
+   "Juan Gris, Portrait of Picasso (1912)"
+  ],
+  "prompt": "cubist painting, multiple viewpoints, faceted geometric planes, muted brown grey, collapsed figure ground, stencilled lettering, fragmented still life",
+  "img_q": "Braque Houses at l'Estaque",
+  "wiki": "Cubism",
+  "related": [],
+  "tags": [
+   "modern",
+   "french",
+   "geometry"
+  ]
+ },
+ {
+  "id": "a1_analytic_cubism",
+  "en": "Analytic Cubism",
+  "zh": "分析立体主义",
+  "aliases": [
+   "Cubisme analytique"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Modern and contemporary",
+  "sub": "Monochrome faceting",
+  "era": "c.1910-1912",
+  "origin": "Paris",
+  "def_zh": "立体主义的早期阶段，把形体拆成极细的透明切面并压成近乎单色的赭褐与灰，画面如密集的晶体结构，对象几乎不可辨。",
+  "def_en": "Early Cubist phase dissolving form into fine transparent facets in an almost monochrome ochre-grey range, producing a dense crystalline structure in which the subject is barely legible.",
+  "cues": [
+   "near-monochrome ochre grey",
+   "fine transparent facet grid",
+   "subject dissolving into planes",
+   "shallow compressed depth",
+   "no decorative colour",
+   "dense central composition"
+  ],
+  "refs": [
+   "Georges Braque, The Portuguese (1911)",
+   "Pablo Picasso, Ma Jolie (1912)",
+   "Albert Gleizes, Portrait of Jacques Nayral (1911)"
+  ],
+  "prompt": "analytic cubism, near monochrome ochre grey, fine transparent facets, dissolving subject, shallow compressed depth, dense crystalline structure, no decorative colour",
+  "img_q": "Picasso Ma Jolie 1912",
+  "wiki": "Analytic cubism",
+  "related": [],
+  "tags": [
+   "modern",
+   "cubism",
+   "monochrome"
+  ]
+ },
+ {
+  "id": "a1_synthetic_cubism",
+  "en": "Synthetic Cubism",
+  "zh": "综合立体主义",
+  "aliases": [
+   "Cubisme synthétique"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Modern and contemporary",
+  "sub": "Collage and flat sign",
+  "era": "c.1912-1925",
+  "origin": "Paris",
+  "def_zh": "立体主义的后期阶段，用拼贴纸片、报纸和平面色块构成对象，形体更大更平，颜色回归鲜明，并引入文字与现成材料。",
+  "def_en": "Later Cubist phase building objects from pasted paper, newsprint and flat colour areas, with larger flatter forms, returning colour and introducing text and readymade material.",
+  "cues": [
+   "papier collé pasted paper",
+   "flat bright colour plane",
+   "stencilled newspaper texture",
+   "large simple silhouette",
+   "trompe l'oeil wood grain",
+   "pointillist dot accent"
+  ],
+  "refs": [
+   "Pablo Picasso, Still Life with Chair Caning (1912)",
+   "Georges Braque, Fruit Dish and Glass (1912)",
+   "Juan Gris, The Sunblind (1914)"
+  ],
+  "prompt": "synthetic cubism collage, pasted paper, flat bright colour plane, newspaper texture, large simple silhouette, faux wood grain, pointillist accent",
+  "img_q": "Picasso Still Life with Chair Caning",
+  "wiki": "Synthetic cubism",
+  "related": [],
+  "tags": [
+   "modern",
+   "cubism",
+   "collage"
+  ]
+ },
+ {
+  "id": "a1_orphism",
+  "en": "Orphism",
+  "zh": "俄耳甫斯主义",
+  "aliases": [
+   "Orphic Cubism",
+   "Simultanism"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Colour-based abstraction",
+  "era": "c.1912-1914",
+  "origin": "Paris",
+  "def_zh": "从立体主义分化出的抽象倾向，以同心圆、棱镜色盘和同时对比的色彩构造纯粹视觉音乐，题材让位于色彩节奏。",
+  "def_en": "Abstract tendency branching from Cubism that builds pure visual music from concentric discs, prismatic colour and simultaneous contrast, letting colour rhythm replace subject.",
+  "cues": [
+   "concentric colour discs",
+   "prismatic simultaneous contrast",
+   "soft dissolving edges",
+   "lyrical curved geometry",
+   "light-filled colour aura",
+   "non-objective composition"
+  ],
+  "refs": [
+   "Robert Delaunay, Circular Form (1913)",
+   "Sonia Delaunay, Electric Prisms (1914)",
+   "František Kupka, Amorpha, Fugue in Two Colours (1912)"
+  ],
+  "prompt": "orphism painting, concentric colour discs, prismatic simultaneous contrast, soft dissolving edges, lyrical curved geometry, light filled colour aura, non objective",
+  "img_q": "Delaunay Circular Form",
+  "wiki": "Orphism (art)",
+  "related": [],
+  "tags": [
+   "modern",
+   "colour",
+   "abstraction"
+  ]
+ },
+ {
+  "id": "a1_futurism",
+  "en": "Futurism",
+  "zh": "未来主义",
+  "aliases": [
+   "Futurismo"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Italian dynamism",
+  "era": "c.1909-1916",
+  "origin": "Italy",
+  "def_zh": "意大利先锋运动，以速度、机器、战争和城市为崇拜对象，用重复斜线、断裂形体和「力线」表现运动中的时间。",
+  "def_en": "Italian avant-garde worshipping speed, machine, war and the modern city, representing duration in motion through repeated diagonals, fractured forms and lines of force.",
+  "cues": [
+   "repeated diagonal motion lines",
+   "fractured simultaneous movement",
+   "electric orange and blue",
+   "mechanised body parts",
+   "radiating force lines",
+   "crowded urban dynamism"
+  ],
+  "refs": [
+   "Umberto Boccioni, Unique Forms of Continuity in Space (1913)",
+   "Giacomo Balla, Dynamism of a Dog on a Leash (1912)",
+   "Carlo Carrà, The Funeral of the Anarchist Galli (1911)"
+  ],
+  "prompt": "futurism painting, repeated diagonal motion lines, fractured simultaneous movement, electric orange blue, mechanised body, radiating force lines, urban dynamism",
+  "img_q": "Balla Dynamism of a Dog on a Leash",
+  "wiki": "Futurism",
+  "related": [],
+  "tags": [
+   "modern",
+   "italian",
+   "motion"
+  ]
+ },
+ {
+  "id": "a1_vorticism",
+  "en": "Vorticism",
+  "zh": "漩涡主义",
+  "aliases": [
+   "Vorticism",
+   "Blast"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "British machine abstraction",
+  "era": "c.1914-1918",
+  "origin": "London",
+  "def_zh": "英国受未来主义与立体主义影响的短命运动，以锐利几何涡旋、机械硬边和黑色印刷感表现现代城市的能量。",
+  "def_en": "Short-lived British movement influenced by Futurism and Cubism, expressing modern urban energy through sharp geometric vortices, machine-hard edges and a black printed look.",
+  "cues": [
+   "sharp angular vortex",
+   "machine-like hard edge",
+   "black and ochre contrast",
+   "geometric abstraction",
+   "industrial rhythm",
+   "bold printed typography"
+  ],
+  "refs": [
+   "Wyndham Lewis, Workshop (1914)",
+   "Jacob Epstein, Rock Drill (1913)",
+   "David Bomberg, In the Hold (1913)"
+  ],
+  "prompt": "vorticism art, sharp angular vortex, machine hard edge, black ochre contrast, geometric abstraction, industrial rhythm, bold printed typography",
+  "img_q": "Wyndham Lewis Workshop",
+  "wiki": "Vorticism",
+  "related": [],
+  "tags": [
+   "modern",
+   "british",
+   "machine"
+  ]
+ },
+ {
+  "id": "a1_suprematism",
+  "en": "Suprematism",
+  "zh": "至上主义",
+  "aliases": [
+   "Suprematizm"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Russian non-objective geometry",
+  "era": "c.1913-1925",
+  "origin": "Russia (Vitebsk, Petrograd)",
+  "def_zh": "马列维奇创立的抽象运动，以黑、红、白等基本几何形在无限白底上悬浮，宣称绘画已摆脱对象世界，达到纯粹感受的「无物」境界。",
+  "def_en": "Abstract movement founded by Malevich, floating basic geometric forms in black, red and white on infinite white, claiming painting had left the object world for pure non-objective sensation.",
+  "cues": [
+   "white infinite ground",
+   "black square and circle",
+   "floating diagonal rectangle",
+   "flat unmodulated colour",
+   "no horizon or perspective",
+   "minimal geometric vocabulary"
+  ],
+  "refs": [
+   "Kazimir Malevich, Black Square (1915)",
+   "Kazimir Malevich, White on White (1918)",
+   "El Lissitzky, Proun 19D (1922)"
+  ],
+  "prompt": "suprematism, white infinite ground, black square circle, floating diagonal rectangle, flat unmodulated colour, no horizon, minimal geometric vocabulary",
+  "img_q": "Malevich Black Square",
+  "wiki": "Suprematism",
+  "related": [],
+  "tags": [
+   "modern",
+   "russian",
+   "abstraction"
+  ]
+ },
+ {
+  "id": "a1_constructivism",
+  "en": "Constructivism",
+  "zh": "构成主义",
+  "aliases": [
+   "Konstruktivizm",
+   "Russian Constructivism"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Russian utilitarian abstraction",
+  "era": "c.1915-1935",
+  "origin": "Russia / Soviet Union",
+  "def_zh": "俄国革命时期的艺术与设计运动，把抽象几何用于宣传、建筑与工业，主张艺术家作为生产者，形式服从社会任务。",
+  "def_en": "Art and design movement of revolutionary Russia applying abstract geometry to propaganda, architecture and industry, casting the artist as producer whose forms serve social tasks.",
+  "cues": [
+   "red black white palette",
+   "diagonal dynamic axis",
+   "photographic montage",
+   "bold sans-serif type",
+   "floating geometric structure",
+   "industrial material honesty"
+  ],
+  "refs": [
+   "Vladimir Tatlin, Monument to the Third International (1920)",
+   "Alexander Rodchenko, Books poster (1924)",
+   "El Lissitzky, Beat the Whites with the Red Wedge (1919)"
+  ],
+  "prompt": "constructivist poster, red black white, diagonal dynamic axis, photomontage, bold sans serif type, floating geometric structure, soviet avant garde",
+  "img_q": "Lissitzky Beat the Whites with the Red Wedge",
+  "wiki": "Constructivism (art)",
+  "related": [],
+  "tags": [
+   "modern",
+   "russian",
+   "design"
+  ]
+ },
+ {
+  "id": "a1_de_stijl",
+  "en": "De Stijl",
+  "zh": "风格派",
+  "aliases": [
+   "Neoplasticism",
+   "The Style"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Dutch neoplastic abstraction",
+  "era": "c.1917-1931",
+  "origin": "Netherlands",
+  "def_zh": "荷兰运动与期刊，主张用水平垂直黑线、红黄蓝三原色和黑白灰非色构成普遍和谐，把绘画、家具与建筑统一为理性网格。",
+  "def_en": "Dutch movement and journal proposing universal harmony through horizontal and vertical black lines, primary red, yellow and blue, and non-colour black, white and grey across painting, furniture and architecture.",
+  "cues": [
+   "black grid of horizontals and verticals",
+   "primary red yellow blue",
+   "white and grey non-colour field",
+   "asymmetric balanced rectangle",
+   "no diagonals or curves",
+   "flat unmodulated plane"
+  ],
+  "refs": [
+   "Piet Mondrian, Composition with Red, Blue and Yellow (1930)",
+   "Gerrit Rietveld, Red and Blue Chair (1918)",
+   "Theo van Doesburg, Counter-Composition V (1924)"
+  ],
+  "prompt": "de stijl neoplasticism, black grid horizontals verticals, primary red yellow blue, white grey field, asymmetric rectangle, flat plane, dutch abstraction",
+  "img_q": "Mondrian Composition with Red Blue and Yellow",
+  "wiki": "De Stijl",
+  "related": [],
+  "tags": [
+   "modern",
+   "dutch",
+   "geometry"
+  ]
+ },
+ {
+  "id": "a1_bauhaus",
+  "en": "Bauhaus",
+  "zh": "包豪斯",
+  "aliases": [
+   "Staatliches Bauhaus"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Modern and contemporary",
+  "sub": "German design school",
+  "era": "c.1919-1933",
+  "origin": "Weimar, Dessau, Berlin",
+  "def_zh": "德国设计与建筑学校，把工艺、艺术与技术合并，以几何基础课、原色三角圆方和无装饰功能主义塑造现代主义视觉教育。",
+  "def_en": "German school of design and architecture uniting craft, art and technology through geometric foundation courses, primary-colour triangle-circle-square and undecorated functionalism.",
+  "cues": [
+   "primary colour circle square triangle",
+   "geometric sans-serif typography",
+   "asymmetric functional layout",
+   "photographic diagonal composition",
+   "exposed tubular steel",
+   "white neutral ground"
+  ],
+  "refs": [
+   "Walter Gropius, Bauhaus Building, Dessau (1926)",
+   "Herbert Bayer, universal alphabet (1925)",
+   "Josef Albers, Homage to the Square (1950)"
+  ],
+  "prompt": "bauhaus design, primary colour circle square triangle, geometric sans serif type, asymmetric functional layout, photographic diagonal, tubular steel, white ground",
+  "img_q": "Bauhaus Dessau building",
+  "wiki": "Bauhaus",
+  "related": [],
+  "tags": [
+   "modern",
+   "german",
+   "design"
+  ]
+ },
+ {
+  "id": "a1_dada",
+  "en": "Dada",
+  "zh": "达达主义",
+  "aliases": [
+   "Dadaism",
+   "Dada"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Anti-art absurdity",
+  "era": "c.1916-1924",
+  "origin": "Zürich, Berlin, Paris, New York",
+  "def_zh": "一战期间兴起的反艺术运动，用现成品、拼贴、胡闹与偶然性攻击理性、民族主义和美术馆制度，把荒诞变成一种立场。",
+  "def_en": "Anti-art movement arising during the First World War, attacking reason, nationalism and the museum through readymades, collage, nonsense and chance, turning absurdity into a position.",
+  "cues": [
+   "readymade manufactured object",
+   "photomontage cut and paste",
+   "nonsense typographic layout",
+   "chance arrangement",
+   "anti-aesthetic juxtaposition",
+   "newspaper and mechanical debris"
+  ],
+  "refs": [
+   "Marcel Duchamp, Fountain (1917)",
+   "Hannah Höch, Cut with the Kitchen Knife (1919)",
+   "Kurt Schwitters, Merz Picture 32A (1921)"
+  ],
+  "prompt": "dada collage, readymade object, photomontage cut paste, nonsense typography, chance arrangement, anti aesthetic juxtaposition, newspaper debris, absurd",
+  "img_q": "Hannah Hoch Cut with the Kitchen Knife",
+  "wiki": "Dada",
+  "related": [],
+  "tags": [
+   "modern",
+   "anti-art",
+   "collage"
+  ]
+ },
+ {
+  "id": "a1_surrealism",
+  "en": "Surrealism",
+  "zh": "超现实主义",
+  "aliases": [
+   "Surréalisme"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Dream imagery",
+  "era": "c.1924-1966",
+  "origin": "Paris, then international",
+  "def_zh": "两次大战之间的运动，借精神分析与自动书写释放无意识，把不相容的物件以精确写实并置，制造梦一般的不合理真实。",
+  "def_en": "Interwar movement releasing the unconscious through psychoanalysis and automatism, juxtaposing incompatible objects with precise realism to produce a dreamlike irrational reality.",
+  "cues": [
+   "hyper-real but impossible scene",
+   "melting or floating object",
+   "deep empty landscape",
+   "uncanny scale mismatch",
+   "smooth invisible brushwork",
+   "eerie even light"
+  ],
+  "refs": [
+   "Salvador Dalí, The Persistence of Memory (1931)",
+   "René Magritte, The Son of Man (1964)",
+   "Leonora Carrington, The Giantess (c.1947)"
+  ],
+  "prompt": "surrealist painting, hyper real impossible scene, floating object, deep empty landscape, uncanny scale, smooth invisible brushwork, eerie even light",
+  "img_q": "Dali Persistence of Memory",
+  "wiki": "Surrealism",
+  "related": [],
+  "tags": [
+   "modern",
+   "dream",
+   "uncanny"
+  ]
+ },
+ {
+  "id": "a1_metaphysical_painting",
+  "en": "Metaphysical Painting",
+  "zh": "形而上绘画",
+  "aliases": [
+   "Pittura metafisica"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Italian enigmatic stillness",
+  "era": "c.1910-1920",
+  "origin": "Ferrara, Turin",
+  "def_zh": "意大利画家契里柯与卡拉创造的风格，把古典拱廊、石膏像和长影置于空旷广场，以非逻辑透视制造不安的静止感。",
+  "def_en": "Style created by De Chirico and Carrà, placing classical arcades, plaster casts and long shadows in empty squares with illogical perspective to produce unsettling stillness.",
+  "cues": [
+   "empty arcaded piazza",
+   "long hard afternoon shadow",
+   "mannequin or plaster statue",
+   "illogical converging perspective",
+   "cold ochre and green",
+   "distant train or clock"
+  ],
+  "refs": [
+   "Giorgio de Chirico, The Song of Love (1914)",
+   "Carlo Carrà, The Metaphysical Muse (1917)",
+   "Giorgio Morandi, Metaphysical Still Life (1918)"
+  ],
+  "prompt": "metaphysical painting, empty arcaded piazza, long hard shadow, plaster mannequin, illogical perspective, cold ochre green, enigmatic stillness",
+  "img_q": "De Chirico Song of Love",
+  "wiki": "Metaphysical painting",
+  "related": [],
+  "tags": [
+   "modern",
+   "italian",
+   "enigma"
+  ]
+ },
+ {
+  "id": "a1_new_objectivity",
+  "en": "New Objectivity",
+  "zh": "新客观主义",
+  "aliases": [
+   "Neue Sachlichkeit"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Weimar clinical realism",
+  "era": "c.1920-1933",
+  "origin": "Germany (Weimar)",
+  "def_zh": "魏玛共和国时期的德国绘画，以冷静锐利的写实、讽刺性的社会肖像和毫无温情的细节揭露战后社会的腐败与庸常。",
+  "def_en": "Weimar-era German painting exposing postwar corruption and banality through cool sharp realism, satirical social portraiture and unsentimental detail.",
+  "cues": [
+   "razor-sharp unflattering portrait",
+   "cold grey-green palette",
+   "hard metallic detail",
+   "satirical social type",
+   "flat frontal composition",
+   "war wound or deformity"
+  ],
+  "refs": [
+   "Otto Dix, Portrait of the Journalist Sylvia von Harden (1926)",
+   "George Grosz, Pillars of Society (1926)",
+   "Christian Schad, Self-Portrait with Model (1927)"
+  ],
+  "prompt": "new objectivity painting, razor sharp unflattering portrait, cold grey green, hard metallic detail, satirical social type, flat frontal, weimar realism",
+  "img_q": "Otto Dix Sylvia von Harden",
+  "wiki": "New Objectivity",
+  "related": [],
+  "tags": [
+   "modern",
+   "german",
+   "realism"
+  ]
+ },
+ {
+  "id": "a1_american_regionalism",
+  "en": "American Regionalism",
+  "zh": "美国地域主义",
+  "aliases": [
+   "American Scene painting",
+   "Regionalism"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Midwestern rural nationalism",
+  "era": "c.1930-1945",
+  "origin": "United States (Iowa, Missouri)",
+  "def_zh": "大萧条时期美国中西部画派，以写实但略带夸张的方式描绘农庄、小镇和土地，强调本土身份而反对欧洲现代主义。",
+  "def_en": "Depression-era Midwestern school depicting farm, small town and soil in a realistic but slightly caricatured way, asserting native identity against European modernism.",
+  "cues": [
+   "rolling farmland and barn",
+   "plain hard-working rural types",
+   "dry ochre and dusty green",
+   "slightly caricatured faces",
+   "clear outlined realism",
+   "frontal narrative vignette"
+  ],
+  "refs": [
+   "Grant Wood, American Gothic (1930)",
+   "Thomas Hart Benton, America Today (1931)",
+   "John Steuart Curry, Baptism in Kansas (1928)"
+  ],
+  "prompt": "american regionalism painting, rolling farmland barn, rural types, dry ochre dusty green, clear outlined realism, frontal vignette, midwestern depression era",
+  "img_q": "Grant Wood American Gothic",
+  "wiki": "American Regionalism",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "rural"
+  ]
+ },
+ {
+  "id": "a1_social_realism",
+  "en": "Social Realism",
+  "zh": "社会现实主义",
+  "aliases": [
+   "Critical realism",
+   "Proletarian art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Depression-era protest art",
+  "era": "c.1929-1950",
+  "origin": "United States, Mexico, Europe",
+  "def_zh": "大萧条与战时以揭露贫困、劳工压迫和不公为目的的写实绘画，人物粗壮、场景拥挤，带有明确的左翼政治立场（区别于苏联社会主义现实主义）。",
+  "def_en": "Depression- and war-era realist painting exposing poverty, labour exploitation and injustice, with coarse monumental figures, crowded scenes and explicit left politics, distinct from Soviet Socialist Realism.",
+  "cues": [
+   "monumental labouring bodies",
+   "crowded tenement or strike",
+   "dull brown and grey",
+   "protest banner and picket",
+   "unidealised documentary detail",
+   "low viewpoint solidarity"
+  ],
+  "refs": [
+   "Ben Shahn, The Passion of Sacco and Vanzetti (1932)",
+   "Diego Rivera, Detroit Industry (1933)",
+   "Käthe Kollwitz, The Weavers (1897)"
+  ],
+  "prompt": "social realism painting, monumental labouring bodies, crowded tenement strike, dull brown grey, protest banner, documentary detail, left wing solidarity",
+  "img_q": "Ben Shahn Sacco and Vanzetti",
+  "wiki": "Social realism",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "protest"
+  ]
+ },
+ {
+  "id": "a1_mexican_muralism",
+  "en": "Mexican Muralism",
+  "zh": "墨西哥壁画运动",
+  "aliases": [
+   "Muralismo",
+   "Mexican Renaissance"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Post-revolution public art",
+  "era": "c.1920-1955",
+  "origin": "Mexico",
+  "def_zh": "墨西哥革命后的公共壁画运动，在政府建筑墙面绘制农民、工人、原住民与革命史，以大幅人体、象征性构图和民族色彩教育大众。",
+  "def_en": "Post-revolutionary public mural movement painting peasants, workers, indigenous peoples and revolutionary history on government walls, using large bodies, symbolic composition and national colour to educate the masses.",
+  "cues": [
+   "large-scale public wall",
+   "indigenous and peasant types",
+   "pre-Columbian motif",
+   "bold earth red and blue",
+   "crowded allegorical procession",
+   "visible fresco plaster"
+  ],
+  "refs": [
+   "Diego Rivera, The History of Mexico, National Palace (1935)",
+   "José Clemente Orozco, The Epic of American Civilization (1934)",
+   "David Alfaro Siqueiros, Portrait of the Bourgeoisie (1939)"
+  ],
+  "prompt": "mexican muralism, large public wall, indigenous peasant types, pre columbian motif, bold earth red blue, allegorical procession, fresco plaster",
+  "img_q": "Rivera History of Mexico mural",
+  "wiki": "Mexican muralism",
+  "related": [],
+  "tags": [
+   "modern",
+   "mexican",
+   "mural"
+  ]
+ },
+ {
+  "id": "a1_precisionism",
+  "en": "Precisionism",
+  "zh": "精确主义",
+  "aliases": [
+   "Cubist Realism",
+   "Immaculates"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "American machine-age clarity",
+  "era": "c.1915-1940",
+  "origin": "United States",
+  "def_zh": "美国两次大战之间的风格，以锐利清晰的几何边缘描绘工厂、摩天楼与机器，画面空寂无人物，赞美工业秩序却带着疏离。",
+  "def_en": "Interwar American style depicting factories, skyscrapers and machines with razor-clear geometric edges and empty, depeopled scenes, celebrating industrial order with detachment.",
+  "cues": [
+   "hard precise geometric edge",
+   "empty industrial landscape",
+   "smooth uninflected surface",
+   "cool grey and steel blue",
+   "no people, no brushwork",
+   "crisp cast shadow"
+  ],
+  "refs": [
+   "Charles Sheeler, American Landscape (1930)",
+   "Ralston Crawford, Overseas Highway (1940)",
+   "Georgia O'Keeffe, New York Night (1929)"
+  ],
+  "prompt": "precisionism painting, hard precise geometric edge, empty industrial landscape, smooth surface, cool grey steel blue, no people, crisp cast shadow",
+  "img_q": "Charles Sheeler American Landscape",
+  "wiki": "Precisionism",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "machine"
+  ]
+ },
+ {
+  "id": "a1_abstract_expressionism",
+  "en": "Abstract Expressionism",
+  "zh": "抽象表现主义",
+  "aliases": [
+   "AbEx",
+   "Action Painting"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Postwar American gestural painting",
+  "era": "c.1943-1965",
+  "origin": "New York",
+  "def_zh": "战后美国绘画运动，以巨幅画布、全身动作的泼洒滴流或整片色域表达存在焦虑与崇高，强调过程与尺度的直接体验。",
+  "def_en": "Postwar American movement using huge canvases, whole-body poured gesture or allover colour fields to express existential anxiety and sublimity, stressing process and bodily scale.",
+  "cues": [
+   "allover composition, no focal point",
+   "drip, pour and splatter",
+   "raw canvas visible",
+   "monumental scale",
+   "black, rust and cream",
+   "gestural sweep or stacked field"
+  ],
+  "refs": [
+   "Jackson Pollock, Autumn Rhythm (Number 30) (1950)",
+   "Willem de Kooning, Woman I (1952)",
+   "Franz Kline, Painting Number 2 (1954)"
+  ],
+  "prompt": "abstract expressionism, allover composition, drip pour splatter, raw canvas, monumental scale, black rust cream, gestural sweep, postwar new york school",
+  "img_q": "Pollock Autumn Rhythm",
+  "wiki": "Abstract expressionism",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "gesture"
+  ]
+ },
+ {
+  "id": "a1_color_field",
+  "en": "Color Field",
+  "zh": "色域绘画",
+  "aliases": [
+   "Colour Field painting"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Postwar chromatic abstraction",
+  "era": "c.1947-1970",
+  "origin": "United States, Canada",
+  "def_zh": "抽象表现主义的分支，以大块平涂或轻染的色域覆盖画布，边缘模糊或硬挺，让色彩本身成为沉思的对象。",
+  "def_en": "Branch of Abstract Expressionism covering the canvas with large stained or painted colour fields, softly or hard-edged, so that colour itself becomes an object of contemplation.",
+  "cues": [
+   "large unbroken colour field",
+   "stained thin paint",
+   "feathered or hard edge",
+   "symmetrical stacked bands",
+   "no figure or gesture",
+   "saturated warm vs cool pairing"
+  ],
+  "refs": [
+   "Mark Rothko, No. 61 (Rust and Blue) (1953)",
+   "Barnett Newman, Vir Heroicus Sublimis (1951)",
+   "Helen Frankenthaler, Mountains and Sea (1952)"
+  ],
+  "prompt": "color field painting, large unbroken colour field, stained thin paint, feathered edge, stacked bands, no gesture, saturated warm cool pairing, contemplative",
+  "img_q": "Rothko No 61 Rust and Blue",
+  "wiki": "Color field",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "colour"
+  ]
+ },
+ {
+  "id": "a1_art_informel",
+  "en": "Art Informel",
+  "zh": "无定形艺术",
+  "aliases": [
+   "Informel",
+   "Tachisme"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "European postwar abstraction",
+  "era": "c.1945-1960",
+  "origin": "Paris, Europe",
+  "def_zh": "战后欧洲的抽象潮流，拒绝几何与构图，以厚涂、刮擦、滴流和书法性笔势表现物质与身体的直接痕迹（法国称塔希主义）。",
+  "def_en": "Postwar European abstraction rejecting geometry and composition for impasto, scraping, dripping and calligraphic gesture as direct traces of matter and body, called Tachisme in France.",
+  "cues": [
+   "thick impasto ridge",
+   "scraped and gouged surface",
+   "calligraphic black stroke",
+   "dripped and stained paint",
+   "muddy earth or stark black white",
+   "no composed focal point"
+  ],
+  "refs": [
+   "Jean Dubuffet, Large Sooty Nude (1945)",
+   "Hans Hartung, T 1956-3 (1956)",
+   "Pierre Soulages, Painting 195 x 130 cm (1956)"
+  ],
+  "prompt": "art informel, thick impasto ridge, scraped gouged surface, calligraphic black stroke, dripped stain, muddy earth, no focal point, european postwar abstraction",
+  "img_q": "Soulages painting black",
+  "wiki": "Art Informel",
+  "related": [],
+  "tags": [
+   "modern",
+   "european",
+   "matter"
+  ]
+ },
+ {
+  "id": "a1_cobra",
+  "en": "CoBrA",
+  "zh": "眼镜蛇画派",
+  "aliases": [
+   "COBRA",
+   "Cobra group"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Nordic postwar expressionism",
+  "era": "c.1948-1951",
+  "origin": "Copenhagen, Brussels, Amsterdam",
+  "def_zh": "由哥本哈根、布鲁塞尔、阿姆斯特丹艺术家组成的团体，从儿童画、民间艺术与北欧神话汲取灵感，用鲜艳粗野的色彩和变形生物反抗学院规范。",
+  "def_en": "Group of artists from Copenhagen, Brussels and Amsterdam drawing on children's art, folk art and Norse myth, using bright crude colour and distorted creatures against academic norms.",
+  "cues": [
+   "childlike distorted creature",
+   "bright crude primary colour",
+   "thick nervous outline",
+   "mythic mask or bird figure",
+   "allover doodled density",
+   "unprimed rough surface"
+  ],
+  "refs": [
+   "Karel Appel, Questioning Children (1949)",
+   "Asger Jorn, The Timid Proud One (1957)",
+   "Pierre Alechinsky, Central Park (1965)"
+  ],
+  "prompt": "cobra art, childlike distorted creature, bright crude primary colour, thick nervous outline, mythic mask bird, allover doodle density, nordic postwar expressionism",
+  "img_q": "Karel Appel Questioning Children",
+  "wiki": "COBRA (art movement)",
+  "related": [],
+  "tags": [
+   "modern",
+   "nordic",
+   "expressionism"
+  ]
+ },
+ {
+  "id": "a1_op_art",
+  "en": "Op Art",
+  "zh": "欧普艺术",
+  "aliases": [
+   "Optical art",
+   "Perceptual abstraction"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Perceptual illusion",
+  "era": "c.1960-1975",
+  "origin": "Britain, United States, France",
+  "def_zh": "1960年代以视觉错觉为核心的抽象艺术，用精确的黑白条纹、网格和互补色并置制造闪烁、波动与深度幻觉。",
+  "def_en": "1960s abstraction centred on optical illusion, using precise black-and-white stripes, grids and complementary juxtaposition to produce flicker, vibration and illusory depth.",
+  "cues": [
+   "high-contrast black and white",
+   "dense parallel stripe",
+   "moire interference pattern",
+   "afterimage complementary colour",
+   "bulging or vibrating surface",
+   "mathematically exact repetition"
+  ],
+  "refs": [
+   "Bridget Riley, Current (1964)",
+   "Victor Vasarely, Zebra (1937)",
+   "Jesús Rafael Soto, Penetrable (1969)"
+  ],
+  "prompt": "op art, high contrast black white, dense parallel stripe, moire interference, afterimage complementary colour, vibrating surface, mathematical repetition",
+  "img_q": "Bridget Riley Current",
+  "wiki": "Op art",
+  "related": [],
+  "tags": [
+   "modern",
+   "optical",
+   "illusion"
+  ]
+ },
+ {
+  "id": "a1_kinetic_art",
+  "en": "Kinetic Art",
+  "zh": "动态艺术",
+  "aliases": [
+   "Kineticism",
+   "Arte cinética"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Art in actual motion",
+  "era": "c.1955-1975",
+  "origin": "Europe, Latin America",
+  "def_zh": "以真实运动或视错觉制造动感的雕塑与装置，使用马达、气流、磁力和观众参与，让作品随时间改变形态。",
+  "def_en": "Sculpture and installation producing motion through actual movement or optical illusion, using motors, air, magnetism and viewer participation so the work changes over time.",
+  "cues": [
+   "motorised rotation",
+   "suspended balanced elements",
+   "reflective metal or plexiglass",
+   "shadow cast by moving part",
+   "viewer-triggered movement",
+   "serial repeated unit"
+  ],
+  "refs": [
+   "Alexander Calder, Mobile (1932)",
+   "Jean Tinguely, Homage to New York (1960)",
+   "Julio Le Parc, Continual Mobile (1960)"
+  ],
+  "prompt": "kinetic sculpture, motorised rotation, suspended balanced elements, reflective metal, moving shadow, viewer triggered motion, serial repeated unit",
+  "img_q": "Calder mobile sculpture",
+  "wiki": "Kinetic art",
+  "related": [],
+  "tags": [
+   "modern",
+   "motion",
+   "sculpture"
+  ]
+ },
+ {
+  "id": "a1_pop_art",
+  "en": "Pop Art",
+  "zh": "波普艺术",
+  "aliases": [
+   "Pop",
+   "Popular art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Mass-media imagery",
+  "era": "c.1955-1970",
+  "origin": "Britain, United States",
+  "def_zh": "战后消费社会艺术，把广告、漫画、罐头、明星照片等大众图像放大复制，以丝网印刷的平涂和重复消解高雅与通俗的界限。",
+  "def_en": "Art of the postwar consumer society that enlarges and reproduces advertising, comics, cans and celebrity photos, using screenprint flatness and repetition to erase the line between high and mass culture.",
+  "cues": [
+   "bold flat commercial colour",
+   "screenprint misregistration",
+   "repeated grid of identical image",
+   "Ben-Day dot texture",
+   "hard black outline",
+   "brand logo and packaging"
+  ],
+  "refs": [
+   "Richard Hamilton, Just what is it that makes today's homes so different? (1956)",
+   "Andy Warhol, Campbell's Soup Cans (1962)",
+   "Roy Lichtenstein, Whaam! (1963)"
+  ],
+  "prompt": "pop art, bold flat commercial colour, screenprint misregistration, repeated grid, ben day dots, hard black outline, brand packaging, mass media",
+  "img_q": "Warhol Campbell's Soup Cans",
+  "wiki": "Pop art",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "mass-media"
+  ]
+ },
+ {
+  "id": "a1_nouveau_realisme",
+  "en": "Nouveau Réalisme",
+  "zh": "新写实主义",
+  "aliases": [
+   "New Realism",
+   "Nouveaux Réalistes"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "French appropriation art",
+  "era": "c.1960-1970",
+  "origin": "Paris",
+  "def_zh": "法国团体把都市废弃物、广告海报和商品直接搬入艺术，用撕裂海报、压扁汽车和包装实现「现实的诗意回收」。",
+  "def_en": "French group bringing urban waste, advertising posters and commodities directly into art through torn posters, crushed cars and packaging, a poetic recycling of the real.",
+  "cues": [
+   "torn poster layered surface",
+   "crushed industrial object",
+   "wrapped fabric form",
+   "junk assemblage",
+   "urban grit texture",
+   "found object as monument"
+  ],
+  "refs": [
+   "Raymond Hains, Affiches lacérées (1961)",
+   "César, Compressions (1960)",
+   "Arman, Accumulations (1960)"
+  ],
+  "prompt": "nouveau realisme, torn poster layered surface, crushed industrial object, wrapped fabric, junk assemblage, urban grit, found object monument, french new realism",
+  "img_q": "Cesar compression sculpture",
+  "wiki": "Nouveau réalisme",
+  "related": [],
+  "tags": [
+   "modern",
+   "french",
+   "appropriation"
+  ]
+ },
+ {
+  "id": "a1_fluxus",
+  "en": "Fluxus",
+  "zh": "激浪派",
+  "aliases": [
+   "Fluxus International"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Neo-Dada event and edition",
+  "era": "c.1960-1978",
+  "origin": "Wiesbaden, New York, international",
+  "def_zh": "国际性网络式运动，以事件、乐谱、指示和廉价 multiples 把艺术化为日常行动，强调幽默、偶然与观众参与而非成品。",
+  "def_en": "International network movement turning art into everyday action through events, scores, instructions and cheap multiples, stressing humour, chance and participation over finished objects.",
+  "cues": [
+   "instruction card and score",
+   "cheap printed multiple",
+   "everyday action documented",
+   "black-and-white event photo",
+   "absurd functional object",
+   "hand-stamped typography"
+  ],
+  "refs": [
+   "George Maciunas, Fluxus Manifesto (1963)",
+   "Yoko Ono, Cut Piece (1964)",
+   "Nam June Paik, TV Cello (1971)"
+  ],
+  "prompt": "fluxus event, instruction card score, cheap printed multiple, everyday action, black white documentation, absurd object, hand stamped typography, neo dada",
+  "img_q": "Fluxus event photograph",
+  "wiki": "Fluxus",
+  "related": [],
+  "tags": [
+   "modern",
+   "event",
+   "anti-art"
+  ]
+ },
+ {
+  "id": "a1_minimalism",
+  "en": "Minimalism",
+  "zh": "极简主义",
+  "aliases": [
+   "Minimal art",
+   "ABC art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Reductive objecthood",
+  "era": "c.1960-1975",
+  "origin": "New York",
+  "def_zh": "1960年代美国艺术，以工业材料、简单几何体和重复模块构成无表情物件，强调观者在空间中的身体感知而非作者情感。",
+  "def_en": "1960s American art building impassive objects from industrial material, simple geometry and repeated modules, stressing the viewer's bodily encounter with space rather than authorial emotion.",
+  "cues": [
+   "industrial fabricated surface",
+   "single geometric module repeated",
+   "matte neutral colour",
+   "no composition or gesture",
+   "floor-bound object",
+   "sharp shadow in white gallery"
+  ],
+  "refs": [
+   "Donald Judd, Untitled (Stack) (1967)",
+   "Dan Flavin, The Diagonal of May 25, 1963 (1963)",
+   "Carl Andre, Equivalent VIII (1966)"
+  ],
+  "prompt": "minimalist sculpture, industrial fabricated surface, repeated geometric module, matte neutral colour, no gesture, floor bound object, sharp gallery shadow",
+  "img_q": "Donald Judd untitled stack",
+  "wiki": "Minimalism",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "reduction"
+  ]
+ },
+ {
+  "id": "a1_photorealism",
+  "en": "Photorealism",
+  "zh": "照相写实主义",
+  "aliases": [
+   "Hyperrealism",
+   "Super-realism"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Painting from photograph",
+  "era": "c.1965-1980",
+  "origin": "United States",
+  "def_zh": "以照片为唯一依据、用喷笔或细笔复制出比肉眼更清晰的绘画，题材多为汽车、橱窗、霓虹与日常反光表面。",
+  "def_en": "Painting that copies a photograph with airbrush or fine brush to a clarity exceeding vision, typically depicting cars, shop windows, neon and reflective everyday surfaces.",
+  "cues": [
+   "airbrushed invisible surface",
+   "photographic depth of field",
+   "chrome and glass reflection",
+   "neon sign colour",
+   "cropped snapshot framing",
+   "cool detached mood"
+  ],
+  "refs": [
+   "Richard Estes, Diner (1971)",
+   "Chuck Close, Big Self-Portrait (1968)",
+   "Audrey Flack, Marilyn (1977)"
+  ],
+  "prompt": "photorealism painting, airbrushed invisible surface, photographic depth of field, chrome glass reflection, neon colour, cropped snapshot, cool detachment",
+  "img_q": "Richard Estes Diner",
+  "wiki": "Photorealism",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "photographic"
+  ]
+ },
+ {
+  "id": "a1_neo_expressionism",
+  "en": "Neo-Expressionism",
+  "zh": "新表现主义",
+  "aliases": [
+   "Junge Wilde",
+   "Transavanguardia"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "1980s figurative painting revival",
+  "era": "c.1978-1990",
+  "origin": "Germany, Italy, United States",
+  "def_zh": "1980年代对观念艺术的反弹，以粗大笔触、鲜艳色块、神话与历史母题和可辨形象重回架上绘画，情绪外放近乎粗暴。",
+  "def_en": "1980s reaction against Conceptual art returning to easel painting with broad gesture, hot colour, mythic and historical motifs and recognisable figures, emotionally raw to the point of violence.",
+  "cues": [
+   "huge coarse brushstroke",
+   "hot acidic colour",
+   "recognisable distorted figure",
+   "mythic or historical reference",
+   "layered messy surface",
+   "deliberate bad taste"
+  ],
+  "refs": [
+   "Georg Baselitz, The Bed (1983)",
+   "Anselm Kiefer, Margarete (1981)",
+   "Jean-Michel Basquiat, Untitled (1982)"
+  ],
+  "prompt": "neo expressionism, huge coarse brushstroke, hot acidic colour, distorted figure, mythic reference, layered messy surface, 1980s painting revival",
+  "img_q": "Baselitz painting 1980s",
+  "wiki": "Neo-expressionism",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "painting",
+   "gesture"
+  ]
+ },
+ {
+  "id": "a1_ybas",
+  "en": "Young British Artists",
+  "zh": "英国青年艺术家",
+  "aliases": [
+   "YBA",
+   "Britart"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "1990s British sensation",
+  "era": "c.1988-2005",
+  "origin": "London",
+  "def_zh": "1990年代伦敦艺术家群体，以震撼性材料、动物标本、日常物件和媒体操作挑战艺术边界，常由萨奇收藏推动。",
+  "def_en": "1990s London artist group challenging art's boundaries with shock materials, taxidermy, everyday objects and media manipulation, often driven by the Saatchi collection.",
+  "cues": [
+   "formaldehyde tank",
+   "taxidermy animal",
+   "unmade bed or household object",
+   "clean white gallery installation",
+   "tabloid shock value",
+   "spot painting or grid"
+  ],
+  "refs": [
+   "Damien Hirst, The Physical Impossibility of Death in the Mind of Someone Living (1991)",
+   "Tracey Emin, My Bed (1998)",
+   "Rachel Whiteread, House (1993)"
+  ],
+  "prompt": "young british artists installation, formaldehyde tank, taxidermy animal, unmade bed, white gallery, tabloid shock, spot painting grid, 1990s london",
+  "img_q": "Damien Hirst shark tank",
+  "wiki": "Young British Artists",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "british",
+   "shock"
+  ]
+ },
+ {
+  "id": "a1_post_internet_art",
+  "en": "Post-Internet Art",
+  "zh": "后网络艺术",
+  "aliases": [
+   "Postinternet"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Networked visual culture",
+  "era": "c.2008-present",
+  "origin": "Global, online",
+  "def_zh": "2000年代末兴起的艺术倾向，把互联网图像流通、屏幕美学、算法与品牌化身份当作创作材料，模糊实体与数字展示。",
+  "def_en": "Art tendency from the late 2000s treating internet image circulation, screen aesthetics, algorithms and branded identity as material, blurring physical and digital display.",
+  "cues": [
+   "slick digital render surface",
+   "stock-image and meme quotation",
+   "flat screen glow",
+   "corporate branding aesthetic",
+   "3D printed or CGI object",
+   "self-conscious circulation reference"
+  ],
+  "refs": [
+   "Cory Arcangel, Super Mario Clouds (2002)",
+   "Ryan Trecartin, A Family Finds Entertainment (2004)",
+   "Hito Steyerl, How Not to Be Seen (2013)"
+  ],
+  "prompt": "post internet art, slick digital render, stock image meme quotation, screen glow, corporate branding, cgi object, networked circulation, contemporary",
+  "img_q": "post internet art installation",
+  "wiki": "Post-internet art",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "digital",
+   "network"
+  ]
+ },
+ {
+  "id": "a1_metamodernism",
+  "en": "Metamodernism",
+  "zh": "元现代主义",
+  "aliases": [
+   "Metamodern",
+   "Metamodernity"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Post-postmodern oscillation",
+  "era": "c.2000-present",
+  "origin": "Netherlands, international",
+  "def_zh": "21世纪文化理论术语，描述在真诚与反讽、现代与后现代之间往复摆动的创作姿态，视觉上常混合手工艺温度与数字拼贴。",
+  "def_en": "Twenty-first-century cultural term describing an oscillation between sincerity and irony, modern and postmodern, visually mixing handmade warmth with digital collage.",
+  "cues": [
+   "sincere and ironic at once",
+   "handmade texture with digital layer",
+   "nostalgic yet networked imagery",
+   "romantic gesture in flat space",
+   "visible collage seam",
+   "warm pastel against screen colour"
+  ],
+  "refs": [
+   "Luke Turner, Metamodernist Manifesto (2011)",
+   "Olia Lialina, My Boyfriend Came Back from the War (1996)",
+   "Brad Troemel, The Jogging (2010)"
+  ],
+  "prompt": "metamodern art, sincere and ironic, handmade texture with digital layer, nostalgic networked imagery, romantic gesture flat space, visible collage seam",
+  "img_q": "metamodern art collage",
+  "wiki": "Metamodernism",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "theory",
+   "oscillation"
+  ]
+ },
+ {
+  "id": "a1_conceptual_art",
+  "en": "Conceptual Art",
+  "zh": "观念艺术",
+  "aliases": [
+   "Concept art",
+   "Idea art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Idea over object",
+  "era": "c.1965-1980",
+  "origin": "United States, Britain, Europe",
+  "def_zh": "以观念、文本和指令取代可售物件的艺术，作品可以是定义、文件、地图或空房间，质疑什么是艺术以及艺术体制本身。",
+  "def_en": "Art substituting idea, text and instruction for the saleable object; the work may be a definition, document, map or empty room, questioning what art is and the institution itself.",
+  "cues": [
+   "typed text on paper",
+   "documentation photograph",
+   "instruction or certificate",
+   "blank or emptied gallery",
+   "map and diagram",
+   "bureaucratic filing format"
+  ],
+  "refs": [
+   "Joseph Kosuth, One and Three Chairs (1965)",
+   "Sol LeWitt, Paragraphs on Conceptual Art (1967)",
+   "Robert Barry, Closed Gallery (1969)"
+  ],
+  "prompt": "conceptual art, typed text on paper, documentation photograph, instruction certificate, blank gallery, map diagram, bureaucratic format, idea over object",
+  "img_q": "Kosuth One and Three Chairs",
+  "wiki": "Conceptual art",
+  "related": [],
+  "tags": [
+   "modern",
+   "text",
+   "institution"
+  ]
+ },
+ {
+  "id": "a1_performance_art",
+  "en": "Performance Art",
+  "zh": "行为艺术",
+  "aliases": [
+   "Live art",
+   "Action art"
+  ],
+  "domain": "image",
+  "kind": "genre",
+  "category": "Modern and contemporary",
+  "sub": "Body as medium",
+  "era": "c.1960-present",
+  "origin": "Europe, United States, Japan",
+  "def_zh": "以艺术家身体和现场行动为媒介的艺术形式，常持续数小时、涉及疼痛、重复或观众互动，仅通过照片与录像留存。",
+  "def_en": "Art form using the artist's body and live action as medium, often durational, involving pain, repetition or audience interaction and surviving only through photo and video.",
+  "cues": [
+   "documentary photograph of action",
+   "artist body as material",
+   "durational repetition",
+   "audience proximity",
+   "minimal props",
+   "grainy video still"
+  ],
+  "refs": [
+   "Marina Abramović, Rhythm 0 (1974)",
+   "Vito Acconci, Seedbed (1972)",
+   "Chris Burden, Shoot (1971)"
+  ],
+  "prompt": "performance art documentation, artist body as material, durational repetition, audience proximity, minimal props, grainy video still, live action",
+  "img_q": "Marina Abramovic performance",
+  "wiki": "Performance art",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "body",
+   "live"
+  ]
+ },
+ {
+  "id": "a1_installation_art",
+  "en": "Installation Art",
+  "zh": "装置艺术",
+  "aliases": [
+   "Environment art",
+   "Installation"
+  ],
+  "domain": "image",
+  "kind": "genre",
+  "category": "Modern and contemporary",
+  "sub": "Spatial constructed experience",
+  "era": "c.1960-present",
+  "origin": "International",
+  "def_zh": "为特定空间整体构建的艺术形态，观众走入作品之中，灯光、材质、声音与路径共同决定体验，而非面对独立物件。",
+  "def_en": "Art form constructing an entire space for a specific site, in which the viewer enters the work and lighting, material, sound and path together shape the experience rather than a discrete object.",
+  "cues": [
+   "room-scale constructed environment",
+   "controlled lighting",
+   "immersive path",
+   "mixed industrial material",
+   "viewer inside the work",
+   "site-specific response"
+  ],
+  "refs": [
+   "Kurt Schwitters, Merzbau (c.1933)",
+   "Ilya Kabakov, The Man Who Flew into Space from His Apartment (1988)",
+   "Olafur Eliasson, The Weather Project (2003)"
+  ],
+  "prompt": "installation art, room scale environment, controlled lighting, immersive path, mixed industrial material, viewer inside work, site specific, constructed space",
+  "img_q": "Olafur Eliasson Weather Project",
+  "wiki": "Installation art",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "space",
+   "immersive"
+  ]
+ },
+ {
+  "id": "a1_land_art",
+  "en": "Land Art",
+  "zh": "大地艺术",
+  "aliases": [
+   "Earth art",
+   "Earthworks"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Site-based intervention",
+  "era": "c.1967-1980",
+  "origin": "United States, Britain",
+  "def_zh": "走出美术馆、在沙漠、盐湖与田野中创作的大型艺术，用推土机、石块和光塑造地貌，作品只能通过照片与记录被观看。",
+  "def_en": "Large-scale art made outside the gallery in desert, salt lake and field, shaping terrain with bulldozers, stone and light, knowable mainly through photographs and records.",
+  "cues": [
+   "vast desert or salt flat",
+   "earthwork spiral or trench",
+   "industrial machine trace",
+   "aerial photographic view",
+   "natural erosion over time",
+   "monumental scale, no frame"
+  ],
+  "refs": [
+   "Robert Smithson, Spiral Jetty (1970)",
+   "Michael Heizer, Double Negative (1969)",
+   "Nancy Holt, Sun Tunnels (1976)"
+  ],
+  "prompt": "land art earthwork, vast desert salt flat, spiral trench, industrial machine trace, aerial view, natural erosion, monumental scale, site specific",
+  "img_q": "Spiral Jetty Smithson",
+  "wiki": "Land art",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "landscape",
+   "site"
+  ]
+ },
+ {
+  "id": "a1_school_of_paris",
+  "en": "School of Paris",
+  "zh": "巴黎画派",
+  "aliases": [
+   "École de Paris"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Modern and contemporary",
+  "sub": "Interwar cosmopolitan painting",
+  "era": "c.1900-1945",
+  "origin": "Paris",
+  "def_zh": "1900至1940年代聚集巴黎的外籍与法国画家群体，以感性变形、温暖色彩和诗意人物画延续具象现代主义，与严格几何抽象并行。",
+  "def_en": "Circle of foreign and French painters in Paris from 1900 to the 1940s, sustaining figurative modernism through lyrical distortion, warm colour and poetic figure painting alongside strict geometric abstraction.",
+  "cues": [
+   "lyrical elongated figure",
+   "warm muted red and olive",
+   "loose expressive contour",
+   "bohemian portrait",
+   "soft hazy interior",
+   "melancholy poetic mood"
+  ],
+  "refs": [
+   "Amedeo Modigliani, Nu couché (1917)",
+   "Chaïm Soutine, The Little Pastry Cook (1922)",
+   "Marc Chagall, I and the Village (1911)"
+  ],
+  "prompt": "school of paris painting, lyrical elongated figure, warm muted red olive, loose contour, bohemian portrait, soft hazy interior, melancholic poetic mood",
+  "img_q": "Modigliani Nu couche",
+  "wiki": "School of Paris",
+  "related": [],
+  "tags": [
+   "modern",
+   "french",
+   "figurative"
+  ]
+ },
+ {
+  "id": "a1_ashcan_school",
+  "en": "Ashcan School",
+  "zh": "垃圾箱画派",
+  "aliases": [
+   "The Eight",
+   "Ash Can School"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Modern and contemporary",
+  "sub": "American urban realism",
+  "era": "c.1897-1915",
+  "origin": "New York, Philadelphia",
+  "def_zh": "美国画家团体，以粗犷笔触描绘纽约贫民区、酒馆、拳击与街头儿童，把垃圾箱般的城市日常搬进高雅艺术。",
+  "def_en": "American group painting New York slums, saloons, boxing and street children with rough brushwork, bringing trash-can urban life into high art.",
+  "cues": [
+   "gritty city street subject",
+   "rapid reportorial brushwork",
+   "muddy grey brown palette",
+   "crowded tenement scene",
+   "harsh winter light",
+   "unposed ordinary people"
+  ],
+  "refs": [
+   "Robert Henri, Snow in New York (1902)",
+   "George Bellows, Stag at Sharkey's (1909)",
+   "John Sloan, McSorley's Bar (1912)"
+  ],
+  "prompt": "ashcan school painting, gritty city street, rapid reportorial brushwork, muddy grey brown, crowded tenement, harsh winter light, unposed ordinary people",
+  "img_q": "Bellows Stag at Sharkeys",
+  "wiki": "Ashcan School",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "urban"
+  ]
+ },
+ {
+  "id": "a1_harlem_renaissance",
+  "en": "Harlem Renaissance",
+  "zh": "哈莱姆文艺复兴",
+  "aliases": [
+   "New Negro Movement"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "African American cultural flowering",
+  "era": "c.1918-1937",
+  "origin": "New York (Harlem)",
+  "def_zh": "1920年代非裔美国人的文化运动，视觉艺术以肖像、爵士场景与非洲母题重建黑人现代身份，融合装饰艺术与写实主义。",
+  "def_en": "1920s African American cultural movement whose visual art rebuilt black modern identity through portraiture, jazz scenes and African motifs, blending Art Deco design with realism.",
+  "cues": [
+   "dignified frontal portrait",
+   "jazz club and dance scene",
+   "African mask or pattern motif",
+   "warm brown and gold",
+   "deco geometric framing",
+   "graphic linocut contrast"
+  ],
+  "refs": [
+   "Aaron Douglas, Aspects of Negro Life (1934)",
+   "Archibald Motley, Blues (1929)",
+   "Augusta Savage, The Harp (1939)"
+  ],
+  "prompt": "harlem renaissance art, dignified frontal portrait, jazz club scene, african mask motif, warm brown gold, deco geometric frame, graphic linocut",
+  "img_q": "Aaron Douglas Aspects of Negro Life",
+  "wiki": "Harlem Renaissance",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "black-modernism"
+  ]
+ },
+ {
+  "id": "a1_bay_area_figurative",
+  "en": "Bay Area Figurative Movement",
+  "zh": "湾区具象画派",
+  "aliases": [
+   "Bay Area Figuration"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "West Coast figurative revival",
+  "era": "c.1950-1965",
+  "origin": "San Francisco Bay Area",
+  "def_zh": "旧金山画家从抽象表现主义折返具象，用厚重笔触和明亮色块画泳者、室内与人物，形体在颜料中半融半现。",
+  "def_en": "San Francisco painters returning from Abstract Expressionism to figuration, painting swimmers, interiors and people in thick bright strokes so bodies half-dissolve into paint.",
+  "cues": [
+   "thick gestural impasto",
+   "figure dissolving into field",
+   "bright West Coast light",
+   "swimmer and pool motif",
+   "broad flat colour areas",
+   "loose anatomical drawing"
+  ],
+  "refs": [
+   "David Park, Kids on Bikes (1950)",
+   "Richard Diebenkorn, Girl on a Terrace (1956)",
+   "Elmer Bischoff, Orange Sweater (1955)"
+  ],
+  "prompt": "bay area figurative painting, thick gestural impasto, figure dissolving into field, bright west coast light, swimmer motif, broad flat colour, loose anatomy",
+  "img_q": "David Park Kids on Bikes",
+  "wiki": "Bay Area Figurative Movement",
+  "related": [],
+  "tags": [
+   "modern",
+   "american",
+   "figurative"
+  ]
+ },
+ {
+  "id": "a1_art_brut",
+  "en": "Art Brut",
+  "zh": "原生艺术",
+  "aliases": [
+   "Outsider art",
+   "Raw art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Outside the art system",
+  "era": "c.1945-present",
+  "origin": "France, international",
+  "def_zh": "杜布菲命名的、由精神病患者、囚犯与自学素人创作的图像，以强迫性重复、密集填充和自创符号体系脱离学院规范。",
+  "def_en": "Imagery named by Dubuffet and made by psychiatric patients, prisoners and self-taught outsiders, marked by obsessive repetition, dense filling and invented symbol systems outside academic norms.",
+  "cues": [
+   "obsessive repeated mark",
+   "dense allover filling",
+   "invented script or symbol",
+   "unusual perspective",
+   "raw unprimed material",
+   "compulsive symmetry"
+  ],
+  "refs": [
+   "Adolf Wölfli, From the Cradle to the Grave (1908-1930)",
+   "Jean Dubuffet, The Cow with the Subtle Nose (1954)",
+   "Madge Gill, Untitled (c.1950)"
+  ],
+  "prompt": "art brut outsider art, obsessive repeated mark, dense allover filling, invented script symbol, unusual perspective, raw material, compulsive symmetry",
+  "img_q": "Adolf Wolfli artwork",
+  "wiki": "Outsider art",
+  "related": [],
+  "tags": [
+   "modern",
+   "outsider",
+   "raw"
+  ]
+ },
+ {
+  "id": "a1_arte_povera",
+  "en": "Arte Povera",
+  "zh": "贫穷艺术",
+  "aliases": [
+   "Poor art"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Italian material radicalism",
+  "era": "c.1967-1977",
+  "origin": "Italy (Turin, Rome, Milan)",
+  "def_zh": "意大利运动，用树枝、破布、煤炭、活体植物等「贫穷」材料对抗工业与消费，强调材料自身的能量与过程。",
+  "def_en": "Italian movement using 'poor' materials such as branches, rags, coal and living plants against industry and consumption, stressing the energy and process of matter itself.",
+  "cues": [
+   "raw natural material",
+   "twigs, coal and burlap",
+   "living plant or animal presence",
+   "industrial vs organic contrast",
+   "minimal intervention",
+   "unstable ephemeral arrangement"
+  ],
+  "refs": [
+   "Giuseppe Penone, The Tree of 12 Metres (1982)",
+   "Jannis Kounellis, Untitled (12 Horses) (1969)",
+   "Mario Merz, Giap's Igloo (1968)"
+  ],
+  "prompt": "arte povera installation, raw natural material, twigs coal burlap, living plant, industrial organic contrast, minimal intervention, unstable arrangement",
+  "img_q": "Kounellis Arte Povera",
+  "wiki": "Arte Povera",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "italian",
+   "material"
+  ]
+ },
+ {
+  "id": "a1_socialist_realism",
+  "en": "Socialist Realism",
+  "zh": "社会主义现实主义",
+  "aliases": [
+   "Sotsialisticheskiy realizm",
+   "Zhdanovism"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "State-mandated Soviet art",
+  "era": "c.1932-1989",
+  "origin": "Soviet Union, Eastern Bloc, China",
+  "def_zh": "苏联及社会主义阵营的官方艺术方法，以明亮乐观的写实描绘工人、农民、领袖与建设场景，服务国家意识形态宣传。",
+  "def_en": "Official artistic method of the Soviet Union and socialist bloc, depicting workers, peasants, leaders and construction in bright optimistic realism to serve state ideology.",
+  "cues": [
+   "heroic upward gaze",
+   "sunlit optimistic palette",
+   "leader and worker grouping",
+   "construction and tractor motif",
+   "smooth academic finish",
+   "red banner and wheat"
+  ],
+  "refs": [
+   "Alexander Gerasimov, Lenin on the Tribune (1930)",
+   "Vera Mukhina, Worker and Kolkhoz Woman (1937)",
+   "Dong Xiwen, The Founding Ceremony of the Nation (1953)"
+  ],
+  "prompt": "socialist realism painting, heroic upward gaze, sunlit optimistic palette, leader worker grouping, tractor construction, smooth academic finish, red banner wheat",
+  "img_q": "Vera Mukhina Worker and Kolkhoz Woman",
+  "wiki": "Socialist realism",
+  "related": [],
+  "tags": [
+   "modern",
+   "soviet",
+   "propaganda"
+  ]
+ },
+ {
+  "id": "a1_vienna_actionism",
+  "en": "Viennese Actionism",
+  "zh": "维也纳行动主义",
+  "aliases": [
+   "Wiener Aktionismus"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Austrian body art",
+  "era": "c.1960-1971",
+  "origin": "Vienna",
+  "def_zh": "奥地利极端行为艺术团体，以血、动物尸体、颜料与身体仪式冲撞战后社会的压抑，常被警察干预。",
+  "def_en": "Austrian extreme performance group confronting postwar repression with blood, animal carcasses, paint and bodily ritual, frequently interrupted by police.",
+  "cues": [
+   "ritual body painting",
+   "blood and animal material",
+   "nude body in confined space",
+   "documentary colour photograph",
+   "Catholic imagery quotation",
+   "deliberate abjection"
+  ],
+  "refs": [
+   "Hermann Nitsch, Orgies Mysteries Theatre (1962)",
+   "Günter Brus, Vienna Walk (1965)",
+   "Otto Muehl, Material Action (1964)"
+  ],
+  "prompt": "viennese actionism, ritual body painting, blood animal material, nude body confined space, documentary colour photo, catholic imagery, abjection",
+  "img_q": "Viennese Actionism performance",
+  "wiki": "Viennese Actionism",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "austrian",
+   "body"
+  ]
+ },
+ {
+  "id": "a1_sots_art",
+  "en": "Sots Art",
+  "zh": "索茨艺术",
+  "aliases": [
+   "Sots-Art",
+   "Soviet Pop"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Soviet unofficial satire",
+  "era": "c.1972-1990",
+  "origin": "Moscow, Soviet Union",
+  "def_zh": "苏联非官方艺术运动，把社会主义现实主义宣传图像与波普、广告语言并置，用反讽拆解意识形态的视觉权威。",
+  "def_en": "Soviet unofficial art movement juxtaposing Socialist Realist propaganda with Pop and advertising language, using irony to dismantle ideological visual authority.",
+  "cues": [
+   "propaganda poster quotation",
+   "red banner and slogan",
+   "pop art flat colour",
+   "ironic double portrait",
+   "double-headed eagle or hammer sickle",
+   "stencil lettering"
+  ],
+  "refs": [
+   "Vitaly Komar and Alexander Melamid, Yalta Conference (1972)",
+   "Erik Bulatov, The Horizon (1971)",
+   "Grisha Bruskin, Fundamental Lexicon (1986)"
+  ],
+  "prompt": "sots art, propaganda poster quotation, red banner slogan, pop art flat colour, ironic double portrait, hammer sickle, stencil lettering, soviet satire",
+  "img_q": "Komar Melamid Yalta Conference",
+  "wiki": "Sots Art",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "russian",
+   "irony"
+  ]
+ },
+ {
+  "id": "a1_moscow_conceptualism",
+  "en": "Moscow Conceptualism",
+  "zh": "莫斯科概念主义",
+  "aliases": [
+   "Moscow Conceptual Circle"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Soviet text-based art",
+  "era": "c.1970-1990",
+  "origin": "Moscow",
+  "def_zh": "苏联晚期地下艺术，以文本、表格、档案和日常物件构成冷静的观念作品，分析语言与体制如何制造意义。",
+  "def_en": "Late Soviet underground art constructing cool Conceptual works from text, forms, archives and everyday objects to analyse how language and institutions produce meaning.",
+  "cues": [
+   "typed document and form",
+   "rubber stamp and archive box",
+   "vernacular Soviet object",
+   "deadpan black-and-white photo",
+   "text panel on wall",
+   "bureaucratic grey"
+  ],
+  "refs": [
+   "Ilya Kabakov, Ten Characters (1988)",
+   "Andrei Monastyrski, Collective Actions (1976)",
+   "Komar and Melamid, Post-Art (1973)"
+  ],
+  "prompt": "moscow conceptualism, typed document form, rubber stamp archive, soviet vernacular object, deadpan black white photo, text panel, bureaucratic grey",
+  "img_q": "Ilya Kabakov installation",
+  "wiki": "Moscow Conceptualists",
+  "related": [],
+  "tags": [
+   "contemporary",
+   "russian",
+   "text"
+  ]
+ },
+ {
+  "id": "a1_bengal_school",
+  "en": "Bengal School of Art",
+  "zh": "孟加拉画派",
+  "aliases": [
+   "Bengal School",
+   "Indian nationalist painting"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Indian anti-colonial modernism",
+  "era": "c.1905-1940",
+  "origin": "Calcutta, Santiniketan",
+  "def_zh": "印度民族主义艺术运动，反对英国学院写实，转向莫卧儿细密画、阿旃陀壁画与日本水彩，以淡染柔线和诗意题材构建本土现代性。",
+  "def_en": "Indian nationalist movement rejecting British academic realism for Mughal miniature, Ajanta mural and Japanese watercolour, building an indigenous modernity from wash, soft line and poetic subject.",
+  "cues": [
+   "soft wash tonal shading",
+   "delicate sinuous line",
+   "Mughal and Ajanta reference",
+   "muted sepia and pale green",
+   "mythological or rural subject",
+   "misty atmospheric veil"
+  ],
+  "refs": [
+   "Abanindranath Tagore, Bharat Mata (1905)",
+   "Nandalal Bose, Sati (1907)",
+   "Rabindranath Tagore, Portrait (1930)"
+  ],
+  "prompt": "bengal school painting, soft wash tonal shading, delicate sinuous line, mughal ajanta reference, muted sepia pale green, mythic rural subject, misty veil",
+  "img_q": "Abanindranath Tagore Bharat Mata",
+  "wiki": "Bengal School of Art",
+  "related": [],
+  "tags": [
+   "modern",
+   "indian",
+   "nationalism"
+  ]
+ },
+ {
+  "id": "a1_anthropophagia",
+  "en": "Anthropophagia",
+  "zh": "食人主义",
+  "aliases": [
+   "Antropofagia",
+   "Brazilian Anthropophagy"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Modern and contemporary",
+  "sub": "Brazilian cultural cannibalism",
+  "era": "c.1928-1930",
+  "origin": "Brazil (São Paulo)",
+  "def_zh": "巴西现代主义团体提出的文化策略，主张「吞食」欧洲与土著传统并转化为本土新形式，视觉上混合热带色彩、原始母题与先锋构图。",
+  "def_en": "Cultural strategy of Brazilian modernists proposing to 'cannibalise' European and indigenous traditions into something native, visually mixing tropical colour, primal motif and avant-garde composition.",
+  "cues": [
+   "tropical green and ochre",
+   "indigenous body motif",
+   "cubist-folk hybrid form",
+   "exuberant saturated colour",
+   "anthropomorphic landscape",
+   "anti-colonial irony"
+  ],
+  "refs": [
+   "Tarsila do Amaral, Abaporu (1928)",
+   "Tarsila do Amaral, Anthropophagy (1929)",
+   "Oswald de Andrade, Manifesto Antropófago (1928)"
+  ],
+  "prompt": "brazilian anthropophagy art, tropical green ochre, indigenous body motif, cubist folk hybrid, saturated colour, anthropomorphic landscape, anti colonial irony",
+  "img_q": "Tarsila do Amaral Abaporu",
+  "wiki": "Manifesto Antropófago",
+  "related": [],
+  "tags": [
+   "modern",
+   "brazilian",
+   "hybrid"
+  ]
+ }
+]

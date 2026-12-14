@@ -1,0 +1,1174 @@
+{
+  "generated_at": "2026-12-14T08:17:23.097Z",
+  "raw_files": [
+    "A1.part1.json",
+    "A1.part2.json",
+    "A1.part3.json",
+    "A10.part1.json",
+    "A10.part2.json",
+    "A10.part3.json",
+    "A11.part1.json",
+    "A11.part2.json",
+    "A11.part3.json",
+    "A12.part1.json",
+    "A12.part2.json",
+    "A12.part3.json",
+    "A13.part1.json",
+    "A13.part2.json",
+    "A13.part3.json",
+    "A14.part1.json",
+    "A14.part2.json",
+    "A2.part1.json",
+    "A2.part2.json",
+    "A2.part3.json",
+    "A2b.part1.json",
+    "A2b.part2.json",
+    "A2c.part1.json",
+    "A3.part1.json",
+    "A3.part2.json",
+    "A3.part3.json",
+    "A4.part1.json",
+    "A4.part2.json",
+    "A4.part3.json",
+    "A5.part1.json",
+    "A5.part2.json",
+    "A5.part3.json",
+    "A6.part1.json",
+    "A6.part2.json",
+    "A6.part3.json",
+    "A7.part1.json",
+    "A7.part2.json",
+    "A7.part3.json",
+    "A8.part1.json",
+    "A8.part2.json",
+    "A8.part3.json",
+    "A9.part1.json",
+    "A9.part2.json",
+    "A9.part3.json"
+  ],
+  "raw_entries": 2076,
+  "invalid_count": 0,
+  "invalid": [],
+  "duplicates_merged": 221,
+  "duplicates": [
+    {
+      "en": "Plateresque",
+      "kept_id": "a1_plateresque",
+      "merged_from": "A11.part1.json"
+    },
+    {
+      "en": "Manueline",
+      "kept_id": "a1_manueline",
+      "merged_from": "A11.part1.json"
+    },
+    {
+      "en": "Rococo",
+      "kept_id": "a1_rococo",
+      "merged_from": "A11.part1.json"
+    },
+    {
+      "en": "Vienna Secession",
+      "kept_id": "a1_vienna_secession",
+      "merged_from": "A11.part2.json"
+    },
+    {
+      "en": "Bauhaus",
+      "kept_id": "a1_bauhaus",
+      "merged_from": "A11.part2.json"
+    },
+    {
+      "en": "Cottagecore",
+      "kept_id": "a10_cottagecore",
+      "merged_from": "A11.part3.json"
+    },
+    {
+      "en": "Dark Academia",
+      "kept_id": "a10_dark_academia",
+      "merged_from": "A11.part3.json"
+    },
+    {
+      "en": "Liminal Space",
+      "kept_id": "a10_liminal_space",
+      "merged_from": "A11.part3.json"
+    },
+    {
+      "en": "Stained glass",
+      "kept_id": "a12_stained_glass",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Frutiger Aero",
+      "kept_id": "a10_frutiger_aero",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Vaporwave",
+      "kept_id": "a10_vaporwave",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Steampunk",
+      "kept_id": "a10_steampunk",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Solarpunk",
+      "kept_id": "a10_solarpunk",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Afrofuturism",
+      "kept_id": "a10_afrofuturism",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Surrealism",
+      "kept_id": "a1_surrealism",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Dreamcore",
+      "kept_id": "a10_dreamcore",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Weirdcore",
+      "kept_id": "a10_weirdcore",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Liminal space",
+      "kept_id": "a10_liminal_space",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Cottagecore",
+      "kept_id": "a10_cottagecore",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Dark academia",
+      "kept_id": "a10_dark_academia",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Minimalism",
+      "kept_id": "a1_minimalism",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Mid-century modern",
+      "kept_id": "a11_mid_century_modern",
+      "merged_from": "A13.part3.json"
+    },
+    {
+      "en": "Harlem Renaissance",
+      "kept_id": "a1_harlem_renaissance",
+      "merged_from": "A14.part2.json"
+    },
+    {
+      "en": "Bandhani",
+      "kept_id": "a12_bandhani",
+      "merged_from": "A14.part2.json"
+    },
+    {
+      "en": "Jianzhi",
+      "kept_id": "a12_jianzhi",
+      "merged_from": "A2.part1.json"
+    },
+    {
+      "en": "Lustreware",
+      "kept_id": "a12_lustreware",
+      "merged_from": "A2.part2.json"
+    },
+    {
+      "en": "Suzani",
+      "kept_id": "a12_suzani",
+      "merged_from": "A2.part2.json"
+    },
+    {
+      "en": "Ikat",
+      "kept_id": "a12_ikat",
+      "merged_from": "A2.part2.json"
+    },
+    {
+      "en": "Coptic Art",
+      "kept_id": "a1_coptic_art",
+      "merged_from": "A2.part2.json"
+    },
+    {
+      "en": "Ndebele Beadwork",
+      "kept_id": "a12_ndebele_beadwork",
+      "merged_from": "A2.part2.json"
+    },
+    {
+      "en": "Bogolanfini",
+      "kept_id": "a12_bogolanfini",
+      "merged_from": "A2.part2.json"
+    },
+    {
+      "en": "Ex-Voto",
+      "kept_id": "a12_ex_voto",
+      "merged_from": "A2.part2.json"
+    },
+    {
+      "en": "Mola",
+      "kept_id": "a12_mola",
+      "merged_from": "A2.part3.json"
+    },
+    {
+      "en": "Otomi Embroidery",
+      "kept_id": "a12_otomi_embroidery",
+      "merged_from": "A2.part3.json"
+    },
+    {
+      "en": "Mexican Muralism",
+      "kept_id": "a1_mexican_muralism",
+      "merged_from": "A2.part3.json"
+    },
+    {
+      "en": "Santos Carving",
+      "kept_id": "a12_santos_carving",
+      "merged_from": "A2.part3.json"
+    },
+    {
+      "en": "Scrimshaw",
+      "kept_id": "a12_scrimshaw",
+      "merged_from": "A2.part3.json"
+    },
+    {
+      "en": "Tramp Art",
+      "kept_id": "a12_tramp_art",
+      "merged_from": "A2.part3.json"
+    },
+    {
+      "en": "Pysanky",
+      "kept_id": "a12_pysanky",
+      "merged_from": "A2.part3.json"
+    },
+    {
+      "en": "Wycinanki",
+      "kept_id": "a12_wycinanki",
+      "merged_from": "A2.part3.json"
+    },
+    {
+      "en": "Navajo Sand Painting",
+      "kept_id": "a2_navajo_sand_painting",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Pueblo Pottery",
+      "kept_id": "a2_pueblo_pottery",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Haida Formline",
+      "kept_id": "a2_haida_formline",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Maya Codex",
+      "kept_id": "a2_maya_codex",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Aztec Codex",
+      "kept_id": "a2_aztec_codex",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Nazca Pottery",
+      "kept_id": "a2_nazca_pottery",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Otomí Embroidery",
+      "kept_id": "a12_otomi_embroidery",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Tigua Painting",
+      "kept_id": "a2_tigua_painting",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Mexican Retablo",
+      "kept_id": "a2_mexican_retablo",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Peruvian Retablo",
+      "kept_id": "a2_peruvian_retablo",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Brazilian Cordel Woodcut",
+      "kept_id": "a2_brazilian_cordel",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Day of the Dead Altar",
+      "kept_id": "a12_day_of_the_dead_altar",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Alebrije",
+      "kept_id": "a12_alebrije",
+      "merged_from": "A2b.part1.json"
+    },
+    {
+      "en": "Aboriginal Dot Painting",
+      "kept_id": "a2_aboriginal_dot_painting",
+      "merged_from": "A2b.part2.json"
+    },
+    {
+      "en": "Papunya Tula",
+      "kept_id": "a2_papunya_tula",
+      "merged_from": "A2b.part2.json"
+    },
+    {
+      "en": "Tā Moko",
+      "kept_id": "a2_maori_tamoko",
+      "merged_from": "A2b.part2.json"
+    },
+    {
+      "en": "Asmat Art",
+      "kept_id": "a2_asmat_art",
+      "merged_from": "A2b.part2.json"
+    },
+    {
+      "en": "Hawaiian Quilt",
+      "kept_id": "a2_hawaiian_quilt",
+      "merged_from": "A2b.part2.json"
+    },
+    {
+      "en": "Pysanky",
+      "kept_id": "a12_pysanky",
+      "merged_from": "A2b.part2.json"
+    },
+    {
+      "en": "Tramp Art",
+      "kept_id": "a12_tramp_art",
+      "merged_from": "A2b.part2.json"
+    },
+    {
+      "en": "Wayang Kulit",
+      "kept_id": "a12_wayang_kulit",
+      "merged_from": "A2c.part1.json"
+    },
+    {
+      "en": "Kodachrome",
+      "kept_id": "a13_kodachrome",
+      "merged_from": "A3.part1.json"
+    },
+    {
+      "en": "Polaroid",
+      "kept_id": "a13_polaroid",
+      "merged_from": "A3.part1.json"
+    },
+    {
+      "en": "New Objectivity",
+      "kept_id": "a1_new_objectivity",
+      "merged_from": "A3.part1.json"
+    },
+    {
+      "en": "Düsseldorf School",
+      "kept_id": "a1_dusseldorf_school",
+      "merged_from": "A3.part1.json"
+    },
+    {
+      "en": "Astrophotography",
+      "kept_id": "a13_astrophotography",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Boudoir Photography",
+      "kept_id": "a10_boudoir_photography",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Stock Photography",
+      "kept_id": "a10_stock_photography",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Rembrandt Lighting",
+      "kept_id": "a13_rembrandt_lighting",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Loop Lighting",
+      "kept_id": "a13_loop_lighting",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Split Lighting",
+      "kept_id": "a13_split_lighting",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Butterfly Lighting",
+      "kept_id": "a13_butterfly_lighting",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Broad Lighting",
+      "kept_id": "a13_broad_lighting",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Short Lighting",
+      "kept_id": "a13_short_lighting",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Clamshell Lighting",
+      "kept_id": "a13_clamshell_lighting",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "High-key Lighting",
+      "kept_id": "a13_high_key",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Low-key Lighting",
+      "kept_id": "a13_low_key",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Long Exposure",
+      "kept_id": "a13_long_exposure",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Double Exposure",
+      "kept_id": "a13_double_exposure",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Light Painting",
+      "kept_id": "a13_light_painting",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Tilt-shift",
+      "kept_id": "a13_tilt_shift",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Infrared Photography",
+      "kept_id": "a13_infrared_photography",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Ultraviolet Photography",
+      "kept_id": "a13_ultraviolet_photography",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Cross-processing",
+      "kept_id": "a13_cross_processing",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Bleach Bypass",
+      "kept_id": "a13_bleach_bypass",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Toy Camera",
+      "kept_id": "a13_toy_camera",
+      "merged_from": "A3.part2.json"
+    },
+    {
+      "en": "Fisheye",
+      "kept_id": "a13_fisheye",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Anamorphic",
+      "kept_id": "a13_anamorphic",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Bokeh",
+      "kept_id": "a13_bokeh",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Film Grain",
+      "kept_id": "a13_film_grain",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Halation",
+      "kept_id": "a13_halation",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Split Toning",
+      "kept_id": "a13_split_tone",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Dashcam",
+      "kept_id": "a13_dashcam",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Webcam",
+      "kept_id": "a13_webcam",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Night Vision",
+      "kept_id": "a13_night_vision",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Thermal Imaging",
+      "kept_id": "a13_thermal_imaging",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Satellite Imagery",
+      "kept_id": "a13_satellite_imagery",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Cottagecore",
+      "kept_id": "a10_cottagecore",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Quiet Luxury",
+      "kept_id": "a10_quiet_luxury",
+      "merged_from": "A3.part3.json"
+    },
+    {
+      "en": "Film Noir",
+      "kept_id": "a13_film_noir",
+      "merged_from": "A4.part1.json"
+    },
+    {
+      "en": "Chiaroscuro",
+      "kept_id": "a13_chiaroscuro",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Low-Key Lighting",
+      "kept_id": "a13_low_key",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "High-Key Lighting",
+      "kept_id": "a13_high_key",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Teal and Orange",
+      "kept_id": "a13_teal_and_orange",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Bleach Bypass",
+      "kept_id": "a13_bleach_bypass",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Golden Hour",
+      "kept_id": "a13_golden_hour",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Deep Focus",
+      "kept_id": "a13_deep_focus",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Dutch Angle",
+      "kept_id": "a13_dutch_angle",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Rembrandt Lighting",
+      "kept_id": "a13_rembrandt_lighting",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Lens Flare",
+      "kept_id": "a13_lens_flare",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Film Grain",
+      "kept_id": "a13_film_grain",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Symmetrical Composition",
+      "kept_id": "a13_symmetrical_composition",
+      "merged_from": "A4.part2.json"
+    },
+    {
+      "en": "Super 8",
+      "kept_id": "a13_super_8",
+      "merged_from": "A4.part3.json"
+    },
+    {
+      "en": "35mm Film",
+      "kept_id": "a13_35mm_film",
+      "merged_from": "A4.part3.json"
+    },
+    {
+      "en": "16mm Film",
+      "kept_id": "a13_16mm_film",
+      "merged_from": "A4.part3.json"
+    },
+    {
+      "en": "70mm Film",
+      "kept_id": "a13_70mm_film",
+      "merged_from": "A4.part3.json"
+    },
+    {
+      "en": "IMAX",
+      "kept_id": "a13_imax",
+      "merged_from": "A4.part3.json"
+    },
+    {
+      "en": "Matte Painting",
+      "kept_id": "a13_matte_painting",
+      "merged_from": "A4.part3.json"
+    },
+    {
+      "en": "Forced Perspective",
+      "kept_id": "a13_forced_perspective",
+      "merged_from": "A4.part3.json"
+    },
+    {
+      "en": "Cinemagraph",
+      "kept_id": "a3_cinemagraph",
+      "merged_from": "A4.part3.json"
+    },
+    {
+      "en": "Chinese New Year Print",
+      "kept_id": "a2_chinese_new_year_print",
+      "merged_from": "A5.part1.json"
+    },
+    {
+      "en": "Shin-hanga",
+      "kept_id": "a2_shin_hanga",
+      "merged_from": "A5.part1.json"
+    },
+    {
+      "en": "Sōsaku-hanga",
+      "kept_id": "a2_sosaku_hanga",
+      "merged_from": "A5.part1.json"
+    },
+    {
+      "en": "Engraving",
+      "kept_id": "a12_engraving",
+      "merged_from": "A5.part1.json"
+    },
+    {
+      "en": "Duotone",
+      "kept_id": "a13_duotone",
+      "merged_from": "A5.part1.json"
+    },
+    {
+      "en": "Gouache",
+      "kept_id": "a13_gouache",
+      "merged_from": "A5.part1.json"
+    },
+    {
+      "en": "Watercolour",
+      "kept_id": "a13_watercolour",
+      "merged_from": "A5.part1.json"
+    },
+    {
+      "en": "Coloured Pencil",
+      "kept_id": "a13_coloured_pencil",
+      "merged_from": "A5.part1.json"
+    },
+    {
+      "en": "Matte Painting",
+      "kept_id": "a13_matte_painting",
+      "merged_from": "A5.part1.json"
+    },
+    {
+      "en": "Persian Miniature",
+      "kept_id": "a2_persian_miniature",
+      "merged_from": "A5.part2.json"
+    },
+    {
+      "en": "Mughal Miniature",
+      "kept_id": "a2_mughal_miniature",
+      "merged_from": "A5.part2.json"
+    },
+    {
+      "en": "Tibetan Thangka",
+      "kept_id": "a2_tibetan_thangka",
+      "merged_from": "A5.part2.json"
+    },
+    {
+      "en": "Russian Icon Painting",
+      "kept_id": "a1_russian_icons",
+      "merged_from": "A5.part2.json"
+    },
+    {
+      "en": "Gongbi",
+      "kept_id": "a2_gongbi",
+      "merged_from": "A5.part2.json"
+    },
+    {
+      "en": "Kalighat Painting",
+      "kept_id": "a2_kalighat",
+      "merged_from": "A5.part2.json"
+    },
+    {
+      "en": "Batik",
+      "kept_id": "a12_batik",
+      "merged_from": "A5.part2.json"
+    },
+    {
+      "en": "Collage",
+      "kept_id": "a13_collage",
+      "merged_from": "A5.part2.json"
+    },
+    {
+      "en": "Cyanotype",
+      "kept_id": "a3_cyanotype",
+      "merged_from": "A5.part2.json"
+    },
+    {
+      "en": "Vietnamese Propaganda Poster",
+      "kept_id": "a2c_vietnamese_propaganda_poster",
+      "merged_from": "A5.part3.json"
+    },
+    {
+      "en": "Irezumi",
+      "kept_id": "a2_irezumi",
+      "merged_from": "A5.part3.json"
+    },
+    {
+      "en": "Sign Painting",
+      "kept_id": "a12_sign_painting",
+      "merged_from": "A5.part3.json"
+    },
+    {
+      "en": "Motion Capture",
+      "kept_id": "a4_motion_capture",
+      "merged_from": "A6.part1.json"
+    },
+    {
+      "en": "Machinima",
+      "kept_id": "a4_machinima",
+      "merged_from": "A6.part1.json"
+    },
+    {
+      "en": "Moe",
+      "kept_id": "a5_moe",
+      "merged_from": "A6.part2.json"
+    },
+    {
+      "en": "Chibi",
+      "kept_id": "a5_chibi",
+      "merged_from": "A6.part2.json"
+    },
+    {
+      "en": "Datamosh",
+      "kept_id": "a4_datamosh",
+      "merged_from": "A6.part3.json"
+    },
+    {
+      "en": "Projection Mapping",
+      "kept_id": "a4_projection_mapping",
+      "merged_from": "A6.part3.json"
+    },
+    {
+      "en": "Title Sequence",
+      "kept_id": "a4_title_sequence",
+      "merged_from": "A6.part3.json"
+    },
+    {
+      "en": "Flicker Film",
+      "kept_id": "a4_flicker_film",
+      "merged_from": "A6.part3.json"
+    },
+    {
+      "en": "Pixel art",
+      "kept_id": "a13_pixel_art",
+      "merged_from": "A7.part1.json"
+    },
+    {
+      "en": "Voxel art",
+      "kept_id": "a13_voxel_art",
+      "merged_from": "A7.part1.json"
+    },
+    {
+      "en": "Cel shading",
+      "kept_id": "a13_cel_shading",
+      "merged_from": "A7.part1.json"
+    },
+    {
+      "en": "Toon shading",
+      "kept_id": "a13_toon_shading",
+      "merged_from": "A7.part1.json"
+    },
+    {
+      "en": "Split-screen",
+      "kept_id": "a4_split_screen",
+      "merged_from": "A7.part1.json"
+    },
+    {
+      "en": "Cassette futurism",
+      "kept_id": "a10_cassette_futurism",
+      "merged_from": "A7.part3.json"
+    },
+    {
+      "en": "Afrofuturism",
+      "kept_id": "a10_afrofuturism",
+      "merged_from": "A7.part3.json"
+    },
+    {
+      "en": "Folk horror",
+      "kept_id": "a4_folk_horror",
+      "merged_from": "A7.part3.json"
+    },
+    {
+      "en": "Neon noir",
+      "kept_id": "a4_neon_noir",
+      "merged_from": "A7.part3.json"
+    },
+    {
+      "en": "Film grain",
+      "kept_id": "a13_film_grain",
+      "merged_from": "A7.part3.json"
+    },
+    {
+      "en": "Vienna Secession",
+      "kept_id": "a1_vienna_secession",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Deutscher Werkbund",
+      "kept_id": "a11_deutscher_werkbund",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Constructivism",
+      "kept_id": "a1_constructivism",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "De Stijl",
+      "kept_id": "a1_de_stijl",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Bauhaus",
+      "kept_id": "a1_bauhaus",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Art Deco",
+      "kept_id": "a11_art_deco",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Streamline Moderne",
+      "kept_id": "a11_streamline_moderne",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Mid-Century Modern",
+      "kept_id": "a11_mid_century_modern",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Polish Poster School",
+      "kept_id": "a5_polish_poster_school",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Cuban Poster",
+      "kept_id": "a5_cuban_poster",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Punk",
+      "kept_id": "a10_punk",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Y2K Aesthetic",
+      "kept_id": "a10_y2k_aesthetic",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Frutiger Aero",
+      "kept_id": "a10_frutiger_aero",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Flat Design",
+      "kept_id": "a13_flat_design",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Maximalism",
+      "kept_id": "a13_maximalism",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Minimalism",
+      "kept_id": "a1_minimalism",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Corporate Memphis",
+      "kept_id": "a13_corporate_memphis",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Blackletter",
+      "kept_id": "a12_blackletter",
+      "merged_from": "A8.part1.json"
+    },
+    {
+      "en": "Arabic Calligraphy",
+      "kept_id": "a2_arabic_calligraphy",
+      "merged_from": "A8.part2.json"
+    },
+    {
+      "en": "Kinetic Typography",
+      "kept_id": "a6_kinetic_typography",
+      "merged_from": "A8.part2.json"
+    },
+    {
+      "en": "Swiss Poster",
+      "kept_id": "a5_swiss_poster",
+      "merged_from": "A8.part2.json"
+    },
+    {
+      "en": "Psychedelic Concert Poster",
+      "kept_id": "a5_psychedelic_concert_poster",
+      "merged_from": "A8.part2.json"
+    },
+    {
+      "en": "WPA Poster",
+      "kept_id": "a5_wpa_poster",
+      "merged_from": "A8.part2.json"
+    },
+    {
+      "en": "Travel Poster",
+      "kept_id": "a5_travel_poster",
+      "merged_from": "A8.part2.json"
+    },
+    {
+      "en": "Film Poster",
+      "kept_id": "a5_film_poster",
+      "merged_from": "A8.part2.json"
+    },
+    {
+      "en": "Exploitation Poster",
+      "kept_id": "a5_exploitation_poster",
+      "merged_from": "A8.part2.json"
+    },
+    {
+      "en": "Screenprint",
+      "kept_id": "a5_screenprint",
+      "merged_from": "A8.part2.json"
+    },
+    {
+      "en": "Letterpress",
+      "kept_id": "a5_letterpress",
+      "merged_from": "A8.part2.json"
+    },
+    {
+      "en": "Infographic",
+      "kept_id": "a5_infographic",
+      "merged_from": "A8.part3.json"
+    },
+    {
+      "en": "Flat UI",
+      "kept_id": "game_flat_ui",
+      "merged_from": "A8.part3.json"
+    },
+    {
+      "en": "VR UI",
+      "kept_id": "game_vr_ui",
+      "merged_from": "A8.part3.json"
+    },
+    {
+      "en": "Vector art",
+      "kept_id": "a13_vector_art",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Pixel art",
+      "kept_id": "a13_pixel_art",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Datamosh",
+      "kept_id": "a4_datamosh",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Webcore",
+      "kept_id": "a10_webcore",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Vaporwave",
+      "kept_id": "a10_vaporwave",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Frutiger Aero",
+      "kept_id": "a10_frutiger_aero",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Y2K aesthetic",
+      "kept_id": "a10_y2k_aesthetic",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Cyberpunk",
+      "kept_id": "a13_cyberpunk",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Synthwave",
+      "kept_id": "a10_synthwave",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Corporate Memphis",
+      "kept_id": "a13_corporate_memphis",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Flat design",
+      "kept_id": "a13_flat_design",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Material Design",
+      "kept_id": "a8_material_design",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Skeuomorphism",
+      "kept_id": "a8_skeuomorphism",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Afrofuturism",
+      "kept_id": "a10_afrofuturism",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Voxel art",
+      "kept_id": "a13_voxel_art",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Hand-painted textures",
+      "kept_id": "game_hand_painted_textures",
+      "merged_from": "A9.part1.json"
+    },
+    {
+      "en": "Cel shading",
+      "kept_id": "a13_cel_shading",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "Miniature effect",
+      "kept_id": "a4_miniature_effect",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "Green screen",
+      "kept_id": "a4_green_screen",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "Motion capture",
+      "kept_id": "a4_motion_capture",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "Performance capture",
+      "kept_id": "a6_performance_capture",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "Matte painting",
+      "kept_id": "a13_matte_painting",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "Virtual production",
+      "kept_id": "a4_virtual_production",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "LED volume",
+      "kept_id": "a4_led_volume",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "Bullet time",
+      "kept_id": "a4_bullet_time",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "Ray tracing",
+      "kept_id": "game_ray_tracing",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "Path tracing",
+      "kept_id": "game_path_tracing",
+      "merged_from": "A9.part2.json"
+    },
+    {
+      "en": "Motion blur",
+      "kept_id": "a13_motion_blur",
+      "merged_from": "A9.part3.json"
+    },
+    {
+      "en": "Projection mapping",
+      "kept_id": "a4_projection_mapping",
+      "merged_from": "A9.part3.json"
+    },
+    {
+      "en": "Photogrammetry",
+      "kept_id": "a3_photogrammetry",
+      "merged_from": "A9.part3.json"
+    },
+    {
+      "en": "Kinetic art",
+      "kept_id": "a1_kinetic_art",
+      "merged_from": "A9.part3.json"
+    }
+  ],
+  "unique_entries": 1855,
+  "per_domain": {
+    "image": 587,
+    "video": 146,
+    "animation": 126,
+    "game": 153,
+    "design": 109,
+    "architecture": 129,
+    "craft": 148,
+    "digital": 110,
+    "aesthetic": 161,
+    "lexicon": 186
+  },
+  "low_quality": []
+}

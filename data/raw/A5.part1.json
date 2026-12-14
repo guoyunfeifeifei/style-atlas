@@ -1,0 +1,2285 @@
+[
+  {
+    "id": "a5_woodcut",
+    "en": "Woodcut",
+    "zh": "木刻版画",
+    "aliases": [
+      "Xylography",
+      "Block print"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Relief printing",
+    "era": "c.1400-present (Europe); 8th century (China)",
+    "origin": "China / Europe",
+    "def_zh": "最古老的版画技法之一，在木板上刻去空白处、保留凸起的线条上墨印刷；中国唐代已用于佛经插图，欧洲15世纪用于书籍与单页版画。",
+    "def_en": "The oldest relief printmaking technique: carve away non-image areas on a wood plank, ink the raised lines and press to paper; used for Buddhist sutra frontispieces in Tang China and for blockbooks and single-sheet prints in 15th-century Europe.",
+    "cues": [
+      "bold black contour lines",
+      "knife-cut angular gouge marks",
+      "visible woodgrain texture",
+      "flat unmodulated ink",
+      "white-line highlights",
+      "high contrast"
+    ],
+    "refs": [
+      "Albrecht Dürer - Four Horsemen of the Apocalypse (1498)",
+      "Katsushika Hokusai - The Great Wave off Kanagawa (1831)",
+      "Käthe Kollwitz - Memorial Sheet for Karl Liebknecht (1919)"
+    ],
+    "prompt": "woodcut print, bold black contour lines, angular knife cuts, woodgrain texture, flat black ink, high contrast relief print",
+    "img_q": "woodcut print Durer Apocalypse",
+    "wiki": "Woodcut",
+    "related": [
+      "wood_engraving",
+      "ukiyo_e_woodblock",
+      "linocut"
+    ],
+    "tags": [
+      "printmaking",
+      "relief",
+      "15th-century"
+    ]
+  },
+  {
+    "id": "a5_chinese_woodblock_print",
+    "en": "Chinese Woodblock Print",
+    "zh": "中国木版画",
+    "aliases": [
+      "Muban hua",
+      "Xylographic print"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Printmaking",
+    "sub": "East Asian relief",
+    "era": "c.700-present",
+    "origin": "China",
+    "def_zh": "以梨木或枣木雕版、水墨或套色印刷的中国版画传统，唐代用于佛经扉画，明清发展为民间年画与文人画谱。",
+    "def_en": "Chinese relief-print tradition using pear or jujube woodblocks with water-based ink, from Tang-dynasty sutra frontispieces to Ming-Qing popular New Year prints and painting manuals.",
+    "cues": [
+      "water-soluble ink bleed",
+      "fine even line weight",
+      "red and mineral pigment overlays",
+      "paper fibre visible",
+      "decorative border frames"
+    ],
+    "refs": [
+      "Diamond Sutra frontispiece (868)",
+      "Shizhuzhai Shuhuapu painting manual (1619)",
+      "Yangliuqing New Year print (19th century)"
+    ],
+    "prompt": "chinese woodblock print, water-based ink, fine even lines, red mineral pigment, paper fibre, decorative border, traditional relief print",
+    "img_q": "Chinese woodblock print New Year",
+    "wiki": "Chinese woodblock printing",
+    "related": [
+      "woodcut",
+      "ukiyo_e_woodblock",
+      "chinese_new_year_print"
+    ],
+    "tags": [
+      "printmaking",
+      "china",
+      "relief"
+    ]
+  },
+  {
+    "id": "a5_chinese_new_year_print",
+    "en": "Chinese New Year Print",
+    "zh": "年画",
+    "aliases": [
+      "Nianhua",
+      "Door god print"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Printmaking",
+    "sub": "Folk relief print",
+    "era": "c.960-present",
+    "origin": "China",
+    "def_zh": "中国民间木版套色年画，明清以杨柳青、桃花坞、潍坊为代表，用于春节张贴门神、灶王与吉祥故事，色彩浓艳、构图饱满。",
+    "def_en": "Chinese folk polychrome woodblock New Year prints (nianhua) from Yangliuqing, Taohuawu and Weifang workshops, pasted at Spring Festival for door gods, kitchen gods and auspicious narratives, with saturated colour and filled composition.",
+    "cues": [
+      "saturated vermilion and emerald",
+      "symmetrical door-god composition",
+      "thick black keyline",
+      "auspicious symbols",
+      "all-over decorative filling"
+    ],
+    "refs": [
+      "Yangliuqing door god print (Qing dynasty)",
+      "Taohuawu 'Mouse Wedding' print (19th century)",
+      "Weifang New Year print (late Qing)"
+    ],
+    "prompt": "chinese new year woodblock print, vermilion and emerald, symmetrical door gods, thick black keyline, auspicious symbols, folk art",
+    "img_q": "Chinese New Year woodblock print door god",
+    "wiki": "Chinese New Year painting",
+    "related": [
+      "chinese_woodblock_print",
+      "woodcut"
+    ],
+    "tags": [
+      "printmaking",
+      "china",
+      "folk"
+    ]
+  },
+  {
+    "id": "a5_ukiyo_e_woodblock",
+    "en": "Ukiyo-e Woodblock",
+    "zh": "浮世绘",
+    "aliases": [
+      "Ukiyo-e",
+      "Japanese colour woodblock"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Printmaking",
+    "sub": "Edo-period polychrome relief",
+    "era": "c.1670-1900",
+    "origin": "Japan",
+    "def_zh": "江户时代日本彩色木版画，以锦绘技法分版套印，题材为歌舞伎、美人、名所与武士，以平面色块、流畅轮廓和装饰性构图影响印象派。",
+    "def_en": "Edo-period Japanese polychrome woodblock prints (nishiki-e), printed from multiple registered blocks, depicting kabuki actors, beauties, famous places and warriors with flat colour planes and flowing contours that later influenced Impressionism.",
+    "cues": [
+      "flat unshaded colour blocks",
+      "flowing calligraphic contour",
+      "bokashi gradient sky",
+      "decorative pattern fill",
+      "cropped asymmetric composition"
+    ],
+    "refs": [
+      "Kitagawa Utamaro - Three Beauties of the Present Day (1793)",
+      "Katsushika Hokusai - Thirty-six Views of Mount Fuji (1831)",
+      "Utagawa Hiroshige - Sudden Shower over Shin-Ohashi Bridge (1857)"
+    ],
+    "prompt": "ukiyo-e woodblock print, flat colour blocks, flowing contour lines, bokashi gradient sky, decorative pattern, asymmetric crop, edo japan",
+    "img_q": "ukiyo-e woodblock print Hiroshige",
+    "wiki": "Ukiyo-e",
+    "related": [
+      "woodcut",
+      "japanese_poster_design",
+      "shin_hanga"
+    ],
+    "tags": [
+      "printmaking",
+      "japan",
+      "edo"
+    ]
+  },
+  {
+    "id": "a5_shin_hanga",
+    "en": "Shin-hanga",
+    "zh": "新版画",
+    "aliases": [
+      "New prints",
+      "Shin hanga"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Printmaking",
+    "sub": "Japanese print revival",
+    "era": "c.1915-1950",
+    "origin": "Japan",
+    "def_zh": "大正至昭和初期的日本木版画复兴运动，由渡边庄三郎等出版商主导，保留传统分版雕摺工艺却引入西方光影与写实氛围，题材多为风景、美人、夜景。",
+    "def_en": "Early 20th-century Japanese woodblock revival led by publisher Watanabe Shōzaburō, retaining traditional block-carving and printing while adding Western light, shadow and atmospheric realism to landscapes, beauties and night scenes.",
+    "cues": [
+      "atmospheric dusk gradients",
+      "soft shadow modelling",
+      "moody nocturne blues",
+      "fine bokashi sky",
+      "romantic landscape framing"
+    ],
+    "refs": [
+      "Kawase Hasui - Snow at Zojoji Temple (1925)",
+      "Yoshida Hiroshi - Sailboats (1926)",
+      "Ito Shinsui - Before the Mirror (1916)"
+    ],
+    "prompt": "shin-hanga woodblock print, atmospheric dusk gradient, soft shadow, nocturne blue, fine bokashi sky, romantic japanese landscape",
+    "img_q": "shin-hanga woodblock print Kawase Hasui",
+    "wiki": "Shin-hanga",
+    "related": [
+      "ukiyo_e_woodblock",
+      "sosaku_hanga"
+    ],
+    "tags": [
+      "printmaking",
+      "japan",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a5_sosaku_hanga",
+    "en": "Sōsaku-hanga",
+    "zh": "创作版画",
+    "aliases": [
+      "Creative prints",
+      "Sosaku hanga"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Printmaking",
+    "sub": "Japanese self-printed movement",
+    "era": "c.1904-1960s",
+    "origin": "Japan",
+    "def_zh": "20世纪初日本「自画自刻自印」版画运动，反对浮世绘的出版分工，强调艺术家个人表现，风格融合表现主义与民间木刻的粗犷刀法。",
+    "def_en": "Japanese 'self-drawn, self-carved, self-printed' print movement from 1904, rejecting ukiyo-e workshop division of labour and asserting individual expression through expressive, rough-hewn carving.",
+    "cues": [
+      "rough gouge texture",
+      "uneven hand-inked impression",
+      "coarse expressive line",
+      "visible chisel facets",
+      "earthy limited palette"
+    ],
+    "refs": [
+      "Kawase Hasui - early sosaku experiments (1910s)",
+      "Munakata Shikō - Nichiren (1950s)",
+      "Onchi Kōshirō - Poem No. 2 (1950)"
+    ],
+    "prompt": "sosaku-hanga print, rough gouge texture, uneven hand inking, coarse expressive line, chisel facets, earthy palette, japanese modern print",
+    "img_q": "sosaku-hanga print Munakata",
+    "wiki": "Sōsaku-hanga",
+    "related": [
+      "shin_hanga",
+      "woodcut"
+    ],
+    "tags": [
+      "printmaking",
+      "japan",
+      "expressionist"
+    ]
+  },
+  {
+    "id": "a5_chiaroscuro_woodcut",
+    "en": "Chiaroscuro Woodcut",
+    "zh": "明暗木刻",
+    "aliases": [
+      "Chiaroscuro woodcut",
+      "Colour woodcut"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Tonal relief printing",
+    "era": "c.1508-1650",
+    "origin": "Italy / Germany",
+    "def_zh": "16世纪意大利与德国发明的多版套色木刻，用数块木板叠加不同色调表现明暗与体积，而非仅勾轮廓，是早期彩色版画的里程碑。",
+    "def_en": "16th-century Italian and German multi-block colour relief printing that layers several tone blocks to model light and shade rather than merely outline, a landmark of early colour printmaking.",
+    "cues": [
+      "layered translucent tone blocks",
+      "sculptural shading",
+      "single-hue tonal gradation",
+      "white-line highlights",
+      "renaissance drapery"
+    ],
+    "refs": [
+      "Ugo da Carpi - Diogenes (c.1524)",
+      "Hans Burgkmair - Death and the Lovers (1510)",
+      "Antonio da Trento - chiaroscuro print (c.1530)"
+    ],
+    "prompt": "chiaroscuro woodcut, layered tone blocks, sculptural shading, single hue gradation, white line highlights, renaissance drapery",
+    "img_q": "chiaroscuro woodcut Ugo da Carpi",
+    "wiki": "Chiaroscuro woodcut",
+    "related": [
+      "woodcut",
+      "engraving",
+      "mezzotint"
+    ],
+    "tags": [
+      "printmaking",
+      "relief",
+      "renaissance"
+    ]
+  },
+  {
+    "id": "a5_engraving",
+    "en": "Engraving",
+    "zh": "铜版雕刻",
+    "aliases": [
+      "Line engraving",
+      "Burin engraving"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Intaglio",
+    "era": "c.1430-present",
+    "origin": "Germany / Italy",
+    "def_zh": "用钢针（burin）在铜板上刻出凹线、填墨压印的凹版技法，15世纪起源于金工装饰，线条锐利精确，适合精细排线与古典复制版画。",
+    "def_en": "Intaglio technique in which a burin cuts burrs of clean V-shaped lines into a copper plate, inked and pressed; developed from goldsmithing in 15th-century Germany and Italy, prized for precise hatching and reproductive classical prints.",
+    "cues": [
+      "razor-sharp tapered lines",
+      "cross-hatched shadow",
+      "metallic precise contour",
+      "clean white paper ground",
+      "even parallel hatching"
+    ],
+    "refs": [
+      "Martin Schongauer - The Temptation of St Anthony (c.1470)",
+      "Albrecht Dürer - Adam and Eve (1504)",
+      "William Hogarth - Gin Lane (1751)"
+    ],
+    "prompt": "copper engraving, razor sharp tapered lines, cross-hatching, metallic precise contour, classical print, fine intaglio linework",
+    "img_q": "engraving print Durer Adam and Eve",
+    "wiki": "Engraving",
+    "related": [
+      "etching",
+      "drypoint",
+      "mezzotint"
+    ],
+    "tags": [
+      "printmaking",
+      "intaglio",
+      "renaissance"
+    ]
+  },
+  {
+    "id": "a5_drypoint",
+    "en": "Drypoint",
+    "zh": "干刻版画",
+    "aliases": [
+      "Dry point",
+      "Pointe sèche"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Intaglio",
+    "era": "c.1480-present",
+    "origin": "Germany / Netherlands",
+    "def_zh": "直接用钢针在铜板上划刻而不腐蚀的凹版技法，针尖推起的金属毛刺（burr）吸墨后留下天鹅绒般的柔和墨韵，线质松弛、印数有限。",
+    "def_en": "Intaglio technique scratching directly into a copper plate without acid; the raised metal burr holds ink and prints as a soft, velvety bloom, giving loose lines and small editions.",
+    "cues": [
+      "velvety blurred line edges",
+      "soft ink bloom",
+      "sketchy spontaneous stroke",
+      "rich dark accents",
+      "fragile limited edition"
+    ],
+    "refs": [
+      "Albrecht Dürer - The Holy Family with the Butterfly (c.1495)",
+      "Rembrandt - The Three Crosses (1653)",
+      "Mary Cassatt - The Letter (1891)"
+    ],
+    "prompt": "drypoint print, velvety blurred lines, soft ink bloom, sketchy spontaneous stroke, rich dark accents, intimate intaglio",
+    "img_q": "drypoint print Rembrandt",
+    "wiki": "Drypoint",
+    "related": [
+      "engraving",
+      "etching"
+    ],
+    "tags": [
+      "printmaking",
+      "intaglio",
+      "renaissance"
+    ]
+  },
+  {
+    "id": "a5_etching",
+    "en": "Etching",
+    "zh": "蚀刻版画",
+    "aliases": [
+      "Acid etching",
+      "Eau-forte"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Intaglio",
+    "era": "c.1515-present",
+    "origin": "Germany / Netherlands",
+    "def_zh": "以防腐蜡层覆盖铜板、用针划透蜡层露出金属，再浸酸腐蚀成凹线的版画技法；线条自由如素描，17世纪伦勃朗使其成为独立艺术。",
+    "def_en": "Intaglio process in which a needle draws through an acid-resistant ground on a copper plate, and acid bites the exposed lines; its free, drawing-like line made it an independent art form in Rembrandt's hands.",
+    "cues": [
+      "free sketch-like line",
+      "slightly bitten irregular edge",
+      "layered hatching tone",
+      "warm plate tone",
+      "spontaneous gestural drawing"
+    ],
+    "refs": [
+      "Rembrandt - Self-Portrait with Cap (1630)",
+      "Francisco Goya - The Sleep of Reason Produces Monsters (1799)",
+      "Whistler - Black Lion Wharf (1859)"
+    ],
+    "prompt": "etching print, free sketch-like line, bitten irregular edge, layered hatching, warm plate tone, spontaneous drawing, intaglio",
+    "img_q": "etching print Rembrandt self portrait",
+    "wiki": "Etching",
+    "related": [
+      "engraving",
+      "drypoint",
+      "aquatint"
+    ],
+    "tags": [
+      "printmaking",
+      "intaglio",
+      "17th-century"
+    ]
+  },
+  {
+    "id": "a5_mezzotint",
+    "en": "Mezzotint",
+    "zh": "美柔汀",
+    "aliases": [
+      "Mezzotinto",
+      "Black manner"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Intaglio tonal",
+    "era": "c.1642-present",
+    "origin": "Netherlands / England",
+    "def_zh": "17世纪荷兰发明的凹版技法：先用摇刀将铜板全面打毛成满版黑，再用刮刀压平局部以提亮，从暗到明的「黑底加法」，以天鹅绒般连续调子著称。",
+    "def_en": "Dutch-invented intaglio tonal method: roughen the whole plate with a rocker to print black, then scrape and burnish highlights; working dark-to-light yields famous velvety continuous tone.",
+    "cues": [
+      "velvety continuous tone",
+      "soft candlelit glow",
+      "rich black background",
+      "delicate burnished highlights",
+      "no visible line hatching"
+    ],
+    "refs": [
+      "Prince Rupert - The Standard Bearer (1658)",
+      "John Martin - mezzotint landscapes (1820s)",
+      "Yozo Hamaguchi - Red Poppies (1960s)"
+    ],
+    "prompt": "mezzotint print, velvety continuous tone, soft candlelit glow, rich black ground, burnished highlights, no line hatching",
+    "img_q": "mezzotint print portrait",
+    "wiki": "Mezzotint",
+    "related": [
+      "aquatint",
+      "engraving"
+    ],
+    "tags": [
+      "printmaking",
+      "intaglio",
+      "tonal"
+    ]
+  },
+  {
+    "id": "a5_aquatint",
+    "en": "Aquatint",
+    "zh": "飞尘腐蚀",
+    "aliases": [
+      "Aqua-tint",
+      "Aquatinta"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Intaglio tonal",
+    "era": "c.1768-present",
+    "origin": "France / England",
+    "def_zh": "在铜板上撒松香粉加热固定，酸蚀出细密颗粒凹点以形成块面调子的凹版技法，常与蚀刻线结合，适合水彩式渐变与宽广明暗。",
+    "def_en": "Intaglio tonal process in which rosin dust is fused to the plate and bitten to create fine granular pits, producing flat tonal areas and watercolour-like gradations, often combined with etched line.",
+    "cues": [
+      "fine granular tone",
+      "watercolour-like wash gradient",
+      "soft flat shadow areas",
+      "crisp etched line over tone",
+      "atmospheric sky"
+    ],
+    "refs": [
+      "Francisco Goya - Caprichos (1799)",
+      "J.M.W. Turner - Liber Studiorum (1807-19)",
+      "Mary Cassatt - aquatint colour prints (1890s)"
+    ],
+    "prompt": "aquatint print, fine granular tone, watercolour wash gradient, soft flat shadow, etched line overlay, atmospheric sky",
+    "img_q": "aquatint print Goya Caprichos",
+    "wiki": "Aquatint",
+    "related": [
+      "etching",
+      "mezzotint"
+    ],
+    "tags": [
+      "printmaking",
+      "intaglio",
+      "tonal"
+    ]
+  },
+  {
+    "id": "a5_lithography",
+    "en": "Lithography",
+    "zh": "石版画",
+    "aliases": [
+      "Stone lithography",
+      "Lithographie"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Planographic",
+    "era": "c.1796-present",
+    "origin": "Germany / France",
+    "def_zh": "1796年塞内费尔德发明的平版印刷：利用油水相斥，在石灰石上用油性蜡笔作画、水润版面后上墨，能直接保留笔触与水墨晕染，是海报与艺术版画的基石。",
+    "def_en": "Planographic process invented by Alois Senefelder in 1796: draw with greasy crayon on limestone, wet the stone, and ink; grease repels water so the drawn mark prints directly, preserving crayon grain and wash.",
+    "cues": [
+      "greasy crayon grain",
+      "soft wash reticulation",
+      "autographic hand-drawn mark",
+      "subtle tonal greys",
+      "poster-flat colour areas"
+    ],
+    "refs": [
+      "Alois Senefelder - early lithographs (1796-99)",
+      "Honoré Daumier - Rue Transnonain (1834)",
+      "Henri de Toulouse-Lautrec - Moulin Rouge: La Goulue (1891)"
+    ],
+    "prompt": "lithograph print, greasy crayon grain, soft wash reticulation, autographic mark, subtle grey tone, planographic print",
+    "img_q": "lithograph print Toulouse-Lautrec poster",
+    "wiki": "Lithography",
+    "related": [
+      "chromolithography",
+      "halftone",
+      "lithographic_poster"
+    ],
+    "tags": [
+      "printmaking",
+      "planographic",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a5_chromolithography",
+    "en": "Chromolithography",
+    "zh": "彩色石印",
+    "aliases": [
+      "Colour lithography",
+      "Chromolithograph"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Commercial planographic",
+    "era": "c.1837-1930",
+    "origin": "France / Germany / USA",
+    "def_zh": "19世纪中期的多色石版印刷，逐色分版套印，能大批量复制油画般浓郁色彩，广泛用于广告、年历、香烟卡与美术复制品。",
+    "def_en": "Mid-19th-century multi-stone colour lithography printing each colour from a separate stone, enabling mass reproduction of rich, oil-like colour for advertising, calendars, trade cards and art reproductions.",
+    "cues": [
+      "dense saturated ink layers",
+      "slightly misregistered colour",
+      "ornate Victorian border",
+      "rich chromo varnish gloss",
+      "commercial advertising layout"
+    ],
+    "refs": [
+      "Owen Jones - The Grammar of Ornament (1856)",
+      "Jules Chéret - Folies Bergère posters (1870s)",
+      "Louis Prang - chromolithographic art reproductions (1860s)"
+    ],
+    "prompt": "chromolithograph, dense saturated colour layers, slight misregistration, ornate victorian border, commercial advertising, 19th century print",
+    "img_q": "chromolithograph advertising poster",
+    "wiki": "Chromolithography",
+    "related": [
+      "lithography",
+      "lithographic_poster",
+      "advertising_illustration"
+    ],
+    "tags": [
+      "printmaking",
+      "colour",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a5_screenprint",
+    "en": "Screenprint",
+    "zh": "丝网印刷",
+    "aliases": [
+      "Silkscreen",
+      "Serigraphy"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Stencil",
+    "era": "c.1915-present (art use 1930s)",
+    "origin": "USA / Japan",
+    "def_zh": "用感光胶在丝网或合成网纱上制版，油墨经刮板压过开口漏印到承印物上的孔版技法；20世纪30年代起成为独立艺术媒介，以色块平涂与叠色著称。",
+    "def_en": "Stencil process in which ink is squeegeed through a photo-emulsion or hand-cut screen; adopted as an art medium in the 1930s and celebrated for flat opaque colour fields and layered overprints.",
+    "cues": [
+      "flat opaque ink fields",
+      "hard clean edges",
+      "visible mesh texture",
+      "layered overprint colour mixing",
+      "photographic halftone dot"
+    ],
+    "refs": [
+      "Andy Warhol - Marilyn Diptych (1962)",
+      "Roy Lichtenstein - screenprint compositions (1960s)",
+      "Sister Corita Kent - screenprint posters (1960s)"
+    ],
+    "prompt": "screenprint, flat opaque ink fields, hard clean edges, mesh texture, layered overprint colour, pop art serigraph",
+    "img_q": "screenprint pop art Warhol",
+    "wiki": "Screen printing",
+    "related": [
+      "risograph",
+      "lithography",
+      "pop_art"
+    ],
+    "tags": [
+      "printmaking",
+      "stencil",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a5_linocut",
+    "en": "Linocut",
+    "zh": "油毡版画",
+    "aliases": [
+      "Lino print",
+      "Linoleum cut"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Relief printing",
+    "era": "c.1905-present",
+    "origin": "Germany / France",
+    "def_zh": "以油毡代替木板的凸版技法，材质柔软易刻、无木纹，可产生宽阔平整的色块与粗犷曲线，20世纪被表现主义与毕加索推广。",
+    "def_en": "Relief technique carving soft linoleum instead of wood; grainless and yielding, it yields broad flat colour shapes and bold curves, promoted by Expressionists and Picasso in the early 20th century.",
+    "cues": [
+      "broad flat colour shapes",
+      "smooth gouge curves",
+      "no woodgrain",
+      "bold simplified silhouette",
+      "single-block colour"
+    ],
+    "refs": [
+      "Die Brücke artists - linocut prints (1906-13)",
+      "Pablo Picasso - linocuts (1950s)",
+      "Cyril Power - The Tube Station (1932)"
+    ],
+    "prompt": "linocut print, broad flat colour shapes, smooth gouge curves, bold simplified silhouette, grainless relief, expressionist",
+    "img_q": "linocut print expressionist",
+    "wiki": "Linocut",
+    "related": [
+      "woodcut",
+      "screenprint"
+    ],
+    "tags": [
+      "printmaking",
+      "relief",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a5_monotype",
+    "en": "Monotype",
+    "zh": "独幅版画",
+    "aliases": [
+      "Monoprint",
+      "Monotype print"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Unique impression",
+    "era": "c.1640-present",
+    "origin": "Italy / England",
+    "def_zh": "在平滑版面上直接绘画或滚墨，经压印机转印到纸上的单幅版画技法；因无固定刻痕，每张只能印一次，保留绘画性的笔触与偶发肌理。",
+    "def_en": "Printing a single unique impression from a smooth plate painted or inked directly, then run through a press; without a fixed matrix each pull is unique, preserving painterly brushwork and accidental texture.",
+    "cues": [
+      "painterly brush texture",
+      "soft feathered edges",
+      "ghostly second-pull residue",
+      "spontaneous mark",
+      "unique one-off image"
+    ],
+    "refs": [
+      "Giovanni Benedetto Castiglione - monotypes (1640s)",
+      "Edgar Degas - monotype landscapes (1890s)",
+      "Paul Gauguin - monotype prints (1890s)"
+    ],
+    "prompt": "monotype print, painterly brush texture, soft feathered edges, ghostly residue, spontaneous mark, single pull, unique impression",
+    "img_q": "monotype print Degas",
+    "wiki": "Monotyping",
+    "related": [
+      "monoprint",
+      "lithography"
+    ],
+    "tags": [
+      "printmaking",
+      "unique",
+      "painterly"
+    ]
+  },
+  {
+    "id": "a5_collagraph",
+    "en": "Collagraph",
+    "zh": "拼贴版画",
+    "aliases": [
+      "Collage print",
+      "Collagraphy"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Constructed relief/intaglio",
+    "era": "c.1930s-present",
+    "origin": "USA / France",
+    "def_zh": "20世纪中期发展的版画技法：将纸板、织物、砂粒等材料拼贴粘附在基板上制成凹凸印版，可同时作凸版或凹版压印，产生丰富触觉肌理。",
+    "def_en": "Mid-20th-century print method building a plate by gluing card, fabric, sand and found texture to a support, then printing it as relief or intaglio to yield tactile, embossed surfaces.",
+    "cues": [
+      "embossed tactile texture",
+      "layered material edges",
+      "rough organic surface",
+      "shallow relief shadow",
+      "collage-like fragmentation"
+    ],
+    "refs": [
+      "Rolf Nesch - metal collagraph plates (1930s)",
+      "Glen Alps - collagraph experiments (1950s)",
+      "Edmond Casarella - collagraphs (1950s)"
+    ],
+    "prompt": "collagraph print, embossed tactile texture, layered material edges, rough organic surface, shallow relief shadow, constructed plate",
+    "img_q": "collagraph print texture",
+    "wiki": "Collagraphy",
+    "related": [
+      "monotype",
+      "collage"
+    ],
+    "tags": [
+      "printmaking",
+      "texture",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a5_risograph",
+    "en": "Risograph",
+    "zh": "孔版印刷",
+    "aliases": [
+      "Riso",
+      "Risograph print"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Digital stencil duplicator",
+    "era": "c.1980-present (art use 2010s)",
+    "origin": "Japan",
+    "def_zh": "日本理想科学工业的数字孔版印刷机及其美学：每色一张蜡纸版，荧光或专色油墨逐层叠印，产生错位、颗粒与半调网点，2010年代成为独立出版与海报的标志风格。",
+    "def_en": "Digital stencil duplicator from Riso Kagaku, Japan, printing one master per spot colour; misregistration, ink grain and halftone dots became a signature aesthetic of 2010s indie publishing and posters.",
+    "cues": [
+      "fluorescent spot inks",
+      "visible misregistration",
+      "coarse halftone dot",
+      "ink smudge and grain",
+      "two-colour overprint"
+    ],
+    "refs": [
+      "Risograph zine culture (2010s)",
+      "Japanese risograph poster design (1980s-90s)",
+      "Riso-printed art books (2015-)"
+    ],
+    "prompt": "risograph print, fluorescent spot inks, visible misregistration, coarse halftone dot, ink grain, two colour overprint, indie poster",
+    "img_q": "risograph print poster",
+    "wiki": "Risograph",
+    "related": [
+      "screenprint",
+      "halftone"
+    ],
+    "tags": [
+      "printmaking",
+      "digital",
+      "indie"
+    ]
+  },
+  {
+    "id": "a5_letterpress",
+    "en": "Letterpress",
+    "zh": "活版印刷",
+    "aliases": [
+      "Letterpress printing",
+      "Relief typography"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Relief typography",
+    "era": "c.1440-present",
+    "origin": "Germany",
+    "def_zh": "古腾堡发明的凸版活字印刷：将铅字或刻版上墨后直接压印纸面，字迹凹陷、墨色不匀，形成独特的触感与工艺复兴美学。",
+    "def_en": "Gutenberg's relief typographic printing: inked metal type or blocks pressed directly into paper, leaving debossed, unevenly inked impressions that define the craft-revival letterpress aesthetic.",
+    "cues": [
+      "debossed ink impression",
+      "uneven ink coverage",
+      "crisp metal type edge",
+      "cotton paper bite",
+      "ornamental rule border"
+    ],
+    "refs": [
+      "Gutenberg Bible (c.1455)",
+      "Kelmscott Press - Chaucer (1896)",
+      "Letterpress revival broadsides (2000s)"
+    ],
+    "prompt": "letterpress print, debossed ink impression, uneven ink coverage, crisp metal type, cotton paper bite, ornamental rule, craft typography",
+    "img_q": "letterpress printing type",
+    "wiki": "Letterpress printing",
+    "related": [
+      "woodcut",
+      "book_cover_illustration"
+    ],
+    "tags": [
+      "printmaking",
+      "typography",
+      "craft"
+    ]
+  },
+  {
+    "id": "a5_halftone",
+    "en": "Halftone",
+    "zh": "半调网点",
+    "aliases": [
+      "Halftone screen",
+      "Ben-Day dots"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Reproduction tonal",
+    "era": "c.1850s-present",
+    "origin": "USA / Europe",
+    "def_zh": "将连续调图像分解为大小不一的规则网点以实现机械印刷的制版技术，19世纪末普及于报刊，网点本身成为波普艺术与漫画的视觉语言。",
+    "def_en": "Reproduction technique converting continuous tone into a grid of variable-size dots for mechanical printing, widespread in late-19th-century press; the visible dot became a visual language of Pop art and comics.",
+    "cues": [
+      "regular dot grid",
+      "variable dot size gradient",
+      "rosette moiré pattern",
+      "newsprint coarse screen",
+      "comic-book Ben-Day dots"
+    ],
+    "refs": [
+      "Benjamin Henry Day - Ben-Day process (1879)",
+      "Roy Lichtenstein - Look Mickey (1961)",
+      "Newspaper halftone photoengraving (1890s)"
+    ],
+    "prompt": "halftone print, regular dot grid, variable dot size gradient, rosette moire, newsprint coarse screen, ben-day dots, pop art",
+    "img_q": "halftone dots newspaper print",
+    "wiki": "Halftone",
+    "related": [
+      "screenprint",
+      "duotone",
+      "silver_age_comic_book"
+    ],
+    "tags": [
+      "printmaking",
+      "reproduction",
+      "pop"
+    ]
+  },
+  {
+    "id": "a5_duotone",
+    "en": "Duotone",
+    "zh": "双色调",
+    "aliases": [
+      "Two-colour print",
+      "Duograph"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Two-ink reproduction",
+    "era": "c.1900-present",
+    "origin": "Europe / USA",
+    "def_zh": "用两种油墨（常为黑与一专色）叠印再现单色图像层次的技术，拓展中间调并赋予整体色调，广泛用于书籍、杂志与专辑封面的情绪化印刷。",
+    "def_en": "Two-ink printing, usually black plus a spot colour, used to extend tonal range and tint a monochrome image; common in books, magazines and moody album-cover printing.",
+    "cues": [
+      "two-hue tonal range",
+      "coloured shadow cast",
+      "rich midtone blend",
+      "graphic restrained palette",
+      "editorial print feel"
+    ],
+    "refs": [
+      "Duotone magazine printing (1930s-60s)",
+      "Blue Note Records covers (1950s-60s)",
+      "Duotone photobooks (1960s-)"
+    ],
+    "prompt": "duotone print, two hue tonal range, coloured shadow cast, rich midtone blend, restrained graphic palette, editorial print",
+    "img_q": "duotone printed photograph",
+    "wiki": "Duotone",
+    "related": [
+      "halftone",
+      "screenprint"
+    ],
+    "tags": [
+      "printmaking",
+      "colour",
+      "editorial"
+    ]
+  },
+  {
+    "id": "a5_giclee",
+    "en": "Giclée",
+    "zh": "艺术微喷",
+    "aliases": [
+      "Iris print",
+      "Pigment inkjet print"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Digital pigment print",
+    "era": "c.1991-present",
+    "origin": "USA / France",
+    "def_zh": "1990年代起源于美国的喷墨艺术微喷技术，用颜料墨水在高档纸上输出极高分辨率与色域的图像，成为数字艺术与摄影的收藏级印刷标准。",
+    "def_en": "Fine-art pigment inkjet printing developed in the early 1990s, using archival pigment inks on coated paper for high resolution and wide gamut; now the collector standard for digital art and photography.",
+    "cues": [
+      "ultra-fine photographic detail",
+      "wide smooth colour gamut",
+      "matte cotton paper surface",
+      "no visible dot screen",
+      "archival pigment depth"
+    ],
+    "refs": [
+      "Jack Duganne - coined 'giclée' (1991)",
+      "Iris inkjet fine-art prints (1990s)",
+      "Modern pigment print editions (2000s-)"
+    ],
+    "prompt": "giclee pigment print, ultra fine photographic detail, wide smooth colour gamut, matte cotton paper, archival ink depth",
+    "img_q": "giclee fine art print",
+    "wiki": "Giclée",
+    "related": [
+      "halftone",
+      "digital_painting"
+    ],
+    "tags": [
+      "printmaking",
+      "digital",
+      "photography"
+    ]
+  },
+  {
+    "id": "a5_wood_engraving",
+    "en": "Wood Engraving",
+    "zh": "木口木刻",
+    "aliases": [
+      "End-grain wood engraving",
+      "Wood engraving"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Fine relief printing",
+    "era": "c.1780-present",
+    "origin": "England",
+    "def_zh": "用硬木横断面（木口）以雕刀刻制的精细凸版技法，18世纪末由比尤伊克完善，可表现极细白线与灰调，成为19世纪书籍插图的主力。",
+    "def_en": "Fine relief technique cut into the end-grain of hard boxwood with a burin, perfected by Thomas Bewick in the 1780s; capable of delicate white lines and greys, it powered 19th-century book illustration.",
+    "cues": [
+      "fine white-line detail",
+      "dense miniature hatching",
+      "tonal grey from line spacing",
+      "tiny vignette composition",
+      "crisp black silhouette"
+    ],
+    "refs": [
+      "Thomas Bewick - A History of British Birds (1797-1804)",
+      "Eric Gill - wood engravings (1920s)",
+      "Clare Leighton - wood engravings (1930s)"
+    ],
+    "prompt": "wood engraving, fine white line detail, dense miniature hatching, tonal grey line spacing, tiny vignette, crisp black silhouette",
+    "img_q": "wood engraving Thomas Bewick",
+    "wiki": "Wood engraving",
+    "related": [
+      "woodcut",
+      "engraving",
+      "letterpress"
+    ],
+    "tags": [
+      "printmaking",
+      "relief",
+      "book-illustration"
+    ]
+  },
+  {
+    "id": "a5_viscosity_print",
+    "en": "Viscosity Print",
+    "zh": "黏度套色",
+    "aliases": [
+      "Viscosity printing",
+      "Intaglio colour"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Multi-colour intaglio",
+    "era": "c.1960s-present",
+    "origin": "USA / UK",
+    "def_zh": "1960年代发展的凹版彩色技法：在同一版面依次滚上不同黏度的油墨，利用黏度差使各色停留于不同深浅的凹槽，一次压印即得多色图像。",
+    "def_en": "1960s intaglio colour method rolling inks of different viscosities onto one plate; viscosity differences hold each colour in different depths of groove, producing a multi-colour image in one pass.",
+    "cues": [
+      "multi-colour single pull",
+      "colour trapped in grooves",
+      "soft blended transitions",
+      "rich embossed ink relief",
+      "abstract colour layering"
+    ],
+    "refs": [
+      "Stanley William Hayter - viscosity printing (1960s)",
+      "Atelier 17 experiments (1960s)",
+      "Richard Diebenkorn - intaglio prints (1960s)"
+    ],
+    "prompt": "viscosity intaglio print, multi colour single pull, colour trapped in grooves, soft blended transitions, embossed ink relief, abstract layering",
+    "img_q": "viscosity print intaglio",
+    "wiki": "Viscosity printing",
+    "related": [
+      "etching",
+      "aquatint"
+    ],
+    "tags": [
+      "printmaking",
+      "intaglio",
+      "colour"
+    ]
+  },
+  {
+    "id": "a5_photogravure",
+    "en": "Photogravure",
+    "zh": "照相凹版",
+    "aliases": [
+      "Photo-gravure",
+      "Héliogravure"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Printmaking",
+    "sub": "Photographic intaglio",
+    "era": "c.1879-present",
+    "origin": "France / Austria",
+    "def_zh": "19世纪后期成熟的照相凹版技法：把摄影底片转印到涂感光胶的铜版上，腐蚀成连续调凹版，印品墨色深沉、层次如银盐照片，是摄影艺术印刷的重要媒介。",
+    "def_en": "Photographic intaglio process matured in the late 19th century, transferring a photographic negative onto a sensitised copper plate and etching it into continuous tone, yielding deep, subtle prints central to photography as a fine-print medium.",
+    "cues": [
+      "continuous-tone photographic depth",
+      "velvety brown-black ink",
+      "fine aquatint grain",
+      "soft highlight roll-off",
+      "intaglio plate mark"
+    ],
+    "refs": [
+      "Karl Klíč - photogravure process (1879)",
+      "Alfred Stieglitz - Camera Work photogravures (1903-17)",
+      "Peter Henry Emerson - photogravure plates (1880s)"
+    ],
+    "prompt": "photogravure print, continuous tone photographic depth, velvety brown black ink, fine aquatint grain, soft highlight roll off, intaglio plate mark",
+    "img_q": "photogravure Camera Work Stieglitz",
+    "wiki": "Photogravure",
+    "related": [
+      "etching",
+      "aquatint",
+      "giclee"
+    ],
+    "tags": [
+      "printmaking",
+      "intaglio",
+      "photography"
+    ]
+  },
+  {
+    "id": "a5_golden_age_illustration",
+    "en": "Golden Age Illustration",
+    "zh": "黄金时代插画",
+    "aliases": [
+      "Golden Age of Illustration",
+      "American Golden Age"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "Illustration genres",
+    "sub": "Book and magazine illustration",
+    "era": "c.1880-1930",
+    "origin": "USA / UK",
+    "def_zh": "19世纪末至1930年代英美书籍与杂志插画的鼎盛期，彩色石印与照相制版使插画家成为明星，以完整构图、戏剧光效与绘画性笔触为特征。",
+    "def_en": "The boom in British and American book and magazine illustration from the 1880s to the 1930s, when colour reproduction made illustrators stars; marked by complete pictorial composition, dramatic light and painterly finish.",
+    "cues": [
+      "full pictorial composition",
+      "dramatic theatrical lighting",
+      "rich oil or watercolour finish",
+      "period costume detail",
+      "romantic framing"
+    ],
+    "refs": [
+      "Howard Pyle - The Merry Adventures of Robin Hood (1883)",
+      "Maxfield Parrish - Daybreak (1922)",
+      "Arthur Rackham - Peter Pan in Kensington Gardens (1906)"
+    ],
+    "prompt": "golden age illustration, full pictorial composition, dramatic theatrical light, painterly finish, period costume, romantic book illustration",
+    "img_q": "Golden Age illustration Howard Pyle",
+    "wiki": "Golden Age of American illustration",
+    "related": [
+      "brandywine_school",
+      "childrens_book_illustration",
+      "chromolithography"
+    ],
+    "tags": [
+      "illustration",
+      "book",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a5_brandywine_school",
+    "en": "Brandywine School",
+    "zh": "布兰迪万画派",
+    "aliases": [
+      "Brandywine tradition",
+      "Pyle school"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "Illustration genres",
+    "sub": "American illustrative painting",
+    "era": "c.1890-1940",
+    "origin": "USA (Wilmington, Delaware)",
+    "def_zh": "霍华德·派尔在特拉华州布兰迪万河畔的教学所形成的美国插画流派，强调叙事性构图、历史考据与厚涂油画般的插画语言，学生包括 N.C. 怀斯与马克斯菲尔德·帕里什。",
+    "def_en": "American illustration school around Howard Pyle's classes on the Brandywine River, Delaware, stressing narrative staging, historical research and solid painterly oil technique; students included N.C. Wyeth and Maxfield Parrish.",
+    "cues": [
+      "narrative tableau staging",
+      "muscular painterly brushwork",
+      "historical costume accuracy",
+      "warm earth palette",
+      "dramatic low viewpoint"
+    ],
+    "refs": [
+      "Howard Pyle - The Buccaneer (1905)",
+      "N.C. Wyeth - Treasure Island illustrations (1911)",
+      "Maxfield Parrish - The Garden of Allah (1918)"
+    ],
+    "prompt": "brandywine school illustration, narrative tableau, muscular brushwork, historical costume, warm earth palette, dramatic low viewpoint",
+    "img_q": "Brandywine school N.C. Wyeth illustration",
+    "wiki": "Brandywine School",
+    "related": [
+      "golden_age_illustration",
+      "advertising_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "usa",
+      "painterly"
+    ]
+  },
+  {
+    "id": "a5_pulp_illustration",
+    "en": "Pulp Illustration",
+    "zh": "低俗杂志插画",
+    "aliases": [
+      "Pulp magazine art",
+      "Pulp cover art"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Popular fiction cover art",
+    "era": "c.1920-1955",
+    "origin": "USA",
+    "def_zh": "20世纪20至50年代美国廉价纸浆杂志的封面与内页插画，以高饱和色彩、惊险动作瞬间与通俗类型（侦探、科幻、西部、恐怖）为特征。",
+    "def_en": "Cover and interior art for cheap US pulp magazines of the 1920s-50s, built on saturated colour, a frozen moment of peril and formula genres such as detective, science fiction, western and horror.",
+    "cues": [
+      "saturated primary colour",
+      "frozen action cliffhanger",
+      "melodramatic pose",
+      "crude dynamic perspective",
+      "sensational cover typography"
+    ],
+    "refs": [
+      "Frank Frazetta - pulp and paperback covers (1950s-60s)",
+      "Margaret Brundage - Weird Tales covers (1933-38)",
+      "Rafael de Soto - The Spider covers (1930s)"
+    ],
+    "prompt": "pulp magazine illustration, saturated primary colour, frozen cliffhanger action, melodramatic pose, sensational cover type, retro popular fiction",
+    "img_q": "pulp magazine cover illustration",
+    "wiki": "Pulp magazine",
+    "related": [
+      "pin_up_illustration",
+      "concept_art"
+    ],
+    "tags": [
+      "illustration",
+      "usa",
+      "popular-fiction"
+    ]
+  },
+  {
+    "id": "a5_pin_up_illustration",
+    "en": "Pin-up Illustration",
+    "zh": "海报女郎插画",
+    "aliases": [
+      "Pin-up art",
+      "Cheesecake illustration"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "American commercial glamour",
+    "era": "c.1930-1960",
+    "origin": "USA",
+    "def_zh": "20世纪30至50年代美国商业插画类型，以理想化女性形象、俏皮姿态与光滑喷绘肤色为特征，用于日历、杂志与战时海报。",
+    "def_en": "American commercial illustration genre of the 1930s-50s depicting idealised women in playful poses with flawless airbrushed skin, produced for calendars, magazines and wartime posters.",
+    "cues": [
+      "airbrushed flawless skin",
+      "playful over-shoulder pose",
+      "glossy high-key lighting",
+      "satin fabric sheen",
+      "bright candy colour"
+    ],
+    "refs": [
+      "Gil Elvgren - calendar pin-ups (1940s-50s)",
+      "Alberto Vargas - Vargas Girl Esquire illustrations (1940s)",
+      "George Petty - Petty Girl (1930s)"
+    ],
+    "prompt": "pin-up illustration, airbrushed flawless skin, playful pose, glossy high key lighting, satin sheen, bright candy colour, retro glamour",
+    "img_q": "pin-up illustration Vargas",
+    "wiki": "Pin-up",
+    "related": [
+      "advertising_illustration",
+      "pulp_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "usa",
+      "glamour"
+    ]
+  },
+  {
+    "id": "a5_fashion_illustration",
+    "en": "Fashion Illustration",
+    "zh": "时装插画",
+    "aliases": [
+      "Mode illustration",
+      "Croquis"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Stylised figure and garment",
+    "era": "c.1900-present",
+    "origin": "France / Europe",
+    "def_zh": "以夸张拉长的九头身比例、省略细节的笔触和平面化色块表现服装轮廓与面料气质的插画类型，20世纪由《Vogue》等杂志与 Erté、Gruau 推向高峰。",
+    "def_en": "Illustration genre rendering garment silhouette and fabric character through elongated fashion-croquis proportions, abbreviated strokes and flat colour, elevated by Vogue and artists such as Erté and Gruau.",
+    "cues": [
+      "elongated nine-head figure",
+      "unfinished gestural stroke",
+      "flat colour garment block",
+      "elegant negative space",
+      "calligraphic accessory line"
+    ],
+    "refs": [
+      "Erté - Harper's Bazaar covers (1915-30)",
+      "René Gruau - Dior illustrations (1940s-50s)",
+      "Antonio Lopez - Vogue fashion illustrations (1970s)"
+    ],
+    "prompt": "fashion illustration, elongated figure, gestural unfinished stroke, flat colour garment, elegant negative space, calligraphic line, haute couture",
+    "img_q": "fashion illustration Erté",
+    "wiki": "Fashion illustration",
+    "related": [
+      "golden_age_illustration",
+      "ink_line_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "fashion",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a5_botanical_illustration",
+    "en": "Botanical Illustration",
+    "zh": "植物插画",
+    "aliases": [
+      "Botanical art",
+      "Flora illustration"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Scientific natural history",
+    "era": "c.1500-present",
+    "origin": "Europe",
+    "def_zh": "以精确描绘植物形态、叶序、花部结构与生命周期为目的的科学插画，既要分类学准确又具装饰美感，盛行于16至19世纪的植物志与博物学图谱。",
+    "def_en": "Scientific illustration documenting plant form, leaf arrangement, floral structure and life cycle with taxonomic accuracy and decorative beauty, central to 16th-19th-century herbals and florilegia.",
+    "cues": [
+      "precise stamen and leaf venation",
+      "isolated specimen on blank ground",
+      "watercolour wash over ink",
+      "life-cycle stages together",
+      "Latin label calligraphy"
+    ],
+    "refs": [
+      "Maria Sibylla Merian - Metamorphosis Insectorum Surinamensium (1705)",
+      "Pierre-Joseph Redouté - Les Roses (1817-24)",
+      "Marianne North - botanical paintings (1870s-80s)"
+    ],
+    "prompt": "botanical illustration, precise leaf venation, isolated specimen, watercolour wash over ink, life cycle stages, scientific plate, latin label",
+    "img_q": "botanical illustration Redoute rose",
+    "wiki": "Botanical illustration",
+    "related": [
+      "scientific_illustration",
+      "medical_illustration",
+      "watercolour"
+    ],
+    "tags": [
+      "illustration",
+      "science",
+      "natural-history"
+    ]
+  },
+  {
+    "id": "a5_scientific_illustration",
+    "en": "Scientific Illustration",
+    "zh": "科学插画",
+    "aliases": [
+      "Natural science illustration",
+      "Scientific plate"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Explanatory natural philosophy",
+    "era": "c.1450-present",
+    "origin": "Europe",
+    "def_zh": "为传播解剖、天文、地质、生物等科学知识而作的插图，强调结构分解、比例准确与图解清晰，常结合剖面、爆炸图与标注线。",
+    "def_en": "Illustration made to transmit anatomical, astronomical, geological or biological knowledge, emphasising structural breakdown, accurate proportion and diagrammatic clarity through cutaways, exploded views and labels.",
+    "cues": [
+      "cutaway cross-section",
+      "exploded component view",
+      "precise measurement scale",
+      "annotated leader lines",
+      "neutral diagrammatic ground"
+    ],
+    "refs": [
+      "Robert Hooke - Micrographia (1665)",
+      "Ernst Haeckel - Kunstformen der Natur (1904)",
+      "Leonardo da Vinci - anatomical studies (c.1510)"
+    ],
+    "prompt": "scientific illustration, cutaway cross section, exploded view, precise measurement scale, annotated leader lines, neutral diagram ground, encyclopaedic plate",
+    "img_q": "scientific illustration Haeckel",
+    "wiki": "Scientific illustration",
+    "related": [
+      "botanical_illustration",
+      "medical_illustration",
+      "technical_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "science",
+      "diagram"
+    ]
+  },
+  {
+    "id": "a5_medical_illustration",
+    "en": "Medical Illustration",
+    "zh": "医学插画",
+    "aliases": [
+      "Anatomical illustration",
+      "Surgical illustration"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Anatomical and clinical art",
+    "era": "c.1500-present",
+    "origin": "Italy / Europe",
+    "def_zh": "描绘人体解剖、病理与手术步骤的专业插画，以层次剥离、组织质感与空间关系准确为核心，从维萨里的木刻解剖图到现代数字医学可视化。",
+    "def_en": "Specialist illustration of human anatomy, pathology and surgical procedure, centred on layered dissection, tissue texture and spatial accuracy, from Vesalius's woodcut anatomy to modern digital visualisation.",
+    "cues": [
+      "layered anatomical dissection",
+      "muscle and tendon texture",
+      "clinical cross-section",
+      "neutral grey or blue background",
+      "precise surgical step sequence"
+    ],
+    "refs": [
+      "Andreas Vesalius - De humani corporis fabrica (1543)",
+      "Frank Netter - CIBA medical illustrations (1940s-80s)",
+      "Gray's Anatomy illustrations (1858)"
+    ],
+    "prompt": "medical illustration, layered anatomical dissection, muscle texture, clinical cross section, neutral background, precise surgical sequence, anatomical plate",
+    "img_q": "medical illustration anatomy Vesalius",
+    "wiki": "Medical illustration",
+    "related": [
+      "scientific_illustration",
+      "technical_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "medicine",
+      "anatomy"
+    ]
+  },
+  {
+    "id": "a5_architectural_rendering",
+    "en": "Architectural Rendering",
+    "zh": "建筑表现图",
+    "aliases": [
+      "Architectural perspective",
+      "Beaux-Arts rendering"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Design visualisation",
+    "era": "c.1800-present",
+    "origin": "France / UK / USA",
+    "def_zh": "在建筑建成前以透视图表现空间、材质与氛围的专业绘图，19世纪巴黎美院的水彩渲染与20世纪休·费里斯的炭笔摩天楼图为其高峰。",
+    "def_en": "Pre-construction perspective drawing communicating architectural space, material and atmosphere; its peaks include Beaux-Arts watercolour rendering and Hugh Ferriss's charcoal skyscraper visions.",
+    "cues": [
+      "one-point perspective grid",
+      "atmospheric depth haze",
+      "watercolour sky wash",
+      "entourage figures for scale",
+      "dramatic raking light"
+    ],
+    "refs": [
+      "Hugh Ferriss - The Metropolis of Tomorrow (1929)",
+      "Cyril Farey - architectural perspectives (1920s)",
+      "Beaux-Arts Prix de Rome renderings (19th century)"
+    ],
+    "prompt": "architectural rendering, one point perspective, atmospheric depth haze, watercolour sky wash, entourage figures, dramatic raking light, design visualisation",
+    "img_q": "architectural rendering Hugh Ferriss",
+    "wiki": "Architectural rendering",
+    "related": [
+      "technical_illustration",
+      "matte_painting",
+      "watercolour"
+    ],
+    "tags": [
+      "illustration",
+      "architecture",
+      "visualisation"
+    ]
+  },
+  {
+    "id": "a5_childrens_book_illustration",
+    "en": "Children's Book Illustration",
+    "zh": "童书插画",
+    "aliases": [
+      "Picture book art",
+      "Juvenile illustration"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Narrative picture book",
+    "era": "c.1744-present",
+    "origin": "England / Europe / USA",
+    "def_zh": "为儿童读物创作的图文叙事插画，图像与文字共同推进故事，风格从维多利亚线描到现代拼贴与极简绘本，强调可读性、角色表情与页面节奏。",
+    "def_en": "Illustration for children's books in which image and text jointly tell the story, from Victorian line drawing to modern collage and minimal picture books, stressing readability, character expression and page rhythm.",
+    "cues": [
+      "expressive rounded characters",
+      "warm inviting palette",
+      "clear silhouette readability",
+      "decorative page border",
+      "gentle whimsical detail"
+    ],
+    "refs": [
+      "Randolph Caldecott - The House That Jack Built (1878)",
+      "Beatrix Potter - The Tale of Peter Rabbit (1902)",
+      "Maurice Sendak - Where the Wild Things Are (1963)"
+    ],
+    "prompt": "children's book illustration, expressive rounded characters, warm inviting palette, clear silhouette, decorative page border, whimsical detail, picture book",
+    "img_q": "children's book illustration Beatrix Potter",
+    "wiki": "Picture book",
+    "related": [
+      "golden_age_illustration",
+      "gouache",
+      "book_cover_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "children",
+      "narrative"
+    ]
+  },
+  {
+    "id": "a5_gouache",
+    "en": "Gouache",
+    "zh": "水粉画",
+    "aliases": [
+      "Bodycolour",
+      "Opaque watercolour"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Opaque water-based paint",
+    "era": "c.1500-present",
+    "origin": "Europe / Persia",
+    "def_zh": "以阿拉伯胶调和颜料并加入白粉制成的不透明水溶性颜料，可厚涂覆盖、色块平实哑光，是海报、动画概念图与商业插画的常用媒介。",
+    "def_en": "Opaque water-based paint of pigment bound with gum arabic and whitening, capable of flat matte covering layers; a staple of posters, animation concept art and commercial illustration.",
+    "cues": [
+      "flat matte opaque colour",
+      "crisp dry-brush edge",
+      "chalky pastel surface",
+      "layered correction opacity",
+      "graphic simplified shape"
+    ],
+    "refs": [
+      "Mary Blair - Disney concept paintings (1940s-50s)",
+      "Miroslav Šašek - This Is... picture books (1959-70s)",
+      "Golden Books gouache illustrations (1940s-50s)"
+    ],
+    "prompt": "gouache painting, flat matte opaque colour, crisp dry brush edge, chalky surface, graphic simplified shape, mid-century illustration",
+    "img_q": "gouache illustration Mary Blair",
+    "wiki": "Gouache",
+    "related": [
+      "watercolour",
+      "concept_art",
+      "childrens_book_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "medium",
+      "opaque"
+    ]
+  },
+  {
+    "id": "a5_watercolour",
+    "en": "Watercolour",
+    "zh": "水彩",
+    "aliases": [
+      "Aquarelle",
+      "Watercolor"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Transparent water-based paint",
+    "era": "c.1500-present",
+    "origin": "Europe",
+    "def_zh": "以透明水溶性颜料在纸上薄涂、依靠白纸透光与颜料沉淀成形的绘画媒介，强调湿接晕染、留白与一次性落笔，18至19世纪英国风景画使其独立。",
+    "def_en": "Transparent water-based painting on paper that relies on the white ground and pigment settling, characterised by wet-in-wet bloom, reserved whites and single decisive washes; established as an independent medium by British landscape painters.",
+    "cues": [
+      "transparent overlapping wash",
+      "wet-in-wet bloom",
+      "reserved white paper",
+      "soft bleeding edge",
+      "granulating pigment texture"
+    ],
+    "refs": [
+      "J.M.W. Turner - The Blue Rigi (1842)",
+      "Winslow Homer - watercolour marine studies (1880s-90s)",
+      "John Singer Sargent - Venetian watercolours (1900s)"
+    ],
+    "prompt": "watercolour painting, transparent overlapping wash, wet in wet bloom, reserved white paper, soft bleeding edge, granulating pigment, luminous",
+    "img_q": "watercolour painting Turner",
+    "wiki": "Watercolor painting",
+    "related": [
+      "gouache",
+      "botanical_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "medium",
+      "transparent"
+    ]
+  },
+  {
+    "id": "a5_coloured_pencil",
+    "en": "Coloured Pencil",
+    "zh": "彩色铅笔画",
+    "aliases": [
+      "Colored pencil",
+      "Pencil crayon"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Dry pigment drawing",
+    "era": "c.1920-present",
+    "origin": "Europe / USA",
+    "def_zh": "以蜡或油性色芯铅笔在纸上反复叠加、晕擦形成的绘画媒介，笔触细密、层次透明，适合时装速写、植物描绘与超写实静物。",
+    "def_en": "Drawing medium of wax- or oil-based coloured cores layered and burnished on paper, giving fine transparent hatching used for fashion croquis, botanical studies and hyper-real still life.",
+    "cues": [
+      "fine layered hatching",
+      "waxy burnished sheen",
+      "transparent colour build-up",
+      "crisp pencil tip line",
+      "soft blended gradient"
+    ],
+    "refs": [
+      "Antonio Lopez - coloured pencil fashion studies (1970s)",
+      "David Hockney - coloured pencil portrait drawings (1970s)",
+      "Ann Swan - botanical coloured pencil (1990s-2000s)"
+    ],
+    "prompt": "coloured pencil drawing, fine layered hatching, waxy burnished sheen, transparent colour build up, crisp tip line, soft blended gradient",
+    "img_q": "colored pencil drawing",
+    "wiki": "Colored pencil",
+    "related": [
+      "pastel",
+      "fashion_illustration",
+      "botanical_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "medium",
+      "drawing"
+    ]
+  },
+  {
+    "id": "a5_pastel",
+    "en": "Pastel",
+    "zh": "色粉画",
+    "aliases": [
+      "Soft pastel",
+      "Pigment stick"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Dry pigment stick",
+    "era": "c.1700-present",
+    "origin": "France / Italy",
+    "def_zh": "用颜料粉与少量黏合剂压制成的干性色棒直接在纸上作画的媒介，色彩纯净、可擦揉过渡，18世纪法国肖像与德加、雷东的创作使其成为独立画种。",
+    "def_en": "Drawing with sticks of pigment lightly bound and applied dry to paper, allowing pure colour and smudged transitions; 18th-century French portraiture and works by Degas and Redon made it an independent medium.",
+    "cues": [
+      "velvety dry pigment surface",
+      "soft smudged transition",
+      "chalky bright colour",
+      "visible stick stroke",
+      "luminous dust haze"
+    ],
+    "refs": [
+      "Edgar Degas - pastel ballerinas (1880s)",
+      "Odilon Redon - pastel noirs and florals (1900s)",
+      "Rosalba Carriera - pastel portraits (1720s)"
+    ],
+    "prompt": "pastel drawing, velvety dry pigment, soft smudged transition, chalky bright colour, visible stick stroke, luminous haze",
+    "img_q": "pastel drawing Degas ballerina",
+    "wiki": "Pastel",
+    "related": [
+      "coloured_pencil",
+      "impressionism"
+    ],
+    "tags": [
+      "illustration",
+      "medium",
+      "drawing"
+    ]
+  },
+  {
+    "id": "a5_ink_line_illustration",
+    "en": "Ink Line Illustration",
+    "zh": "墨线插画",
+    "aliases": [
+      "Pen and ink",
+      "Line art"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Black line drawing",
+    "era": "c.1500-present",
+    "origin": "Europe / East Asia",
+    "def_zh": "以钢笔、毛笔或针管笔的单色线条塑造形体的插画方式，通过线宽、疏密与留白表现体积与质感，是书籍、报刊与漫画的基础语言。",
+    "def_en": "Monochrome illustration built entirely from pen, brush or technical-pen lines, using weight, spacing and white space to imply volume and texture; the foundational language of books, press and comics.",
+    "cues": [
+      "variable line weight",
+      "dense stipple or hatching",
+      "pure black on white",
+      "elegant contour",
+      "decorative linear pattern"
+    ],
+    "refs": [
+      "Aubrey Beardsley - Salome illustrations (1894)",
+      "Saul Steinberg - New Yorker line drawings (1940s-90s)",
+      "Ralph Steadman - Fear and Loathing illustrations (1971)"
+    ],
+    "prompt": "ink line illustration, variable line weight, dense hatching, pure black on white, elegant contour, decorative linear pattern, pen and ink",
+    "img_q": "pen and ink illustration Beardsley",
+    "wiki": "Pen and ink",
+    "related": [
+      "scratchboard",
+      "ligne_claire",
+      "golden_age_comic_book"
+    ],
+    "tags": [
+      "illustration",
+      "medium",
+      "line"
+    ]
+  },
+  {
+    "id": "a5_scratchboard",
+    "en": "Scratchboard",
+    "zh": "刮板画",
+    "aliases": [
+      "Scraperboard",
+      "Scratch art"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Subtractive white-line drawing",
+    "era": "c.1850-present",
+    "origin": "England",
+    "def_zh": "在覆有白垩层的黑板上用刀刮出白色线条的减法绘画技法，19世纪英国用于书籍印刷，20世纪成为纸浆杂志与广告插画的精细黑白媒介。",
+    "def_en": "Subtractive drawing in which a knife scrapes white chalk ground from an inked black board; used for 19th-century British book printing and later for fine black-and-white pulp and advertising illustration.",
+    "cues": [
+      "white line on black ground",
+      "sharp knife-scraped highlight",
+      "high contrast chiaroscuro",
+      "fine stippled texture",
+      "scratchy metallic detail"
+    ],
+    "refs": [
+      "Virgil Finlay - Weird Tales scratchboard illustrations (1930s-40s)",
+      "British scraperboard book illustrations (1860s)",
+      "Advertising scratchboard art (1940s-50s)"
+    ],
+    "prompt": "scratchboard illustration, white line on black ground, knife scraped highlight, high contrast chiaroscuro, fine stipple texture, retro print",
+    "img_q": "scratchboard illustration white line",
+    "wiki": "Scratchboard",
+    "related": [
+      "ink_line_illustration",
+      "wood_engraving"
+    ],
+    "tags": [
+      "illustration",
+      "medium",
+      "black-and-white"
+    ]
+  },
+  {
+    "id": "a5_editorial_conceptual_illustration",
+    "en": "Editorial Conceptual Illustration",
+    "zh": "社论概念插画",
+    "aliases": [
+      "Conceptual editorial art",
+      "Op-ed illustration"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Press visual metaphor",
+    "era": "c.1950-present",
+    "origin": "USA / Europe",
+    "def_zh": "为报刊评论、杂志专题创作的观念插画，用一个凝练的视觉隐喻解释抽象议题，风格自由、常带超现实拼贴与讽刺意味。",
+    "def_en": "Press illustration for opinion pages and magazine features that crystallises an abstract issue into one visual metaphor, often surreal, collage-like or satirical and stylistically unrestricted.",
+    "cues": [
+      "single visual metaphor",
+      "surreal scale shift",
+      "symbolic object juxtaposition",
+      "limited conceptual palette",
+      "clean negative space"
+    ],
+    "refs": [
+      "Saul Steinberg - New Yorker covers (1960s-90s)",
+      "Brad Holland - editorial illustrations (1970s-2000s)",
+      "Seymour Chwast - Push Pin editorial art (1960s)"
+    ],
+    "prompt": "editorial conceptual illustration, single visual metaphor, surreal scale shift, symbolic juxtaposition, limited palette, clean negative space, press",
+    "img_q": "editorial illustration conceptual",
+    "wiki": "Editorial illustration",
+    "related": [
+      "advertising_illustration",
+      "political_cartoon",
+      "infographic"
+    ],
+    "tags": [
+      "illustration",
+      "editorial",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "a5_advertising_illustration",
+    "en": "Advertising Illustration",
+    "zh": "广告插画",
+    "aliases": [
+      "Commercial illustration",
+      "Poster advertising art"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Commercial persuasion",
+    "era": "c.1880-present",
+    "origin": "USA / Europe",
+    "def_zh": "为商品、品牌与服务创作的商业插画，以理想化人物、清晰产品焦点与记忆点构图服务于说服，20世纪上半叶由石印海报与杂志广告推向成熟。",
+    "def_en": "Commercial illustration for products, brands and services, using idealised figures, clear product focus and memorable composition to persuade; matured through lithographic posters and magazine advertising.",
+    "cues": [
+      "hero product focus",
+      "idealised smiling figure",
+      "brand colour block",
+      "clean persuasive layout",
+      "glossy aspirational lighting"
+    ],
+    "refs": [
+      "J.C. Leyendecker - Arrow Collar Man (1910s-20s)",
+      "Norman Rockwell - Saturday Evening Post advertisements (1920s-50s)",
+      "Ludwig Hohlwein - German advertising posters (1910s)"
+    ],
+    "prompt": "advertising illustration, hero product focus, idealised figure, brand colour block, clean persuasive layout, glossy aspirational light, vintage commercial",
+    "img_q": "vintage advertising illustration",
+    "wiki": "Advertising",
+    "related": [
+      "poster_illustration",
+      "pin_up_illustration",
+      "editorial_conceptual_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "commercial",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a5_storyboard",
+    "en": "Storyboard",
+    "zh": "分镜图",
+    "aliases": [
+      "Story board",
+      "Shooting board"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Illustration genres",
+    "sub": "Pre-production sequence",
+    "era": "c.1930-present",
+    "origin": "USA (Disney / Hollywood)",
+    "def_zh": "影视与动画制作前期按镜头顺序绘制的草图序列，标注机位、运动、对白与时长，用粗略线条快速传达场面调度。",
+    "def_en": "Pre-production sequence of rough drawings ordered by shot, annotated with camera position, movement, dialogue and duration, quickly communicating staging before filming or animation.",
+    "cues": [
+      "rough loose sketch line",
+      "framed aspect-ratio panel",
+      "camera arrows and annotations",
+      "grayscale value blocking",
+      "sequential shot numbering"
+    ],
+    "refs": [
+      "Walt Disney Studios - storyboard development (1930s)",
+      "Saul Bass - Psycho shower sequence boards (1960)",
+      "Mentor Huebner - Blade Runner storyboards (1981)"
+    ],
+    "prompt": "storyboard sketch, rough loose line, framed panel, camera arrows, annotated shot, grayscale value blocking, cinematic pre production",
+    "img_q": "film storyboard sketch",
+    "wiki": "Storyboard",
+    "related": [
+      "concept_art",
+      "comic_book_layout"
+    ],
+    "tags": [
+      "illustration",
+      "film",
+      "pre-production"
+    ]
+  },
+  {
+    "id": "a5_concept_art",
+    "en": "Concept Art",
+    "zh": "概念设计",
+    "aliases": [
+      "Concept design",
+      "Visual development"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Entertainment design",
+    "era": "c.1930-present",
+    "origin": "USA (Hollywood)",
+    "def_zh": "为电影、动画与游戏前期开发的世界观视觉设计，包括角色、场景、道具与氛围探索，强调可延展的设计语言而非完成画面。",
+    "def_en": "Pre-production visual design for film, animation and games, exploring characters, environments, props and mood to establish a extendable design language rather than a finished picture.",
+    "cues": [
+      "exploratory loose paint",
+      "silhouette-first design",
+      "atmospheric mood study",
+      "multiple variants on one sheet",
+      "production-friendly callouts"
+    ],
+    "refs": [
+      "Ralph McQuarrie - Star Wars concept paintings (1975-77)",
+      "Syd Mead - Blade Runner industrial design (1981)",
+      "Moebius - production design for The Fifth Element (1990s)"
+    ],
+    "prompt": "concept art, exploratory loose paint, silhouette first design, atmospheric mood study, variant sheet, production design, entertainment",
+    "img_q": "concept art Ralph McQuarrie Star Wars",
+    "wiki": "Concept art",
+    "related": [
+      "matte_painting",
+      "storyboard",
+      "gouache"
+    ],
+    "tags": [
+      "illustration",
+      "film",
+      "game"
+    ]
+  },
+  {
+    "id": "a5_matte_painting",
+    "en": "Matte Painting",
+    "zh": "接景画",
+    "aliases": [
+      "Glass shot",
+      "Matte art"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Illustration genres",
+    "sub": "Cinematic illusion",
+    "era": "c.1907-present",
+    "origin": "USA / Europe",
+    "def_zh": "电影特效中绘制的部分场景画面，通过玻璃、画布或数字合成与实拍结合，延伸布景或创造不存在的环境，追求照片级真实感。",
+    "def_en": "Painted scenic element combined with live action via glass, canvas or digital compositing to extend a set or invent an impossible environment, aiming at photographic realism.",
+    "cues": [
+      "photoreal painted vista",
+      "seamless live-action integration",
+      "epic scale background",
+      "soft aerial perspective",
+      "cinematic colour grading"
+    ],
+    "refs": [
+      "Peter Ellenshaw - Disney matte paintings (1950s-70s)",
+      "Albert Whitlock - The Birds matte work (1963)",
+      "Star Wars ILM matte department (1977-83)"
+    ],
+    "prompt": "matte painting, photoreal painted vista, seamless live action integration, epic scale, aerial perspective, cinematic colour grading, visual effects",
+    "img_q": "matte painting film",
+    "wiki": "Matte painting",
+    "related": [
+      "concept_art",
+      "architectural_rendering"
+    ],
+    "tags": [
+      "illustration",
+      "film",
+      "effects"
+    ]
+  },
+  {
+    "id": "a5_technical_illustration",
+    "en": "Technical Illustration",
+    "zh": "技术插画",
+    "aliases": [
+      "Engineering illustration",
+      "Technical drawing"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Instructional engineering art",
+    "era": "c.1450-present",
+    "origin": "Europe",
+    "def_zh": "以等轴测、剖面与爆炸图准确说明机械结构、装配关系与操作流程的插画，服务于手册、专利与维修，强调可读性高于氛围。",
+    "def_en": "Illustration using isometric views, sections and exploded diagrams to explain mechanical structure, assembly and procedure for manuals, patents and maintenance, prioritising legibility over atmosphere.",
+    "cues": [
+      "isometric projection",
+      "exploded parts diagram",
+      "uniform line weight",
+      "numbered callout labels",
+      "flat neutral shading"
+    ],
+    "refs": [
+      "Leonardo da Vinci - machine studies (c.1480-1515)",
+      "US Army technical manuals (1940s)",
+      "Patent drawing conventions (19th-20th century)"
+    ],
+    "prompt": "technical illustration, isometric projection, exploded parts diagram, uniform line weight, numbered callouts, flat neutral shading, engineering manual",
+    "img_q": "technical illustration exploded diagram",
+    "wiki": "Technical illustration",
+    "related": [
+      "scientific_illustration",
+      "infographic",
+      "architectural_rendering"
+    ],
+    "tags": [
+      "illustration",
+      "engineering",
+      "diagram"
+    ]
+  },
+  {
+    "id": "a5_infographic",
+    "en": "Infographic",
+    "zh": "信息图表",
+    "aliases": [
+      "Information graphic",
+      "Data visualisation"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Illustration genres",
+    "sub": "Data storytelling",
+    "era": "c.1786-present",
+    "origin": "Europe",
+    "def_zh": "将数据、流程或知识转译为图形化视觉叙事的设计形式，通过图表、地图、时间轴与图标组合，使复杂信息可被快速理解。",
+    "def_en": "Design form translating data, process or knowledge into visual narrative through charts, maps, timelines and icons so that complex information can be grasped quickly.",
+    "cues": [
+      "quantitative chart axis",
+      "pictogram repetition",
+      "colour-coded legend",
+      "flow arrows and timeline",
+      "dense labelled layout"
+    ],
+    "refs": [
+      "William Playfair - Commercial and Political Atlas (1786)",
+      "Charles Joseph Minard - Napoleon's Russian campaign map (1869)",
+      "W.E.B. Du Bois - Paris Exposition charts (1900)"
+    ],
+    "prompt": "infographic, quantitative chart axis, pictogram repetition, colour coded legend, flow arrows, timeline, dense labelled layout, data storytelling",
+    "img_q": "infographic Minard chart",
+    "wiki": "Infographic",
+    "related": [
+      "technical_illustration",
+      "map_illustration",
+      "editorial_conceptual_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "information",
+      "design"
+    ]
+  },
+  {
+    "id": "a5_map_illustration",
+    "en": "Map Illustration",
+    "zh": "地图插画",
+    "aliases": [
+      "Cartographic illustration",
+      "Pictorial map"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Pictorial cartography",
+    "era": "c.1300-present",
+    "origin": "Europe / China / Islamic world",
+    "def_zh": "以绘画性手法表现地理空间的插图地图，结合地形晕渲、装饰性罗盘与图例，既传达位置关系又营造地方想象，从中世纪世界地图到现代 pictorial map。",
+    "def_en": "Illustrated maps rendering geography with pictorial means, combining hill shading, decorative compasses and legends to convey location while evoking a sense of place, from medieval mappae mundi to modern pictorial maps.",
+    "cues": [
+      "hill-shaded terrain",
+      "decorative compass rose",
+      "pictorial landmark vignette",
+      "hand-lettered cartouche",
+      "coastal hatching"
+    ],
+    "refs": [
+      "Hereford Mappa Mundi (c.1300)",
+      "Joan Blaeu - Atlas Maior (1662)",
+      "Harry Beck - London Underground map (1933)"
+    ],
+    "prompt": "illustrated map, hill shaded terrain, decorative compass rose, pictorial landmark vignette, hand lettered cartouche, coastal hatching, cartography",
+    "img_q": "pictorial map illustration",
+    "wiki": "Pictorial map",
+    "related": [
+      "infographic",
+      "botanical_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "map",
+      "cartography"
+    ]
+  },
+  {
+    "id": "a5_food_illustration",
+    "en": "Food Illustration",
+    "zh": "食物插画",
+    "aliases": [
+      "Culinary illustration",
+      "Food art"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Culinary visual art",
+    "era": "c.1500-present",
+    "origin": "Europe / Japan",
+    "def_zh": "以食材、菜肴与餐桌为主题的插画，强调质感、光泽与可食性的感官诱惑，见于食谱、菜单、包装与静物画传统。",
+    "def_en": "Illustration themed on ingredients, dishes and dining tables, emphasising texture, gloss and appetising sensory appeal across cookbooks, menus, packaging and still-life traditions.",
+    "cues": [
+      "appetising glaze highlight",
+      "cut-surface food texture",
+      "warm tabletop lighting",
+      "overhead flat-lay arrangement",
+      "saturated natural colour"
+    ],
+    "refs": [
+      "Giuseppe Arcimboldo - Vertumnus (1590)",
+      "Wayne Thiebaud - pie counter paintings (1960s)",
+      "Japanese shokuhin sample craft (20th century)"
+    ],
+    "prompt": "food illustration, appetising glaze highlight, cut surface texture, warm tabletop light, overhead flat lay, saturated natural colour, culinary",
+    "img_q": "food illustration still life",
+    "wiki": "Still life",
+    "related": [
+      "botanical_illustration",
+      "advertising_illustration"
+    ],
+    "tags": [
+      "illustration",
+      "food",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a5_pattern_design",
+    "en": "Pattern Design",
+    "zh": "图案设计",
+    "aliases": [
+      "Repeat pattern",
+      "Ornament design"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Repeat ornament construction",
+    "era": "c.1800-present (industrial)",
+    "origin": "Europe",
+    "def_zh": "为壁纸、织物与印刷品设计可无缝重复的单元纹样，讲究接版、节奏与正负形平衡，从威廉·莫里斯的工艺美术图案到包豪斯几何构成。",
+    "def_en": "Design of seamlessly repeatable motif units for wallpaper, textiles and print, governed by registration, rhythm and positive-negative balance, from William Morris's Arts and Crafts patterns to Bauhaus geometry.",
+    "cues": [
+      "seamless repeat tile",
+      "interlocking positive negative shape",
+      "flat ornamental motif",
+      "consistent motif scale",
+      "half-drop registration"
+    ],
+    "refs": [
+      "William Morris - Trellis wallpaper (1862)",
+      "Owen Jones - The Grammar of Ornament (1856)",
+      "Bauhaus textile patterns (1920s)"
+    ],
+    "prompt": "pattern design, seamless repeat tile, interlocking positive negative shape, flat ornamental motif, half drop registration, decorative wallpaper",
+    "img_q": "William Morris wallpaper pattern",
+    "wiki": "Pattern",
+    "related": [
+      "surface_pattern",
+      "arts_and_crafts"
+    ],
+    "tags": [
+      "illustration",
+      "pattern",
+      "decorative"
+    ]
+  },
+  {
+    "id": "a5_surface_pattern",
+    "en": "Surface Pattern",
+    "zh": "表面图案",
+    "aliases": [
+      "Surface design",
+      "Applied pattern"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Illustration genres",
+    "sub": "Product-applied decoration",
+    "era": "c.1950-present",
+    "origin": "Scandinavia / UK / USA",
+    "def_zh": "应用于器物、包装、家居与服装表面的图案设计分支，强调图案在三维曲面上的适配、材质互动与系列化色彩，20世纪中期由北欧与英国设计品牌推动。",
+    "def_en": "Branch of pattern design applied to objects, packaging, interiors and apparel, stressing adaptation to three-dimensional surfaces, material interaction and coordinated colourways, advanced by mid-century Scandinavian and British brands.",
+    "cues": [
+      "bold screen-printed motif",
+      "flat Scandinavian colourway",
+      "motif wrapping a 3D object",
+      "coordinated product series",
+      "matte pigment on ceramic"
+    ],
+    "refs": [
+      "Maija Isola - Unikko for Marimekko (1964)",
+      "Lucienne Day - Calyx textile (1951)",
+      "Stig Lindberg - Gustavsberg ceramics (1950s)"
+    ],
+    "prompt": "surface pattern design, bold screen printed motif, flat scandinavian colourway, motif wrapping object, coordinated series, applied decoration",
+    "img_q": "Marimekko Unikko pattern",
+    "wiki": "Surface design",
+    "related": [
+      "pattern_design",
+      "screenprint"
+    ],
+    "tags": [
+      "illustration",
+      "pattern",
+      "product"
+    ]
+  },
+  {
+    "id": "a5_book_cover_illustration",
+    "en": "Book Cover Illustration",
+    "zh": "书籍封面插画",
+    "aliases": [
+      "Dust jacket art",
+      "Cover design"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Illustration genres",
+    "sub": "Publishing graphics",
+    "era": "c.1830-present",
+    "origin": "UK / USA / Europe",
+    "def_zh": "书籍封套与封面的图像设计，以单一画面浓缩全书气质并承担货架识别功能，从19世纪布面烫金到企鹅平装与当代图像小说封面。",
+    "def_en": "Image design for book jackets and covers, condensing the book's character into one image while carrying shelf recognition, from 19th-century gilt cloth bindings to Penguin paperbacks and contemporary graphic-novel covers.",
+    "cues": [
+      "single iconic image",
+      "title typography hierarchy",
+      "limited cover palette",
+      "bold graphic silhouette",
+      "series design consistency"
+    ],
+    "refs": [
+      "Penguin Books - Edward Young tri-band covers (1935)",
+      "Alvin Lustig - New Directions covers (1940s-50s)",
+      "Chip Kidd - Jurassic Park cover (1990)"
+    ],
+    "prompt": "book cover illustration, single iconic image, title typography hierarchy, limited palette, bold graphic silhouette, series design, publishing",
+    "img_q": "vintage book cover design",
+    "wiki": "Book cover",
+    "related": [
+      "poster_illustration",
+      "letterpress",
+      "album_cover_art"
+    ],
+    "tags": [
+      "illustration",
+      "publishing",
+      "graphic-design"
+    ]
+  },
+  {
+    "id": "a5_album_cover_art",
+    "en": "Album Cover Art",
+    "zh": "唱片封面艺术",
+    "aliases": [
+      "Record sleeve art",
+      "LP cover design"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "Illustration genres",
+    "sub": "Music packaging",
+    "era": "c.1938-present",
+    "origin": "USA / UK",
+    "def_zh": "黑胶唱片纸套与后续音乐载体的封面视觉设计，12英寸画布使封面成为独立艺术形式，融合摄影、插画、字体与概念艺术。",
+    "def_en": "Visual design for record sleeves and later music formats; the 12-inch canvas turned the cover into an art form combining photography, illustration, typography and conceptual art.",
+    "cues": [
+      "square 12-inch composition",
+      "iconic surreal image",
+      "bold logotype integration",
+      "high-contrast graphic punch",
+      "era-specific print texture"
+    ],
+    "refs": [
+      "Alex Steinweiss - Columbia album covers (1940s)",
+      "Reid Miles - Blue Note covers (1950s-60s)",
+      "Hipgnosis - The Dark Side of the Moon sleeve (1973)"
+    ],
+    "prompt": "album cover art, square composition, iconic surreal image, bold logotype, high contrast graphic, vintage record sleeve, music packaging",
+    "img_q": "album cover art Blue Note",
+    "wiki": "Album cover",
+    "related": [
+      "book_cover_illustration",
+      "poster_illustration",
+      "psychedelic_concert_poster"
+    ],
+    "tags": [
+      "illustration",
+      "music",
+      "graphic-design"
+    ]
+  }
+]

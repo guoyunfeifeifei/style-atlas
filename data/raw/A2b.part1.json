@@ -1,0 +1,980 @@
+[
+  {
+    "id": "a2b_navajo_sand_painting",
+    "en": "Navajo Sand Painting",
+    "zh": "纳瓦霍沙画",
+    "aliases": [
+      "Diné sandpainting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Ceremonial ephemeral art",
+    "era": "pre-contact-present",
+    "origin": "Southwestern United States (Diné/Navajo)",
+    "def_zh": "纳瓦霍（Diné）药师在平整沙面上用干沙、矿物颜料和花粉绘制的大型临时图像，多为圆形且上下对称，表现神圣人物与治疗场景，仪式结束后即被抹去。",
+    "def_en": "Large ephemeral images made by Diné healers on a smoothed sand floor with dry sand, mineral pigments and pollen, usually circular and bilaterally symmetrical, depicting sacred beings and healing narratives and erased after the ceremony.",
+    "cues": [
+      "dry sand and mineral pigment",
+      "radial symmetry",
+      "sacred figures",
+      "earthy palette",
+      "ephemeral surface",
+      "medicine bundle motifs"
+    ],
+    "refs": [
+      "Diné healing sandpainting (19th-20th c.)",
+      "Hosteen Klah sandpainting records (c.1917)",
+      "Wheelwright Museum of the American Indian sandpainting collection"
+    ],
+    "prompt": "navajo sand painting, radial composition, dry mineral pigments on sand, sacred figures, earthy palette, ceremonial ephemeral artwork",
+    "img_q": "Navajo sand painting",
+    "wiki": "Sandpainting",
+    "related": [
+      "pueblo_pottery",
+      "huichol_yarn_painting"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "ceremonial",
+      "ephemeral"
+    ]
+  },
+  {
+    "id": "a2b_pueblo_pottery",
+    "en": "Pueblo Pottery",
+    "zh": "普韦布洛陶器",
+    "aliases": [
+      "Pueblo ceramics",
+      "Acoma pottery",
+      "Hopi pottery",
+      "Zuni pottery"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Ceramic vessel tradition",
+    "era": "pre-contact-present",
+    "origin": "New Mexico and Arizona (Pueblo peoples)",
+    "def_zh": "美国西南部普韦布洛诸族（阿科马、霍皮、祖尼等）手工盘筑、露天烧制的陶器传统，以黑彩白底或多彩泥浆彩绘的几何纹、云雷纹和动物纹样著称。",
+    "def_en": "Hand-built earthenware vessels made by Pueblo peoples of the US Southwest, coil-formed and open-fired, painted with black-on-white or polychrome geometric designs, cloud, rain and animal motifs.",
+    "cues": [
+      "hand-coiled earthenware",
+      "black-on-white geometric designs",
+      "polychrome slip painting",
+      "cloud and rain motifs",
+      "thin walls and fire clouds",
+      "open pit firing"
+    ],
+    "refs": [
+      "Acoma Pueblo polychrome jars (19th-20th c.)",
+      "Hopi Sikyatki revival pottery (c.1895-1920)",
+      "Zuni Pueblo water jars, Smithsonian National Museum of the American Indian"
+    ],
+    "prompt": "southwestern pueblo pottery, hand-coiled earthenware, black-on-white geometric designs, cloud motifs, polychrome slip painting, matte surface",
+    "img_q": "Pueblo pottery",
+    "wiki": "Pueblo pottery",
+    "related": [
+      "navajo_sand_painting",
+      "huichol_yarn_painting"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "ceramics",
+      "southwest"
+    ]
+  },
+  {
+    "id": "a2b_haida_formline",
+    "en": "Haida Formline",
+    "zh": "海达族形线艺术",
+    "aliases": [
+      "Formline design",
+      "Haida art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Graphic design system",
+    "era": "19th century-present",
+    "origin": "Haida Gwaii, British Columbia",
+    "def_zh": "海达族与西北海岸诸族共用的图形语言：以连续、粗细变化的黑色形线配合红、蓝绿次级色块，把动物与神话形象抽象为卵形、U形和S形母题，左右对称。",
+    "def_en": "A graphic system shared by Haida and other Northwest Coast peoples in which continuous, swelling black lines and red or blue-green secondary shapes build abstracted animals and crest figures from ovoids, U-forms and S-forms.",
+    "cues": [
+      "continuous formlines",
+      "ovoids and U-forms",
+      "black red and blue-green",
+      "bilaterally symmetrical crest figures",
+      "carved and painted surfaces",
+      "dense negative space"
+    ],
+    "refs": [
+      "Haida argillite carvings (19th c.)",
+      "Chief Albert Edward Edenshaw bracelets (c.1850-1890)",
+      "Bill Reid, The Raven and the First Men (1980)"
+    ],
+    "prompt": "haida formline design, continuous black lines, ovoid shapes, red and blue-green accents, symmetrical crest figures, carved cedar surface",
+    "img_q": "Haida formline art",
+    "wiki": "Formline art",
+    "related": [
+      "northwest_coast_art",
+      "maori_whakairo"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "graphic",
+      "northwest-coast"
+    ]
+  },
+  {
+    "id": "a2b_northwest_coast_art",
+    "en": "Northwest Coast Art",
+    "zh": "西北海岸原住民艺术",
+    "aliases": [
+      "Pacific Northwest Coast art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Carving and graphic tradition",
+    "era": "pre-contact-present",
+    "origin": "Coastal British Columbia, Washington and Alaska",
+    "def_zh": "从阿拉斯加到华盛顿州沿海的原住民雕刻、绘画与织物传统，以雪松图腾柱、面具、独木舟和纽扣毯为代表，依形线法则和氏族纹章权利组织图像。",
+    "def_en": "The carving, painting and textile tradition of Indigenous peoples from Alaska to coastal Washington, centred on cedar totem poles, masks, canoes and button blankets organised by formline design and inherited crest rights.",
+    "cues": [
+      "totem poles",
+      "cedar carving",
+      "formline patterns",
+      "transformation masks",
+      "button blankets",
+      "restricted crest imagery"
+    ],
+    "refs": [
+      "Kwakwaka'wakw transformation masks, UBC Museum of Anthropology",
+      "Gitxsan totem poles at 'Ksan (19th c.)",
+      "Tlingit Chilkat blankets, Alaska State Museum"
+    ],
+    "prompt": "northwest coast native art, totem pole, formline patterns, cedar carving, transformation mask, black red and turquoise palette",
+    "img_q": "Northwest Coast totem pole",
+    "wiki": "Northwest Coast art",
+    "related": [
+      "haida_formline",
+      "metis_beadwork"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "carving",
+      "northwest-coast"
+    ]
+  },
+  {
+    "id": "a2b_maya_codex",
+    "en": "Maya Codex",
+    "zh": "玛雅手抄本",
+    "aliases": [
+      "Maya codices"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Painted bark-paper book",
+    "era": "c. 250-1520",
+    "origin": "Maya lowlands (Mexico, Guatemala, Belize)",
+    "def_zh": "玛雅书吏以树皮纸或鹿皮制作的折叠书，用墨线与矿物颜料绘写神祇、历法表和天文数据，配有象形文字栏；前哥伦布时期仅存四部。",
+    "def_en": "Accordion-folded books of bark paper or deer hide painted by Maya scribes with glyph columns, calendrical tables and deity almanacs in black line and flat mineral colour; only four pre-conquest examples survive.",
+    "cues": [
+      "accordion-folded bark paper",
+      "red and black glyph columns",
+      "deity almanacs",
+      "astronomical tables",
+      "flat mineral pigments",
+      "codex-style ceramic painting"
+    ],
+    "refs": [
+      "Dresden Codex (c. 11th-12th c.)",
+      "Madrid Codex (c. 15th c.)",
+      "Paris Codex (c. 13th-15th c.)"
+    ],
+    "prompt": "maya codex, accordion-folded bark paper, red and black glyph columns, deity almanac, flat polychrome painting, worn edges",
+    "img_q": "Maya codex Dresden",
+    "wiki": "Maya codices",
+    "related": [
+      "aztec_codex",
+      "mixtec_codex"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "manuscript",
+      "mesoamerica"
+    ]
+  },
+  {
+    "id": "a2b_aztec_codex",
+    "en": "Aztec Codex",
+    "zh": "阿兹特克抄本",
+    "aliases": [
+      "Mexica codex"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Painted pictorial manuscript",
+    "era": "14th-16th century",
+    "origin": "Central Mexico (Mexica and Nahua)",
+    "def_zh": "墨西哥中部纳瓦诸族（尤其是墨西卡人）绘于阿玛特纸或兽皮上的图画文书，以侧面人物、地名符号和平面色彩记录历史、贡赋、仪式与历法，殖民时期仍在延续。",
+    "def_en": "Painted books and registers made by Mexica and other Nahua peoples on amatl paper or hide, using profile figures, place glyphs and flat colour to record history, tribute, ritual and calendars, continuing into the colonial period.",
+    "cues": [
+      "figures in profile",
+      "glyph-based place signs",
+      "amatl paper or hide",
+      "bright flat colour",
+      "calendar and tribute registers",
+      "black outline"
+    ],
+    "refs": [
+      "Codex Borbonicus (c. 1520-1540)",
+      "Codex Mendoza (c. 1541)",
+      "Codex Ixtlilxochitl (c. 1600)"
+    ],
+    "prompt": "aztec codex, profile figures, glyph place signs, bright flat colours, amatl paper, tribute and calendar registers",
+    "img_q": "Aztec codex Mendoza",
+    "wiki": "Aztec codex",
+    "related": [
+      "maya_codex",
+      "mixtec_codex"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "manuscript",
+      "mesoamerica"
+    ]
+  },
+  {
+    "id": "a2b_mixtec_codex",
+    "en": "Mixtec Codex",
+    "zh": "米斯特克抄本",
+    "aliases": [
+      "Mixtec codices",
+      "Borgia Group"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Painted genealogical manuscript",
+    "era": "c. 1200-1550",
+    "origin": "Mixteca region, Oaxaca, Mexico",
+    "def_zh": "瓦哈卡米斯特克地区以鹿皮或纸为底的彩绘抄本，用平面人物、地名符号和红黄边框带记录谱系、婚姻、征战与朝圣，色彩鲜明。",
+    "def_en": "Polychrome manuscripts from the Mixteca region of Oaxaca, painted on deer hide or paper, recording genealogies, marriages, conquests and ritual journeys through flat figures, place signs and red and yellow framing bands.",
+    "cues": [
+      "polychrome flat colour",
+      "genealogical scenes",
+      "red and yellow bands",
+      "place glyphs",
+      "deer hide support",
+      "interlocking figure groups"
+    ],
+    "refs": [
+      "Codex Zouche-Nuttall (c. 1200-1520)",
+      "Codex Vindobonensis Mexicanus 1 (c. 1300-1500)",
+      "Codex Selden (c. 1200-1550)"
+    ],
+    "prompt": "mixtec codex, polychrome genealogical scene, red and yellow bands, place glyphs, flat figures, deer hide surface",
+    "img_q": "Mixtec codex Zouche-Nuttall",
+    "wiki": "Codex Zouche-Nuttall",
+    "related": [
+      "maya_codex",
+      "aztec_codex"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "manuscript",
+      "mesoamerica"
+    ]
+  },
+  {
+    "id": "a2b_moche_ceramic",
+    "en": "Moche Ceramic",
+    "zh": "莫切陶器",
+    "aliases": [
+      "Moche pottery",
+      "Mochica ceramics"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Portrait and narrative ceramics",
+    "era": "c. 100-800 CE",
+    "origin": "North coast of Peru",
+    "def_zh": "秘鲁北岸莫切文化的模制与彩绘陶器，尤以马镫形壶嘴瓶著称，描绘肖像头、动物、神祇和细线叙事场景，多为红彩米白底。",
+    "def_en": "Molded and painted ceramic vessels from Peru's north coast, especially stirrup-spout bottles, depicting portrait heads, animals, deities and fineline narrative scenes in red-on-cream slip.",
+    "cues": [
+      "stirrup-spout vessels",
+      "bichrome red-on-cream",
+      "portrait heads",
+      "fineline narrative scenes",
+      "mold-made relief",
+      "burnished surface"
+    ],
+    "refs": [
+      "Moche portrait vessels, Museo Larco, Lima",
+      "Moche stirrup-spout vessels, Metropolitan Museum of Art",
+      "Huaca de la Luna ceramic assemblages (c. 100-600 CE)"
+    ],
+    "prompt": "moche ceramic, stirrup-spout vessel, molded clay, red-on-cream painting, portrait head, fineline narrative scene, burnished surface",
+    "img_q": "Moche portrait vessel",
+    "wiki": "Moche culture",
+    "related": [
+      "nazca_pottery",
+      "inca_textile"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "ceramics",
+      "andean"
+    ]
+  },
+  {
+    "id": "a2b_nazca_pottery",
+    "en": "Nazca Pottery",
+    "zh": "纳斯卡陶器",
+    "aliases": [
+      "Nasca ceramics"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Polychrome funerary ceramics",
+    "era": "c. 100 BCE-800 CE",
+    "origin": "South coast of Peru",
+    "def_zh": "秘鲁南岸纳斯卡文化的彩陶传统，以桥形双嘴壶为代表，用泥浆彩绘神话生物、战利品头颅和阶梯状几何纹。",
+    "def_en": "The polychrome ceramic tradition of Peru's south coast, known for bridge-handled double-spout vessels painted with mythical beings, trophy heads and stepped geometric patterns in slip.",
+    "cues": [
+      "bridge-handled double spouts",
+      "polychrome slip",
+      "mythical beings",
+      "trophy heads",
+      "geometric step patterns",
+      "smooth burnished finish"
+    ],
+    "refs": [
+      "Nazca polychrome vessels, Museo Larco, Lima",
+      "Nazca bridge-spout vessels, Art Institute of Chicago",
+      "Cahuachi ceramic finds (c. 100-500 CE)"
+    ],
+    "prompt": "nazca pottery, bridge-handled double spout, polychrome slip, mythical being, trophy head, geometric step pattern, burnished earthenware",
+    "img_q": "Nazca pottery vessel",
+    "wiki": "Nazca culture",
+    "related": [
+      "moche_ceramic",
+      "paracas_textile"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "ceramics",
+      "andean"
+    ]
+  },
+  {
+    "id": "a2b_paracas_textile",
+    "en": "Paracas Textile",
+    "zh": "帕拉卡斯织物",
+    "aliases": [
+      "Paracas Necropolis textiles"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Embroidered funerary textile",
+    "era": "c. 500 BCE-200 CE",
+    "origin": "Paracas Peninsula, Peru",
+    "def_zh": "秘鲁南岸帕拉卡斯文化的大型刺绣披风与织物，以羊毛和棉花绣出密集的多彩边饰，满布复合神话形象。",
+    "def_en": "Embroidered and woven textiles from Paracas on Peru's south coast, especially large mantles with dense polychrome borders of composite mythical figures worked in wool and cotton.",
+    "cues": [
+      "embroidered mantle",
+      "wool and cotton",
+      "polychrome borders",
+      "composite mythical figures",
+      "dense stitching",
+      "wrapped burial bundles"
+    ],
+    "refs": [
+      "Paracas Necropolis mantles, Museo Nacional de Arqueología, Antropología e Historia del Perú",
+      "Paracas textiles, Brooklyn Museum",
+      "Paracas embroideries, Textile Museum, Washington DC"
+    ],
+    "prompt": "paracas textile, embroidered mantle, polychrome border, composite mythical figures, wool and cotton, dense stitching, burial bundle",
+    "img_q": "Paracas textile mantle",
+    "wiki": "Paracas culture",
+    "related": [
+      "nazca_pottery",
+      "inca_textile"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "textile",
+      "andean"
+    ]
+  },
+  {
+    "id": "a2b_inca_textile",
+    "en": "Inca Textile",
+    "zh": "印加织物",
+    "aliases": [
+      "Inka textiles"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "State tapestry and fine cloth",
+    "era": "c. 1430-1533",
+    "origin": "Andean highlands (Cusco)",
+    "def_zh": "印加国家的挂毯织造与精细织物，用作贡赋、身份展示和仪式供品，以托卡普几何纹、棋盘格和天然染料色彩为特征。",
+    "def_en": "Tapestry-woven and finely woven cloth of the Inca state, used as tribute, status display and ritual offering, characterised by tocapu geometric motifs, checkerboards and natural-dyed colour.",
+    "cues": [
+      "tapestry-woven cloth",
+      "tocapu geometric motifs",
+      "cumbi fine cloth",
+      "natural dyes",
+      "checkerboard patterns",
+      "tunic-shaped garments"
+    ],
+    "refs": [
+      "Inca tunics, Museo Chileno de Arte Precolombino",
+      "Inca uncu tunics, American Museum of Natural History",
+      "Inca miniature garments from capacocha offerings"
+    ],
+    "prompt": "inca textile, tapestry-woven tunic, tocapu geometric motifs, checkerboard pattern, natural dyes, fine cumbi cloth, andean highlands",
+    "img_q": "Inca textile tunic",
+    "wiki": "",
+    "related": [
+      "paracas_textile",
+      "mola"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "textile",
+      "andean"
+    ]
+  },
+  {
+    "id": "a2b_mola",
+    "en": "Mola (Guna Textile)",
+    "zh": "莫拉刺绣",
+    "aliases": [
+      "Mola",
+      "Guna mola"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Reverse-appliqué textile",
+    "era": "19th century-present",
+    "origin": "Guna Yala, Panama",
+    "def_zh": "巴拿马古纳族妇女制作的反向贴布绣棉片，从多层彩色布料中剪出几何、动物和植物纹样，缝制为上衣前片。",
+    "def_en": "Reverse-appliquéd cotton panels made by Guna women in Panama, built from layered coloured cloth cut away to reveal geometric, animal and botanical designs and worn as blouse fronts.",
+    "cues": [
+      "reverse appliqué",
+      "layered cotton",
+      "geometric and animal motifs",
+      "bright complementary colours",
+      "hand-stitched outlines",
+      "blouse panels"
+    ],
+    "refs": [
+      "Guna mola blouses, Smithsonian National Museum of the American Indian",
+      "Molas, Textile Museum of Canada",
+      "Mola panels from Guna Yala (20th c.)"
+    ],
+    "prompt": "guna mola, reverse appliqué, layered bright cotton, geometric animal motif, hand-stitched outline, blouse panel, panama",
+    "img_q": "Guna mola textile",
+    "wiki": "Mola (art form)",
+    "related": [
+      "otomi_embroidery",
+      "tapa_cloth"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "textile",
+      "panama"
+    ]
+  },
+  {
+    "id": "a2b_otomi_embroidery",
+    "en": "Otomí Embroidery",
+    "zh": "奥托米刺绣",
+    "aliases": [
+      "Otomí embroidery",
+      "Tenango embroidery"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Embroidered textile",
+    "era": "20th century-present",
+    "origin": "Hidalgo and Querétaro, Mexico (Otomí)",
+    "def_zh": "墨西哥中部奥托米族（尤其特南戈德多里亚）在白棉布上以缎面绣制作的刺绣，描绘对称的花园、动物、花卉和乡村生活，色彩浓烈。",
+    "def_en": "Satin-stitch embroidery on white cotton made by Otomí communities in central Mexico, especially Tenango de Doria, depicting symmetrical gardens of animals, flowers and village life in bright thread.",
+    "cues": [
+      "satin-stitch animals",
+      "white cotton ground",
+      "multicolour floral fauna",
+      "symmetrical garden scenes",
+      "drawn-thread borders",
+      "dense colour coverage"
+    ],
+    "refs": [
+      "Tenango de Doria embroideries (20th c.)",
+      "Otomí textiles, Museo Nacional de Culturas Populares, Mexico City"
+    ],
+    "prompt": "otomi embroidery, white cotton cloth, satin-stitch animals, multicolour floral fauna, symmetrical garden scene, tenango style",
+    "img_q": "Otomi embroidery Tenango",
+    "wiki": "Otomi",
+    "related": [
+      "mola",
+      "huichol_yarn_painting"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "textile",
+      "mexico"
+    ]
+  },
+  {
+    "id": "a2b_tigua_painting",
+    "en": "Tigua Painting",
+    "zh": "蒂瓜绘画",
+    "aliases": [
+      "Tigua folk painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Naive painting on sheepskin",
+    "era": "1970s-present",
+    "origin": "Cotopaxi, Ecuador (Tigua)",
+    "def_zh": "厄瓜多尔蒂瓜地区奥塔瓦洛一带画工在绷制羊皮上的稚拙丙烯画，表现安第斯节庆、集市、山峦与神鹰，色彩明亮平涂。",
+    "def_en": "Naive acrylic paintings on stretched sheepskin made by artists around Tigua, Ecuador, showing Andean festivals, markets, mountains and condors in bright flat colour.",
+    "cues": [
+      "sheepskin canvas",
+      "bright acrylic colours",
+      "Andean village festivals",
+      "stylized condors and mountains",
+      "naive perspective",
+      "decorative borders"
+    ],
+    "refs": [
+      "Julio Toaquiza, Tigua paintings (1970s-1990s)",
+      "Tigua painting workshops, Cotopaxi, Ecuador (20th-21st c.)"
+    ],
+    "prompt": "tigua painting, sheepskin canvas, bright acrylic colours, andean village festival, stylized condor, naive perspective, folk art",
+    "img_q": "Tigua painting Ecuador",
+    "wiki": "",
+    "related": [
+      "peruvian_retablo",
+      "chilean_arpillera"
+    ],
+    "tags": [
+      "americas",
+      "folk",
+      "painting",
+      "ecuador"
+    ]
+  },
+  {
+    "id": "a2b_mexican_retablo",
+    "en": "Mexican Retablo",
+    "zh": "墨西哥锡板还愿画",
+    "aliases": [
+      "Retablo",
+      "Tin retablo"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Devotional tin painting",
+    "era": "19th century-present",
+    "origin": "Mexico and New Mexico",
+    "def_zh": "墨西哥与新墨西哥常见的锡板或铜板小还愿画，通常匿名，中央为圣像或基督，配花卉、金色边框和西文题记，供家庭与教堂使用。",
+    "def_en": "Small devotional paintings on tin or copper, usually anonymous, showing a saint or Christ centred in a floral or gold frame with an inscription, made for household and church use in Mexico and New Mexico.",
+    "cues": [
+      "painted tin sheet",
+      "santo figure centred",
+      "floral and gold border",
+      "Spanish inscription",
+      "flat devotional style",
+      "small domestic scale"
+    ],
+    "refs": [
+      "Mexican tin retablos, 19th c., Denver Art Museum",
+      "Mexican retablos, Smithsonian American Art Museum",
+      "New Mexican retablos on tin, 19th c., Museum of International Folk Art"
+    ],
+    "prompt": "mexican tin retablo, central santo figure, painted tin sheet, floral border, gold accents, spanish inscription",
+    "img_q": "Mexican tin retablo",
+    "wiki": "Retablo",
+    "related": [
+      "peruvian_retablo",
+      "day_of_the_dead_altar"
+    ],
+    "tags": [
+      "americas",
+      "folk",
+      "devotional",
+      "mexico"
+    ]
+  },
+  {
+    "id": "a2b_chilean_arpillera",
+    "en": "Chilean Arpillera",
+    "zh": "智利阿皮耶拉拼布画",
+    "aliases": [
+      "Arpillera",
+      "Chilean burlap appliqué"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Appliqué protest textile",
+    "era": "1970s-present",
+    "origin": "Santiago, Chile",
+    "def_zh": "智利妇女自1970年代起以旧布拼贴、缝线制作的麻布壁挂，用简朴人物叙述日常生活、抗议与独裁时期的抵抗。",
+    "def_en": "Appliquéd burlap wall hangings made by Chilean women from the 1970s, using scrap fabric, stitching and simple figures to narrate daily life, protest and resistance under dictatorship.",
+    "cues": [
+      "burlap ground",
+      "appliquéd fabric figures",
+      "narrative protest scenes",
+      "bright patches",
+      "hand-stitched outlines",
+      "small square format"
+    ],
+    "refs": [
+      "Arpilleras made under the Pinochet dictatorship (1973-1990)",
+      "Arpillera collection, Museum of Memory and Human Rights, Santiago",
+      "Arpilleras, Museum of International Folk Art, Santa Fe"
+    ],
+    "prompt": "chilean arpillera, burlap ground, appliquéd fabric figures, protest narrative scene, bright patches, hand-stitched outlines, chile",
+    "img_q": "Chilean arpillera textile",
+    "wiki": "Arpillera",
+    "related": [
+      "mola",
+      "peruvian_retablo"
+    ],
+    "tags": [
+      "americas",
+      "folk",
+      "textile",
+      "chile"
+    ]
+  },
+  {
+    "id": "a2b_peruvian_retablo",
+    "en": "Peruvian Retablo",
+    "zh": "秘鲁阿亚库乔圣龛盒",
+    "aliases": [
+      "Retablo ayacuchano"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Portable box shrine",
+    "era": "colonial-present",
+    "origin": "Ayacucho, Peru",
+    "def_zh": "秘鲁阿亚库乔的可携式木盒圣龛，两扇彩绘门打开后露出石膏塑形人物，布置为圣徒场景、巡游或日常生活小景。",
+    "def_en": "Portable wooden box shrines from Ayacucho, Peru, with two painted doors opening onto modelled plaster figures arranged in saint scenes, processions or everyday vignettes.",
+    "cues": [
+      "wooden box shrine",
+      "two hinged doors",
+      "painted plaster figures",
+      "saint and everyday scenes",
+      "bright floral exterior",
+      "layered interior shelves"
+    ],
+    "refs": [
+      "Ayacucho retablos, Museo Nacional de la Cultura Peruana, Lima",
+      "Joaquín López Antay retablos (20th c.)",
+      "Peruvian retablos, Museum of International Folk Art"
+    ],
+    "prompt": "peruvian retablo, wooden box shrine, hinged doors, painted plaster figures, saint and everyday scenes, floral exterior",
+    "img_q": "Peruvian retablo Ayacucho",
+    "wiki": "Retablo",
+    "related": [
+      "mexican_retablo",
+      "tigua_painting"
+    ],
+    "tags": [
+      "americas",
+      "folk",
+      "devotional",
+      "peru"
+    ]
+  },
+  {
+    "id": "a2b_huichol_yarn_painting",
+    "en": "Huichol Yarn Painting",
+    "zh": "惠乔尔纱线画",
+    "aliases": [
+      "Nierika",
+      "Wixárika yarn painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Yarn and wax painting",
+    "era": "20th century-present",
+    "origin": "Sierra Madre Occidental, Mexico (Wixárika)",
+    "def_zh": "维萨里卡（惠乔尔）人以蜡为底、把染色纱线压入画面而成的绘画，呈对称曼陀罗式构图，表现鹿、佩约特、玉米与祖先神灵。",
+    "def_en": "Wixárika (Huichol) paintings made by pressing brightly dyed yarn into a wax-coated board in symmetrical, mandala-like compositions of deer, peyote, maize and ancestral deities.",
+    "cues": [
+      "yarn pressed into wax",
+      "symmetrical mandala",
+      "peyote and deer motifs",
+      "vivid colour fields",
+      "dense parallel yarn lines",
+      "sacred geometry"
+    ],
+    "refs": [
+      "Huichol yarn paintings, Museo Nacional de Antropología, Mexico City",
+      "José Benítez Sánchez yarn paintings (1960s-1970s)",
+      "Wixárika yarn paintings, Fowler Museum at UCLA"
+    ],
+    "prompt": "huichol yarn painting, yarn pressed into wax, symmetrical mandala, peyote and deer motifs, vivid colour fields, sacred geometry",
+    "img_q": "Huichol yarn painting",
+    "wiki": "Huichol art",
+    "related": [
+      "navajo_sand_painting",
+      "otomi_embroidery"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "textile",
+      "mexico"
+    ]
+  },
+  {
+    "id": "a2b_taino_art",
+    "en": "Taíno Art",
+    "zh": "泰诺艺术",
+    "aliases": [
+      "Taino art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Caribbean carved and incised art",
+    "era": "c. 800-1500 CE",
+    "origin": "Greater Antilles (Cuba, Hispaniola, Puerto Rico, Jamaica)",
+    "def_zh": "加勒比泰诺诸族的艺术，包括木石雕刻的泽米神像、杜霍坐凳、洞穴岩刻和几何刻纹，体现宇宙观与酋长权力。",
+    "def_en": "Art of the Taíno peoples of the Caribbean, including carved zemí figures, wooden duho seats, stone petroglyphs and incised geometric ornament expressing cosmology and chiefly power.",
+    "cues": [
+      "zemí figures",
+      "wood and stone carving",
+      "duho seats",
+      "cave petroglyphs",
+      "geometric incised patterns",
+      "ancestor and nature spirits"
+    ],
+    "refs": [
+      "Taíno zemí carvings, Museo del Hombre Dominicano",
+      "Taíno duho, British Museum",
+      "Taíno petroglyphs, Cueva de las Maravillas, Dominican Republic"
+    ],
+    "prompt": "taino art, zemi figure, carved wood, geometric incised patterns, duho seat, cave petroglyph, earthy stone surface",
+    "img_q": "Taino zemi carving",
+    "wiki": "Taíno",
+    "related": [
+      "mola",
+      "haitian_vodou_flags"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "carving",
+      "caribbean"
+    ]
+  },
+  {
+    "id": "a2b_haitian_vodou_flags",
+    "en": "Haitian Vodou Flags",
+    "zh": "海地伏都教旗",
+    "aliases": [
+      "Drapo Vodou",
+      "Vodou banner"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Ritual sequin banner",
+    "era": "19th century-present",
+    "origin": "Haiti",
+    "def_zh": "海地伏都教神庙与仪式用的缎面旗帜，以亮片和珠绣表现洛阿神灵，构图对称，色彩具仪式含义。",
+    "def_en": "Sequinned and beaded satin banners made for Haitian Vodou temples and ceremonies, depicting lwa spirits with symmetrical emblems, ritual colours and dense hand-sewn ornament.",
+    "cues": [
+      "sequins and beads",
+      "satin ground",
+      "lwa spirit emblems",
+      "symmetrical central design",
+      "ritual colours",
+      "dense hand-sewn sparkle"
+    ],
+    "refs": [
+      "Drapo Vodou by Georges Valris (20th c.)",
+      "Vodou flags, Fowler Museum at UCLA",
+      "Haitian Vodou banners, American Museum of Natural History"
+    ],
+    "prompt": "haitian vodou flag, sequins and beads, satin ground, lwa spirit emblem, symmetrical central design, ritual colours",
+    "img_q": "Haitian Vodou flag",
+    "wiki": "Haitian Vodou",
+    "related": [
+      "taino_art",
+      "mola"
+    ],
+    "tags": [
+      "americas",
+      "folk",
+      "textile",
+      "haiti"
+    ]
+  },
+  {
+    "id": "a2b_cordel_woodcut",
+    "en": "Brazilian Cordel Woodcut",
+    "zh": "巴西科德尔木刻",
+    "aliases": [
+      "Literatura de cordel",
+      "Cordel woodblock print"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Chapbook woodcut",
+    "era": "19th century-present",
+    "origin": "Northeast Brazil (Pernambuco, Ceará)",
+    "def_zh": "巴西东北部木刻印刷的薄册封面与插图，以粗犷黑线刻成，随叙事诗在集市出售。",
+    "def_en": "Woodblock-printed chapbook covers and illustrations from northeast Brazil, carved in bold black lines and sold with narrative verse at markets and fairs.",
+    "cues": [
+      "black ink woodcut",
+      "rough carved lines",
+      "chapbook covers",
+      "sertão scenes",
+      "ornamental borders",
+      "high contrast"
+    ],
+    "refs": [
+      "Cordel chapbooks by João Martins de Athayde (early 20th c.)",
+      "Cordel woodcuts, Fundação Casa de Rui Barbosa, Rio de Janeiro",
+      "Literatura de cordel covers, Biblioteca Nacional do Brasil"
+    ],
+    "prompt": "brazilian cordel woodcut, black ink on paper, rough carved lines, chapbook cover, sertao scene, ornamental border",
+    "img_q": "Cordel woodcut Brazil",
+    "wiki": "Literatura de cordel",
+    "related": [
+      "chilean_arpillera",
+      "mexican_retablo"
+    ],
+    "tags": [
+      "americas",
+      "folk",
+      "print",
+      "brazil"
+    ]
+  },
+  {
+    "id": "a2b_day_of_the_dead_altar",
+    "en": "Day of the Dead Altar",
+    "zh": "亡灵节祭坛",
+    "aliases": [
+      "Ofrenda",
+      "Día de Muertos altar"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Ritual household altar",
+    "era": "colonial-present",
+    "origin": "Mexico",
+    "def_zh": "墨西哥亡灵节期间搭建的家庭与公共祭坛，分层陈列万寿菊、蜡烛、糖骷髅、剪纸和献给先人的供品。",
+    "def_en": "Domestic and public altars built for Día de Muertos in Mexico, with tiered surfaces, marigolds, candles, sugar skulls, cut paper and offerings for named ancestors.",
+    "cues": [
+      "tiered altars",
+      "marigolds and candles",
+      "sugar skulls",
+      "papel picado",
+      "photographs and offerings",
+      "warm orange and purple palette"
+    ],
+    "refs": [
+      "Día de Muertos ofrendas, Museo Nacional de Culturas Populares",
+      "Mixquic Day of the Dead altars (20th-21st c.)",
+      "Ofrenda, Museum of International Folk Art"
+    ],
+    "prompt": "day of the dead altar, tiered ofrenda, marigolds and candles, sugar skulls, papel picado, photographs and offerings",
+    "img_q": "Day of the Dead altar",
+    "wiki": "Day of the Dead",
+    "related": [
+      "mexican_retablo",
+      "alebrije"
+    ],
+    "tags": [
+      "americas",
+      "folk",
+      "ritual",
+      "mexico"
+    ]
+  },
+  {
+    "id": "a2b_alebrije",
+    "en": "Alebrije",
+    "zh": "阿莱布里赫神兽",
+    "aliases": [
+      "Alebrijes"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Painted folk sculpture",
+    "era": "1936-present",
+    "origin": "Mexico City and Oaxaca",
+    "def_zh": "墨西哥民间神兽雕塑，以柯巴木雕或纸浆塑形，表面满绘鲜艳图案；1936年由佩德罗·利纳雷斯发展成型。",
+    "def_en": "Mexican folk sculpture of fantastical hybrid animals, carved from copal wood or built in papier-mâché and covered in bright patterned painting, developed by Pedro Linares from 1936.",
+    "cues": [
+      "fantastical animal hybrid",
+      "bright painted patterns",
+      "carved copal wood",
+      "papier-mâché",
+      "exaggerated horns and tails",
+      "fine brushwork"
+    ],
+    "refs": [
+      "Pedro Linares alebrijes (1936 onward)",
+      "Oaxacan wood-carved alebrijes, Museo de Arte Popular, Mexico City",
+      "Alebrije sculptures, Museum of International Folk Art"
+    ],
+    "prompt": "alebrije, fantastical animal hybrid, bright painted patterns, carved copal wood, exaggerated horns, mexican folk sculpture",
+    "img_q": "Alebrije Oaxaca",
+    "wiki": "Alebrije",
+    "related": [
+      "day_of_the_dead_altar",
+      "tigua_painting"
+    ],
+    "tags": [
+      "americas",
+      "folk",
+      "sculpture",
+      "mexico"
+    ]
+  }
+]

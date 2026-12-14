@@ -1,0 +1,933 @@
+[
+  {
+    "id": "a2b_metis_beadwork",
+    "en": "Métis Beadwork",
+    "zh": "梅蒂斯珠绣",
+    "aliases": [
+      "Métis beadwork",
+      "Metis floral beadwork"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Americas / Indigenous",
+    "sub": "Floral beadwork",
+    "era": "19th century-present",
+    "origin": "Canadian Prairies and Red River",
+    "def_zh": "加拿大草原梅蒂斯妇女的花卉珠绣与丝线刺绣，施于火绒袋、腰带、鹿皮鞋和衣物，形成紧密对称的花卉图案。",
+    "def_en": "Floral beadwork and silk embroidery made by Métis women on the Canadian prairies, applied to firebags, sashes, moccasins and clothing in tight symmetrical flower designs.",
+    "cues": [
+      "floral beadwork",
+      "silk thread embroidery",
+      "firebag and sash",
+      "symmetrical flowers",
+      "tiny seed beads",
+      "dark velvet ground"
+    ],
+    "refs": [
+      "Métis firebags, 19th c., Royal Alberta Museum",
+      "Métis beaded sashes, Manitoba Museum",
+      "Métis beadwork, Canadian Museum of History"
+    ],
+    "prompt": "metis beadwork, floral design, tiny seed beads, silk thread embroidery, firebag, symmetrical flowers, dark velvet ground",
+    "img_q": "Metis floral beadwork",
+    "wiki": "Métis",
+    "related": [
+      "northwest_coast_art",
+      "pysanky"
+    ],
+    "tags": [
+      "americas",
+      "indigenous",
+      "textile",
+      "canada"
+    ]
+  },
+  {
+    "id": "a2b_aboriginal_dot_painting",
+    "en": "Aboriginal Dot Painting",
+    "zh": "澳洲原住民点画",
+    "aliases": [
+      "Dot painting",
+      "Western Desert art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Contemporary desert painting",
+    "era": "1971-present",
+    "origin": "Central and Western Desert, Australia",
+    "def_zh": "澳洲西部沙漠原住民的当代绘画，以密集色点和矿物色在画布上编码梦境叙事、国土与仪式知识，形成抽象俯视构图。",
+    "def_en": "Contemporary Aboriginal Australian painting from the Western Desert, using acrylic dots and earth colours to encode Dreaming narratives, country and ceremonial knowledge in abstract aerial compositions.",
+    "cues": [
+      "dense dots",
+      "earth pigments and acrylic",
+      "aerial Dreaming maps",
+      "concentric circles",
+      "restricted knowledge abstraction",
+      "overall pattern field"
+    ],
+    "refs": [
+      "Papunya Tula artists, early boards (1971-1972)",
+      "Clifford Possum Tjapaltjarri, Warlugulong (1977)",
+      "Aboriginal dot paintings, National Museum of Australia"
+    ],
+    "prompt": "australian aboriginal dot painting, dense dots, earth pigments, aerial dreaming map, concentric circles, western desert art",
+    "img_q": "Aboriginal dot painting",
+    "wiki": "Dot painting",
+    "related": [
+      "papunya_tula",
+      "aboriginal_xray_style"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "painting",
+      "australia"
+    ]
+  },
+  {
+    "id": "a2b_papunya_tula",
+    "en": "Papunya Tula",
+    "zh": "帕潘亚图拉画派",
+    "aliases": [
+      "Papunya Tula Artists"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Desert painting movement",
+    "era": "1971-present",
+    "origin": "Papunya, Northern Territory, Australia",
+    "def_zh": "1971年始于帕潘亚的绘画运动，原住民男性把沙画与身体彩绘中的祖先图样转移到木板和画布上，随后成立帕潘亚图拉艺术家合作社。",
+    "def_en": "The painting movement begun at Papunya in 1971 when Aboriginal men transferred ancestral designs from sand and body painting to boards and canvas, founding the Papunya Tula Artists cooperative.",
+    "cues": [
+      "acrylic on board",
+      "ancestral designs",
+      "earth ochre palette",
+      "iconographic circles and lines",
+      "large collaborative canvases",
+      "dot and line infill"
+    ],
+    "refs": [
+      "Papunya Tula Artists cooperative founding (1971)",
+      "Geoffrey Bardon Papunya boards (1971-1972)",
+      "Papunya Tula collection, Museum and Art Gallery of the Northern Territory"
+    ],
+    "prompt": "papunya tula painting, acrylic on board, ancestral designs, earth ochre palette, concentric circles and lines, desert iconography",
+    "img_q": "Papunya Tula painting",
+    "wiki": "Papunya Tula",
+    "related": [
+      "aboriginal_dot_painting",
+      "aboriginal_xray_style"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "painting",
+      "australia"
+    ]
+  },
+  {
+    "id": "a2b_aboriginal_xray_style",
+    "en": "Aboriginal X-Ray Style",
+    "zh": "澳洲原住民X光画法",
+    "aliases": [
+      "X-ray painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Rock art and bark painting",
+    "era": "pre-contact-present",
+    "origin": "Arnhem Land, Northern Territory, Australia",
+    "def_zh": "阿纳姆地岩画与树皮画传统，把动物和祖先形象画成可见内脏、骨骼与肌肉的X光透视，白色勾边，赭石填色并加细密交叉线。",
+    "def_en": "Arnhem Land rock-art and bark-painting convention that shows animals and ancestral beings with internal organs, bone and flesh, outlined in white and filled with ochre and cross-hatching.",
+    "cues": [
+      "internal anatomy shown",
+      "white outlines",
+      "fine cross-hatching",
+      "ochre fill",
+      "fish and kangaroo subjects",
+      "profile bodies"
+    ],
+    "refs": [
+      "X-ray rock art, Kakadu National Park",
+      "Arnhem Land bark paintings, Museum and Art Gallery of the Northern Territory",
+      "X-ray style animals, National Museum of Australia"
+    ],
+    "prompt": "aboriginal x-ray painting, internal anatomy, white outline, cross-hatching, ochre fill, barramundi and kangaroo subjects, arnhem land",
+    "img_q": "Aboriginal x-ray painting",
+    "wiki": "X-ray style art",
+    "related": [
+      "arnhem_land_bark_painting",
+      "aboriginal_dot_painting"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "painting",
+      "australia"
+    ]
+  },
+  {
+    "id": "a2b_arnhem_land_bark_painting",
+    "en": "Arnhem Land Bark Painting",
+    "zh": "阿纳姆地树皮画",
+    "aliases": [
+      "Bark painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Bark painting",
+    "era": "pre-contact-present",
+    "origin": "Arnhem Land, Northern Territory, Australia",
+    "def_zh": "阿纳姆地原住民在预处理桉树皮上用天然赭石绘制的图像，以细密的拉尔克交叉线表现祖先、动物与氏族纹样。",
+    "def_en": "Paintings on prepared eucalyptus bark from Arnhem Land, using natural ochres and fine rarrk cross-hatching to depict ancestral beings, animals and clan designs.",
+    "cues": [
+      "eucalyptus bark ground",
+      "natural ochres",
+      "fine rarrk cross-hatching",
+      "ancestral beings",
+      "figures on plain ground",
+      "earth red yellow and black"
+    ],
+    "refs": [
+      "Yirrkala bark petitions (1963)",
+      "Arnhem Land bark paintings, National Gallery of Australia",
+      "Mawalan Marika bark paintings (1950s-1960s)"
+    ],
+    "prompt": "arnhem land bark painting, eucalyptus bark, natural ochres, fine rarrk cross-hatching, ancestral being, plain ground",
+    "img_q": "Arnhem Land bark painting",
+    "wiki": "Bark painting",
+    "related": [
+      "aboriginal_xray_style",
+      "aboriginal_dot_painting"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "painting",
+      "australia"
+    ]
+  },
+  {
+    "id": "a2b_torres_strait_art",
+    "en": "Torres Strait Islander Art",
+    "zh": "托雷斯海峡岛民艺术",
+    "aliases": [
+      "Zenadh Kes art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Island carving and printmaking",
+    "era": "pre-contact-present",
+    "origin": "Torres Strait Islands, Australia",
+    "def_zh": "托雷斯海峡群岛的艺术，结合几何氏族纹样、雕刻头像、儒艮与海龟意象，20世纪后期又发展出强烈的黑白版画与鬼网雕塑。",
+    "def_en": "Art of the Torres Strait Islands combining geometric clan patterns, carved heads, turtle and dugong imagery and, from the late 20th century, bold black-and-white linocut and printmaking.",
+    "cues": [
+      "geometric clan patterns",
+      "black and white contrast",
+      "dugong and turtle motifs",
+      "carved heads",
+      "linocut prints",
+      "ghost-net sculpture"
+    ],
+    "refs": [
+      "Torres Strait Islander ghost-net sculptures (21st c.)",
+      "Alick Tipoti linocuts (1990s-2000s)",
+      "Torres Strait art, National Gallery of Australia"
+    ],
+    "prompt": "torres strait islander art, geometric clan patterns, black and white contrast, dugong and turtle motifs, carved head, linocut",
+    "img_q": "Torres Strait Islander art",
+    "wiki": "Torres Strait Islander art",
+    "related": [
+      "sepik_river_art",
+      "asmat_art"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "print",
+      "australia"
+    ]
+  },
+  {
+    "id": "a2b_maori_kowhaiwhai",
+    "en": "Māori Kowhaiwhai",
+    "zh": "毛利科怀怀图案",
+    "aliases": [
+      "Kōwhaiwhai"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Painted rafter pattern",
+    "era": "pre-contact-present",
+    "origin": "New Zealand (Aotearoa)",
+    "def_zh": "毛利会堂椽木与天花板的彩绘图案，以科鲁螺旋和重复曲线构成，使用红、黑、白三色，兼具装饰与谱系象征。",
+    "def_en": "Painted rafter and ceiling patterns in Māori meeting houses, built from koru spirals and repeating curvilinear forms in red, black and white.",
+    "cues": [
+      "rafter paintings",
+      "koru spiral",
+      "red black white palette",
+      "repeating curvilinear motifs",
+      "meeting house interior",
+      "symmetrical scrollwork"
+    ],
+    "refs": [
+      "Kōwhaiwhai patterns, Te Tokanganui-a-noho meeting house (1870s)",
+      "Rafter patterns, Museum of New Zealand Te Papa Tongarewa"
+    ],
+    "prompt": "maori kowhaiwhai, rafter painting, koru spiral, red black white palette, repeating curvilinear motifs, meeting house interior",
+    "img_q": "Maori kowhaiwhai pattern",
+    "wiki": "Kōwhaiwhai",
+    "related": [
+      "maori_whakairo",
+      "ta_moko"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "painting",
+      "maori"
+    ]
+  },
+  {
+    "id": "a2b_maori_whakairo",
+    "en": "Māori Whakairo",
+    "zh": "毛利木雕",
+    "aliases": [
+      "Whakairo",
+      "Māori carving"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Wood and bone carving",
+    "era": "pre-contact-present",
+    "origin": "New Zealand (Aotearoa)",
+    "def_zh": "毛利木、骨、石雕刻传统，覆盖会堂、独木舟和武器，以螺旋纹与祖先形象编码谱系与身份。",
+    "def_en": "Māori carving in wood, bone and stone, covering meeting houses, canoes and weapons with spiral patterns and ancestor figures that encode genealogy and status.",
+    "cues": [
+      "spiral surface patterns",
+      "ancestor figures",
+      "wood and pounamu",
+      "meeting house panels",
+      "red ochre finish",
+      "deep relief carving"
+    ],
+    "refs": [
+      "Whakairo in Hotunui meeting house (1878)",
+      "Māori carvings, Museum of New Zealand Te Papa Tongarewa",
+      "Pounamu hei-tiki, British Museum"
+    ],
+    "prompt": "maori whakairo, wood carving, spiral surface patterns, ancestor figure, meeting house panel, red ochre finish",
+    "img_q": "Maori whakairo carving",
+    "wiki": "Whakairo",
+    "related": [
+      "maori_kowhaiwhai",
+      "ta_moko"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "carving",
+      "maori"
+    ]
+  },
+  {
+    "id": "a2b_ta_moko",
+    "en": "Tā Moko",
+    "zh": "毛利塔莫科纹身",
+    "aliases": [
+      "Ta moko",
+      "Māori tattoo"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Chiselled skin marking",
+    "era": "pre-contact-present",
+    "origin": "New Zealand (Aotearoa)",
+    "def_zh": "毛利以凿刀刻入皮肤的纹身，形成带凹槽的曲线螺旋，覆盖面部与身体，记录谱系、身份与地位。",
+    "def_en": "Māori tattoo incised into the skin with chisels, producing grooved curvilinear spirals on the face and body that record genealogy, identity and status.",
+    "cues": [
+      "chiselled skin grooves",
+      "curvilinear spirals",
+      "facial and body coverage",
+      "black pigment",
+      "genealogical designs",
+      "asymmetric facial balance"
+    ],
+    "refs": [
+      "Tā moko portraits by Gottfried Lindauer (19th c.)",
+      "Tā moko, Museum of New Zealand Te Papa Tongarewa"
+    ],
+    "prompt": "ta moko, chiselled skin grooves, curvilinear spiral, facial tattoo, black pigment, maori portrait, genealogical design",
+    "img_q": "Maori ta moko portrait",
+    "wiki": "Tā moko",
+    "related": [
+      "maori_whakairo",
+      "maori_kowhaiwhai"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "body-art",
+      "maori"
+    ]
+  },
+  {
+    "id": "a2b_sepik_river_art",
+    "en": "Sepik River Art",
+    "zh": "塞皮克河艺术",
+    "aliases": [
+      "Sepik art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Ritual carving and painting",
+    "era": "pre-contact-present",
+    "origin": "Sepik River region, Papua New Guinea",
+    "def_zh": "巴布亚新几内亚塞皮克河流域的艺术，包括祖先雕像、面具、彩绘头骨和会堂木板，满布刻划螺旋与鳄鱼、氏族图像。",
+    "def_en": "Art of the Sepik River basin in Papua New Guinea, including carved ancestor figures, masks, painted skulls and ceremonial house boards covered in incised spirals and clan imagery.",
+    "cues": [
+      "carved ancestor figures",
+      "painted clay skulls",
+      "incised spirals",
+      "crocodile motifs",
+      "tall mask boards",
+      "earth ochre and white"
+    ],
+    "refs": [
+      "Sepik masks and figures, Museum der Kulturen Basel",
+      "Iatmul ceremonial houses (haus tambaran), 20th c.",
+      "Sepik art, Metropolitan Museum of Art"
+    ],
+    "prompt": "sepik river art, carved ancestor figure, painted clay skull, incised spiral, crocodile motif, tall mask board",
+    "img_q": "Sepik River mask",
+    "wiki": "",
+    "related": [
+      "asmat_art",
+      "torres_strait_art"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "carving",
+      "papua-new-guinea"
+    ]
+  },
+  {
+    "id": "a2b_asmat_art",
+    "en": "Asmat Art",
+    "zh": "阿斯马特艺术",
+    "aliases": [
+      "Asmat carving"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Ancestor wood carving",
+    "era": "pre-contact-present",
+    "origin": "Asmat region, Papua, Indonesia",
+    "def_zh": "印尼巴布亚阿斯马特人的木雕，尤以比斯柱和祖先像著称，刻痕填白灰，饰以鳄鱼、螳螂与猎头意象。",
+    "def_en": "Wood carving of the Asmat people of Papua, Indonesia, especially bisj poles and ancestor figures with lime-filled incisions, crocodile, mantis and headhunting imagery.",
+    "cues": [
+      "bisj poles",
+      "carved ancestor figures",
+      "lime-filled incisions",
+      "crocodile and praying mantis motifs",
+      "drum handles",
+      "interlocking figures"
+    ],
+    "refs": [
+      "Asmat bisj poles, Metropolitan Museum of Art",
+      "Asmat carvings, Dallas Museum of Art",
+      "Asmat art, Museum of New Zealand Te Papa Tongarewa"
+    ],
+    "prompt": "asmat art, bisj pole, carved ancestor figures, lime-filled incisions, crocodile and praying mantis motifs, wood carving",
+    "img_q": "Asmat bisj pole",
+    "wiki": "Asmat people",
+    "related": [
+      "sepik_river_art",
+      "moai"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "carving",
+      "papua"
+    ]
+  },
+  {
+    "id": "a2b_tapa_cloth",
+    "en": "Tapa Cloth (Ngatu)",
+    "zh": "塔帕布（恩加图）",
+    "aliases": [
+      "Ngatu",
+      "Tapa",
+      "Kapa"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Beaten bark cloth",
+    "era": "pre-contact-present",
+    "origin": "Tonga, Fiji, Samoa and Polynesia",
+    "def_zh": "波利尼西亚与斐济以捶打桑树内皮制成的树皮布，尤其汤加恩加图，用土褐与黑色描绘几何网格、植物纹样和氏族图案。",
+    "def_en": "Beaten bark cloth made across Polynesia and Fiji, especially Tongan ngatu, painted in earth browns and blacks with geometric grids, plant motifs and clan designs.",
+    "cues": [
+      "beaten mulberry bark",
+      "geometric and plant motifs",
+      "earth brown and black",
+      "large rectangular sheets",
+      "hand-painted grids",
+      "communal production"
+    ],
+    "refs": [
+      "Tongan ngatu, Museum of New Zealand Te Papa Tongarewa",
+      "Fijian masi, Fiji Museum",
+      "Samoan siapo, Museum of Samoa"
+    ],
+    "prompt": "tapa cloth, beaten mulberry bark, geometric plant motifs, earth brown and black, large rectangular sheet, hand-painted grid",
+    "img_q": "Tongan ngatu tapa cloth",
+    "wiki": "Tapa cloth",
+    "related": [
+      "hawaiian_quilt",
+      "mola"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "textile",
+      "polynesia"
+    ]
+  },
+  {
+    "id": "a2b_hawaiian_quilt",
+    "en": "Hawaiian Quilt",
+    "zh": "夏威夷拼布被",
+    "aliases": [
+      "Hawaiian appliqué quilt"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Appliqué bedcover",
+    "era": "19th century-present",
+    "origin": "Hawaii",
+    "def_zh": "19世纪发展于夏威夷的拼布被，在白底上贴缝一个大型对称的植物或旗帜母题，并以回声绗缝沿轮廓层层描线。",
+    "def_en": "Bedcovers developed in 19th-century Hawaii, with one large symmetrical botanical or flag motif appliquéd on a white ground and outlined by echo quilting.",
+    "cues": [
+      "single large appliqué motif",
+      "symmetrical botanical design",
+      "white ground",
+      "echo quilting",
+      "bright solid colours",
+      "whole-cloth construction"
+    ],
+    "refs": [
+      "Hawaiian quilts, Bishop Museum, Honolulu",
+      "Hawaiian quilt, 19th c., Smithsonian American Art Museum",
+      "Hawaiian quilts, Honolulu Museum of Art"
+    ],
+    "prompt": "hawaiian quilt, single large appliqué motif, symmetrical botanical design, white ground, echo quilting, bright solid colours",
+    "img_q": "Hawaiian quilt",
+    "wiki": "Hawaiian quilt",
+    "related": [
+      "tapa_cloth",
+      "metis_beadwork"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "textile",
+      "hawaii"
+    ]
+  },
+  {
+    "id": "a2b_micronesian_navigation_chart",
+    "en": "Micronesian Navigation Chart",
+    "zh": "密克罗尼西亚航海图",
+    "aliases": [
+      "Marshall Islands stick chart"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Navigational object",
+    "era": "pre-contact-present",
+    "origin": "Marshall Islands, Micronesia",
+    "def_zh": "马绍尔群岛以棕榈木条绑扎、贝壳标记岛屿的航海图，弯曲木条表示涌浪与洋流，用于教授和记忆航路。",
+    "def_en": "Marshallese charts of lashed palm sticks and cowrie shells that model swell patterns, currents and island positions for navigational instruction and recall.",
+    "cues": [
+      "lashed sticks",
+      "cowrie shell islands",
+      "curved swell patterns",
+      "grid-like framework",
+      "palm-fibre binding",
+      "abstract ocean map"
+    ],
+    "refs": [
+      "Marshallese stick charts, British Museum",
+      "Navigation charts, Peabody Essex Museum",
+      "Marshall Islands stick chart, Smithsonian National Museum of Natural History"
+    ],
+    "prompt": "marshall islands stick chart, lashed sticks, cowrie shell islands, curved swell patterns, palm-fibre binding, grid framework",
+    "img_q": "Marshall Islands stick chart",
+    "wiki": "Marshall Islands stick chart",
+    "related": [
+      "moai",
+      "tapa_cloth"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "navigation",
+      "micronesia"
+    ]
+  },
+  {
+    "id": "a2b_moai",
+    "en": "Moai",
+    "zh": "摩艾石像",
+    "aliases": [
+      "Easter Island statues"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Oceania / Indigenous",
+    "sub": "Monolithic ancestor statue",
+    "era": "c. 1250-1500",
+    "origin": "Rapa Nui (Easter Island), Chile",
+    "def_zh": "拉帕努伊（复活节岛）的巨型祖先石像，以火山凝灰岩和玄武岩雕成，头大身简、眉骨突出、耳垂修长，立于阿胡祭台之上。",
+    "def_en": "Monolithic ancestor statues of Rapa Nui, carved from volcanic tuff and basalt with oversized heads, heavy brows and long ears, erected on ahu ceremonial platforms.",
+    "cues": [
+      "monolithic basalt statues",
+      "oversized heads",
+      "heavy brows and long ears",
+      "tuff quarry at Rano Raraku",
+      "ahu platforms",
+      "weathered stone surface"
+    ],
+    "refs": [
+      "Moai at Rano Raraku, Rapa Nui",
+      "Hoa Hakananai'a, British Museum",
+      "Moai on ahu Tongariki, Rapa Nui"
+    ],
+    "prompt": "moai statue, monolithic basalt, oversized head, heavy brow, long ears, ahu platform, rapa nui landscape",
+    "img_q": "Moai Easter Island",
+    "wiki": "Moai",
+    "related": [
+      "asmat_art",
+      "maori_whakairo"
+    ],
+    "tags": [
+      "oceania",
+      "indigenous",
+      "sculpture",
+      "rapa-nui"
+    ]
+  },
+  {
+    "id": "a2b_kangra_painting",
+    "en": "Kangra Painting",
+    "zh": "康格拉细密画",
+    "aliases": [
+      "Kangra Kalam"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asia / Himalayan",
+    "sub": "Pahari miniature",
+    "era": "c. 1750-1900",
+    "origin": "Kangra, Himachal Pradesh, India",
+    "def_zh": "18世纪中叶起以喜马偕尔邦康格拉为中心的帕哈里细密画派，线条纤细，设色偏冷绿与淡紫，多表现克里希纳与拉达的爱情和葱郁山林。",
+    "def_en": "A Pahari miniature school centred on Kangra in Himachal Pradesh from the mid-18th century, marked by delicate drawing, cool greens and lilacs and lyrical Krishna and Radha themes.",
+    "cues": [
+      "delicate line work",
+      "cool green and lilac palette",
+      "Krishna and Radha themes",
+      "lush landscapes",
+      "arched panels",
+      "fine stippled foliage"
+    ],
+    "refs": [
+      "Kangra Gita Govinda series (c. 1780)",
+      "Kangra paintings, National Museum, New Delhi",
+      "Kangra-school paintings, Victoria and Albert Museum"
+    ],
+    "prompt": "kangra painting, delicate line work, cool green and lilac palette, krishna and radha, lush landscape, arched panel",
+    "img_q": "Kangra miniature painting",
+    "wiki": "Kangra painting",
+    "related": [
+      "saura_painting",
+      "cheriyal_scroll_painting"
+    ],
+    "tags": [
+      "south-asia",
+      "miniature",
+      "pahari",
+      "painting"
+    ]
+  },
+  {
+    "id": "a2b_saura_painting",
+    "en": "Saura Painting",
+    "zh": "萨乌拉绘画",
+    "aliases": [
+      "Saura mural",
+      "Saura art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asia / Himalayan",
+    "sub": "Ritual wall painting",
+    "era": "pre-contact-present",
+    "origin": "Koraput, Odisha, India (Saura)",
+    "def_zh": "印度奥里萨邦萨乌拉人的仪式壁画，以白色米浆在红赭底色上画偶像式人物，三角形躯干、密集填纹，用于敬神与治疗仪式。",
+    "def_en": "Ritual wall painting of the Saura people of Odisha, made in white rice paste on red ochre grounds, with icon-like figures, triangular torsos and dense pattern fill.",
+    "cues": [
+      "white lines on red ochre",
+      "icon-like figures",
+      "triangular torsos",
+      "ritual wall painting",
+      "dense pattern fill",
+      "frontal symmetry"
+    ],
+    "refs": [
+      "Saura wall paintings, Koraput district, Odisha",
+      "Saura paintings, Indira Gandhi National Centre for the Arts",
+      "Saura mural tradition, Odisha (20th c.)"
+    ],
+    "prompt": "saura painting, white lines on red ochre, icon-like figures, triangular torsos, dense pattern fill, ritual mural",
+    "img_q": "Saura painting Odisha",
+    "wiki": "Saura painting",
+    "related": [
+      "kangra_painting",
+      "cheriyal_scroll_painting"
+    ],
+    "tags": [
+      "south-asia",
+      "indigenous",
+      "ritual",
+      "painting"
+    ]
+  },
+  {
+    "id": "a2b_cheriyal_scroll_painting",
+    "en": "Cheriyal Scroll Painting",
+    "zh": "切里亚尔卷轴画",
+    "aliases": [
+      "Cheriyal Nakash"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asia / Himalayan",
+    "sub": "Narrative scroll painting",
+    "era": "16th century-present",
+    "origin": "Telangana, India",
+    "def_zh": "印度特伦甘纳纳卡什家族绘制的叙事卷轴，以天然颜料画在布上，红底、分格连环构图、人物服饰夸张，用来配唱史诗与民间故事。",
+    "def_en": "Painted narrative scrolls from Telangana, made by the Nakash community with natural pigments on cloth, using red grounds, framed panels and stylised figures to tell epics and folk tales.",
+    "cues": [
+      "long vertical scrolls",
+      "red background",
+      "comic-strip panels",
+      "Telangana costume",
+      "natural pigments",
+      "stylised profile figures"
+    ],
+    "refs": [
+      "Cheriyal scrolls by the D. Vaikuntam family (20th-21st c.)",
+      "Cheriyal paintings, Salar Jung Museum, Hyderabad",
+      "Cheriyal scroll painting, Telangana (20th c.)"
+    ],
+    "prompt": "cheriyal scroll painting, long vertical scroll, red background, comic-strip panels, telangana costume, natural pigments, india",
+    "img_q": "Cheriyal scroll painting",
+    "wiki": "Cheriyal scroll painting",
+    "related": [
+      "saura_painting",
+      "kangra_painting"
+    ],
+    "tags": [
+      "south-asia",
+      "folk",
+      "narrative",
+      "painting"
+    ]
+  },
+  {
+    "id": "a2b_tibetan_sand_mandala",
+    "en": "Tibetan Sand Mandala",
+    "zh": "藏传沙坛城",
+    "aliases": [
+      "Dul-tson-kyil-khor",
+      "Sand mandala"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asia / Himalayan",
+    "sub": "Buddhist ritual art",
+    "era": "11th century-present",
+    "origin": "Tibet and the Himalayan region",
+    "def_zh": "藏传佛教仪式艺术，僧人用彩沙逐粒堆入几何宫城图样，数日建成后拆毁，以无常示法；构图严格对称，色彩对应五方佛。",
+    "def_en": "A Tibetan Buddhist ritual artwork made by pouring coloured sand into a geometric palace plan, built over days with precise symmetry and then dismantled to demonstrate impermanence.",
+    "cues": [
+      "coloured sand granules",
+      "concentric geometric palace",
+      "precise symmetry",
+      "deity palace architecture",
+      "five-direction colour coding",
+      "ritual destruction"
+    ],
+    "refs": [
+      "Kalachakra sand mandala, Namgyal Monastery, Dharamsala",
+      "Sand mandala, Rubin Museum of Art",
+      "Sand mandala construction, Library of Congress"
+    ],
+    "prompt": "tibetan sand mandala, coloured sand granules, concentric geometric palace, precise symmetry, deity architecture, ritual artwork",
+    "img_q": "Tibetan sand mandala",
+    "wiki": "Sand mandala",
+    "related": [
+      "cheriyal_scroll_painting",
+      "kangra_painting"
+    ],
+    "tags": [
+      "south-asia",
+      "himalayan",
+      "buddhist",
+      "ritual"
+    ]
+  },
+  {
+    "id": "a2b_palekh_miniature",
+    "en": "Palekh Miniature",
+    "zh": "帕列赫细密画",
+    "aliases": [
+      "Palekh lacquer miniature"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Folk / Naive",
+    "sub": "Russian lacquer miniature",
+    "era": "1923-present",
+    "origin": "Palekh, Ivanovo Oblast, Russia",
+    "def_zh": "俄罗斯帕列赫村以黑色漆盒为载体的细密画，1923年后由圣像画传统转为民间故事与历史题材，用金粉和蛋彩描绘，线条极细。",
+    "def_en": "Russian lacquer miniature painting on black papier-mâché boxes, developed in Palekh after 1923 from the local icon tradition, using gold and egg tempera for folktale and historical scenes.",
+    "cues": [
+      "black lacquer ground",
+      "gold and egg tempera",
+      "Russian folktale scenes",
+      "fine linear detail",
+      "small lacquer boxes",
+      "jewel-like colour"
+    ],
+    "refs": [
+      "Palekh lacquer boxes, 1924 onward, All-Russian Decorative Art Museum",
+      "Ivan Golikov Palekh miniatures (1920s-1930s)",
+      "Palekh miniature painting, State Museum of Palekh Art"
+    ],
+    "prompt": "palekh miniature, black lacquer ground, gold and tempera, russian folktale scene, fine linear detail, small lacquer box",
+    "img_q": "Palekh lacquer miniature",
+    "wiki": "Palekh",
+    "related": [
+      "pysanky",
+      "tramp_art"
+    ],
+    "tags": [
+      "folk",
+      "europe",
+      "miniature",
+      "decorative"
+    ]
+  },
+  {
+    "id": "a2b_pysanky",
+    "en": "Pysanky",
+    "zh": "乌克兰彩蛋",
+    "aliases": [
+      "Ukrainian Easter eggs",
+      "Pysanka"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Folk / Naive",
+    "sub": "Wax-resist egg decoration",
+    "era": "pre-Christian-present",
+    "origin": "Ukraine",
+    "def_zh": "乌克兰以蜡防染法装饰的复活节彩蛋，用蜡刀逐层封蜡、由浅到深染色，形成几何、太阳与植物纹带，图案细密。",
+    "def_en": "Ukrainian Easter eggs decorated by wax-resist dyeing, building intricate geometric, solar and plant patterns in layered colours from dark to light.",
+    "cues": [
+      "wax-resist dyeing",
+      "geometric and solar motifs",
+      "vivid layered dyes",
+      "intricate band patterns",
+      "raw egg surface",
+      "fine wax lines"
+    ],
+    "refs": [
+      "Pysanky, Ivan Honchar Museum, Kyiv",
+      "Ukrainian pysanky, Ukrainian Museum, New York",
+      "Pysanky, Museum of Ethnography, Lviv"
+    ],
+    "prompt": "pysanky, wax-resist dyed egg, geometric solar motifs, vivid layered dyes, intricate band patterns, ukrainian folk art",
+    "img_q": "Ukrainian pysanky eggs",
+    "wiki": "Pysanka",
+    "related": [
+      "palekh_miniature",
+      "metis_beadwork"
+    ],
+    "tags": [
+      "folk",
+      "europe",
+      "decorative",
+      "ukraine"
+    ]
+  },
+  {
+    "id": "a2b_tramp_art",
+    "en": "Tramp Art",
+    "zh": "流浪汉木雕",
+    "aliases": [
+      "Tramp art frame"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "Folk / Naive",
+    "sub": "Layered wood folk carving",
+    "era": "c. 1870-1940",
+    "origin": "United States and Northern Europe",
+    "def_zh": "19世纪末至20世纪中叶的民间木工，把雪茄盒木片切出缺口后层层叠搭，做成金字塔形画框、箱盒和小家具，表面深色染色。",
+    "def_en": "Folk woodwork of the late 19th and early 20th centuries, made by notching and layering cigar-box wood into pyramidal frames, boxes and small furniture.",
+    "cues": [
+      "layered cigar-box wood",
+      "notched edges",
+      "chip carving",
+      "pyramidal stack",
+      "dark stained finish",
+      "improvised geometry"
+    ],
+    "refs": [
+      "Tramp art frames, American Folk Art Museum, New York",
+      "Tramp art box, 19th c., Smithsonian American Art Museum",
+      "Tramp art, Museum of International Folk Art"
+    ],
+    "prompt": "tramp art, layered cigar-box wood, notched edges, chip carving, pyramidal stack, dark stained finish, folk frame",
+    "img_q": "Tramp art frame",
+    "wiki": "Tramp art",
+    "related": [
+      "palekh_miniature",
+      "pysanky"
+    ],
+    "tags": [
+      "folk",
+      "europe",
+      "woodwork",
+      "decorative"
+    ]
+  }
+]

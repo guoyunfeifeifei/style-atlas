@@ -1,0 +1,19 @@
+# local review artifacts
+review/
+*.log
+data/img2.log
+data/openverse-progress.log
+data/image-progress.log
+
+# experiments
+scripts/bench*.mjs
+scripts/probe.mjs
+scripts/test-wikidata.mjs
+scripts/diag-net.mjs
+scripts/bench2.mjs
+scripts/bench3.mjs
+
+# os
+Thumbs.db
+desktop.ini
+.DS_Store

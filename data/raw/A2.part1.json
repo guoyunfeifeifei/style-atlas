@@ -1,0 +1,2040 @@
+[
+  {
+    "id": "a2_ink_wash_painting",
+    "en": "Ink Wash Painting",
+    "zh": "水墨画",
+    "aliases": [
+      "Shuimo hua",
+      "Suibokuga",
+      "Sumi-e",
+      "墨絵"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "East Asian visual traditions",
+    "sub": "Chinese ink painting",
+    "era": "c.8th century-present",
+    "origin": "China / East Asia",
+    "def_zh": "以毛笔墨色在宣纸或绢上作画的中国绘画传统，唐代成熟，宋元达到高峰；依靠墨的浓淡干湿与留白表现气韵，而非摹写固有色。",
+    "def_en": "Chinese monochrome brush-and-ink painting on paper or silk, mature by the Tang and canonical in Song-Yuan literati practice; it renders form through ink tonality, brush pressure and reserved white space rather than local colour.",
+    "cues": [
+      "grey ink washes graded wet to dry",
+      "single loaded brush contour",
+      "large areas of unpainted paper",
+      "flying-white dry-brush streak",
+      "misty depth by dilution",
+      "seal-red accent"
+    ],
+    "refs": [
+      "Wang Wei (attrib.) - Wangchuan Villa rubbing (1617)",
+      "Fan Kuan - Travelers among Mountains and Streams (c.1000)",
+      "Sesshu Toyo - Winter Landscape (c.1470)"
+    ],
+    "prompt": "chinese ink wash painting, graded grey washes, loaded brush contour, vast unpainted paper, dry brush texture, misty depth, red seal accent",
+    "img_q": "Chinese ink wash landscape painting Song dynasty",
+    "wiki": "Ink wash painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_naive_art"
+    ],
+    "tags": [
+      "ink",
+      "monochrome",
+      "east-asian"
+    ]
+  },
+  {
+    "id": "a2_gongbi",
+    "en": "Gongbi",
+    "zh": "工笔",
+    "aliases": [
+      "Kung-pi",
+      "Meticulous brush"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "East Asian visual traditions",
+    "sub": "Chinese painting technique",
+    "era": "c.6th century-present",
+    "origin": "China",
+    "def_zh": "中国工整细致的重彩或淡彩画法，唐宋院体画与人物花鸟画的主要语言；先以细线勾勒轮廓，再层层罩染矿物色，追求精密而不露笔痕。",
+    "def_en": "Chinese meticulous painting technique in which fine even outlines are drawn first and translucent mineral colours laid in many thin washes, producing precise, seam-free surfaces; the backbone of Tang-Song court figure and bird-and-flower painting.",
+    "cues": [
+      "hairline even contour",
+      "layered translucent mineral pigment",
+      "silk ground visible under colour",
+      "no visible brushstroke",
+      "symmetrical decorative composition",
+      "crisp white and cinnabar accents"
+    ],
+    "refs": [
+      "Gu Hongzhong - The Night Revels of Han Xizai (10th c.)",
+      "Emperor Huizong - Auspicious Cranes (1112)",
+      "Qiu Ying - Spring Morning in the Han Palace (16th c.)"
+    ],
+    "prompt": "gongbi meticulous painting, hairline outlines, layered mineral pigment, silk ground, flat decorative composition, cinnabar and mineral green, no visible brushwork",
+    "img_q": "Gongbi bird and flower painting",
+    "wiki": "Gongbi",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "meticulous",
+      "mineral-pigment",
+      "east-asian"
+    ]
+  },
+  {
+    "id": "a2_blue_green_landscape",
+    "en": "Blue-Green Landscape",
+    "zh": "青绿山水",
+    "aliases": [
+      "Qinglu shanshui",
+      "Jinbi shanshui",
+      "金碧山水"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "East Asian visual traditions",
+    "sub": "Chinese landscape genre",
+    "era": "c.7th-18th century",
+    "origin": "China",
+    "def_zh": "以石青、石绿矿物颜料敷染山峦的中国山水画类型，唐代李思训一派开宗，宋代王希孟《千里江山图》为巅峰；山体呈饱和蓝绿块面，间以泥金勾勒。",
+    "def_en": "Chinese landscape mode painted with azurite and malachite mineral pigments over ink, established by Li Sixun's Tang school and culminating in Wang Ximeng's 1113 handscroll; mountains read as saturated blue-green planes often edged in gold.",
+    "cues": [
+      "azurite blue ridgelines",
+      "malachite green slopes",
+      "gold outline on peaks",
+      "stacked vertical mountain masses",
+      "tiny travellers and pavilions",
+      "silk ground warmth"
+    ],
+    "refs": [
+      "Wang Ximeng - A Thousand Li of Rivers and Mountains (1113)",
+      "Li Sixun (attrib.) - Landscape (8th c.)",
+      "Qiu Ying - Peach Blossom Spring (16th c.)"
+    ],
+    "prompt": "blue-green landscape painting, azurite and malachite mountains, gold outlines, stacked peaks, tiny pavilions, silk scroll, saturated mineral colour",
+    "img_q": "Wang Ximeng Thousand Li of Rivers and Mountains",
+    "wiki": "Blue-green shan shui",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "mineral-pigment",
+      "landscape",
+      "east-asian"
+    ]
+  },
+  {
+    "id": "a2_literati_painting",
+    "en": "Literati Painting",
+    "zh": "文人画",
+    "aliases": [
+      "Wenrenhua",
+      "Southern School",
+      "Nanga",
+      "南画"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "East Asian visual traditions",
+    "sub": "Chinese scholar-amateur painting",
+    "era": "c.11th-20th century",
+    "origin": "China",
+    "def_zh": "宋代苏轼提出、元明文人实践的业余士大夫绘画，强调书画同源与自我修养，题材多为竹石、山水、梅兰；笔法写意，题跋钤印成为画面构成的一部分。",
+    "def_en": "Chinese scholar-amateur painting tradition theorised by Su Shi and practised by Yuan-Ming literati; it prizes calligraphic self-expression over likeness, favouring bamboo, rock, plum and sparse landscape with inscription and seal integrated into the composition.",
+    "cues": [
+      "calligraphic dry brush",
+      "sparse asymmetrical composition",
+      "blank paper as mist",
+      "poem inscription upper corner",
+      "red seals as colour accents",
+      "awkward deliberately unprofessional form"
+    ],
+    "refs": [
+      "Ni Zan - The Rongxi Studio (1372)",
+      "Dong Qichang - Qingbian Mountains (1617)",
+      "Su Shi - Ink Bamboo (11th c.)"
+    ],
+    "prompt": "literati ink painting, calligraphic dry brush, sparse composition, blank paper mist, poem inscription, red seal, bamboo and rock, restrained monochrome",
+    "img_q": "Ni Zan Rongxi Studio literati painting",
+    "wiki": "Literati painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "scholar",
+      "calligraphy",
+      "east-asian"
+    ]
+  },
+  {
+    "id": "a2_dunhuang_mural",
+    "en": "Dunhuang Mural",
+    "zh": "敦煌壁画",
+    "aliases": [
+      "Mogao cave painting",
+      "敦煌石窟壁画"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "East Asian visual traditions",
+    "sub": "Buddhist cave painting",
+    "era": "c.4th-14th century",
+    "origin": "Dunhuang, China",
+    "def_zh": "甘肃敦煌莫高窟等石窟中的佛教壁画群，北凉至元代持续开凿；以土红底、矿物色和铁线描绘制经变、飞天与供养人，兼收印度、中亚与中原图样。",
+    "def_en": "Buddhist wall-painting cycles in the Mogao and nearby cave temples of Dunhuang, painted from the Northern Liang to Yuan; mineral pigments on earth-red ground depict sutra tableaux, flying apsaras and donors in a fusion of Indian, Central Asian and Chinese idiom.",
+    "cues": [
+      "earth-red ground",
+      "flying apsara with trailing scarves",
+      "iron-wire contour",
+      "malachite and azurite drapery",
+      "symmetrical sutra mandala",
+      "cracked oxidised flesh tones"
+    ],
+    "refs": [
+      "Mogao Cave 220 - Western Paradise (642)",
+      "Mogao Cave 257 - Nine-Colour Deer Jataka (5th c.)",
+      "Mogao Cave 285 - Meditating Bodhisattvas (538-539)"
+    ],
+    "prompt": "dunhuang cave mural, flying apsara, trailing scarves, earth red ground, malachite drapery, iron wire outline, weathered mineral pigment, buddhist sutra scene",
+    "img_q": "Dunhuang Mogao cave mural apsara",
+    "wiki": "Mogao Caves",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "buddhist",
+      "mural",
+      "silk-road"
+    ]
+  },
+  {
+    "id": "a2_chinese_new_year_print",
+    "en": "Chinese New Year Print",
+    "zh": "年画",
+    "aliases": [
+      "Nianhua",
+      "Woodblock New Year picture",
+      "门神画"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "East Asian visual traditions",
+    "sub": "Chinese folk print",
+    "era": "c.16th-20th century",
+    "origin": "China (Yangliuqing, Taohuawu, Zhuxianzhen)",
+    "def_zh": "明清以来春节期间张贴的木版套色民俗版画，产地以天津杨柳青、苏州桃花坞、河南朱仙镇最著；门神、灶王、胖娃娃等题材以饱和品色平涂，构图饱满对称。",
+    "def_en": "Chinese folk woodblock prints pasted up at New Year, produced at centres such as Yangliuqing, Taohuawu and Zhuxianzhen; door gods, stove lords and chubby infants are printed in flat saturated aniline colours with crowded symmetrical composition.",
+    "cues": [
+      "flat hot pink and viridian",
+      "thick black keyblock outline",
+      "symmetrical door-god pairing",
+      "crowded all-over composition",
+      "chubby infant motif",
+      "paper pasted and foxed"
+    ],
+    "refs": [
+      "Yangliuqing - Door God Qin Qiong (19th c.)",
+      "Taohuawu - Stove Lord print (19th c.)",
+      "Zhuxianzhen - Lunar New Year print (19th c.)"
+    ],
+    "prompt": "chinese new year woodblock print, flat hot pink and green, thick black outline, symmetrical door gods, crowded folk composition, aged paper, auspicious motifs",
+    "img_q": "Chinese New Year woodblock print door god",
+    "wiki": "Chinese New Year painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "folk",
+      "woodblock",
+      "print"
+    ]
+  },
+  {
+    "id": "a2_guohua",
+    "en": "Guohua",
+    "zh": "国画",
+    "aliases": [
+      "Chinese national painting",
+      "中国画"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "East Asian visual traditions",
+    "sub": "Modern Chinese painting category",
+    "era": "late 19th century-present",
+    "origin": "China",
+    "def_zh": "近代为区别西画而确立的中国传统绘画统称，涵盖水墨、工笔、青绿诸体；20世纪以来吸收写生与透视，形成融合型国画。",
+    "def_en": "The modern umbrella term for indigenous Chinese painting as distinguished from Western oil, covering ink, meticulous and blue-green modes; from the 20th century it absorbs life drawing and perspective into hybrid forms.",
+    "cues": [
+      "brush-and-ink base",
+      "rice-paper absorbency",
+      "inscription and seal",
+      "selective Western perspective",
+      "mineral or watercolour pigment",
+      "vertical hanging-scroll format"
+    ],
+    "refs": [
+      "Qi Baishi - Shrimps (c.1950)",
+      "Xu Beihong - Galloping Horse (1940s)",
+      "Wu Guanzhong - Spring in Jiangnan (1990s)"
+    ],
+    "prompt": "modern chinese guohua painting, brush and ink, rice paper bleed, inscription and seal, hanging scroll, selective perspective, ink and colour",
+    "img_q": "Qi Baishi shrimp painting ink",
+    "wiki": "Guohua",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "modern",
+      "ink",
+      "east-asian"
+    ]
+  },
+  {
+    "id": "a2_lingnan_school",
+    "en": "Lingnan School",
+    "zh": "岭南画派",
+    "aliases": [
+      "Lingnan pai",
+      "Cantonese school"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "East Asian visual traditions",
+    "sub": "Chinese modernist school",
+    "era": "c.1900-1950",
+    "origin": "Guangzhou, China",
+    "def_zh": "20世纪初广东出现的中国画革新流派，高剑父、陈树人、高奇峰「二高一陈」留学日本后，以撞水撞粉、明暗渲染和写实造型改造国画。",
+    "def_en": "Cantonese reform school of Chinese painting founded by Gao Jianfu, Chen Shuren and Gao Qifeng after study in Japan; it fuses nihonga shading, wet-on-wet 'water-and-powder' technique and observational realism with Chinese brushwork.",
+    "cues": [
+      "wet-on-wet pigment bloom",
+      "soft atmospheric shading",
+      "tropical southern flora",
+      "bird-and-flower close-up",
+      "light source from one side",
+      "ink outline softened by wash"
+    ],
+    "refs": [
+      "Gao Jianfu - The Remains of the Defeated Soldier (1930s)",
+      "Chen Shuren - Red Cotton Tree (1930s)",
+      "Gao Qifeng - Eagle (1920s)"
+    ],
+    "prompt": "lingnan school painting, wet-on-wet pigment bloom, atmospheric shading, tropical flowers, soft ink wash, bird and flower close-up, hybrid east-west realism",
+    "img_q": "Gao Jianfu Lingnan school painting",
+    "wiki": "Lingnan School",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "modern",
+      "reform",
+      "east-asian"
+    ]
+  },
+  {
+    "id": "a2_shanghai_school",
+    "en": "Shanghai School",
+    "zh": "海上画派",
+    "aliases": [
+      "Haishang pai",
+      "Hai pai",
+      "上海画派"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "East Asian visual traditions",
+    "sub": "Chinese commercial painting",
+    "era": "c.1850-1920",
+    "origin": "Shanghai, China",
+    "def_zh": "晚清上海开埠后形成的商业绘画群体，赵之谦、任伯年、吴昌硕等以金石书法入画，色彩浓艳、笔势雄健，迎合新兴市民市场。",
+    "def_en": "Commercial painting circles that formed in treaty-port Shanghai, led by Zhao Zhiqian, Ren Bonian and Wu Changshuo; they channel epigraphy and seal carving into bold, brightly coloured bird-and-flower and figure painting for a new urban market.",
+    "cues": [
+      "seal-script angular brushline",
+      "saturated cinnabar and magenta",
+      "bold asymmetrical bird-and-flower",
+      "gold-flecked or coloured paper",
+      "market-portrait immediacy",
+      "dated dedication inscription"
+    ],
+    "refs": [
+      "Ren Bonian - Su Wu Shepherding (1880s)",
+      "Wu Changshuo - Peach Blossom (1910s)",
+      "Zhao Zhiqian - Flowers (1860s)"
+    ],
+    "prompt": "shanghai school painting, seal-script brushline, saturated cinnabar and magenta, bold asymmetric flowers, coloured paper, commercial vigour, epigraphic ink",
+    "img_q": "Ren Bonian Shanghai school painting",
+    "wiki": "Shanghai School",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "commercial",
+      "19th-century",
+      "east-asian"
+    ]
+  },
+  {
+    "id": "a2_ukiyo_e",
+    "en": "Ukiyo-e",
+    "zh": "浮世绘",
+    "aliases": [
+      "Pictures of the floating world",
+      "锦绘",
+      "Nishiki-e"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese woodblock print",
+    "era": "c.1670-1900",
+    "origin": "Edo, Japan",
+    "def_zh": "江户时代兴起的日本木版多色印刷画，描绘歌舞伎演员、美人、名所与传奇；菱川师宣开其端，18世纪末锦绘技术使套色达到十余版。",
+    "def_en": "Japanese multi-block colour woodblock prints of the Edo period depicting kabuki actors, beauties, famous places and legends; Hishikawa Moronobu pioneers the form and late-18th-century nishiki-e raises colour printing to a dozen or more blocks.",
+    "cues": [
+      "flat unmodulated colour areas",
+      "black keyblock contour",
+      "bokashi sky gradient",
+      "cropped diagonal composition",
+      "fabric pattern micro-detail",
+      "cartouche with title and signature"
+    ],
+    "refs": [
+      "Katsushika Hokusai - The Great Wave off Kanagawa (c.1831)",
+      "Utagawa Hiroshige - Sudden Shower over Shin-Ohashi (1857)",
+      "Kitagawa Utamaro - Three Beauties of the Present Day (1793)"
+    ],
+    "prompt": "ukiyo-e woodblock print, flat colour areas, black keyblock outline, bokashi gradient sky, diagonal crop, patterned kimono, title cartouche",
+    "img_q": "Hiroshige ukiyo-e woodblock print",
+    "wiki": "Ukiyo-e",
+    "related": [
+      "a2_ink_wash_painting",
+      "a2_naive_art"
+    ],
+    "tags": [
+      "woodblock",
+      "edo",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_nihonga",
+    "en": "Nihonga",
+    "zh": "日本画",
+    "aliases": [
+      "Japanese-style painting",
+      "Neo-Nihonga"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese modern painting",
+    "era": "1880s-present",
+    "origin": "Japan",
+    "def_zh": "明治维新后为对抗西洋油画而确立的日本画类别，冈仓天心与横山大观推动；以岩绘具、胶矾、绢本和没骨渲染维持传统材料，同时吸收透视与光影。",
+    "def_en": "Japanese painting category codified in the Meiji era against Western oil painting, promoted by Okakura Tenshin and Yokoyama Taikan; it keeps mineral iwa-enogu pigment, nikawa binder, silk and gold ground while absorbing perspective and tonal light.",
+    "cues": [
+      "matte mineral pigment granulation",
+      "gold leaf ground",
+      "soft misty void",
+      "nikawa-bound chalky surface",
+      "seasonal flora close-up",
+      "fine silk weave visible"
+    ],
+    "refs": [
+      "Yokoyama Taikan - Mount Fuji (1920s)",
+      "Hishida Shunso - Black Cat (1910)",
+      "Kayama Matazo - Winter Camellia (1970s)"
+    ],
+    "prompt": "nihonga painting, matte mineral pigment, gold leaf ground, soft misty void, seasonal flora, silk support, japanese modern traditionalism",
+    "img_q": "Yokoyama Taikan nihonga painting",
+    "wiki": "Nihonga",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "modern",
+      "mineral-pigment",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_rinpa",
+    "en": "Rinpa",
+    "zh": "琳派",
+    "aliases": [
+      "Korin school",
+      "Rimpa",
+      "光琳派"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese decorative school",
+    "era": "c.1600-1900",
+    "origin": "Kyoto, Japan",
+    "def_zh": "本阿弥光悦与俵屋宗达开创、尾形光琳集大成的日本装饰画派；以金箔底、大胆截取的自然母题、滴墨（垂钓）技法与设计化的平涂著称。",
+    "def_en": "Japanese decorative school launched by Hon'ami Koetsu and Tawaraya Sotatsu and codified by Ogata Korin; it pairs gold-leaf grounds with drastically cropped natural motifs, tarashikomi pooling and design-flattened colour.",
+    "cues": [
+      "gold leaf ground",
+      "tarashikomi ink pooling",
+      "cropped single motif",
+      "stylised wave or flower",
+      "elegant empty space",
+      "lacquer-black accent"
+    ],
+    "refs": [
+      "Tawaraya Sotatsu - Wind God and Thunder God (17th c.)",
+      "Ogata Korin - Irises (c.1701)",
+      "Ogata Kenzan - Square Dish with Plum (18th c.)"
+    ],
+    "prompt": "rinpa painting, gold leaf ground, tarashikomi pooled ink, cropped floral motif, stylised waves, elegant negative space, lacquer black accents",
+    "img_q": "Ogata Korin Irises folding screen",
+    "wiki": "Rinpa school",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "decorative",
+      "edo",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_kano_school",
+    "en": "Kano School",
+    "zh": "狩野派",
+    "aliases": [
+      "Kano-ha",
+      "Kanō school"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese academic school",
+    "era": "c.1450-1900",
+    "origin": "Japan",
+    "def_zh": "室町至江户时代服务于幕府的日本御用画派，狩野正信创立；融合汉画水墨与土佐派大和绘设色，形成屏风、障子上的雄浑金地水墨与龙凤松鹰图式。",
+    "def_en": "Japanese court atelier serving the shogunate from the Muromachi to Edo periods, founded by Kano Masanobu; it merges Chinese ink idiom with Yamato-e colour to produce monumental screen and sliding-door paintings of dragons, pines, eagles and Chinese sages.",
+    "cues": [
+      "monumental gold-leaf screen",
+      "dynamic ink dragon",
+      "pine and hawk iconography",
+      "hard angular rock forms",
+      "strong light-dark contrast",
+      "sliding-door panel format"
+    ],
+    "refs": [
+      "Kano Eitoku - Cypress Trees (1590s)",
+      "Kano Tan'yu - Dragon and Clouds (17th c.)",
+      "Kano Masanobu - Zhou Maoshu Appreciating Lotuses (15th c.)"
+    ],
+    "prompt": "kano school screen painting, gold leaf, dynamic ink dragon, pine and hawk, angular rocks, monumental contrast, japanese shogunate atelier",
+    "img_q": "Kano Eitoku Cypress Trees screen",
+    "wiki": "Kanō school",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "academic",
+      "screen",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_maruyama_shijo",
+    "en": "Maruyama-Shijo School",
+    "zh": "圆山四条派",
+    "aliases": [
+      "Maruyama-Shijō",
+      "Shijo school",
+      "四条派"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese naturalist school",
+    "era": "c.1730-1900",
+    "origin": "Kyoto, Japan",
+    "def_zh": "18世纪京都画家圆山应举开创的写生画派，与四条派合流；以素描式观察记录动植物，用柔和墨晕和淡彩替代程式化轮廓，被视为日本近代写实之源。",
+    "def_en": "Kyoto school founded by Maruyama Okyo, later merged with the Shijo line; it applies sketchbook observation to animals and plants, using soft ink shading and pale colour instead of inherited pattern, and is regarded as a root of Japanese realism.",
+    "cues": [
+      "soft graduated ink shading",
+      "pale translucent colour",
+      "observed animal anatomy",
+      "sketch-like outline",
+      "plain silk ground",
+      "gentle atmospheric space"
+    ],
+    "refs": [
+      "Maruyama Okyo - Peacocks and Pine Tree (1770s)",
+      "Matsumura Goshun - Autumn Moon (1790s)",
+      "Mori Sosen - Monkeys (early 19th c.)"
+    ],
+    "prompt": "maruyama shijo painting, soft graduated ink shading, pale colour, observed animal anatomy, sketch outline, plain silk ground, kyoto naturalism",
+    "img_q": "Maruyama Okyo peacock painting",
+    "wiki": "Maruyama-Shijō school",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "naturalism",
+      "edo",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_mingei",
+    "en": "Mingei",
+    "zh": "民艺",
+    "aliases": [
+      "Folk craft movement",
+      "民芸"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese folk-craft aesthetic",
+    "era": "1920s-1960s",
+    "origin": "Japan",
+    "def_zh": "柳宗悦1926年提出「民艺」概念，赞美无名工匠的日用器物；反对精细美术，推崇健康、质朴、用力的手作形态与自然釉色。",
+    "def_en": "Japanese folk-craft movement named by Yanagi Soetsu in 1926, celebrating anonymous utilitarian objects over fine art; it prizes robust, unselfconscious hand forms, natural glazes and the beauty of use.",
+    "cues": [
+      "irregular hand-thrown silhouette",
+      "ash glaze drip",
+      "visible finger and tool marks",
+      "earthy muted palette",
+      "sturdy plain forms",
+      "worn patina of use"
+    ],
+    "refs": [
+      "Kawai Kanjiro - Mashiko ware (1930s)",
+      "Hamada Shoji - Leach Standard ware (1920s)",
+      "Yanagi Soetsu (ed.) - Kogei journal (1931)"
+    ],
+    "prompt": "mingei folk craft, irregular hand-thrown pottery, ash glaze drip, visible tool marks, earthy palette, sturdy plain forms, worn patina",
+    "img_q": "Hamada Shoji mingei pottery",
+    "wiki": "Mingei",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "craft",
+      "folk",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_superflat",
+    "en": "Superflat",
+    "zh": "超扁平",
+    "aliases": [
+      "Superflat art",
+      "スーパーフラット"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese contemporary art",
+    "era": "2000-present",
+    "origin": "Japan",
+    "def_zh": "村上隆2000年提出的日本当代艺术理论，指日本视觉文化中缺乏透视纵深、层次压平的传统；实践中以动漫眼、蘑菇云、花球等扁平符号铺满画面。",
+    "def_en": "Theory coined by Takashi Murakami in 2000 for a Japanese visual culture that flattens hierarchy and depth; in practice it floods the picture plane with anime eyes, mushrooms, flowers and otaku iconography rendered in hard-edged flat colour.",
+    "cues": [
+      "hard-edged flat colour",
+      "all-over repeated motif",
+      "anime eye and mascot icon",
+      "no perspective depth",
+      "high-key candy palette",
+      "seamless vector surface"
+    ],
+    "refs": [
+      "Takashi Murakami - Hiropon (1997)",
+      "Yoshitomo Nara - Knife Behind Back (2000)",
+      "Aya Takano - Untitled (2000s)"
+    ],
+    "prompt": "superflat art, hard-edged flat colour, all-over repeated motif, anime eye mascot, no perspective, candy palette, seamless vector surface",
+    "img_q": "Takashi Murakami flower superflat",
+    "wiki": "Superflat",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "contemporary",
+      "japanese",
+      "flat"
+    ]
+  },
+  {
+    "id": "a2_korean_minhwa",
+    "en": "Korean Minhwa",
+    "zh": "韩国民画",
+    "aliases": [
+      "Minhwa",
+      "민화",
+      "Folk painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "East Asian visual traditions",
+    "sub": "Korean folk painting",
+    "era": "c.17th-20th century",
+    "origin": "Korea",
+    "def_zh": "朝鲜后期流行的民间绘画，作者多为无名画工；题材有虎、鹊、十长生、册架图与巫俗神像，造型稚拙夸张，色彩明快，寓意吉祥。",
+    "def_en": "Korean folk painting of the late Joseon period by anonymous artisans; tiger-and-magpie, Ten Symbols of Longevity, book-shelf and shaman deity subjects are drawn with naive exaggeration, bright mineral colour and auspicious symbolism.",
+    "cues": [
+      "naive exaggerated animal form",
+      "bright flat mineral colour",
+      "decorative all-over pattern",
+      "auspicious symbol cluster",
+      "asymmetric folk composition",
+      "thick confident outline"
+    ],
+    "refs": [
+      "Anonymous - Tiger and Magpie (19th c.)",
+      "Anonymous - Ten Symbols of Longevity (19th c.)",
+      "Anonymous - Chaekgeori screen (19th c.)"
+    ],
+    "prompt": "korean minhwa folk painting, naive tiger, magpie, bright flat mineral colour, auspicious symbols, thick outline, decorative all-over pattern",
+    "img_q": "Korean minhwa tiger magpie painting",
+    "wiki": "Minhwa",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "folk",
+      "joseon",
+      "korean"
+    ]
+  },
+  {
+    "id": "a2_chaekgeori",
+    "en": "Chaekgeori",
+    "zh": "册架图",
+    "aliases": [
+      "Chaekgado",
+      "책가도",
+      "Scholar's screen"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "East Asian visual traditions",
+    "sub": "Korean still-life genre",
+    "era": "c.18th-19th century",
+    "origin": "Korea",
+    "def_zh": "朝鲜后期出现的「书斋器物图」，绘多层书架上的书籍、文房与古玩；受清代西洋透视影响，以错落格架和立体渲染展示博学与品味。",
+    "def_en": "Joseon still-life genre depicting tiered shelves of books, writing tools and antiquities; under Qing exposure to Western perspective it stacks objects in illusionistic compartments as a display of erudition and taste.",
+    "cues": [
+      "tiered shelf grid",
+      "illusionistic object shading",
+      "book-spine stacks",
+      "porcelain and bronze bric-a-brac",
+      "crowded symmetrical wall",
+      "cool white and ink palette"
+    ],
+    "refs": [
+      "Anonymous - Chaekgeori screen (18th c.)",
+      "Kim Hong-do - Books and Utensils (18th c.)",
+      "Yi Hyeong-rok - Chaekgeori (19th c.)"
+    ],
+    "prompt": "chaekgeori korean still life, tiered bookshelf, stacked books, porcelain antiques, illusionistic shading, symmetrical screen, cool ink palette",
+    "img_q": "Chaekgeori Korean bookshelf painting",
+    "wiki": "Chaekgeori",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "still-life",
+      "joseon",
+      "korean"
+    ]
+  },
+  {
+    "id": "a2_buddhist_tanghwa",
+    "en": "Buddhist Tanghwa",
+    "zh": "佛教帧画",
+    "aliases": [
+      "Taenghwa",
+      "탱화",
+      "Gwaebul"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "East Asian visual traditions",
+    "sub": "Korean Buddhist painting",
+    "era": "c.13th-20th century",
+    "origin": "Korea",
+    "def_zh": "朝鲜半岛佛寺中悬挂的佛教帧画，高丽至朝鲜朝持续绘制；以浓重石色、金线纹样和对称法会构图表现佛、菩萨与十王，兼具密教与民间信仰色彩。",
+    "def_en": "Korean Buddhist hanging scrolls painted from Goryeo through Joseon for temple halls; dense mineral colour, gold-lined pattern and symmetrical assembly compositions depict Buddhas, bodhisattvas and the Ten Kings, blending esoteric and folk belief.",
+    "cues": [
+      "dense mineral red and green",
+      "gold pattern outline",
+      "symmetrical assembly hierarchy",
+      "frontal haloed figures",
+      "dark temple-soot tonality",
+      "elaborate drapery scrollwork"
+    ],
+    "refs": [
+      "Anonymous - Gwaebul of Hwaeomsa (17th c.)",
+      "Anonymous - Ten Kings of Hell (18th c.)",
+      "Anonymous - Avalokitesvara tanghwa (19th c.)"
+    ],
+    "prompt": "korean buddhist tanghwa, dense mineral red green, gold pattern, symmetrical assembly, frontal haloed figures, temple soot darkness, ornate drapery",
+    "img_q": "Korean Buddhist taenghwa painting",
+    "wiki": "Taenghwa",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "buddhist",
+      "korean",
+      "religious"
+    ]
+  },
+  {
+    "id": "a2_vietnamese_lacquer",
+    "en": "Vietnamese Lacquer Painting",
+    "zh": "越南磨漆画",
+    "aliases": [
+      "Sơn mài",
+      "Son mai"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "East Asian visual traditions",
+    "sub": "Vietnamese painting medium",
+    "era": "1930s-present",
+    "origin": "Vietnam",
+    "def_zh": "越南画家在传统漆器工艺上发展的绘画门类，20世纪30年代由印度支那美术学校推动；以多层生漆、金箔银箔、蛋壳与朱砂嵌贴，研磨后显出温润深邃的层次。",
+    "def_en": "Painting medium developed from Vietnamese lacquer craft in the 1930s at the Ecole des Beaux-Arts de l'Indochine; layered sap, gold and silver leaf, eggshell and cinnabar are inlaid and sanded to reveal deep, glowing strata.",
+    "cues": [
+      "deep black lacquer ground",
+      "cinnabar red field",
+      "cracked eggshell inlay",
+      "gold leaf glimmer under surface",
+      "sanded layered depth",
+      "stylised peasant and landscape motifs"
+    ],
+    "refs": [
+      "Nguyen Gia Tri - Spring Garden (1939)",
+      "To Ngoc Van - Thi Mau (1943)",
+      "Pham Hau - Four Seasons (1940s)"
+    ],
+    "prompt": "vietnamese lacquer painting, black lacquer ground, cinnabar red, eggshell inlay, gold leaf, sanded layered depth, stylised landscape",
+    "img_q": "Vietnamese son mai lacquer painting",
+    "wiki": "Vietnamese lacquer painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "lacquer",
+      "modern",
+      "vietnamese"
+    ]
+  },
+  {
+    "id": "a2_dong_ho_print",
+    "en": "Dong Ho Print",
+    "zh": "东湖版画",
+    "aliases": [
+      "Tranh Đông Hồ",
+      "Dong Ho folk painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "East Asian visual traditions",
+    "sub": "Vietnamese folk print",
+    "era": "c.17th-20th century",
+    "origin": "Dong Ho village, Vietnam",
+    "def_zh": "越南北宁省东湖村传承的民间木版年画，以木版套印、天然贝壳粉打底和植物染料制成；题材为胖娃娃、猪、鸡与乡村生活，线条粗放、色块明快。",
+    "def_en": "Vietnamese New Year woodblock prints from Dong Ho village, made with carved blocks, ground shell powder and plant dyes; chubby infants, pigs, chickens and rural life are drawn in coarse outlines and bright flat colour.",
+    "cues": [
+      "shell-powder white ground",
+      "coarse black outline",
+      "flat vegetable-dye colour",
+      "chubby infant and animal motif",
+      "visible woodgrain texture",
+      "simple rural composition"
+    ],
+    "refs": [
+      "Dong Ho - Pig Herding (20th c.)",
+      "Dong Ho - Rats' Wedding (20th c.)",
+      "Dong Ho - Boy with Fish (20th c.)"
+    ],
+    "prompt": "dong ho vietnamese folk print, shell white ground, coarse black outline, flat vegetable dye colour, chubby animal motif, woodgrain texture",
+    "img_q": "Dong Ho Vietnamese folk painting",
+    "wiki": "Đông Hồ painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "folk",
+      "woodblock",
+      "vietnamese"
+    ]
+  },
+  {
+    "id": "a2_shan_shui",
+    "en": "Shan Shui",
+    "zh": "山水",
+    "aliases": [
+      "Mountain-water painting",
+      "Landscape"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "East Asian visual traditions",
+    "sub": "Chinese landscape genre",
+    "era": "c.10th century-present",
+    "origin": "China",
+    "def_zh": "中国以山、水、云、树为主体的绘画类型，五代北宋确立纪念碑式构图；不取西方风景的视点写生，而以「三远」移动视点组织可游可居的理想空间。",
+    "def_en": "Chinese landscape genre centred on mountains, water, cloud and tree, established in the Five Dynasties and Northern Song; rather than a fixed viewpoint it uses the 'three distances' to build an ideal traversable space.",
+    "cues": [
+      "mobile shifting viewpoint",
+      "monumental central peak",
+      "ink texture strokes (cun)",
+      "cloud band dividing planes",
+      "tiny human scale",
+      "vertical hanging scroll"
+    ],
+    "refs": [
+      "Guo Xi - Early Spring (1072)",
+      "Fan Kuan - Travelers among Mountains and Streams (c.1000)",
+      "Huang Gongwang - Dwelling in the Fuchun Mountains (1350)"
+    ],
+    "prompt": "chinese shan shui landscape, monumental peak, texture strokes, cloud bands, shifting viewpoint, tiny travellers, ink on silk",
+    "img_q": "Guo Xi Early Spring landscape",
+    "wiki": "Shan shui",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "landscape",
+      "ink",
+      "east-asian"
+    ]
+  },
+  {
+    "id": "a2_bunjinga",
+    "en": "Bunjinga",
+    "zh": "文人画（日本）",
+    "aliases": [
+      "Nanga",
+      "南画",
+      "Japanese literati painting"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese literati school",
+    "era": "c.1750-1900",
+    "origin": "Japan",
+    "def_zh": "江户中期受中国文人画与明清画谱影响的日本南宗画派，池大雅、与谢芜村为代表；以柔和披麻皴、浅绛设色和诗书画一体表现文人趣味。",
+    "def_en": "Japanese Southern-school painting inspired by Chinese literati models and Ming-Qing painting manuals, led by Ike no Taiga and Yosa Buson; soft hemp-fibre texture strokes, pale ochre washes and poem-picture-calligraphy unity convey scholar taste.",
+    "cues": [
+      "soft hemp-fibre texture stroke",
+      "pale ochre and indigo wash",
+      "poem inscription in running script",
+      "scholar hut in mist",
+      "rounded soft mountain form",
+      "lightly stained paper"
+    ],
+    "refs": [
+      "Ike no Taiga - True View of Mount Asama (1770s)",
+      "Yosa Buson - Snow Landscape (1770s)",
+      "Uragami Gyokudo - Landscape (1800s)"
+    ],
+    "prompt": "japanese nanga bunjinga, soft texture strokes, pale ochre indigo wash, scholar hut in mist, running-script poem, stained paper, literati landscape",
+    "img_q": "Ike no Taiga nanga landscape",
+    "wiki": "Nanga (Japanese painting)",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "literati",
+      "edo",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_byobu",
+    "en": "Byobu",
+    "zh": "屏风画",
+    "aliases": [
+      "Byōbu",
+      "Folding screen",
+      "屏風"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese screen format",
+    "era": "c.8th century-present",
+    "origin": "Japan",
+    "def_zh": "日本可折叠的多曲屏风，六曲一双为典型；画师在纸或绢上以金箔底、云霞遮隔和大胆裁切组织跨扇连续的构图，兼作室内隔断。",
+    "def_en": "Japanese folding screen of hinged panels, typically a pair of six-fold leaves; painters organise continuous composition across seams using gold ground, cloud bands and bold cropping, while the object also divides interior space.",
+    "cues": [
+      "six-panel zigzag format",
+      "gold leaf ground",
+      "cloud band masking transitions",
+      "continuous scene across hinges",
+      "high viewpoint",
+      "decorative border silk"
+    ],
+    "refs": [
+      "Ogata Korin - Irises (c.1701)",
+      "Kano Eitoku - Cypress Trees (1590s)",
+      "Tawaraya Sotatsu - Waves at Matsushima (17th c.)"
+    ],
+    "prompt": "japanese folding screen, six panels, gold leaf ground, cloud bands, continuous scene, high viewpoint, decorative silk border",
+    "img_q": "Japanese byobu folding screen painting",
+    "wiki": "Byōbu",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "format",
+      "screen",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_shin_hanga",
+    "en": "Shin-hanga",
+    "zh": "新版画",
+    "aliases": [
+      "New prints",
+      "Shin hanga"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese print revival",
+    "era": "c.1915-1950",
+    "origin": "Japan",
+    "def_zh": "20世纪初日本兴起的木版画复兴运动，渡边庄三郎主导；由画师、雕版师、印刷师分工，保留浮世绘题材却加入西洋光影、暮色与阴影，面向海外市场。",
+    "def_en": "Early-20th-century Japanese woodblock revival led by publisher Watanabe Shozaburo; a painter-carver-printer division of labour retains ukiyo-e subjects while adding Western light, dusk and cast shadow for export collectors.",
+    "cues": [
+      "nocturnal blue-violet tonality",
+      "soft bokashi gradation",
+      "cast shadow and lamplight",
+      "romantic landscape or bijin",
+      "fine printer's grain",
+      "muted atmospheric palette"
+    ],
+    "refs": [
+      "Kawase Hasui - Snow at Zojoji Temple (1925)",
+      "Yoshida Hiroshi - El Capitan (1925)",
+      "Ito Shinsui - Before the Mirror (1917)"
+    ],
+    "prompt": "shin-hanga woodblock print, nocturnal blue violet, soft gradient, lamplight shadow, romantic landscape, fine grain, muted atmosphere",
+    "img_q": "Kawase Hasui shin-hanga snow print",
+    "wiki": "Shin-hanga",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "print",
+      "modern",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_sosaku_hanga",
+    "en": "Sosaku-hanga",
+    "zh": "创作版画",
+    "aliases": [
+      "Creative print movement",
+      "Sōsaku hanga"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese print movement",
+    "era": "c.1904-1970",
+    "origin": "Japan",
+    "def_zh": "20世纪初日本「自画自刻自印」版画运动，山本鼎等倡导；艺术家独立完成绘、刻、印，摒弃传统分工，风格粗犷、个人化，接近西方表现主义。",
+    "def_en": "Japanese 'self-drawn, self-carved, self-printed' print movement advocated by Yamamoto Kanae from 1904; artists take over every stage, abandoning workshop division for rough, personal, expressionist graphics.",
+    "cues": [
+      "rough gouged gouge marks",
+      "visible woodgrain and ink smudge",
+      "uneven hand printing",
+      "bold black-and-white contrast",
+      "expressive distortion",
+      "small edition signature"
+    ],
+    "refs": [
+      "Yamamoto Kanae - Fisherman (1904)",
+      "Onchi Koshiro - Poem No.1 (1940s)",
+      "Munakata Shiko - Great Peace (1950s)"
+    ],
+    "prompt": "sosaku hanga print, rough gouge marks, visible woodgrain, uneven hand printing, bold black and white, expressive distortion, personal graphic",
+    "img_q": "Onchi Koshiro sosaku hanga print",
+    "wiki": "Sōsaku-hanga",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "print",
+      "modern",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_yamato_e",
+    "en": "Yamato-e",
+    "zh": "大和绘",
+    "aliases": [
+      "Yamato-e",
+      "Japanese painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese classical style",
+    "era": "c.10th-16th century",
+    "origin": "Japan",
+    "def_zh": "平安时代形成的日本本土绘画样式，与唐绘相对；以浓彩、切金、云霞遮隔和俯视构图描绘四季景物、物语与和歌，服务于宫廷与寺社。",
+    "def_en": "Native Japanese painting mode formed in the Heian period against Chinese-style kara-e; thick colour, cut gold, masking cloud bands and a high viewpoint depict seasonal scenery, romances and waka poetry for court and temple patrons.",
+    "cues": [
+      "thick opaque colour",
+      "cut-gold cloud edges",
+      "roof-removed interior view",
+      "masking cloud bands",
+      "seasonal motif coding",
+      "decorative figured silk"
+    ],
+    "refs": [
+      "Genji Monogatari Emaki (12th c.)",
+      "Anonymous - Deer Scroll (12th c.)",
+      "Tosa Mitsunobu - Zen Temple (15th c.)"
+    ],
+    "prompt": "yamato-e japanese classical painting, thick opaque colour, cut gold clouds, roof-removed interior, high viewpoint, seasonal motifs, narrative handscroll",
+    "img_q": "Genji Monogatari emaki yamato-e",
+    "wiki": "Yamato-e",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "classical",
+      "heian",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_emakimono",
+    "en": "Emakimono",
+    "zh": "绘卷物",
+    "aliases": [
+      "Picture scroll",
+      "絵巻物",
+      "E-maki"
+    ],
+    "domain": "image",
+    "kind": "format",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese narrative scroll",
+    "era": "c.12th-16th century",
+    "origin": "Japan",
+    "def_zh": "日本横向展开的图文连环画卷，平安末期至室町盛行；以连续场景、俯视视角和「异时同图」在同一画面并置不同时间的事件，配合书法段落。",
+    "def_en": "Japanese horizontal illustrated handscroll of the late Heian to Muromachi; continuous scenes seen from above use 'simultaneous narrative' to place successive moments in one frame, alternating with calligraphy.",
+    "cues": [
+      "horizontal unrolling format",
+      "high isometric viewpoint",
+      "simultaneous multiple moments",
+      "calligraphy block between scenes",
+      "gold cloud separators",
+      "vivid mineral colour"
+    ],
+    "refs": [
+      "Genji Monogatari Emaki (12th c.)",
+      "Choju-jinbutsu-giga (12th-13th c.)",
+      "Ban Dainagon Ekotoba (12th c.)"
+    ],
+    "prompt": "japanese emakimono handscroll, horizontal narrative, high viewpoint, simultaneous scenes, calligraphy blocks, gold clouds, mineral colour",
+    "img_q": "Choju jinbutsu giga scroll",
+    "wiki": "Emakimono",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "narrative",
+      "scroll",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_jianzhi",
+    "en": "Jianzhi",
+    "zh": "剪纸",
+    "aliases": [
+      "Chinese paper cutting",
+      "窗花",
+      "Paper-cut"
+    ],
+    "domain": "image",
+    "kind": "craft",
+    "category": "East Asian visual traditions",
+    "sub": "Chinese papercut folk art",
+    "era": "c.6th century-present",
+    "origin": "China",
+    "def_zh": "中国民间以剪刀或刻刀在红纸上镂空成图的装饰艺术，常用于窗花、喜花与刺绣底样；以阳刻连线、阴刻留块构成对称吉祥纹样。",
+    "def_en": "Chinese folk art of cutting or carving apertures in red paper for window flowers, wedding decorations and embroidery patterns; connected positive lines and negative voids build symmetrical auspicious motifs.",
+    "cues": [
+      "crimson paper silhouette",
+      "interconnected positive line",
+      "symmetrical radial motif",
+      "negative-space pattern",
+      "scissors-cut organic edge",
+      "auspicious animal or flower"
+    ],
+    "refs": [
+      "Anonymous - Window flower (19th c.)",
+      "Anonymous - Double happiness cutout (20th c.)",
+      "Ku Shulan - Papercut (1990s)"
+    ],
+    "prompt": "chinese jianzhi papercut, crimson silhouette, interconnected line, symmetrical radial motif, negative space pattern, auspicious flower, folk craft",
+    "img_q": "Chinese paper cutting window flower",
+    "wiki": "Chinese paper cutting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "folk",
+      "paper",
+      "craft"
+    ]
+  },
+  {
+    "id": "a2_irezumi",
+    "en": "Irezumi",
+    "zh": "日式纹身",
+    "aliases": [
+      "Horimono",
+      "和彫り",
+      "Japanese tattoo"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "East Asian visual traditions",
+    "sub": "Japanese body art",
+    "era": "c.18th century-present",
+    "origin": "Japan",
+    "def_zh": "日本传统纹身，江户时代由浮世绘审美与消防、侠客文化交织而成；以刺青针在皮肤上形成大面积连续图案，常见鲤鱼、龙、武士与花，背景为波浪或云。",
+    "def_en": "Japanese tattoo tradition that took shape in the Edo period alongside ukiyo-e and fireman/outlaw culture; hand-poked pigment builds large continuous body suits of koi, dragons, warriors and peonies over wave-and-cloud ground.",
+    "cues": [
+      "full-body continuous motif",
+      "indigo-black and vermilion pigment",
+      "wave and cloud background fill",
+      "ukiyo-e heroic figure",
+      "peony and koi symbolism",
+      "seamless shoulder-to-thigh flow"
+    ],
+    "refs": [
+      "Utagawa Kuniyoshi - Tametomo and the Demons (1830s)",
+      "Horiyoshi III - Backpiece (1990s)",
+      "Anonymous - Suikoden tattoo print (19th c.)"
+    ],
+    "prompt": "japanese irezumi tattoo, full body suit, indigo black pigment, wave and cloud background, koi and peony, ukiyo-e heroic figure, seamless flow",
+    "img_q": "Japanese irezumi tattoo backpiece",
+    "wiki": "Irezumi",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "body-art",
+      "edo",
+      "japanese"
+    ]
+  },
+  {
+    "id": "a2_mughal_miniature",
+    "en": "Mughal Miniature",
+    "zh": "莫卧儿细密画",
+    "aliases": [
+      "Mughal painting",
+      "Mughal miniature painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "Indo-Persian court painting",
+    "era": "c.1560-1850",
+    "origin": "India (Agra, Delhi, Lahore)",
+    "def_zh": "16至19世纪莫卧儿宫廷的细密画，融合波斯细密画与印度本土色彩；以工整细线、层叠透视、丰富边饰描绘宫廷、战争、猎事与植物，阿克巴时期达到叙事规模。",
+    "def_en": "Court painting of the Mughal empire from Akbar to the late empire, fusing Persian miniature convention with Indian colour; refined line, stacked aerial perspective and ornate borders serve court chronicles, battles, hunts and botanical studies.",
+    "cues": [
+      "fine single-hair outline",
+      "stacked aerial perspective",
+      "rich border illumination",
+      "flat bright local colour",
+      "portrait profile convention",
+      "gold sky or halo"
+    ],
+    "refs": [
+      "Basawan - Akbar Hunting (c.1590)",
+      "Mansur - Falcon on a Perch (c.1610)",
+      "Abu'l Hasan - Jahangir and Shah Abbas (c.1618)"
+    ],
+    "prompt": "mughal miniature painting, fine hairline outline, stacked aerial perspective, illuminated border, flat bright colour, profile portrait, gold sky",
+    "img_q": "Mughal miniature painting Akbar",
+    "wiki": "Mughal painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "court",
+      "miniature",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_rajput_painting",
+    "en": "Rajput Painting",
+    "zh": "拉杰普特绘画",
+    "aliases": [
+      "Rajasthani painting",
+      "Rajput miniatures"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "South Asian visual traditions",
+    "sub": "Indian court painting",
+    "era": "c.16th-19th century",
+    "origin": "Rajasthan, India",
+    "def_zh": "拉贾斯坦各土邦的宫廷绘画，与莫卧儿写实传统并行；以平涂浓色、强烈红黄蓝、程式化侧脸和密集装饰描绘克里希纳传奇、拉格马拉与宫廷生活。",
+    "def_en": "Court painting of the Rajput kingdoms of Rajasthan, running parallel to Mughal realism; flat saturated colour, bold red-yellow-blue, conventional profile faces and dense ornament depict Krishna legends, ragamala modes and court life.",
+    "cues": [
+      "flat saturated red and yellow",
+      "conventional profile face",
+      "monsoon cloud and lightning",
+      "dense ornamental field",
+      "symmetrical architectural frame",
+      "Krishna blue skin"
+    ],
+    "refs": [
+      "Anonymous - Rasikapriya illustration (17th c.)",
+      "Sahibdin - Utka Nayika (17th c.)",
+      "Anonymous - Mewar Ramayana (17th c.)"
+    ],
+    "prompt": "rajput miniature painting, flat saturated red and yellow, profile faces, monsoon clouds, dense ornament, krishna blue skin, symmetrical architecture",
+    "img_q": "Rajput miniature painting Krishna",
+    "wiki": "Rajput painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "court",
+      "miniature",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_pahari_painting",
+    "en": "Pahari Painting",
+    "zh": "帕哈里绘画",
+    "aliases": [
+      "Hill painting",
+      "Kangra painting",
+      "Basohli"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "South Asian visual traditions",
+    "sub": "Himalayan Indian painting",
+    "era": "c.17th-19th century",
+    "origin": "Punjab Hills, India",
+    "def_zh": "喜马拉雅山麓诸土邦的细密画，17世纪末从莫卧儿装饰中脱出；早期巴索利派用厚重色块与浮雕式贴金，后期康格拉派转为抒情柔线、青绿山水与雨季爱情主题。",
+    "def_en": "Miniature painting of the Himalayan foothill courts; the early Basohli phase uses thick raised colour and applied gold, while the later Kangra phase turns to lyrical line, blue-green landscape and monsoon romance.",
+    "cues": [
+      "lyrical flowing line",
+      "cool blue-green hills",
+      "monsoon rain and lightning",
+      "delicate female profile",
+      "thin transparent wash",
+      "applied gold ornament"
+    ],
+    "refs": [
+      "Manaku - Gita Govinda (1730)",
+      "Nainsukh - Raja Balwant Singh Watching a Performance (c.1750)",
+      "Anonymous - Kangra Nayika (c.1780)"
+    ],
+    "prompt": "pahari kangra miniature, lyrical line, blue green hills, monsoon rain, delicate profile, transparent wash, applied gold ornament",
+    "img_q": "Kangra painting Radha Krishna",
+    "wiki": "Pahari painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "miniature",
+      "himalayan",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_pattachitra",
+    "en": "Pattachitra",
+    "zh": "帕塔奇特拉卷轴画",
+    "aliases": [
+      "Patta chitra",
+      "Odisha scroll painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "Odishan devotional painting",
+    "era": "c.12th century-present",
+    "origin": "Odisha, India",
+    "def_zh": "印度奥迪沙邦以布或棕榈叶为底的宗教卷轴画，原用于贾甘纳特神像的仪式遮盖；以黑线勾边、天然矿物色平涂，四周饰以繁密花边，人物一律侧面大眼。",
+    "def_en": "Devotional scroll painting of Odisha on cloth or palm leaf, originally serving as covers for Jagannath images; black outlines, flat natural pigment and dense floral borders frame large-eyed profile figures.",
+    "cues": [
+      "thick black outline",
+      "flat earth pigment",
+      "large elongated eye",
+      "dense floral border",
+      "frontal deity icon",
+      "palm-leaf incised line"
+    ],
+    "refs": [
+      "Anonymous - Jagannath Pattachitra (19th c.)",
+      "Anonymous - Dasavatara Patachitra (20th c.)",
+      "Raghunath Mohapatra - Pattachitra (20th c.)"
+    ],
+    "prompt": "pattachitra odisha scroll painting, thick black outline, flat earth pigment, large elongated eyes, dense floral border, frontal deity, folk devotional",
+    "img_q": "Odisha Pattachitra painting Jagannath",
+    "wiki": "Pattachitra",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "devotional",
+      "scroll",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_madhubani",
+    "en": "Madhubani",
+    "zh": "马杜巴尼绘画",
+    "aliases": [
+      "Mithila painting",
+      "Madhubani art"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "Bihar folk painting",
+    "era": "c.17th century-present",
+    "origin": "Mithila, Bihar, India",
+    "def_zh": "印度比哈尔邦米提拉地区妇女在土墙上绘制的节庆壁画，后移至纸张；以双线勾边、无空隙填满的花叶纹和象征 fertility 的鱼、蛇、日月的平面构图著称。",
+    "def_en": "Festival wall painting by women of Mithila, Bihar, later transferred to paper; double outlines, gap-free filling of every surface with flower and leaf pattern, and fertility symbols such as fish, snake and sun structure the flat composition.",
+    "cues": [
+      "double-line contour",
+      "gap-free pattern fill",
+      "fish and lotus fertility symbol",
+      "flat frontal figures",
+      "natural dye earth palette",
+      "decorative border band"
+    ],
+    "refs": [
+      "Sita Devi - Madhubani painting (1960s)",
+      "Ganga Devi - Kohbar (1970s)",
+      "Anonymous - Mithila wall painting (20th c.)"
+    ],
+    "prompt": "madhubani mithila painting, double line contour, gap-free floral fill, fish and lotus symbol, flat frontal figures, earth dye palette, decorative border",
+    "img_q": "Madhubani Mithila painting",
+    "wiki": "Madhubani art",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "folk",
+      "bihar",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_warli",
+    "en": "Warli",
+    "zh": "瓦尔里绘画",
+    "aliases": [
+      "Warli painting",
+      "Varli"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "Maharashtrian tribal painting",
+    "era": "oral tradition; documented 20th century",
+    "origin": "Maharashtra, India",
+    "def_zh": "印度马哈拉施特拉邦瓦尔里部落的赭石壁画，用米浆在红泥墙上画白色几何图形；以三角人形、圆圈舞、点线网构成韵律化的仪式场景。",
+    "def_en": "Wall painting of the Warli tribe of Maharashtra, white rice paste on red-earth ground; triangles form human bodies and circles form communal dances, building rhythmic ritual scenes from pure geometry.",
+    "cues": [
+      "white on red-brown ground",
+      "triangle-body stick figures",
+      "concentric circle dance",
+      "dotted and hatched fill",
+      "no perspective depth",
+      "rhythmic band composition"
+    ],
+    "refs": [
+      "Jivya Soma Mashe - Warli painting (1970s)",
+      "Anonymous - Lagna Chowk (20th c.)",
+      "Anonymous - Tarpa dance (20th c.)"
+    ],
+    "prompt": "warli tribal painting, white on red brown ground, triangle body figures, concentric circle dance, dotted hatch fill, flat ritual composition",
+    "img_q": "Warli painting dance",
+    "wiki": "Warli painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "tribal",
+      "maharashtra",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_tanjore_painting",
+    "en": "Tanjore Painting",
+    "zh": "坦贾武尔金箔画",
+    "aliases": [
+      "Thanjavur painting",
+      "Tanjore glass painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "Tamil devotional painting",
+    "era": "c.17th-20th century",
+    "origin": "Thanjavur, Tamil Nadu",
+    "def_zh": "泰米尔纳德邦坦贾武尔的宗教板画，马拉塔时期兴盛；以木板上石膏浮雕打底、贴金箔、嵌玻璃与半宝石，描绘端坐的毗湿奴、湿婆与圣徒，富丽厚重。",
+    "def_en": "Devotional panel painting from Thanjavur that flourished under Maratha patronage; gesso relief on wood is gilded, set with glass and semi-precious stones, framing seated Vishnu, Shiva and saints in opulent frontal symmetry.",
+    "cues": [
+      "raised gesso relief",
+      "burnished gold foil",
+      "inlaid glass gems",
+      "frontal seated deity",
+      "deep red and green field",
+      "ornate arch frame"
+    ],
+    "refs": [
+      "Anonymous - Venkateswara (19th c.)",
+      "Anonymous - Baby Krishna (19th c.)",
+      "Anonymous - Thanjavur Shiva (18th c.)"
+    ],
+    "prompt": "tanjore painting, raised gesso relief, burnished gold foil, inlaid glass gems, frontal seated deity, deep red green field, ornate arch",
+    "img_q": "Tanjore painting Krishna gold",
+    "wiki": "Tanjore painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "devotional",
+      "gold",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_kalighat",
+    "en": "Kalighat Painting",
+    "zh": "卡利加特绘画",
+    "aliases": [
+      "Kalighat pat",
+      "Calcutta pat painting"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "South Asian visual traditions",
+    "sub": "Bengali urban folk painting",
+    "era": "c.1830-1930",
+    "origin": "Kalighat, Calcutta, India",
+    "def_zh": "19世纪加尔各答卡利加特寺庙周边画工出售的水彩纸画，原为朝圣纪念品；以迅捷的书法式轮廓、留白底和少量平涂色描绘神像、舞女、 Babu 与讽刺时事。",
+    "def_en": "Watercolour-on-paper pictures sold to pilgrims near the Kalighat temple in 19th-century Calcutta; swift calligraphic outline, bare paper ground and sparse flat colour depict deities, courtesans, babus and satirical social types.",
+    "cues": [
+      "sweeping calligraphic outline",
+      "bare paper background",
+      "sparse flat colour",
+      "large almond eye",
+      "satirical modern subject",
+      "minimal modelling"
+    ],
+    "refs": [
+      "Anonymous - Kali (19th c.)",
+      "Anonymous - The Babu and the Courtesan (19th c.)",
+      "Anonymous - Hanuman Carrying the Mountain (19th c.)"
+    ],
+    "prompt": "kalighat painting, sweeping calligraphic outline, bare paper ground, sparse flat colour, large almond eye, satirical urban subject, bengal folk",
+    "img_q": "Kalighat painting Kali",
+    "wiki": "Kalighat painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "folk",
+      "colonial",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_company_painting",
+    "en": "Company Painting",
+    "zh": "公司画",
+    "aliases": [
+      "Company style",
+      "Patna painting",
+      "Company school"
+    ],
+    "domain": "image",
+    "kind": "movement",
+    "category": "South Asian visual traditions",
+    "sub": "Colonial Indian painting",
+    "era": "c.1770-1880",
+    "origin": "India (Murshidabad, Patna, Thanjavur)",
+    "def_zh": "英国东印度公司雇员资助的印度画工作品，为迎合欧洲客户而采用水彩、单点透视与博物学插图式精确，记录服饰、种姓、动植物与名胜。",
+    "def_en": "Indian painting produced for British East India Company patrons; watercolour, single-point perspective and natural-history precision record dress, caste types, flora, fauna and monuments for European album collectors.",
+    "cues": [
+      "watercolour on european paper",
+      "single-point perspective",
+      "catalogue-like neutral background",
+      "botanical precision",
+      "documentary costume detail",
+      "muted colonial palette"
+    ],
+    "refs": [
+      "Shaikh Zain ud-Din - Indian Roller (1778)",
+      "Bhawani Das - Great Indian Fruit Bat (1778)",
+      "Anonymous - Patna painter's castes album (19th c.)"
+    ],
+    "prompt": "company painting india, watercolour on paper, single point perspective, neutral background, botanical precision, documentary costume, colonial album",
+    "img_q": "Company painting Indian bird Shaikh Zain ud-Din",
+    "wiki": "Company style",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "colonial",
+      "watercolour",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_kalamkari",
+    "en": "Kalamkari",
+    "zh": "卡拉姆卡里布绘",
+    "aliases": [
+      "Kalamkari",
+      "Srikalahasti style",
+      "Machilipatnam style"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "South Asian visual traditions",
+    "sub": "Indian resist-dyed textile",
+    "era": "c.16th century-present",
+    "origin": "Andhra Pradesh, India",
+    "def_zh": "印度安得拉邦以竹笔（kalam）手绘或木版印染的棉布艺术，使用茜草红、靛蓝与铁黑媒染；斯里卡拉斯蒂派绘神庙叙事，马奇利帕特南派多重复印花纹。",
+    "def_en": "Andhra Pradesh cotton textile art drawn with a bamboo pen or block-printed, dyed with madder red, indigo and iron-black mordants; the Srikalahasti style narrates temple epics while Machilipatnam favours repeating floral pattern.",
+    "cues": [
+      "madder red and indigo",
+      "iron-black fine drawing",
+      "white resist ground",
+      "narrative figural panel",
+      "repeating floral border",
+      "slightly bleeding dye edge"
+    ],
+    "refs": [
+      "Anonymous - Kalamkari temple hanging (18th c.)",
+      "Anonymous - Machilipatnam palampore (18th c.)",
+      "Anonymous - Ramayana kalamkari (19th c.)"
+    ],
+    "prompt": "kalamkari textile, madder red and indigo, iron black pen drawing, white resist ground, narrative panel, floral border, hand dyed cotton",
+    "img_q": "Kalamkari textile hanging",
+    "wiki": "Kalamkari",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "textile",
+      "dye",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_chola_bronze",
+    "en": "Chola Bronze",
+    "zh": "朱罗铜像",
+    "aliases": [
+      "Chola bronzes",
+      "South Indian bronze"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "South Indian metal sculpture",
+    "era": "c.9th-13th century",
+    "origin": "Tamil Nadu, India",
+    "def_zh": "南印度朱罗王朝以失蜡法铸造的印度教神像，多为可移动的祭仪像；人体呈柔和的三弯式（tribhanga），表面深褐包浆，饰以细密珠宝与火焰背光。",
+    "def_en": "Hindu processional icons lost-wax cast under the Chola dynasty in Tamil Nadu; the body follows a soft tribhanga curve, the surface carries dark ritual patina, and ornament and flame halo are rendered in crisp detail.",
+    "cues": [
+      "lost-wax dark bronze patina",
+      "triple-bend tribhanga pose",
+      "flame aureole behind head",
+      "fine beaded jewellery",
+      "smooth polished limb",
+      "frontal iconic stillness"
+    ],
+    "refs": [
+      "Anonymous - Nataraja (c.11th c.)",
+      "Anonymous - Parvati (c.11th c.)",
+      "Anonymous - Rajaraja Chola portrait (11th c.)"
+    ],
+    "prompt": "chola bronze sculpture, dark patina, tribhanga pose, flame aureole, beaded jewellery, smooth limbs, south indian hindu icon",
+    "img_q": "Chola bronze Nataraja",
+    "wiki": "Chola bronze",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "bronze",
+      "sculpture",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_nepali_paubha",
+    "en": "Nepali Paubha",
+    "zh": "尼泊尔帕乌巴画",
+    "aliases": [
+      "Paubhā",
+      "Newar thangka",
+      "Pata"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "Newar devotional painting",
+    "era": "c.13th-19th century",
+    "origin": "Kathmandu Valley, Nepal",
+    "def_zh": "尼泊尔纽瓦丽人的宗教布画，多为金刚乘曼荼罗与神像；以红蓝主色、密集金线、平面几何曼荼罗结构和精细供养人像区别于藏式唐卡。",
+    "def_en": "Newar religious scroll painting of the Kathmandu Valley, largely Vajrayana mandalas and deities; dominantly red and blue grounds, dense gold linework and strict geometric mandala structure distinguish it from Tibetan thangka.",
+    "cues": [
+      "red and blue dominant ground",
+      "dense gold linework",
+      "geometric mandala grid",
+      "flat frontal deity",
+      "Newar script cartouche",
+      "ornate textile border"
+    ],
+    "refs": [
+      "Anonymous - Vasudhara Mandala (1365)",
+      "Anonymous - Chakrasamvara Mandala (15th c.)",
+      "Anonymous - Paubha of Vishnu (18th c.)"
+    ],
+    "prompt": "nepali paubha newar painting, red and blue ground, dense gold linework, geometric mandala grid, flat frontal deity, ornate border",
+    "img_q": "Nepali paubha mandala painting",
+    "wiki": "Paubha",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "vajrayana",
+      "newar",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_tibetan_thangka",
+    "en": "Tibetan Thangka",
+    "zh": "藏族唐卡",
+    "aliases": [
+      "Thang ka",
+      "Scroll painting",
+      "唐卡"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "Tibetan Buddhist painting",
+    "era": "c.11th century-present",
+    "origin": "Tibet / Himalayas",
+    "def_zh": "藏传佛教的便携布面卷轴画，以矿物颜料和胶绘制在涂白底料上；中心主尊、上下分层、四周传记叙事的构图服务于观想与仪式，色彩饱和并大量用金。",
+    "def_en": "Portable Tibetan Buddhist scroll painting on primed cloth, worked in mineral pigment and animal glue; a central deity, tiered registers and surrounding narrative vignettes serve meditation and ritual, with saturated colour and heavy gold use.",
+    "cues": [
+      "mineral flat colour",
+      "gold outlines and halos",
+      "central deity with tiered registers",
+      "narrative vignettes at edges",
+      "silk brocade mount",
+      "deep lapis and vermilion"
+    ],
+    "refs": [
+      "Anonymous - Green Tara Thangka (15th c.)",
+      "Anonymous - Wheel of Life (19th c.)",
+      "Anonymous - Mandala of Vajrabhairava (18th c.)"
+    ],
+    "prompt": "tibetan thangka painting, mineral flat colour, gold outline, central deity, tiered registers, narrative vignettes, lapis and vermilion, silk mount",
+    "img_q": "Tibetan thangka Green Tara",
+    "wiki": "Thangka",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "buddhist",
+      "tibetan",
+      "scroll"
+    ]
+  },
+  {
+    "id": "a2_phad_painting",
+    "en": "Phad Painting",
+    "zh": "帕德卷轴画",
+    "aliases": [
+      "Phad",
+      "Rajasthani scroll painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "Rajasthani narrative scroll",
+    "era": "c.17th century-present",
+    "origin": "Rajasthan, India",
+    "def_zh": "印度拉贾斯坦邦的布制长卷，由 Joshi 家族吟游艺人配乐讲述帕布吉与诸神史诗；画面以横向分区、平面人物、浓烈原色和连续叙事展开。",
+    "def_en": "Long cloth scrolls of Rajasthan, unrolled by Joshi bard families to narrate the epics of Pabuji and local deities; horizontal registers, flat figures, strong primaries and continuous narrative carry the story.",
+    "cues": [
+      "long horizontal register",
+      "flat profile figures",
+      "strong red yellow green",
+      "continuous narrative strip",
+      "decorative floral border",
+      "cloth ground texture"
+    ],
+    "refs": [
+      "Anonymous - Pabuji ki Phad (19th c.)",
+      "Anonymous - Devnarayan Phad (20th c.)"
+    ],
+    "prompt": "phad rajasthani scroll painting, long horizontal register, flat profile figures, strong primary colour, continuous narrative, floral border, cloth ground",
+    "img_q": "Phad painting Pabuji Rajasthan",
+    "wiki": "Phad painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "narrative",
+      "scroll",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_gond_painting",
+    "en": "Gond Painting",
+    "zh": "贡德绘画",
+    "aliases": [
+      "Gond art",
+      "Gondi painting"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "Central Indian tribal painting",
+    "era": "c.1980s-present (wall tradition older)",
+    "origin": "Madhya Pradesh, India",
+    "def_zh": "印度中央邦贡德部落的绘画，20世纪80年代由 Jivya Soma Mashe 等从墙面移至纸面；以细密点线、剖面动物和「树—动物—人」共生图案填满画面，色彩鲜艳。",
+    "def_en": "Painting of the Gond tribes of Madhya Pradesh, moved from wall to paper in the 1980s by artists such as Jivya Soma Mashe; fine dot-and-line hatching fills zoomorphic forms and tree-animal-human symbiosis with vivid colour.",
+    "cues": [
+      "fine dot-and-line hatching",
+      "animal body filled with pattern",
+      "cross-section interior view",
+      "vivid red blue green",
+      "tree-animal symbiosis motif",
+      "dense all-over texture"
+    ],
+    "refs": [
+      "Jivya Soma Mashe - Untitled (1980s)",
+      "Jangarh Singh Shyam - Mahua Tree (1980s)",
+      "Bhajju Shyam - The London Jungle Book (2004)"
+    ],
+    "prompt": "gond tribal painting, fine dot and line hatching, animal filled with pattern, cross section view, vivid colour, tree animal symbiosis, indian folk",
+    "img_q": "Gond painting Jangarh Singh Shyam",
+    "wiki": "Gond painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "tribal",
+      "contemporary",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_kerala_mural",
+    "en": "Kerala Mural",
+    "zh": "喀拉拉壁画",
+    "aliases": [
+      "Kerala mural painting",
+      "Temple mural"
+    ],
+    "domain": "image",
+    "kind": "tradition",
+    "category": "South Asian visual traditions",
+    "sub": "South Indian temple painting",
+    "era": "c.8th-19th century",
+    "origin": "Kerala, India",
+    "def_zh": "喀拉拉邦寺庙与宫殿墙壁上的印度教壁画，以赭红底、白线高光、五色矿物颜料和厚重的侧面人物著称；人物眼神与手势遵循严格的仪式程式。",
+    "def_en": "Hindu temple and palace wall painting of Kerala, using ochre-red ground, white highlight lines, a five-colour mineral palette and heavy profile figures whose gaze and gesture follow strict iconometric rules.",
+    "cues": [
+      "ochre red wall ground",
+      "white highlight line",
+      "heavy profile figure",
+      "five-colour mineral palette",
+      "dense ornamental costume",
+      "aged lime-plaster crack"
+    ],
+    "refs": [
+      "Anonymous - Shiva and Parvati, Ettumanoor (16th c.)",
+      "Anonymous - Mattancherry Palace mural (17th c.)",
+      "Anonymous - Padmanabhaswamy Temple mural (18th c.)"
+    ],
+    "prompt": "kerala mural painting, ochre red ground, white highlight line, heavy profile figure, five colour mineral palette, ornamental costume, temple wall",
+    "img_q": "Kerala mural painting temple",
+    "wiki": "Kerala mural painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "mural",
+      "temple",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_pichwai",
+    "en": "Pichwai",
+    "zh": "皮奇瓦伊挂画",
+    "aliases": [
+      "Pichhavai",
+      "Pichhwai"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "South Asian visual traditions",
+    "sub": "Nathdwara devotional textile",
+    "era": "c.17th century-present",
+    "origin": "Nathdwara, Rajasthan",
+    "def_zh": "拉贾斯坦纳特德瓦拉神庙悬挂于神像背后的大型布画，供奉黑天；以深色底、金线描、莲池与牛群围绕中央司礼图式，随节令更换。",
+    "def_en": "Large painted cloth hung behind the deity at Nathdwara, Rajasthan, serving Krishna worship; dark ground, gold line, lotus pond and cows frame a central ceremonial tableau that changes with the festival calendar.",
+    "cues": [
+      "deep green or indigo ground",
+      "gold linework",
+      "central Krishna tableau",
+      "lotus pond and cows",
+      "symmetrical shrine frame",
+      "textile border"
+    ],
+    "refs": [
+      "Anonymous - Sharad Purnima Pichhwai (18th c.)",
+      "Anonymous - Gopashtami Pichhwai (19th c.)",
+      "Anonymous - Nathdwara Pichhwai (19th c.)"
+    ],
+    "prompt": "pichwai painting, deep green ground, gold linework, central krishna tableau, lotus pond, cows, symmetrical shrine frame, indian devotional textile",
+    "img_q": "Pichwai painting Nathdwara Krishna",
+    "wiki": "Pichwai",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "devotional",
+      "textile",
+      "south-asian"
+    ]
+  },
+  {
+    "id": "a2_mysore_painting",
+    "en": "Mysore Painting",
+    "zh": "迈索尔金箔画",
+    "aliases": [
+      "Mysore style",
+      "Mysore traditional painting"
+    ],
+    "domain": "image",
+    "kind": "school",
+    "category": "South Asian visual traditions",
+    "sub": "Karnataka devotional painting",
+    "era": "c.18th-20th century",
+    "origin": "Mysore, Karnataka",
+    "def_zh": "卡纳塔克邦迈索尔宫廷的印度教神像画，与坦贾武尔同源但更清雅；以薄涂矿物色、细金箔贴饰、素淡背景和精致珠宝描绘女神与克里希纳。",
+    "def_en": "Devotional painting of the Mysore court in Karnataka, cognate with Thanjavur but more delicate; thin mineral washes, fine gold-leaf ornament, pale plain ground and jewel-like detail depict goddesses and Krishna.",
+    "cues": [
+      "pale plain background",
+      "thin mineral wash",
+      "fine gold-leaf jewellery",
+      "delicate line",
+      "pastel rose and pale green",
+      "small format icon"
+    ],
+    "refs": [
+      "Anonymous - Goddess Chamundeshwari (19th c.)",
+      "Anonymous - Venkateshwara (19th c.)",
+      "Anonymous - Mysore Krishna (18th c.)"
+    ],
+    "prompt": "mysore painting, pale plain background, thin mineral wash, fine gold leaf jewellery, delicate line, pastel rose green, south indian devotional icon",
+    "img_q": "Mysore painting Krishna",
+    "wiki": "Mysore painting",
+    "related": [
+      "a2_ukiyo_e",
+      "a2_ink_wash_painting"
+    ],
+    "tags": [
+      "devotional",
+      "gold",
+      "south-asian"
+    ]
+  }
+]

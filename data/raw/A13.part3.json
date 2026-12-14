@@ -1,0 +1,2701 @@
+[
+  {
+    "id": "a13_airbrush",
+    "en": "Airbrush",
+    "zh": "喷枪绘画",
+    "aliases": [
+      "airbrush illustration",
+      "air-brush"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "airbrush invented 1870s; illustration boom 1930s-80s",
+    "origin": "United States / global",
+    "def_zh": "用压缩空气把颜料雾化喷到画面上，形成无笔触的连续渐变、柔光和金属高光；常用于海报、汽车涂装、科幻与pin-up插画。",
+    "def_en": "Compressed air atomises pigment into seamless gradients, soft glows and metallic highlights without brush marks; used in posters, custom cars, science fiction and pin-up illustration.",
+    "cues": [
+      "smooth gradient",
+      "no brush marks",
+      "glossy highlight",
+      "soft edge",
+      "metallic sheen",
+      "illustrative polish"
+    ],
+    "refs": [
+      "Hajime Sorayama - Sexy Robot (1983)",
+      "Alberto Vargas - pin-up illustrations (1940s)"
+    ],
+    "prompt": "airbrush illustration, smooth gradient, glossy highlights, metallic sheen, retro sci-fi, pin-up, no brush marks, soft edge",
+    "img_q": "airbrush sci-fi illustration",
+    "wiki": "Airbrush",
+    "related": [
+      "vector_art",
+      "pbr",
+      "1950s_advertising"
+    ],
+    "tags": [
+      "medium",
+      "illustration",
+      "smooth"
+    ]
+  },
+  {
+    "id": "a13_vector_art",
+    "en": "Vector art",
+    "zh": "矢量图形",
+    "aliases": [
+      "vector graphics",
+      "vector illustration"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "Sketchpad 1963; Illustrator 1987",
+    "origin": "Global",
+    "def_zh": "用数学路径、锚点和贝塞尔曲线定义形状，边缘绝对锐利，可无限缩放而不失真；颜色多为平涂或有限渐变，图形感强。",
+    "def_en": "Shapes are defined by mathematical paths, anchor points and Bezier curves, giving perfectly crisp edges at any scale; colour is usually flat or lightly graded, with a strong graphic identity.",
+    "cues": [
+      "razor-sharp edges",
+      "flat fills",
+      "geometric curves",
+      "clean silhouettes",
+      "infinite scaling",
+      "minimal texture"
+    ],
+    "refs": [
+      "Susan Kare - Macintosh icons (1984)",
+      "Adobe - Illustrator 1.0 (1987)"
+    ],
+    "prompt": "vector art, sharp edges, flat colour, geometric curves, clean silhouette, scalable graphic, razor-sharp edges, flat fills",
+    "img_q": "vector illustration graphic",
+    "wiki": "Vector graphics",
+    "related": [
+      "pixel_art",
+      "flat_design",
+      "isometric_render"
+    ],
+    "tags": [
+      "digital",
+      "graphic",
+      "clean"
+    ]
+  },
+  {
+    "id": "a13_pixel_art",
+    "en": "Pixel art",
+    "zh": "像素艺术",
+    "aliases": [
+      "pixel graphics",
+      "8-bit art"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "arcade and home computers, late 1970s-80s",
+    "origin": "Japan / United States / global",
+    "def_zh": "在低分辨率网格上逐像素绘制，用有限调色板和抖动模拟明暗，边缘呈阶梯状；受硬件限制而形成，后被当作独立美学。",
+    "def_en": "Images are drawn pixel by pixel on a low-resolution grid with a limited palette and dithering for shading, producing stair-stepped edges; born of hardware limits and later embraced as an aesthetic.",
+    "cues": [
+      "visible pixels",
+      "limited palette",
+      "hard aliasing",
+      "dithering",
+      "tile repetition",
+      "sprite silhouette"
+    ],
+    "refs": [
+      "Nintendo - Super Mario Bros. (1985)",
+      "Lucas Pope - Return of the Obra Dinn (2018)"
+    ],
+    "prompt": "pixel art, visible pixels, limited palette, dithering, sprite, retro game, hard aliasing, tile repetition, sprite silhouette",
+    "img_q": "pixel art game scene",
+    "wiki": "Pixel art",
+    "related": [
+      "voxel_art",
+      "low_poly"
+    ],
+    "tags": [
+      "digital",
+      "game",
+      "retro"
+    ]
+  },
+  {
+    "id": "a13_voxel_art",
+    "en": "Voxel art",
+    "zh": "体素艺术",
+    "aliases": [
+      "voxel graphics",
+      "volumetric pixel art"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "voxel engines 1990s; Minecraft 2011",
+    "origin": "Global",
+    "def_zh": "用三维立方体网格搭建形体，表面由许多小方块组成，边缘呈阶梯状，可任意挖掘与堆叠；是像素逻辑在三维中的延伸。",
+    "def_en": "Forms are built from a 3D grid of cubes, so surfaces are stepped and everything can be mined or stacked; it is pixel logic extended into volume.",
+    "cues": [
+      "cubic blocks",
+      "stepped surfaces",
+      "grid alignment",
+      "flat per-face colour",
+      "destructible terrain",
+      "blocky silhouette"
+    ],
+    "refs": [
+      "Markus Persson - Minecraft (2011)",
+      "Zach Barth - Infinifactory (2015)"
+    ],
+    "prompt": "voxel art, cubic blocks, stepped surfaces, grid, blocky landscape, game, grid alignment, flat per-face colour",
+    "img_q": "voxel game landscape",
+    "wiki": "Voxel",
+    "related": [
+      "pixel_art",
+      "low_poly",
+      "isometric_render"
+    ],
+    "tags": [
+      "digital",
+      "3d",
+      "blocky"
+    ]
+  },
+  {
+    "id": "a13_low_poly",
+    "en": "Low-poly",
+    "zh": "低多边形",
+    "aliases": [
+      "low poly",
+      "lowpoly"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "early real-time 3D, 1990s; indie revival 2010s",
+    "origin": "Global",
+    "def_zh": "用尽量少的多边形概括形体，表面由大块三角面组成，转折硬、棱角明显；既服务早期硬件，也成为简约、风格化的选择。",
+    "def_en": "Forms are reduced to as few polygons as possible, so surfaces break into large triangular facets with hard creases; originally a hardware necessity, now a deliberate stylisation.",
+    "cues": [
+      "large facets",
+      "hard edges",
+      "flat shading",
+      "angular silhouette",
+      "sparse detail",
+      "geometric landscape"
+    ],
+    "refs": [
+      "Sega - Virtua Fighter (1993)",
+      "ustwo games - Monument Valley (2014)"
+    ],
+    "prompt": "low-poly art, large facets, hard edges, flat shading, angular, minimalist 3D, angular silhouette, sparse detail",
+    "img_q": "low poly landscape",
+    "wiki": "Low poly",
+    "related": [
+      "high_poly",
+      "voxel_art",
+      "flat_design"
+    ],
+    "tags": [
+      "digital",
+      "3d",
+      "faceted"
+    ]
+  },
+  {
+    "id": "a13_high_poly",
+    "en": "High-poly",
+    "zh": "高多边形",
+    "aliases": [
+      "high poly",
+      "dense mesh"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "AAA game production, 2000s-2020s",
+    "origin": "Global",
+    "def_zh": "用数百万甚至更多多边形雕刻细节，表面光滑、轮廓精确，配合法线贴图与PBR呈现毛孔、织物与磨损；追求接近实拍的复杂度。",
+    "def_en": "Millions of polygons sculpt pores, fabric and wear into smooth, precise surfaces supported by normal maps and PBR; the aim is camera-like complexity.",
+    "cues": [
+      "dense detail",
+      "smooth surface",
+      "micro-texture",
+      "rounded silhouette",
+      "subtle wear",
+      "cinematic realism"
+    ],
+    "refs": [
+      "Naughty Dog - The Last of Us Part II (2020)",
+      "Square Enix - Final Fantasy VII Remake (2020)"
+    ],
+    "prompt": "high-poly 3D character, dense detail, smooth surfaces, micro-texture, cinematic, realistic, rounded silhouette, subtle wear, cinematic realism",
+    "img_q": "high poly 3D character",
+    "wiki": "Polygon mesh",
+    "related": [
+      "pbr",
+      "photorealistic",
+      "low_poly"
+    ],
+    "tags": [
+      "digital",
+      "3d",
+      "detail"
+    ]
+  },
+  {
+    "id": "a13_cel_shading",
+    "en": "Cel shading",
+    "zh": "赛璐璐着色",
+    "aliases": [
+      "toon shading",
+      "cartoon shading"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Shading",
+    "era": "used in games from 1990s-2000s; anime tradition",
+    "origin": "Japan / global",
+    "def_zh": "把连续光照量化为两到三个硬边色阶，阴影边界清晰，常配黑色描边与平涂色块；模拟手绘动画赛璐璐片的层次。",
+    "def_en": "Continuous light is quantised into two or three hard-edged bands with crisp shadow borders, often with black outlines and flat fills; it mimics hand-painted animation cels.",
+    "cues": [
+      "stepped shading",
+      "hard shadow edge",
+      "black outline",
+      "flat base colour",
+      "anime highlights",
+      "graphic clarity"
+    ],
+    "refs": [
+      "Sega - Jet Set Radio (2000)",
+      "Arc System Works - Guilty Gear Xrd (2014)",
+      "Nintendo - The Legend of Zelda: Breath of the Wild (2017)"
+    ],
+    "prompt": "cel shading, stepped light bands, hard shadow edge, black outline, anime, game, stepped shading, flat base colour",
+    "img_q": "cel shaded game character",
+    "wiki": "Cel shading",
+    "related": [
+      "toon_shading",
+      "vector_art"
+    ],
+    "tags": [
+      "render",
+      "game",
+      "anime"
+    ]
+  },
+  {
+    "id": "a13_toon_shading",
+    "en": "Toon shading",
+    "zh": "卡通渲染",
+    "aliases": [
+      "toon shader",
+      "cartoon render"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Shading",
+    "era": "real-time games, 2000s-2020s",
+    "origin": "Global",
+    "def_zh": "比赛璐璐更宽的卡通渲染范畴：压缩明暗、强化轮廓光与饱和色，保留少量渐变，使三维模型接近动画角色；可写实或Q版。",
+    "def_en": "A broader cartoon render than cel shading: compressed light, strong rim light and saturated colour with a little gradient, making 3D models read like animation characters.",
+    "cues": [
+      "soft stepped light",
+      "rim highlight",
+      "saturated colour",
+      "clean outline",
+      "stylised hair",
+      "expressive eyes"
+    ],
+    "refs": [
+      "Atlus - Persona 5 (2016)",
+      "miHoYo - Genshin Impact (2020)"
+    ],
+    "prompt": "toon shading, stylised 3D character, rim light, saturated colour, anime, game, soft stepped light, rim highlight",
+    "img_q": "toon shaded anime character",
+    "wiki": "Toon shading",
+    "related": [
+      "cel_shading",
+      "stylised"
+    ],
+    "tags": [
+      "render",
+      "game",
+      "stylised"
+    ]
+  },
+  {
+    "id": "a13_pbr",
+    "en": "PBR",
+    "zh": "基于物理的渲染",
+    "aliases": [
+      "physically based rendering",
+      "PBR materials"
+    ],
+    "domain": "lexicon",
+    "kind": "render",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "film and game pipelines, 2000s-2010s",
+    "origin": "Global",
+    "def_zh": "用能量守恒的BRDF、粗糙度与金属度描述材质，让高光、反射与漫反射遵循真实光学；不同灯光下材质表现一致、可信。",
+    "def_en": "Energy-conserving BRDFs, roughness and metalness describe how surfaces reflect light, so highlights and reflections behave consistently under any lighting; the basis of modern realistic rendering.",
+    "cues": [
+      "roughness map",
+      "metalness",
+      "consistent highlights",
+      "microfacet reflection",
+      "energy conservation",
+      "material realism"
+    ],
+    "refs": [
+      "DICE - Battlefield 3 (2011)",
+      "Quixel - Megascans (2011-)"
+    ],
+    "prompt": "PBR rendering, roughness metalness, realistic materials, consistent highlights, physically based, 3D, roughness map, microfacet reflection",
+    "img_q": "PBR material render",
+    "wiki": "Physically based rendering",
+    "related": [
+      "high_poly",
+      "photorealistic",
+      "hand_painted_texture"
+    ],
+    "tags": [
+      "render",
+      "3d",
+      "realism"
+    ]
+  },
+  {
+    "id": "a13_hand_painted_texture",
+    "en": "Hand-painted texture",
+    "zh": "手绘贴图",
+    "aliases": [
+      "hand-painted",
+      "painted texture"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "stylised game art, 2000s",
+    "origin": "Global",
+    "def_zh": "用数位笔直接在UV贴图上绘制颜色、阴影与高光，保留笔触与夸张色块，不依赖照片或程序材质；模型像可走动的插画。",
+    "def_en": "Colour, shadow and highlight are painted directly onto UV maps with visible brushwork and exaggerated colour, without photo or procedural textures; the model reads as a walkable illustration.",
+    "cues": [
+      "visible brush strokes",
+      "painted highlights",
+      "stylised colour",
+      "soft texture",
+      "graphic shapes",
+      "fantasy mood"
+    ],
+    "refs": [
+      "Blizzard - World of Warcraft (2004)",
+      "Riot Games - League of Legends (2009)",
+      "Rare - Sea of Thieves (2018)"
+    ],
+    "prompt": "hand-painted texture, visible brushwork, stylised colour, fantasy game, painted highlights, visible brush strokes, soft texture",
+    "img_q": "hand painted game texture",
+    "wiki": "Hand-painted texture",
+    "related": [
+      "painterly",
+      "toon_shading",
+      "stylised"
+    ],
+    "tags": [
+      "render",
+      "game",
+      "painterly"
+    ]
+  },
+  {
+    "id": "a13_clay_render",
+    "en": "Clay render",
+    "zh": "黏土渲染",
+    "aliases": [
+      "claymation look",
+      "clay shader"
+    ],
+    "domain": "lexicon",
+    "kind": "render",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "stop-motion tradition; CG clay look 2000s",
+    "origin": "Global",
+    "def_zh": "用无纹理的哑光黏土材质渲染模型，表面有指痕、接缝与柔和环境遮蔽，颜色粉糯；像定格动画中的手工角色。",
+    "def_en": "Models are rendered in untextured matte clay with fingerprint dents, seams and soft ambient occlusion in pastel colours; the look of a handmade stop-motion puppet.",
+    "cues": [
+      "matte clay",
+      "fingerprints",
+      "soft AO",
+      "seams",
+      "pastel colour",
+      "tactile surface"
+    ],
+    "refs": [
+      "Aardman - Wallace & Gromit (1989)",
+      "Laika - Kubo and the Two Strings (2016)"
+    ],
+    "prompt": "clay render, matte clay, fingerprints, soft shadows, pastel, stop-motion look, soft AO, seams, pastel colour",
+    "img_q": "clay 3D character render",
+    "wiki": "Claymation",
+    "related": [
+      "diorama",
+      "low_poly",
+      "soft_pastel"
+    ],
+    "tags": [
+      "render",
+      "3d",
+      "tactile"
+    ]
+  },
+  {
+    "id": "a13_wireframe",
+    "en": "Wireframe",
+    "zh": "线框",
+    "aliases": [
+      "wireframe render",
+      "mesh view"
+    ],
+    "domain": "lexicon",
+    "kind": "render",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "computer graphics, 1960s onward",
+    "origin": "Global",
+    "def_zh": "只显示多边形网格的边线，隐藏表面，背景通常为黑或蓝；暴露物体的拓扑结构与透视，像工程视图或早期CG。",
+    "def_en": "Only the polygon edges are drawn while surfaces are hidden, usually as white or green lines on black; the topology and perspective are exposed like an engineering view or early CG.",
+    "cues": [
+      "edge lines only",
+      "black background",
+      "visible topology",
+      "transparent form",
+      "technical grid",
+      "retro computing"
+    ],
+    "refs": [
+      "Ivan Sutherland - Sketchpad (1963)",
+      "Steven Lisberger - Tron (1982)"
+    ],
+    "prompt": "wireframe render, polygon edges, black background, transparent mesh, retro computer graphics, edge lines only, visible topology",
+    "img_q": "wireframe 3D model",
+    "wiki": "Wireframe model",
+    "related": [
+      "blueprint",
+      "low_poly",
+      "crt"
+    ],
+    "tags": [
+      "render",
+      "3d",
+      "technical"
+    ]
+  },
+  {
+    "id": "a13_blueprint",
+    "en": "Blueprint",
+    "zh": "蓝图",
+    "aliases": [
+      "cyanotype drawing",
+      "technical drawing"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Technical",
+    "era": "cyanotype process, 1842",
+    "origin": "Europe / global",
+    "def_zh": "以蓝底白线的氰版晒图复制工程制图，线条精确、标注密集，纸面有曝光不均的深蓝；象征设计、规划与现代主义工程。",
+    "def_en": "The cyanotype process reproduces technical drawings as white lines on deep blue, with precise geometry and dense annotations; it symbolises design, planning and modernist engineering.",
+    "cues": [
+      "prussian blue ground",
+      "white line work",
+      "technical annotations",
+      "orthographic views",
+      "grid and dimensions",
+      "aged paper"
+    ],
+    "refs": [
+      "Cyanotype process (1842)",
+      "NASA - Apollo mission diagrams (1960s)"
+    ],
+    "prompt": "blueprint drawing, white lines on blue, technical annotations, orthographic, grid, engineering, prussian blue ground, white line work",
+    "img_q": "blueprint technical drawing",
+    "wiki": "Blueprint",
+    "related": [
+      "wireframe",
+      "isometric_render",
+      "swiss_style"
+    ],
+    "tags": [
+      "technical",
+      "graphic",
+      "planning"
+    ]
+  },
+  {
+    "id": "a13_matte_painting",
+    "en": "Matte painting",
+    "zh": "绘景",
+    "aliases": [
+      "matte art",
+      "glass shot"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Film craft",
+    "era": "painted glass mattes, early 20th c.; digital 1990s",
+    "origin": "Global",
+    "def_zh": "在玻璃、画布或数字画布上绘制远景，与实拍前景合成，补出并不存在的城市、山脉或奇幻空间；追求与镜头透视、光线无缝衔接。",
+    "def_en": "A painted background on glass, canvas or digital canvas is composited with live-action foreground to extend impossible locations; perspective, light and grain must match the plate seamlessly.",
+    "cues": [
+      "painted vista",
+      "seamless composite",
+      "epic scale",
+      "atmospheric perspective",
+      "detailed architecture",
+      "cinematic illusion"
+    ],
+    "refs": [
+      "George Lucas - Star Wars (1977)",
+      "Alfred Hitchcock - The Birds (1963)"
+    ],
+    "prompt": "matte painting, painted vista, seamless composite, epic landscape, cinematic illusion, detailed, epic scale, atmospheric perspective",
+    "img_q": "matte painting fantasy landscape",
+    "wiki": "Matte painting",
+    "related": [
+      "diorama",
+      "photorealistic",
+      "painterly"
+    ],
+    "tags": [
+      "film",
+      "illusion",
+      "background"
+    ]
+  },
+  {
+    "id": "a13_isometric_render",
+    "en": "Isometric render",
+    "zh": "等距渲染",
+    "aliases": [
+      "isometric art",
+      "isometric projection"
+    ],
+    "domain": "lexicon",
+    "kind": "render",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "axonometric drawing tradition; game art 1980s",
+    "origin": "Global",
+    "def_zh": "用平行投影从固定斜角看物体，三轴等比例、没有消失点，远近同大；画面像可旋转的模型或棋盘，空间秩序清晰。",
+    "def_en": "Parallel projection from a fixed oblique angle keeps the three axes at equal scale with no vanishing point, so distance does not shrink; the scene reads as a rotatable model or board.",
+    "cues": [
+      "parallel projection",
+      "30-degree angle",
+      "no vanishing point",
+      "equal scale",
+      "tile grid",
+      "clean geometry"
+    ],
+    "refs": [
+      "Will Wright - SimCity (1989)",
+      "Blizzard - Diablo (1996)",
+      "ustwo games - Monument Valley (2014)"
+    ],
+    "prompt": "isometric render, parallel projection, 30-degree angle, equal scale, tile grid, clean geometry, no vanishing point",
+    "img_q": "isometric game scene",
+    "wiki": "Isometric projection",
+    "related": [
+      "diorama",
+      "low_poly",
+      "voxel_art"
+    ],
+    "tags": [
+      "render",
+      "game",
+      "geometry"
+    ]
+  },
+  {
+    "id": "a13_photorealistic",
+    "en": "Photorealistic",
+    "zh": "照片写实",
+    "aliases": [
+      "photo-real",
+      "photoreal CG"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Medium & render",
+    "sub": "Digital render",
+    "era": "photorealism 1960s-70s; CG 1990s-2000s",
+    "origin": "Global",
+    "def_zh": "以匹配真实摄影为目标：正确光学、全局光照、真实材质与镜头缺陷，使图像难以与照片区分；重点在可信而非风格化。",
+    "def_en": "Aimed at matching a real photograph through correct optics, global illumination, real materials and lens imperfections until the image is hard to distinguish from a photo; credibility over stylisation.",
+    "cues": [
+      "accurate optics",
+      "global illumination",
+      "real materials",
+      "subtle lens defects",
+      "natural colour",
+      "camera realism"
+    ],
+    "refs": [
+      "Square Pictures - Final Fantasy: The Spirits Within (2001)",
+      "Jon Favreau - The Jungle Book (2016)"
+    ],
+    "prompt": "photorealistic render, accurate optics, global illumination, real materials, cinematic, natural, subtle lens defects, natural colour",
+    "img_q": "photorealistic 3D render",
+    "wiki": "Photorealism",
+    "related": [
+      "hyperrealistic",
+      "pbr",
+      "high_poly"
+    ],
+    "tags": [
+      "render",
+      "realism",
+      "3d"
+    ]
+  },
+  {
+    "id": "a13_hyperrealistic",
+    "en": "Hyperrealistic",
+    "zh": "超写实",
+    "aliases": [
+      "hyperrealism",
+      "superrealism"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Medium & render",
+    "sub": "Realism",
+    "era": "Hyperrealism, 1960s-70s; digital 2000s",
+    "origin": "United States / Europe",
+    "def_zh": "比照片写实更进一步，刻意放大细节、清晰度与表面完成度，使皮肤、玻璃或织物比肉眼所见更锐利、更饱和；常带雕塑般的凝固感。",
+    "def_en": "Beyond photorealism, detail, sharpness and finish are pushed past ordinary vision so skin, glass or fabric look more defined and saturated than life; often with a sculptural frozen quality.",
+    "cues": [
+      "hyper-sharp detail",
+      "pore-level skin",
+      "glossy surface",
+      "amplified colour",
+      "frozen moment",
+      "uncanny perfection"
+    ],
+    "refs": [
+      "Ron Mueck - Dead Dad (1996-1997)",
+      "Chuck Close - Big Self-Portrait (1967-1968)"
+    ],
+    "prompt": "hyperrealistic portrait, hyper-sharp detail, pore-level skin, glossy surface, uncanny, frozen, amplified colour, frozen moment, uncanny perfection",
+    "img_q": "hyperrealistic portrait artwork",
+    "wiki": "Hyperrealism",
+    "related": [
+      "photorealistic",
+      "high_poly",
+      "weirdcore"
+    ],
+    "tags": [
+      "style",
+      "realism",
+      "detail"
+    ]
+  },
+  {
+    "id": "a13_stylised",
+    "en": "Stylised",
+    "zh": "风格化",
+    "aliases": [
+      "stylized",
+      "stylization"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Medium & render",
+    "sub": "Stylisation",
+    "era": "modern art and animation, 20th c.",
+    "origin": "Global",
+    "def_zh": "有意偏离解剖、透视或真实材质，用简化、夸张、变形与统一色块提高可读性与表现力；关键在自洽的规则，而非随便变形。",
+    "def_en": "Deliberate deviation from anatomy, perspective or real materials through simplification, exaggeration, distortion and unified colour; the key is a consistent internal rule, not arbitrary distortion.",
+    "cues": [
+      "exaggerated proportion",
+      "simplified shapes",
+      "unified palette",
+      "graphic contours",
+      "expressive anatomy",
+      "consistent rules"
+    ],
+    "refs": [
+      "Genndy Tartakovsky - Samurai Jack (2001-2004)",
+      "Jamie Hewlett - Gorillaz, Demon Days (2005)"
+    ],
+    "prompt": "stylised character design, exaggerated proportion, simplified shapes, graphic contour, unified palette, graphic contours, expressive anatomy",
+    "img_q": "stylised character illustration",
+    "wiki": "Stylization",
+    "related": [
+      "toon_shading",
+      "low_poly",
+      "flat_design"
+    ],
+    "tags": [
+      "style",
+      "graphic",
+      "expression"
+    ]
+  },
+  {
+    "id": "a13_painterly",
+    "en": "Painterly",
+    "zh": "绘画感",
+    "aliases": [
+      "painterly rendering",
+      "painterly look"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Medium & render",
+    "sub": "Render",
+    "era": "painting tradition; CG non-photorealistic rendering 1990s",
+    "origin": "Global",
+    "def_zh": "画面保留笔触、色块拼接与手工涂抹的痕迹，即使使用三维或摄影媒介也像绘画；重点在可感的颜料表面与概括的形体。",
+    "def_en": "Visible strokes, patchwork colour and hand-worked surfaces make an image read as painting even when made in 3D or photography; the emphasis is on felt paint and generalised form.",
+    "cues": [
+      "visible strokes",
+      "colour patches",
+      "soft form",
+      "brush texture",
+      "painterly edges",
+      "handmade feel"
+    ],
+    "refs": [
+      "Dorota Kobiela and Hugh Welchman - Loving Vincent (2017)",
+      "Isao Takahata - The Tale of the Princess Kaguya (2013)"
+    ],
+    "prompt": "painterly render, visible brushstrokes, colour patches, soft edges, handmade, illustrative, visible strokes, soft form, brush texture",
+    "img_q": "painterly animation still",
+    "wiki": "Painterly rendering",
+    "related": [
+      "impasto",
+      "oil_paint",
+      "hand_painted_texture"
+    ],
+    "tags": [
+      "style",
+      "painting",
+      "render"
+    ]
+  },
+  {
+    "id": "a13_impasto",
+    "en": "Impasto",
+    "zh": "厚涂",
+    "aliases": [
+      "thick paint",
+      "impasto technique"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Painting",
+    "era": "Italian Renaissance; Van Gogh and Expressionism",
+    "origin": "Italy / Europe",
+    "def_zh": "颜料堆得很厚，笔刷或画刀在表面留下凸起的脊与块，颜料几乎成为浮雕；侧光下投出真实阴影，画面有强烈物质性。",
+    "def_en": "Paint is applied so thickly that brush or palette-knife ridges stand proud of the surface, almost a relief; raking light casts real shadows and the image becomes physical.",
+    "cues": [
+      "raised paint ridges",
+      "palette-knife slabs",
+      "sculptural surface",
+      "raking light",
+      "bold colour",
+      "energetic stroke"
+    ],
+    "refs": [
+      "Vincent van Gogh - Wheat Field with Crows (1890)",
+      "Lucian Freud - Benefits Supervisor Sleeping (1995)"
+    ],
+    "prompt": "impasto oil painting, thick raised paint, palette knife, sculptural surface, bold brushwork, raised paint ridges",
+    "img_q": "impasto painting detail",
+    "wiki": "Impasto",
+    "related": [
+      "oil_paint",
+      "painterly"
+    ],
+    "tags": [
+      "texture",
+      "painting",
+      "expressive"
+    ]
+  },
+  {
+    "id": "a13_mixed_media",
+    "en": "Mixed media",
+    "zh": "综合材料",
+    "aliases": [
+      "mixed-media",
+      "multimedia art"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Material",
+    "era": "Modernism, early 20th c.; contemporary practice",
+    "origin": "Global",
+    "def_zh": "在一件作品中并用绘画、拼贴、摄影、织物、现成品等多种材料，让不同质感与意义互相碰撞；边界开放，强调过程与物质性。",
+    "def_en": "Painting, collage, photography, fabric and found objects coexist in one work so materials and meanings collide; boundaries stay open and process and physicality are foregrounded.",
+    "cues": [
+      "layered materials",
+      "contrasting textures",
+      "found objects",
+      "visible seams",
+      "assemblage depth",
+      "hybrid surface"
+    ],
+    "refs": [
+      "Robert Rauschenberg - Monogram (1955-1959)",
+      "Kurt Schwitters - Merz constructions (1920s)"
+    ],
+    "prompt": "mixed media assemblage, layered materials, found objects, contrasting textures, hybrid, tactile, visible seams, assemblage depth",
+    "img_q": "mixed media assemblage",
+    "wiki": "Mixed media",
+    "related": [
+      "collage",
+      "golden_hour"
+    ],
+    "tags": [
+      "medium",
+      "hybrid",
+      "material"
+    ]
+  },
+  {
+    "id": "a13_collage",
+    "en": "Collage",
+    "zh": "拼贴",
+    "aliases": [
+      "collage art",
+      "papier colle"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Material",
+    "era": "Cubism, 1912; Dada and Pop art",
+    "origin": "France / Europe / global",
+    "def_zh": "把报纸、照片、色纸等现成图像剪下重新排列粘贴，产生断裂的语境与意外并置；边缘、接缝与印刷网点都成为画面语言。",
+    "def_en": "Readymade images such as newsprint, photographs and coloured paper are cut and pasted into new arrangements, producing fractured context and unexpected juxtaposition; seams and halftone dots become language.",
+    "cues": [
+      "cut edges",
+      "juxtaposed fragments",
+      "visible glue",
+      "mixed scales",
+      "printed texture",
+      "disrupted narrative"
+    ],
+    "refs": [
+      "Hannah Hoch - Cut with the Kitchen Knife (1919)",
+      "Richard Hamilton - Just what is it that makes today's homes so different, so appealing? (1956)",
+      "Martha Rosler - House Beautiful: Bringing the War Home (1967-1972)"
+    ],
+    "prompt": "collage art, cut paper fragments, juxtaposition, visible seams, mixed scale, political, cut edges, juxtaposed fragments",
+    "img_q": "collage artwork artwork",
+    "wiki": "Collage",
+    "related": [
+      "mixed_media",
+      "papercut",
+      "duotone"
+    ],
+    "tags": [
+      "medium",
+      "montage",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a13_papercut",
+    "en": "Papercut",
+    "zh": "剪纸",
+    "aliases": [
+      "paper cut",
+      "papercutting"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Craft",
+    "era": "Chinese paper cutting, 6th c.; European silhouette 18th c.",
+    "origin": "China / Europe / global",
+    "def_zh": "用剪刀或刻刀在纸上镂空出图形，靠正负形与细密连线成立，边缘锋利、投影轻薄；可单色剪影，也可多层叠色。",
+    "def_en": "Shapes are cut from paper with scissors or knife, relying on positive-negative space and thin connecting bridges; edges are sharp and shadows light, from single-colour silhouette to layered colour.",
+    "cues": [
+      "sharp cut edges",
+      "negative-space holes",
+      "intricate bridges",
+      "flat colour",
+      "cast shadow",
+      "folk ornament"
+    ],
+    "refs": [
+      "Henri Matisse - Blue Nude II (1952)",
+      "Rob Ryan - papercut artworks (2000s)"
+    ],
+    "prompt": "papercut art, sharp cut edges, negative space, intricate bridges, flat colour, folk, negative-space holes, cast shadow",
+    "img_q": "papercut silhouette artwork",
+    "wiki": "Papercutting",
+    "related": [
+      "collage",
+      "silhouette_lighting",
+      "stained_glass"
+    ],
+    "tags": [
+      "craft",
+      "paper",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a13_stained_glass",
+    "en": "Stained glass",
+    "zh": "彩绘玻璃",
+    "aliases": [
+      "stained-glass window",
+      "vitrail"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Craft",
+    "era": "Gothic cathedrals, 12th-13th c.",
+    "origin": "Europe / global",
+    "def_zh": "彩色玻璃片用铅条拼接成图像，光线穿透后颜色自发光，黑色铅线像粗描边分隔色块；在宗教建筑中制造神圣光谱。",
+    "def_en": "Coloured glass pieces joined by lead cames form an image; transmitted light makes the colour self-luminous while dark lead lines act as heavy outlines, creating sacred spectra in religious architecture.",
+    "cues": [
+      "backlit colour",
+      "lead line outlines",
+      "jewel saturation",
+      "mosaic segments",
+      "glowing window",
+      "architectural scale"
+    ],
+    "refs": [
+      "Chartres Cathedral - rose window (1220s)",
+      "Henri Matisse - Chapelle du Rosaire, Vence (1951)"
+    ],
+    "prompt": "stained glass window, backlit jewel colour, lead lines, mosaic segments, Gothic, luminous, backlit colour, lead line outlines",
+    "img_q": "stained glass rose window",
+    "wiki": "Stained glass",
+    "related": [
+      "jewel_tones",
+      "papercut",
+      "backlight"
+    ],
+    "tags": [
+      "craft",
+      "glass",
+      "sacred"
+    ]
+  },
+  {
+    "id": "a13_vhs",
+    "en": "VHS",
+    "zh": "家用录像带",
+    "aliases": [
+      "video home system",
+      "VHS tape"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Era & finish aesthetics",
+    "sub": "Format",
+    "era": "JVC, 1976; dominant until DVD 2000s",
+    "origin": "Japan / global",
+    "def_zh": "磁带宽、分辨率低、色彩易串扰，画面有横向噪点、色彩渗漏与磁带磨损；常带时间码与录像厅质感，是80-90年代的家庭影像记忆。",
+    "def_en": "A low-resolution magnetic tape format with horizontal noise, colour bleed and wear; timecode overlays and rental-store texture make it the memory format of the 1980s-90s.",
+    "cues": [
+      "low resolution",
+      "colour bleed",
+      "tracking noise",
+      "timecode",
+      "soft edges",
+      "analog wear"
+    ],
+    "refs": [
+      "Hideo Nakata - Ring (1998)",
+      "V/H/S (2012)"
+    ],
+    "prompt": "VHS footage, low resolution, tracking noise, colour bleed, timecode, 1980s home video, soft edges, analog wear",
+    "img_q": "VHS tape footage",
+    "wiki": "VHS",
+    "related": [
+      "vhs_glitch",
+      "camcorder",
+      "crt"
+    ],
+    "tags": [
+      "format",
+      "analog",
+      "retro"
+    ]
+  },
+  {
+    "id": "a13_betamax",
+    "en": "Betamax",
+    "zh": "贝塔录像带",
+    "aliases": [
+      "Beta",
+      "Betamax tape"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Era & finish aesthetics",
+    "sub": "Format",
+    "era": "Sony, 1975",
+    "origin": "Japan / global",
+    "def_zh": "索尼的早期家用录像格式，画质略优于VHS但时长较短，最终输掉格式战；影像干净而略带冷调，是1970年代末-80年代的技术怀旧符号。",
+    "def_en": "Sony's early home videotape format, sharper but shorter than VHS and defeated in the format war; its clean, slightly cool image is a tech-nostalgia sign of the late 1970s-80s.",
+    "cues": [
+      "clean analog image",
+      "slight cool cast",
+      "low resolution",
+      "tape noise",
+      "1970s technology",
+      "format-war nostalgia"
+    ],
+    "refs": [
+      "Sony - Betamax (1975)",
+      "Sony - Betacam (1982)"
+    ],
+    "prompt": "Betamax footage, clean analog video, cool cast, low resolution, 1980s technology, retro, clean analog image",
+    "img_q": "Betamax videotape artwork",
+    "wiki": "Betamax",
+    "related": [
+      "vhs",
+      "crt",
+      "camcorder"
+    ],
+    "tags": [
+      "format",
+      "analog",
+      "retro"
+    ]
+  },
+  {
+    "id": "a13_crt",
+    "en": "CRT",
+    "zh": "阴极射线管",
+    "aliases": [
+      "cathode ray tube",
+      "CRT monitor"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Era & finish aesthetics",
+    "sub": "Format",
+    "era": "CRT, 1920s-2000s",
+    "origin": "Global",
+    "def_zh": "电子束逐行扫描荧光屏，像素带辉光、扫描线与轻微几何弯曲，黑位发灰；近距离可见屏幕网格，是旧电视与街机的质感。",
+    "def_en": "An electron beam scans phosphor lines, producing glow, scanlines and slight geometric curvature with milky blacks; the close-up texture of old televisions and arcade monitors.",
+    "cues": [
+      "scanlines",
+      "phosphor glow",
+      "barrel curvature",
+      "milky black",
+      "RGB aperture grille",
+      "flicker"
+    ],
+    "refs": [
+      "Nam June Paik - TV Garden (1974)",
+      "The Wachowskis - The Matrix (1999)"
+    ],
+    "prompt": "CRT screen, scanlines, phosphor glow, curved glass, RGB pixels, retro monitor, barrel curvature, milky black",
+    "img_q": "CRT television screen",
+    "wiki": "Cathode-ray tube",
+    "related": [
+      "scanline",
+      "vhs"
+    ],
+    "tags": [
+      "format",
+      "analog",
+      "screen"
+    ]
+  },
+  {
+    "id": "a13_scanline",
+    "en": "Scanline",
+    "zh": "扫描线",
+    "aliases": [
+      "scan lines",
+      "raster lines"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Era & finish aesthetics",
+    "sub": "Texture",
+    "era": "CRT television, mid-20th c.; digital revival 2010s",
+    "origin": "Global",
+    "def_zh": "屏幕逐行扫描留下的细密水平暗线，均匀覆盖画面并随亮度变化；可强调屏幕媒介、复古游戏与监控感。",
+    "def_en": "Fine horizontal dark lines left by line-by-line scanning cover the image evenly and vary with brightness; they assert the screen medium, retro gaming and surveillance.",
+    "cues": [
+      "horizontal lines",
+      "even spacing",
+      "flicker",
+      "screen texture",
+      "slight blur",
+      "retro display"
+    ],
+    "refs": [
+      "Nam June Paik - TV Garden (1974)",
+      "Halt and Catch Fire (2014-2017)"
+    ],
+    "prompt": "scanlines, CRT screen texture, horizontal lines, retro display, glitch, analog, even spacing, flicker, slight blur",
+    "img_q": "CRT scanlines texture",
+    "wiki": "Scan line",
+    "related": [
+      "crt",
+      "vhs",
+      "vhs_glitch"
+    ],
+    "tags": [
+      "texture",
+      "screen",
+      "retro"
+    ]
+  },
+  {
+    "id": "a13_vhs_glitch",
+    "en": "VHS glitch",
+    "zh": "录像带故障",
+    "aliases": [
+      "tape glitch",
+      "tracking error"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Texture",
+    "era": "VHS era; glitch art 2000s-2010s",
+    "origin": "Global",
+    "def_zh": "磁带跟踪错误、磁粉脱落或信号干扰造成画面撕裂、色带偏移、雪花与重复帧；故障本身成为恐怖、怀旧与前卫的视觉语言。",
+    "def_en": "Tracking errors, dropped oxide or signal interference tear the image into shifted colour bands, snow and repeated frames; the failure becomes a language of horror, nostalgia and avant-garde.",
+    "cues": [
+      "horizontal tearing",
+      "colour band shift",
+      "static snow",
+      "frame repeat",
+      "tracking noise",
+      "signal dropout"
+    ],
+    "refs": [
+      "Hideo Nakata - Ring (1998)",
+      "Local 58 (2017)"
+    ],
+    "prompt": "VHS glitch, tracking error, torn image, colour bands, static, analog horror, horizontal tearing, colour band shift",
+    "img_q": "VHS glitch texture",
+    "wiki": "Glitch art",
+    "related": [
+      "vhs",
+      "scanline",
+      "weirdcore"
+    ],
+    "tags": [
+      "texture",
+      "glitch",
+      "retro"
+    ]
+  },
+  {
+    "id": "a13_camcorder",
+    "en": "Camcorder",
+    "zh": "便携摄像机",
+    "aliases": [
+      "video camera",
+      "handycam"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Era & finish aesthetics",
+    "sub": "Format",
+    "era": "consumer camcorders, 1980s-90s",
+    "origin": "Japan / global",
+    "def_zh": "手持一体化磁带摄像机，广角、低清、自动对焦呼吸与晃动明显，常带日期水印；制造家庭录像、现场记录与伪纪录片真实感。",
+    "def_en": "A handheld all-in-one tape camera with wide lens, low resolution, autofocus breathing and shake, often with a date stamp; it produces home-video, reportage and found-footage realism.",
+    "cues": [
+      "handheld shake",
+      "date stamp",
+      "autofocus hunt",
+      "low resolution",
+      "wide lens",
+      "ambient audio"
+    ],
+    "refs": [
+      "Daniel Myrick and Eduardo Sanchez - The Blair Witch Project (1999)",
+      "Matt Reeves - Cloverfield (2008)"
+    ],
+    "prompt": "camcorder footage, handheld shake, date stamp, low resolution, home video, found footage, autofocus hunt, wide lens",
+    "img_q": "camcorder home video",
+    "wiki": "Camcorder",
+    "related": [
+      "1990s_camcorder",
+      "vhs",
+      "cctv"
+    ],
+    "tags": [
+      "format",
+      "video",
+      "amateur"
+    ]
+  },
+  {
+    "id": "a13_super_8",
+    "en": "Super 8",
+    "zh": "超8毫米胶片",
+    "aliases": [
+      "Super 8mm",
+      "S8"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Era & finish aesthetics",
+    "sub": "Format",
+    "era": "Kodak, 1965",
+    "origin": "United States / global",
+    "def_zh": "8毫米宽的家用胶片格式，画面小、颗粒粗、边缘柔和，色彩偏暖且易划伤；常配家庭投影的闪烁与灰尘，制造私密记忆感。",
+    "def_en": "A narrow 8 mm home-movie gauge with coarse grain, soft edges, warm shifted colour and scratches; projected flicker and dust give it the intimacy of memory.",
+    "cues": [
+      "coarse grain",
+      "soft focus",
+      "warm shift",
+      "scratches",
+      "projector flicker",
+      "small frame"
+    ],
+    "refs": [
+      "Harmony Korine - Trash Humpers (2009)",
+      "Oliver Stone - JFK (1991)"
+    ],
+    "prompt": "Super 8 film, coarse grain, soft focus, warm colour, scratches, home movie, nostalgic, warm shift",
+    "img_q": "Super 8 home movie",
+    "wiki": "Super 8 film",
+    "related": [
+      "16mm_film",
+      "vhs",
+      "film_grain"
+    ],
+    "tags": [
+      "format",
+      "film",
+      "nostalgic"
+    ]
+  },
+  {
+    "id": "a13_16mm_film",
+    "en": "16mm film",
+    "zh": "16毫米胶片",
+    "aliases": [
+      "16 mm",
+      "16mm"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Era & finish aesthetics",
+    "sub": "Format",
+    "era": "Kodak, 1923",
+    "origin": "United States / global",
+    "def_zh": "16毫米宽的电影胶片，成本低、便携，常用于纪录片、实验电影与独立制作；颗粒明显、动态范围有限，画面粗粝而直接。",
+    "def_en": "A 16 mm motion-picture gauge cheap and portable enough for documentary, experimental and independent film; visible grain and limited latitude give it a raw, direct texture.",
+    "cues": [
+      "visible grain",
+      "limited latitude",
+      "soft resolution",
+      "handheld rawness",
+      "documentary texture",
+      "organic noise"
+    ],
+    "refs": [
+      "Tobe Hooper - The Texas Chain Saw Massacre (1974)",
+      "Bruce Baillie - Castro Street (1966)"
+    ],
+    "prompt": "16mm film, visible grain, raw documentary, soft resolution, handheld, organic, limited latitude, handheld rawness, documentary texture",
+    "img_q": "16mm film still",
+    "wiki": "16 mm film",
+    "related": [
+      "super_8",
+      "35mm_film",
+      "film_grain"
+    ],
+    "tags": [
+      "format",
+      "film",
+      "independent"
+    ]
+  },
+  {
+    "id": "a13_35mm_film",
+    "en": "35mm film",
+    "zh": "35毫米电影胶片",
+    "aliases": [
+      "35 mm motion picture film",
+      "35mm cinema"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Era & finish aesthetics",
+    "sub": "Format",
+    "era": "Edison and Dickson, 1892; standard 20th c.",
+    "origin": "United States / global",
+    "def_zh": "电影工业最通用的35毫米胶片规格，四孔齿孔、画幅2.39:1或1.85:1；颗粒细、动态范围宽，既清晰又保留化学质感。",
+    "def_en": "The industry-standard 35 mm motion-picture gauge with four-perf pulldown and widescreen ratios; fine grain and wide latitude keep it sharp yet chemically textured.",
+    "cues": [
+      "fine grain",
+      "wide latitude",
+      "widescreen frame",
+      "film halation",
+      "rich blacks",
+      "cinematic depth"
+    ],
+    "refs": [
+      "Francis Ford Coppola - The Godfather (1972)",
+      "Quentin Tarantino - Pulp Fiction (1994)"
+    ],
+    "prompt": "35mm film still, fine grain, widescreen, rich blacks, cinematic, analog texture, wide latitude, widescreen frame",
+    "img_q": "35mm film frame",
+    "wiki": "35 mm movie film",
+    "related": [
+      "70mm_film",
+      "16mm_film",
+      "film_grain"
+    ],
+    "tags": [
+      "format",
+      "film",
+      "cinema"
+    ]
+  },
+  {
+    "id": "a13_70mm_film",
+    "en": "70mm film",
+    "zh": "70毫米胶片",
+    "aliases": [
+      "65mm",
+      "large format film"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Era & finish aesthetics",
+    "sub": "Format",
+    "era": "Todd-AO, 1955; 70mm roadshow era",
+    "origin": "United States / global",
+    "def_zh": "用65毫米负片拍摄、70毫米拷贝放映的大画幅格式，负片面积约为35毫米的数倍，细节、宽容度与景深都更强；史诗与宽银幕的代名词。",
+    "def_en": "A large-format gauge shot on 65 mm negative and printed on 70 mm, with several times the negative area of 35 mm for greater detail, latitude and depth; the language of epic widescreen.",
+    "cues": [
+      "extreme detail",
+      "wide latitude",
+      "deep focus",
+      "large-format clarity",
+      "sweeping landscape",
+      "fine grain"
+    ],
+    "refs": [
+      "David Lean - Lawrence of Arabia (1962)",
+      "Stanley Kubrick - 2001: A Space Odyssey (1968)",
+      "Christopher Nolan - Oppenheimer (2023)"
+    ],
+    "prompt": "70mm large format film, extreme detail, sweeping landscape, deep focus, epic, cinematic, wide latitude, large-format clarity",
+    "img_q": "70mm film still landscape",
+    "wiki": "70 mm film",
+    "related": [
+      "imax",
+      "35mm_film",
+      "anamorphic"
+    ],
+    "tags": [
+      "format",
+      "film",
+      "epic"
+    ]
+  },
+  {
+    "id": "a13_imax",
+    "en": "IMAX",
+    "zh": "IMAX",
+    "aliases": [
+      "IMAX 70mm",
+      "large-format IMAX"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Era & finish aesthetics",
+    "sub": "Format",
+    "era": "IMAX, 1970",
+    "origin": "Canada / global",
+    "def_zh": "使用15/70毫米大画幅负片与专用放映系统，画面比例高、细节极多，常配合巨幕与沉浸音效；构图倾向垂直奇观与宏大尺度。",
+    "def_en": "A 15/70 mm large-format negative and proprietary projection system with a tall frame, enormous detail and immersive sound; compositions lean toward vertical spectacle and vast scale.",
+    "cues": [
+      "tall frame",
+      "extreme resolution",
+      "immersive scale",
+      "deep detail",
+      "vertical spectacle",
+      "large screen"
+    ],
+    "refs": [
+      "Christopher Nolan - The Dark Knight (2008)",
+      "IMAX - The Dream Is Alive (1985)"
+    ],
+    "prompt": "IMAX large format, tall frame, extreme detail, immersive scale, cinematic landscape, extreme resolution, deep detail",
+    "img_q": "IMAX cinema frame",
+    "wiki": "IMAX",
+    "related": [
+      "70mm_film",
+      "establishing_shot"
+    ],
+    "tags": [
+      "format",
+      "cinema",
+      "spectacle"
+    ]
+  },
+  {
+    "id": "a13_silent_film",
+    "en": "Silent film",
+    "zh": "默片",
+    "aliases": [
+      "silent cinema",
+      "silent era"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Era & finish aesthetics",
+    "sub": "Era",
+    "era": "cinema before synchronised sound, 1890s-1920s",
+    "origin": "Global",
+    "def_zh": "没有同步对白与音效，表演与剪辑必须靠夸张肢体、字幕卡和面部表情传达叙事；画面常为高对比黑白、帧率不均、边缘闪烁。",
+    "def_en": "Without synchronised dialogue or sound, gesture, title cards and facial expression carry the story; the image is usually high-contrast black and white with variable frame rate and flicker.",
+    "cues": [
+      "black and white",
+      "high contrast",
+      "title cards",
+      "exaggerated gesture",
+      "flicker",
+      "vignette"
+    ],
+    "refs": [
+      "F. W. Murnau - Sunrise (1927)",
+      "Buster Keaton - The General (1926)",
+      "Charlie Chaplin - City Lights (1931)"
+    ],
+    "prompt": "silent film, black and white, high contrast, title cards, exaggerated gesture, flicker, vignette, high detail",
+    "img_q": "silent film still",
+    "wiki": "Silent film",
+    "related": [
+      "film_noir",
+      "monochrome",
+      "vhs"
+    ],
+    "tags": [
+      "era",
+      "cinema",
+      "classic"
+    ]
+  },
+  {
+    "id": "a13_film_noir",
+    "en": "Film noir",
+    "zh": "黑色电影",
+    "aliases": [
+      "noir",
+      "film noir style"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Era & finish aesthetics",
+    "sub": "Genre aesthetic",
+    "era": "Hollywood, 1940s-50s; neo-noir from 1970s",
+    "origin": "United States / global",
+    "def_zh": "以低照度黑白、硬光、百叶窗阴影、雨夜街道与道德暧昧的犯罪叙事为核心；构图倾斜、空间封闭，人物常被阴影切割。",
+    "def_en": "Low-key black and white, hard light, venetian-blind shadows, wet streets and morally ambiguous crime define it; canted frames and cramped space cut characters with shadow.",
+    "cues": [
+      "low-key black and white",
+      "hard side light",
+      "venetian blind shadows",
+      "wet night street",
+      "canted angle",
+      "femme fatale silhouette"
+    ],
+    "refs": [
+      "Billy Wilder - Double Indemnity (1944)",
+      "John Huston - The Maltese Falcon (1941)",
+      "Orson Welles - Touch of Evil (1958)"
+    ],
+    "prompt": "film noir, black and white, hard shadows, venetian blinds, wet street, femme fatale, 1940s, low-key black and white",
+    "img_q": "film noir still",
+    "wiki": "Film noir",
+    "related": [
+      "low_key",
+      "dutch_angle",
+      "silhouette_lighting"
+    ],
+    "tags": [
+      "era",
+      "cinema",
+      "noir"
+    ]
+  },
+  {
+    "id": "a13_1950s_advertising",
+    "en": "1950s advertising",
+    "zh": "1950年代广告",
+    "aliases": [
+      "mid-century advertising",
+      "Mad Men style"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Era",
+    "era": "postwar consumer boom, 1950s",
+    "origin": "United States / global",
+    "def_zh": "战后消费社会的商业图像：平涂色块、乐观家庭场景、流线型汽车与家电、手绘插画与粗衬线字体；色彩明快、构图稳定、价值叙事直接。",
+    "def_en": "Postwar consumer imagery with flat colour, optimistic family scenes, streamlined cars and appliances, hand-drawn illustration and bold serif type; bright, stable and direct.",
+    "cues": [
+      "flat colour",
+      "optimistic family",
+      "streamlined product",
+      "hand-drawn illustration",
+      "bold serif type",
+      "pastel kitchen"
+    ],
+    "refs": [
+      "Saul Bass - The Man with the Golden Arm poster (1955)",
+      "Coca-Cola - print advertisements (1950s)"
+    ],
+    "prompt": "1950s advertising, flat colour, optimistic family, streamlined car, hand-drawn, retro typography, streamlined product, hand-drawn illustration",
+    "img_q": "1950s advertisement illustration",
+    "wiki": "",
+    "related": [
+      "mid_century_modern",
+      "technicolor",
+      "flat_design"
+    ],
+    "tags": [
+      "era",
+      "advertising",
+      "retro"
+    ]
+  },
+  {
+    "id": "a13_1960s_psychedelia",
+    "en": "1960s psychedelia",
+    "zh": "1960年代迷幻",
+    "aliases": [
+      "psychedelic art",
+      "San Francisco poster art"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Era",
+    "era": "counterculture, 1965-1970",
+    "origin": "United States / United Kingdom",
+    "def_zh": "受LSD体验与反文化影响的视觉：扭曲的手写字体、互补色振动、万花筒图案、印度宗教装饰与密集曲线；画面像不断膨胀的感官场。",
+    "def_en": "Countercultural imagery shaped by LSD experience: warped lettering, vibrating complementaries, kaleidoscopic pattern, Indian religious ornament and dense curves that seem to expand.",
+    "cues": [
+      "warped lettering",
+      "complementary vibration",
+      "kaleidoscopic pattern",
+      "dense curves",
+      "saturated colour",
+      "spiritual ornament"
+    ],
+    "refs": [
+      "Wes Wilson - Fillmore concert posters (1966-1967)",
+      "The Beatles - Sgt. Pepper's Lonely Hearts Club Band cover (1967)",
+      "George Dunning - Yellow Submarine (1968)"
+    ],
+    "prompt": "1960s psychedelia, warped typography, kaleidoscopic pattern, complementary colour, dense curves, counterculture, warped lettering, complementary vibration",
+    "img_q": "psychedelic 1960s poster",
+    "wiki": "Psychedelic art",
+    "related": [
+      "kaleidoscopic_light",
+      "acid_colours",
+      "maximalist_composition"
+    ],
+    "tags": [
+      "era",
+      "psychedelic",
+      "1960s"
+    ]
+  },
+  {
+    "id": "a13_1970s_kodachrome",
+    "en": "1970s Kodachrome",
+    "zh": "1970年代柯达彩色",
+    "aliases": [
+      "70s Kodachrome",
+      "American color 1970s"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Era",
+    "era": "New Color photography, 1970s",
+    "origin": "United States",
+    "def_zh": "1970年代美国彩色摄影的日常色调：柯达反转片的暖红、深蓝与中等对比，拍停车场、郊区、商店与公路；平凡场景被赋予纪念碑式色彩。",
+    "def_en": "The everyday colour of 1970s American photography: Kodachrome warmth, strong reds and blues at moderate contrast, applied to parking lots, suburbs, stores and highways; the mundane made monumental.",
+    "cues": [
+      "warm red",
+      "deep blue",
+      "medium contrast",
+      "suburban banality",
+      "flat daylight",
+      "period cars and clothes"
+    ],
+    "refs": [
+      "Stephen Shore - American Surfaces (1972)",
+      "Joel Meyerowitz - Cape Light (1979)"
+    ],
+    "prompt": "1970s Kodachrome, warm red, deep blue, suburban America, flat daylight, vintage colour photo, medium contrast",
+    "img_q": "1970s American colour photograph",
+    "wiki": "Kodachrome",
+    "related": [
+      "kodachrome",
+      "1950s_advertising",
+      "muted_palette"
+    ],
+    "tags": [
+      "era",
+      "photography",
+      "1970s"
+    ]
+  },
+  {
+    "id": "a13_1980s_neon",
+    "en": "1980s neon",
+    "zh": "1980年代霓虹",
+    "aliases": [
+      "Miami Vice look",
+      "80s neon"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Era",
+    "era": "1980s pop and commercial culture",
+    "origin": "United States / Japan / global",
+    "def_zh": "1980年代商业视觉的霓虹夜色：品红与青蓝光、铬金属反射、网格地平线、合成器与都市夜生活；表面光滑、对比强烈、未来感乐观。",
+    "def_en": "The neon night of 1980s commercial culture: magenta and cyan light, chrome reflections, grid horizons, synth sound and urban nightlife; glossy, high-contrast and optimistically futuristic.",
+    "cues": [
+      "magenta cyan glow",
+      "chrome reflection",
+      "grid horizon",
+      "glossy surface",
+      "night city",
+      "synth energy"
+    ],
+    "refs": [
+      "Ridley Scott - Blade Runner (1982)",
+      "Michael Mann - Miami Vice (1984-1989)"
+    ],
+    "prompt": "1980s neon, magenta cyan glow, chrome, grid horizon, night city, retro futurism, chrome reflection, glossy surface",
+    "img_q": "1980s neon city",
+    "wiki": "",
+    "related": [
+      "neon_lighting",
+      "neon_palette",
+      "y2k_chrome"
+    ],
+    "tags": [
+      "era",
+      "1980s",
+      "neon"
+    ]
+  },
+  {
+    "id": "a13_1990s_camcorder",
+    "en": "1990s camcorder",
+    "zh": "1990年代DV影像",
+    "aliases": [
+      "90s home video",
+      "DV era"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Era",
+    "era": "consumer DV and Hi8, 1990s",
+    "origin": "Global",
+    "def_zh": "1990年代家用摄像机的低清、晃动、日期水印与磁带色彩，记录家庭、街头与青少年文化；画质缺陷变成亲密、真实与怀旧的标志。",
+    "def_en": "Low-resolution, shaky, date-stamped tape footage from 1990s home cameras records family, street and youth culture; the flaws become signs of intimacy, truth and nostalgia.",
+    "cues": [
+      "low resolution",
+      "handheld shake",
+      "date stamp",
+      "tape colour",
+      "domestic setting",
+      "ambient realism"
+    ],
+    "refs": [
+      "Larry Clark - Kids (1995)",
+      "Daniel Myrick and Eduardo Sanchez - The Blair Witch Project (1999)",
+      "Hype Williams - music videos (1990s)"
+    ],
+    "prompt": "1990s camcorder footage, low resolution, handheld, date stamp, home video, nostalgic, handheld shake, tape colour",
+    "img_q": "1990s camcorder footage",
+    "wiki": "Camcorder",
+    "related": [
+      "camcorder",
+      "vhs"
+    ],
+    "tags": [
+      "era",
+      "1990s",
+      "video"
+    ]
+  },
+  {
+    "id": "a13_y2k_chrome",
+    "en": "Y2K chrome",
+    "zh": "千禧铬",
+    "aliases": [
+      "Y2K aesthetic",
+      "chrome Y2K"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Era",
+    "era": "late 1990s-early 2000s",
+    "origin": "Global",
+    "def_zh": "千禧年前后的未来主义：液态铬、银蓝金属、透明塑料、泡泡形轮廓与冷光；既乐观又带技术焦虑，常见于音乐视频、时装与界面设计。",
+    "def_en": "Turn-of-the-millennium futurism in liquid chrome, silver-blue metal, transparent plastic, bubble silhouettes and cold light; optimistic and anxious about technology, seen in video, fashion and interfaces.",
+    "cues": [
+      "liquid chrome",
+      "silver blue",
+      "transparent plastic",
+      "bubble forms",
+      "cold specular",
+      "futuristic optimism"
+    ],
+    "refs": [
+      "The Wachowskis - The Matrix (1999)",
+      "David LaChapelle - chrome fashion photography (2000s)"
+    ],
+    "prompt": "Y2K chrome, liquid metal, silver blue, transparent plastic, futuristic, 2000s, liquid chrome, bubble forms, cold specular",
+    "img_q": "Y2K chrome aesthetic",
+    "wiki": "Y2K aesthetic",
+    "related": [
+      "1980s_neon",
+      "frutiger_aero",
+      "cyberpunk"
+    ],
+    "tags": [
+      "era",
+      "2000s",
+      "chrome"
+    ]
+  },
+  {
+    "id": "a13_frutiger_aero",
+    "en": "Frutiger Aero",
+    "zh": "弗鲁提格航空",
+    "aliases": [
+      "Frutiger Aero",
+      "Web 2.0 gloss"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Era",
+    "era": "mid-2000s-early 2010s",
+    "origin": "Global",
+    "def_zh": "2000年代中期的科技乐观主义视觉：玻璃与水滴质感、蓝天绿草、透明气泡、光泽渐变与圆润无衬线字体；像把自然装进消费电子界面。",
+    "def_en": "Mid-2000s tech optimism with glass and water droplets, blue skies and grass, transparent bubbles, glossy gradients and rounded sans-serif type; nature packaged inside consumer electronics.",
+    "cues": [
+      "glossy glass",
+      "water droplets",
+      "sky blue and green",
+      "transparent bubbles",
+      "soft gradient",
+      "rounded sans-serif"
+    ],
+    "refs": [
+      "Microsoft - Windows Vista (2006)",
+      "Nintendo - Wii interface (2006)"
+    ],
+    "prompt": "Frutiger Aero, glossy glass, water droplets, sky blue green, bubbles, 2000s interface, sky blue and green",
+    "img_q": "Frutiger Aero interface",
+    "wiki": "Frutiger Aero",
+    "related": [
+      "y2k_chrome",
+      "flat_design",
+      "solarpunk"
+    ],
+    "tags": [
+      "era",
+      "2000s",
+      "digital"
+    ]
+  },
+  {
+    "id": "a13_flat_design",
+    "en": "Flat design",
+    "zh": "扁平化设计",
+    "aliases": [
+      "flat UI",
+      "flat style"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Era & finish aesthetics",
+    "sub": "Design movement",
+    "era": "Microsoft Metro, 2010s; iOS 7 2013",
+    "origin": "Global",
+    "def_zh": "去掉阴影、渐变与拟物质感，只用纯色、简洁图标、无衬线字体和大留白；层级靠颜色与排版而非立体效果，适配触屏与响应式界面。",
+    "def_en": "Shadows, gradients and skeuomorphism are removed in favour of solid colour, simple icons, sans-serif type and generous space; hierarchy comes from colour and layout, not depth.",
+    "cues": [
+      "solid colour",
+      "no shadow",
+      "simple icons",
+      "sans-serif type",
+      "generous whitespace",
+      "grid alignment"
+    ],
+    "refs": [
+      "Microsoft - Windows 8 (2012)",
+      "Apple - iOS 7 (2013)",
+      "Google - Material Design (2014)"
+    ],
+    "prompt": "flat design, solid colour, simple icons, no shadow, sans-serif, whitespace, sans-serif type, generous whitespace, grid alignment",
+    "img_q": "flat design interface",
+    "wiki": "Flat design",
+    "related": [
+      "minimalism",
+      "swiss_style",
+      "corporate_memphis"
+    ],
+    "tags": [
+      "design",
+      "interface",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a13_corporate_memphis",
+    "en": "Corporate Memphis",
+    "zh": "企业孟菲斯",
+    "aliases": [
+      "Alegria",
+      "Big Tech art style"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Era & finish aesthetics",
+    "sub": "Design movement",
+    "era": "late 2010s",
+    "origin": "United States / global",
+    "def_zh": "大型科技公司插画风格：无面孔或极简五官的人物、夸张拉长的四肢、扁平色块、柔和渐变与几何植物；用愉快多样性包装平台资本主义。",
+    "def_en": "Big Tech illustration with faceless or minimal figures, stretched limbs, flat colour, soft gradients and geometric plants; cheerful diversity packaging platform capitalism.",
+    "cues": [
+      "faceless figures",
+      "stretched limbs",
+      "flat colour",
+      "soft gradient",
+      "geometric plants",
+      "friendly diversity"
+    ],
+    "refs": [
+      "Facebook - Alegria illustration system (2019)",
+      "Slack - brand illustration (2010s)"
+    ],
+    "prompt": "Corporate Memphis, flat illustration, faceless figures, stretched limbs, geometric plants, tech brand, flat colour, soft gradient",
+    "img_q": "Corporate Memphis illustration",
+    "wiki": "Corporate Memphis",
+    "related": [
+      "flat_design",
+      "maximalism"
+    ],
+    "tags": [
+      "design",
+      "illustration",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a13_vaporwave",
+    "en": "Vaporwave",
+    "zh": "蒸汽波",
+    "aliases": [
+      "vaporwave aesthetic",
+      "mallsoft"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Internet aesthetic",
+    "era": "2010-2012, online",
+    "origin": "Global",
+    "def_zh": "对1980-90年代消费文化的怀旧与反讽：粉紫青渐变、罗马雕塑、棕榈树、Windows 95窗口、日文汉字与无限网格；画面既梦幻又空洞。",
+    "def_en": "Nostalgia and irony toward 1980s-90s consumer culture: pink-violet-cyan gradients, Roman busts, palms, Windows 95 windows, Japanese characters and infinite grids; dreamy and hollow at once.",
+    "cues": [
+      "pink cyan gradient",
+      "Roman bust",
+      "palm tree",
+      "Windows 95 window",
+      "Japanese text",
+      "infinite grid"
+    ],
+    "refs": [
+      "Macintosh Plus - Floral Shoppe (2011)",
+      "Daniel Lopatin - Chuck Person's Eccojams Vol. 1 (2010)"
+    ],
+    "prompt": "vaporwave aesthetic, pink cyan gradient, Roman bust, palm tree, Windows 95, retro mall, Windows 95 window",
+    "img_q": "vaporwave aesthetic artwork",
+    "wiki": "Vaporwave",
+    "related": [
+      "dreamcore",
+      "liminal_space",
+      "y2k_chrome"
+    ],
+    "tags": [
+      "aesthetic",
+      "internet",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "a13_cyberpunk",
+    "en": "Cyberpunk",
+    "zh": "赛博朋克",
+    "aliases": [
+      "cyber punk",
+      "high tech low life"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Genre aesthetic",
+    "era": "1980s literature and film; global since",
+    "origin": "United States / Japan / global",
+    "def_zh": "高科技低生活的近未来：密集霓虹都市、雨水与蒸汽、义体与全息广告、企业权力与街头颓败并置；色彩以青蓝、品红和酸性绿为主。",
+    "def_en": "Near-future high tech and low life: dense neon cities, rain and steam, cybernetics and holograms, corporate power beside street decay; cyan, magenta and acid green dominate.",
+    "cues": [
+      "dense neon city",
+      "rain and steam",
+      "holographic ads",
+      "cybernetic bodies",
+      "corporate towers",
+      "cyan magenta green"
+    ],
+    "refs": [
+      "Ridley Scott - Blade Runner (1982)",
+      "William Gibson - Neuromancer (1984)",
+      "CD Projekt Red - Cyberpunk 2077 (2020)"
+    ],
+    "prompt": "cyberpunk city, dense neon, rain steam, holographic ads, cybernetics, high tech low life, dense neon city",
+    "img_q": "cyberpunk neon city",
+    "wiki": "Cyberpunk",
+    "related": [
+      "neon_lighting",
+      "steampunk",
+      "dieselpunk"
+    ],
+    "tags": [
+      "aesthetic",
+      "sci-fi",
+      "urban"
+    ]
+  },
+  {
+    "id": "a13_steampunk",
+    "en": "Steampunk",
+    "zh": "蒸汽朋克",
+    "aliases": [
+      "steam punk",
+      "Victorian retrofuturism"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Genre aesthetic",
+    "era": "1970s-80s counterculture; named 1987",
+    "origin": "United Kingdom / United States",
+    "def_zh": "以维多利亚时代蒸汽技术为想象的复古未来：黄铜齿轮、铜管、皮革护目镜、飞艇与发条机械，常与朋克式阶级冲突并置；色调偏棕金与煤灰。",
+    "def_en": "Victorian retrofuturism built from brass gears, copper pipes, leather goggles, airships and clockwork, often with punk class conflict; brown-gold and coal-grey dominate.",
+    "cues": [
+      "brass gears",
+      "copper pipes",
+      "leather goggles",
+      "coal smoke",
+      "Victorian tailoring",
+      "warm metallic palette"
+    ],
+    "refs": [
+      "William Gibson and Bruce Sterling - The Difference Engine (1990)",
+      "Jean-Pierre Jeunet - The City of Lost Children (1995)",
+      "Irrational Games - BioShock Infinite (2013)"
+    ],
+    "prompt": "steampunk, brass gears, copper pipes, leather goggles, Victorian, coal smoke, retrofuturism, Victorian tailoring, warm metallic palette",
+    "img_q": "steampunk machinery artwork",
+    "wiki": "Steampunk",
+    "related": [
+      "dieselpunk",
+      "cyberpunk",
+      "mid_century_modern"
+    ],
+    "tags": [
+      "aesthetic",
+      "retrofuture",
+      "victorian"
+    ]
+  },
+  {
+    "id": "a13_solarpunk",
+    "en": "Solarpunk",
+    "zh": "太阳朋克",
+    "aliases": [
+      "solar punk",
+      "eco-futurism"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Genre aesthetic",
+    "era": "2000s-2010s; manifesto 2014",
+    "origin": "Global",
+    "def_zh": "乐观的生态未来：太阳能板与风力装置融入新艺术风格建筑、垂直花园、社区农业与公共交通；色彩明亮、材料可再生，技术被设想为与自然共生。",
+    "def_en": "An optimistic ecological future where solar panels and wind devices merge with Art Nouveau architecture, vertical gardens, community farms and transit; bright, renewable and symbiotic with nature.",
+    "cues": [
+      "solar panels",
+      "vertical gardens",
+      "art nouveau curves",
+      "bright daylight",
+      "community space",
+      "green technology"
+    ],
+    "refs": [
+      "Hayao Miyazaki - Nausicaa of the Valley of the Wind (1984)",
+      "Ryan Coogler - Black Panther (2018)"
+    ],
+    "prompt": "solarpunk, solar panels, vertical gardens, art nouveau curves, bright eco city, optimistic, bright daylight, community space",
+    "img_q": "solarpunk eco city",
+    "wiki": "Solarpunk",
+    "related": [
+      "cottagecore",
+      "afrofuturism",
+      "steampunk"
+    ],
+    "tags": [
+      "aesthetic",
+      "eco",
+      "future"
+    ]
+  },
+  {
+    "id": "a13_dieselpunk",
+    "en": "Dieselpunk",
+    "zh": "柴油朋克",
+    "aliases": [
+      "diesel punk",
+      "interwar retrofuturism"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Genre aesthetic",
+    "era": "1980s-90s; named 2001",
+    "origin": "Global",
+    "def_zh": "以1920-40年代内燃机、航空与重工业为想象的复古未来：铆钉装甲、柴油机车、装饰艺术摩天楼、军用皮革与灰蓝烟雾；比蒸汽朋克更冷硬、更军事化。",
+    "def_en": "Interwar retrofuturism of combustion engines, aviation and heavy industry: riveted armour, diesel locomotives, Art Deco towers, military leather and blue-grey smoke; colder and more militarised than steampunk.",
+    "cues": [
+      "riveted metal",
+      "diesel engine",
+      "art deco tower",
+      "military leather",
+      "blue-grey smoke",
+      "interwar styling"
+    ],
+    "refs": [
+      "Fritz Lang - Metropolis (1927)",
+      "Crimson Skies (2001)",
+      "Iron Sky (2012)"
+    ],
+    "prompt": "dieselpunk, riveted metal, diesel engine, art deco, military leather, interwar, industrial, art deco tower, blue-grey smoke",
+    "img_q": "dieselpunk machinery artwork",
+    "wiki": "Dieselpunk",
+    "related": [
+      "steampunk",
+      "cyberpunk",
+      "brutalist"
+    ],
+    "tags": [
+      "aesthetic",
+      "retrofuture",
+      "industrial"
+    ]
+  },
+  {
+    "id": "a13_afrofuturism",
+    "en": "Afrofuturism",
+    "zh": "非洲未来主义",
+    "aliases": [
+      "Afro-futurism",
+      "Black futurism"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Genre aesthetic",
+    "era": "term coined 1993; roots in 1950s-70s",
+    "origin": "United States / Africa / global",
+    "def_zh": "把非洲与侨民文化、科技、神话与宇宙想象结合：金色与紫色、部落纹样与未来装甲、埃及与约鲁巴符号、太空与水下文明；未来被重新中心化为黑人经验。",
+    "def_en": "African and diaspora culture fused with technology, myth and cosmic imagination: gold and violet, tribal pattern with future armour, Egyptian and Yoruba signs, space and underwater civilisations; the future re-centred on Black experience.",
+    "cues": [
+      "gold and violet",
+      "tribal pattern",
+      "future armour",
+      "cosmic scale",
+      "ancestral symbol",
+      "african architecture"
+    ],
+    "refs": [
+      "Sun Ra - Space Is the Place (1974)",
+      "Ryan Coogler - Black Panther (2018)"
+    ],
+    "prompt": "Afrofuturism, gold and violet, tribal pattern, future armour, cosmic, African architecture, cosmic scale, ancestral symbol",
+    "img_q": "Afrofuturist portrait artwork",
+    "wiki": "Afrofuturism",
+    "related": [
+      "solarpunk",
+      "surrealism",
+      "cyberpunk"
+    ],
+    "tags": [
+      "aesthetic",
+      "future",
+      "diaspora"
+    ]
+  },
+  {
+    "id": "a13_surrealism",
+    "en": "Surrealism",
+    "zh": "超现实主义",
+    "aliases": [
+      "surrealist",
+      "Surrealism movement"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Genre aesthetic",
+    "era": "Andre Breton manifesto, 1924",
+    "origin": "France / Europe / global",
+    "def_zh": "把梦境、潜意识与不合逻辑的并置带入图像：日常物体在错误尺度或语境中出现，空间可信而因果断裂；常用精确写实技法画不可能之事。",
+    "def_en": "Dream, unconscious and illogical juxtaposition enter the image: ordinary objects appear at wrong scale or context, space is credible while causality breaks; impossible things painted with precise realism.",
+    "cues": [
+      "unexpected juxtaposition",
+      "dream logic",
+      "impossible scale",
+      "precise rendering",
+      "uncanny stillness",
+      "symbolic object"
+    ],
+    "refs": [
+      "Salvador Dali - The Persistence of Memory (1931)",
+      "Rene Magritte - The Son of Man (1964)",
+      "Luis Bunuel - Un Chien Andalou (1929)"
+    ],
+    "prompt": "surrealism, impossible juxtaposition, dream logic, uncanny object, precise rendering, symbolic, unexpected juxtaposition, impossible scale, uncanny stillness",
+    "img_q": "surrealist painting artwork",
+    "wiki": "Surrealism",
+    "related": [
+      "dreamcore",
+      "weirdcore",
+      "hyperrealistic"
+    ],
+    "tags": [
+      "aesthetic",
+      "dream",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a13_dreamcore",
+    "en": "Dreamcore",
+    "zh": "梦核",
+    "aliases": [
+      "dream core",
+      "dreamcore aesthetic"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Internet aesthetic",
+    "era": "2010s-2020s, online",
+    "origin": "Global",
+    "def_zh": "互联网时代的梦境美学：柔和过曝、空荡泳池、云朵与眼睛、童年卧室、低清闪光灯照片，配以不合逻辑的温柔恐怖；像醒来后记不清的梦。",
+    "def_en": "Internet-era dream imagery: soft overexposure, empty pools, clouds and eyes, childhood bedrooms and low-res flash photos, with a gentle illogical dread; a dream half-remembered on waking.",
+    "cues": [
+      "overexposed softness",
+      "empty pool",
+      "clouds and eyes",
+      "childhood room",
+      "low-res flash",
+      "uncanny calm"
+    ],
+    "refs": [
+      "David Lynch - Twin Peaks (1990-1991)",
+      "Andrei Tarkovsky - Mirror (1975)"
+    ],
+    "prompt": "dreamcore, overexposed, empty pool, clouds, childhood room, uncanny calm, dreamlike, overexposed softness, clouds and eyes",
+    "img_q": "dreamcore aesthetic artwork",
+    "wiki": "Dreamcore",
+    "related": [
+      "weirdcore",
+      "liminal_space",
+      "vaporwave"
+    ],
+    "tags": [
+      "aesthetic",
+      "internet",
+      "dream"
+    ]
+  },
+  {
+    "id": "a13_weirdcore",
+    "en": "Weirdcore",
+    "zh": "怪核",
+    "aliases": [
+      "weird core",
+      "weirdcore aesthetic"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Internet aesthetic",
+    "era": "2010s-2020s, online",
+    "origin": "Global",
+    "def_zh": "比梦核更不安的互联网图像：低清3D、错误透视、无意义文字、童年角色被扭曲、空旷场景中突然出现眼睛或人脸；制造认知失调与‘不该存在’的恐怖。",
+    "def_en": "More unsettling than dreamcore: low-res 3D, wrong perspective, meaningless text, distorted childhood characters and eyes or faces intruding into empty scenes; it produces cognitive dissonance and wrongful presence.",
+    "cues": [
+      "low-res 3D",
+      "wrong perspective",
+      "nonsense text",
+      "distorted mascot",
+      "intruding eyes",
+      "empty scene"
+    ],
+    "refs": [
+      "David Lynch - Eraserhead (1977)",
+      "Adult Swim - Too Many Cooks (2014)"
+    ],
+    "prompt": "weirdcore, low-res 3D, distorted mascot, nonsense text, wrong perspective, uncanny, intruding eyes, empty scene, high detail",
+    "img_q": "weirdcore aesthetic artwork",
+    "wiki": "Weirdcore",
+    "related": [
+      "dreamcore",
+      "liminal_space",
+      "vhs_glitch"
+    ],
+    "tags": [
+      "aesthetic",
+      "internet",
+      "uncanny"
+    ]
+  },
+  {
+    "id": "a13_liminal_space",
+    "en": "Liminal space",
+    "zh": "阈限空间",
+    "aliases": [
+      "liminal spaces",
+      "backrooms"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Internet aesthetic",
+    "era": "online culture, 2019-2020",
+    "origin": "Global",
+    "def_zh": "过渡性、本应有人却空无一人的空间：走廊、商场、泳池、机场与楼梯间，灯光均匀、出口不明；熟悉感与不安同时出现。",
+    "def_en": "Transitional places that should be occupied but stand empty: corridors, malls, pools, airports and stairwells with even light and no clear exit; familiarity and unease arrive together.",
+    "cues": [
+      "empty corridor",
+      "fluorescent even light",
+      "no people",
+      "ambiguous exit",
+      "repetitive architecture",
+      "nostalgic unease"
+    ],
+    "refs": [
+      "The Backrooms (2019)",
+      "Stanley Kubrick - The Shining (1980)"
+    ],
+    "prompt": "liminal space, empty corridor, fluorescent light, no people, eerie, backrooms, fluorescent even light, ambiguous exit",
+    "img_q": "liminal space corridor",
+    "wiki": "",
+    "related": [
+      "dreamcore",
+      "weirdcore",
+      "brutalist"
+    ],
+    "tags": [
+      "aesthetic",
+      "internet",
+      "space"
+    ]
+  },
+  {
+    "id": "a13_cottagecore",
+    "en": "Cottagecore",
+    "zh": "田园核",
+    "aliases": [
+      "cottage core",
+      "countryside aesthetic"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Internet aesthetic",
+    "era": "2018-2020, online",
+    "origin": "Global",
+    "def_zh": "对欧洲乡村生活的浪漫化想象：野花、亚麻裙、烤面包、木屋、蜂箱与手作，光线柔和、色调奶油绿；逃避现代城市与数字生活。",
+    "def_en": "A romanticised European countryside of wildflowers, linen dresses, baking, cottages, beehives and handicraft in soft light and cream-green tones; an escape from urban digital life.",
+    "cues": [
+      "wildflowers",
+      "linen dress",
+      "thatched cottage",
+      "cream and green",
+      "soft daylight",
+      "homemade craft"
+    ],
+    "refs": [
+      "John Constable - The Hay Wain (1821)",
+      "Beatrix Potter - illustrations (1900s)",
+      "Greta Gerwig - Little Women (2019)"
+    ],
+    "prompt": "cottagecore, wildflowers, linen dress, thatched cottage, cream green, soft daylight, rustic, cream and green, homemade craft",
+    "img_q": "cottagecore countryside artwork",
+    "wiki": "Cottagecore",
+    "related": [
+      "earthy_palette",
+      "solarpunk",
+      "dark_academia"
+    ],
+    "tags": [
+      "aesthetic",
+      "internet",
+      "rustic"
+    ]
+  },
+  {
+    "id": "a13_dark_academia",
+    "en": "Dark academia",
+    "zh": "暗黑学院",
+    "aliases": [
+      "darkacademia",
+      "academia aesthetic"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Internet aesthetic",
+    "era": "2010s-2020s, online",
+    "origin": "Global",
+    "def_zh": "对旧欧洲人文教育的怀旧：哥特学院建筑、蜡烛、旧书、羊毛大衣、手写笔记与秋日雾气；色调棕黑、墨绿与酒红，知识被浪漫化为忧郁的精英仪式。",
+    "def_en": "Nostalgia for old European humanities: Gothic colleges, candles, old books, wool coats, handwritten notes and autumn fog; brown, ink-green and burgundy romanticise knowledge as a melancholy elite ritual.",
+    "cues": [
+      "gothic college",
+      "candlelight",
+      "old books",
+      "wool coat",
+      "autumn fog",
+      "brown green burgundy"
+    ],
+    "refs": [
+      "Peter Weir - Dead Poets Society (1989)",
+      "Donna Tartt - The Secret History (1992)",
+      "Harry Potter and the Philosopher's Stone (2001)"
+    ],
+    "prompt": "dark academia, gothic college, candlelight, old books, wool coat, autumn fog, moody, brown green burgundy",
+    "img_q": "dark academia library",
+    "wiki": "Dark academia",
+    "related": [
+      "cottagecore",
+      "chiaroscuro",
+      "brutalist"
+    ],
+    "tags": [
+      "aesthetic",
+      "internet",
+      "gothic"
+    ]
+  },
+  {
+    "id": "a13_brutalist",
+    "en": "Brutalist",
+    "zh": "粗野主义",
+    "aliases": [
+      "Brutalism",
+      "neo-brutalism"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Era & finish aesthetics",
+    "sub": "Design movement",
+    "era": "architecture 1950s-70s; web revival 2010s",
+    "origin": "United Kingdom / Europe / global",
+    "def_zh": "暴露混凝土、结构与管线的建筑与设计语言：厚重几何体块、重复窗格、粗粝模板纹理，常配黑白摄影与无装饰字体；传达力量、制度与反装饰。",
+    "def_en": "An architecture and design language of exposed concrete, structure and services: heavy geometric masses, repeated window grids, raw formwork texture, black-and-white photography and undecorated type; power, institution and anti-ornament.",
+    "cues": [
+      "raw concrete",
+      "heavy geometry",
+      "repeated windows",
+      "formwork texture",
+      "monochrome",
+      "anti-ornament"
+    ],
+    "refs": [
+      "Le Corbusier - Unite d'Habitation (1952)",
+      "Boston City Hall (1968)",
+      "Brutalist Websites (2014-)"
+    ],
+    "prompt": "brutalist architecture, raw concrete, heavy geometry, repeated windows, monochrome, monumental, formwork texture, anti-ornament, high detail",
+    "img_q": "brutalist concrete building",
+    "wiki": "Brutalism",
+    "related": [
+      "minimalism",
+      "swiss_style",
+      "liminal_space"
+    ],
+    "tags": [
+      "aesthetic",
+      "architecture",
+      "concrete"
+    ]
+  },
+  {
+    "id": "a13_minimalism",
+    "en": "Minimalism",
+    "zh": "极简主义",
+    "aliases": [
+      "minimal art",
+      "Minimalism movement"
+    ],
+    "domain": "lexicon",
+    "kind": "movement",
+    "category": "Era & finish aesthetics",
+    "sub": "Design movement",
+    "era": "1960s, New York; design adoption 1990s-2000s",
+    "origin": "United States / global",
+    "def_zh": "艺术与设计中的减法运动：用工业材料、重复单元、纯色与精确比例去掉作者痕迹和叙事，让物体与空间本身被感知；设计上表现为少而精。",
+    "def_en": "A reductive art and design movement using industrial materials, repeated units, pure colour and precise proportion to remove authorial gesture and narrative, letting object and space be perceived directly.",
+    "cues": [
+      "industrial material",
+      "repeated unit",
+      "pure colour",
+      "precise proportion",
+      "no ornament",
+      "objecthood"
+    ],
+    "refs": [
+      "Donald Judd - Untitled (1966)",
+      "Dieter Rams - Braun SK 4 radio (1956)"
+    ],
+    "prompt": "minimalism, industrial material, repeated unit, pure colour, precise proportion, no ornament, objecthood, high detail, high detail",
+    "img_q": "minimalist art installation",
+    "wiki": "Minimalism",
+    "related": [
+      "minimal_composition",
+      "swiss_style",
+      "brutalist"
+    ],
+    "tags": [
+      "movement",
+      "design",
+      "reduction"
+    ]
+  },
+  {
+    "id": "a13_maximalism",
+    "en": "Maximalism",
+    "zh": "极繁主义",
+    "aliases": [
+      "maximal art",
+      "more is more"
+    ],
+    "domain": "lexicon",
+    "kind": "movement",
+    "category": "Era & finish aesthetics",
+    "sub": "Design movement",
+    "era": "1970s-80s interiors; fashion revival 2010s",
+    "origin": "Global",
+    "def_zh": "与极简相对的‘更多就是更多’：混合图案、颜色、时代与材料，允许冲突与过度，用层叠和收藏感填满空间；在当代时装与室内设计中回潮。",
+    "def_en": "The 'more is more' counterpart to minimalism: mixed patterns, colours, periods and materials embrace conflict and excess, filling space with layering and collecting; revived in contemporary fashion and interiors.",
+    "cues": [
+      "mixed pattern",
+      "clashing colour",
+      "layered eras",
+      "ornate detail",
+      "collector clutter",
+      "opulent texture"
+    ],
+    "refs": [
+      "Alessandro Michele - Gucci collections (2015-)",
+      "Yayoi Kusama - Infinity Mirror Rooms (2013-)",
+      "Baz Luhrmann - The Great Gatsby (2013)"
+    ],
+    "prompt": "maximalism, mixed pattern, clashing colour, layered ornament, opulent, collector, layered eras, ornate detail, collector clutter",
+    "img_q": "maximalist interior artwork",
+    "wiki": "Maximalism",
+    "related": [
+      "maximalist_composition",
+      "corporate_memphis",
+      "jewel_tones"
+    ],
+    "tags": [
+      "movement",
+      "design",
+      "excess"
+    ]
+  },
+  {
+    "id": "a13_swiss_style",
+    "en": "Swiss style",
+    "zh": "瑞士风格",
+    "aliases": [
+      "International Typographic Style",
+      "Helvetica style"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Era & finish aesthetics",
+    "sub": "Design movement",
+    "era": "Switzerland, 1950s",
+    "origin": "Switzerland / global",
+    "def_zh": "国际主义排版风格：非对称网格、无衬线字体、左对齐、大留白与客观摄影，信息层级靠字号和位置而非装饰；追求清晰、通用与理性。",
+    "def_en": "International Typographic Style: asymmetric grids, sans-serif type, flush-left setting, generous white space and objective photography, with hierarchy from size and position rather than ornament; clarity, universality and reason.",
+    "cues": [
+      "grid system",
+      "sans-serif type",
+      "flush left",
+      "white space",
+      "objective photo",
+      "asymmetric layout"
+    ],
+    "refs": [
+      "Josef Muller-Brockmann - Beethoven poster (1955)",
+      "Massimo Vignelli - New York City Subway map (1972)",
+      "Gary Hustwit - Helvetica (2007)"
+    ],
+    "prompt": "Swiss style graphic design, grid system, sans-serif, flush left, white space, objective, sans-serif type, objective photo",
+    "img_q": "Swiss style poster",
+    "wiki": "International Typographic Style",
+    "related": [
+      "flat_design",
+      "minimalism",
+      "blueprint"
+    ],
+    "tags": [
+      "design",
+      "typography",
+      "modernist"
+    ]
+  },
+  {
+    "id": "a13_acid_graphics",
+    "en": "Acid graphics",
+    "zh": "酸性平面",
+    "aliases": [
+      "acid graphic design",
+      "neo-acid"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Era & finish aesthetics",
+    "sub": "Design movement",
+    "era": "2010s-2020s, online and club culture",
+    "origin": "United Kingdom / global",
+    "def_zh": "2010年代后的实验平面设计：拉伸变形的字体、金属与液态铬、密集网格、荧光色与低清素材拼贴，像被软件错误拉扯；反优雅、反企业。",
+    "def_en": "Experimental post-2010 graphic design with stretched type, liquid chrome, dense grids, fluorescent colour and low-res collage, as if pulled by software errors; anti-elegant and anti-corporate.",
+    "cues": [
+      "stretched type",
+      "liquid chrome",
+      "dense grid",
+      "fluorescent colour",
+      "low-res collage",
+      "software distortion"
+    ],
+    "refs": [
+      "David Rudnick - graphic design (2010s)",
+      "Metahaven - Uncorporate Identity (2010)"
+    ],
+    "prompt": "acid graphics, stretched typography, liquid chrome, dense grid, fluorescent, experimental, stretched type, fluorescent colour, low-res collage",
+    "img_q": "acid graphic design poster",
+    "wiki": "",
+    "related": [
+      "acid_colours",
+      "y2k_chrome",
+      "swiss_style"
+    ],
+    "tags": [
+      "design",
+      "graphic",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a13_mid_century_modern",
+    "en": "Mid-century modern",
+    "zh": "世纪中叶现代",
+    "aliases": [
+      "MCM",
+      "midcentury modern"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Era & finish aesthetics",
+    "sub": "Design movement",
+    "era": "1945-1969",
+    "origin": "United States / Scandinavia / global",
+    "def_zh": "战后现代主义设计：有机曲线与细腿家具、芥末黄与橄榄绿、几何图案、大面积玻璃与室内外连通；乐观、功能主义且带手工温度。",
+    "def_en": "Postwar modernist design with organic curves and tapered legs, mustard and olive, geometric pattern, plate glass and indoor-outdoor flow; optimistic, functional and warmly handcrafted.",
+    "cues": [
+      "tapered legs",
+      "organic curve",
+      "mustard olive",
+      "geometric pattern",
+      "plate glass",
+      "open plan"
+    ],
+    "refs": [
+      "Charles and Ray Eames - Eames Lounge Chair (1956)",
+      "Saul Bass - Vertigo poster (1958)",
+      "The Jetsons (1962-1963)"
+    ],
+    "prompt": "mid-century modern, tapered legs, organic curve, mustard olive, geometric pattern, 1950s interior, plate glass, open plan",
+    "img_q": "mid-century modern interior",
+    "wiki": "Mid-century modern",
+    "related": [
+      "1950s_advertising",
+      "minimalism",
+      "swiss_style"
+    ],
+    "tags": [
+      "design",
+      "postwar",
+      "modernist"
+    ]
+  }
+]

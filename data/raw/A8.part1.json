@@ -1,0 +1,1849 @@
+[
+  {
+    "id": "a8_arts_and_crafts",
+    "en": "Arts and Crafts",
+    "zh": "工艺美术运动",
+    "aliases": [
+      "Arts and Crafts Movement",
+      "Morris style"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Reformist decorative arts",
+    "era": "c.1860-1910",
+    "origin": "Britain",
+    "def_zh": "19世纪下半叶起源于英国的设计改革运动，反对工业量产的低劣品质，主张手工艺、中世纪共同体精神与自然纹样，并把书籍与壁纸纳入整体设计。",
+    "def_en": "British design reform from the 1860s that rejected shoddy industrial production for handcraft, medieval workshop ideals and nature-derived pattern, extending total design to books and wallpaper.",
+    "cues": [
+      "dense repeating floral wallpaper",
+      "medievalising flat pattern",
+      "muted vegetable dyes",
+      "heavy hand-set serif",
+      "visible woodblock and press texture",
+      "tapestry-like horror vacui"
+    ],
+    "refs": [
+      "William Morris - Trellis wallpaper (1862)",
+      "William Morris - Kelmscott Chaucer (1896)",
+      "Philip Webb - Red House (1859)"
+    ],
+    "prompt": "arts and crafts wallpaper, dense flat floral repeat, muted madder and indigo dyes, heavy serif lettering, hand-printed texture, medieval ornament",
+    "img_q": "Arts and Crafts Morris wallpaper",
+    "wiki": "Arts and Crafts movement",
+    "related": [
+      "pre_raphaelite",
+      "art_nouveau"
+    ],
+    "tags": [
+      "decorative",
+      "19th-century",
+      "handcraft"
+    ]
+  },
+  {
+    "id": "a8_vienna_secession",
+    "en": "Vienna Secession",
+    "zh": "维也纳分离派",
+    "aliases": [
+      "Sezessionstil",
+      "Secession"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Geometric Art Nouveau",
+    "era": "1897-1905",
+    "origin": "Austria",
+    "def_zh": "1897年维也纳艺术家脱离学院派而成立的分支，把新艺术的曲线压缩为方形、棋盘格与金色线性装饰，覆盖海报、建筑与展览刊物。",
+    "def_en": "Vienna's 1897 artist secession from the academy, compressing Art Nouveau curves into squares, checkerboards and gold linear ornament across posters, architecture and exhibition journals.",
+    "cues": [
+      "geometric checkerboard ornament",
+      "stylised laurel and square",
+      "elongated frontal figures",
+      "black and gold line",
+      "flat enamel colour",
+      "rectilinear border frames"
+    ],
+    "refs": [
+      "Gustav Klimt - Beethoven Frieze (1902)",
+      "Josef Maria Olbrich - Secession Building (1898)",
+      "Ver Sacrum journal covers (1898)"
+    ],
+    "prompt": "vienna secession poster, geometric checkerboard ornament, gold linear detail, flat enamel colour, elongated figures, black border",
+    "img_q": "Vienna Secession poster Klimt",
+    "wiki": "Vienna Secession",
+    "related": [
+      "art_nouveau",
+      "symbolism"
+    ],
+    "tags": [
+      "decorative",
+      "austrian",
+      "1900s"
+    ]
+  },
+  {
+    "id": "a8_deutscher_werkbund",
+    "en": "Deutscher Werkbund",
+    "zh": "德意志制造联盟",
+    "aliases": [
+      "Werkbund"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Industrial standardisation",
+    "era": "1907-1934",
+    "origin": "Germany",
+    "def_zh": "1907年成立的德国工商业与设计联盟，试图以标准化、类型化与机器生产调和艺术与工业，奠定了现代主义产品与平面语言的工业伦理。",
+    "def_en": "German alliance of 1907 uniting artists and industry around standardisation, typology and machine production, supplying the industrial ethic behind modernist product and graphic language.",
+    "cues": [
+      "sober geometric lettering",
+      "engineered modular grid",
+      "functional product photography",
+      "restrained black and cream",
+      "standardised formats",
+      "visible construction logic"
+    ],
+    "refs": [
+      "Peter Behrens - AEG Turbine Factory (1909)",
+      "Peter Behrens - AEG electric kettle (1909)",
+      "Werkbund Exhibition Cologne (1914)"
+    ],
+    "prompt": "werkbund industrial design, sober geometric lettering, modular grid, black and cream palette, functional product photography, engineered restraint",
+    "img_q": "Deutscher Werkbund AEG Behrens",
+    "wiki": "Deutscher Werkbund",
+    "related": [
+      "bauhaus",
+      "constructivism"
+    ],
+    "tags": [
+      "industrial",
+      "german",
+      "1900s"
+    ]
+  },
+  {
+    "id": "a8_constructivism",
+    "en": "Constructivism",
+    "zh": "构成主义",
+    "aliases": [
+      "Russian Constructivism",
+      "Soviet avant-garde"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Revolutionary abstraction",
+    "era": "1915-1930s",
+    "origin": "Russia / Soviet Union",
+    "def_zh": "1910年代俄国先锋派运动，以几何楔形、红黑对比、摄影蒙太奇与斜向排版把艺术投入革命宣传与工业生产。",
+    "def_en": "Russian avant-garde of the 1910s that fused geometric wedges, red-and-black contrast, photomontage and diagonal typography into revolutionary propaganda and industrial design.",
+    "cues": [
+      "diagonal red black composition",
+      "photographic cut-outs",
+      "stencil sans-serif capitals",
+      "hard geometric wedge",
+      "asymmetric tilted axis",
+      "paper collage edges"
+    ],
+    "refs": [
+      "El Lissitzky - Beat the Whites with the Red Wedge (1919)",
+      "Alexander Rodchenko - Books poster (1924)",
+      "Varvara Stepanova - textile designs (1924)"
+    ],
+    "prompt": "constructivist poster, diagonal red and black wedge, photomontage, stencil sans capitals, asymmetric tilted layout, paper collage",
+    "img_q": "Constructivist red wedge poster",
+    "wiki": "Constructivism (art)",
+    "related": [
+      "suprematism",
+      "bauhaus"
+    ],
+    "tags": [
+      "avant-garde",
+      "soviet",
+      "propaganda"
+    ]
+  },
+  {
+    "id": "a8_de_stijl",
+    "en": "De Stijl",
+    "zh": "风格派",
+    "aliases": [
+      "Neoplasticism",
+      "Nieuwe Beelding"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Neoplastic abstraction",
+    "era": "1917-1931",
+    "origin": "Netherlands",
+    "def_zh": "1917年荷兰团体与期刊发起的抽象运动，只用红黄蓝、黑白与正交线，追求普遍秩序，并将这种网格延伸到家具、建筑与版式。",
+    "def_en": "Dutch group and journal founded in 1917 reducing art to primary colours, black and white on orthogonal grids, extending that universal order into furniture, architecture and layout.",
+    "cues": [
+      "primary red yellow blue",
+      "black grid lines",
+      "white ground",
+      "orthogonal rectangles",
+      "asymmetric balance",
+      "flat unshaded planes"
+    ],
+    "refs": [
+      "Piet Mondrian - Composition with Red, Blue and Yellow (1930)",
+      "Gerrit Rietveld - Schröder House (1924)",
+      "Theo van Doesburg - Composition VII (1917)"
+    ],
+    "prompt": "de stijl composition, primary red yellow blue rectangles, black grid lines, white ground, flat planes, orthogonal asymmetry",
+    "img_q": "De Stijl Mondrian composition",
+    "wiki": "De Stijl",
+    "related": [
+      "bauhaus",
+      "suprematism"
+    ],
+    "tags": [
+      "abstract",
+      "dutch",
+      "geometric"
+    ]
+  },
+  {
+    "id": "a8_bauhaus",
+    "en": "Bauhaus",
+    "zh": "包豪斯",
+    "aliases": [
+      "Staatliches Bauhaus"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Modernist design school",
+    "era": "1919-1933",
+    "origin": "Germany",
+    "def_zh": "1919年魏玛创立的设计学校，以作坊制统一艺术与工艺，主张形式服从功能，形成几何无衬线字体、原色图形与网格化版式的现代设计范式。",
+    "def_en": "German school founded at Weimar in 1919 that united art and craft in workshops, making function determine form and shaping the geometric sans-serif, primary-colour and grid-based modernist idiom.",
+    "cues": [
+      "geometric sans lettering",
+      "circle square triangle motifs",
+      "primary red blue yellow",
+      "asymmetric white space",
+      "objective photography",
+      "exposed grid structure"
+    ],
+    "refs": [
+      "Herbert Bayer - Universal alphabet (1925)",
+      "Joost Schmidt - Bauhaus exhibition poster (1923)",
+      "Walter Gropius - Bauhaus Dessau building (1926)"
+    ],
+    "prompt": "bauhaus graphic design, geometric sans lettering, circle square triangle, primary colours, asymmetric white space, grid structure",
+    "img_q": "Bauhaus exhibition poster",
+    "wiki": "Bauhaus",
+    "related": [
+      "de_stijl",
+      "constructivism"
+    ],
+    "tags": [
+      "modernist",
+      "german",
+      "school"
+    ]
+  },
+  {
+    "id": "a8_art_deco",
+    "en": "Art Deco",
+    "zh": "装饰艺术",
+    "aliases": [
+      "Art Déco",
+      "Style Moderne"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Machine-age ornament",
+    "era": "c.1920-1939",
+    "origin": "France / United States",
+    "def_zh": "1920至30年代的国际装饰风格，以阶梯状轮廓、放射日芒、对称几何与金属色表现机器时代的奢华，广泛用于建筑、海报与产品。",
+    "def_en": "International 1920s-30s decorative style expressing machine-age luxury through stepped silhouettes, sunbursts, symmetrical geometry and metallic finishes in architecture, posters and products.",
+    "cues": [
+      "stepped ziggurat silhouette",
+      "sunburst rays",
+      "symmetrical geometric ornament",
+      "gold black lacquer",
+      "streamlined chevrons",
+      "faceted fan motifs"
+    ],
+    "refs": [
+      "Cassandre - Normandie poster (1935)",
+      "William Van Alen - Chrysler Building (1930)",
+      "Tamara de Lempicka - Portrait of Madame Boucard (1929)"
+    ],
+    "prompt": "art deco poster, stepped ziggurat, sunburst rays, gold and black lacquer, symmetrical geometric ornament, streamlined chevrons",
+    "img_q": "Art Deco poster sunburst",
+    "wiki": "Art Deco",
+    "related": [
+      "streamline_moderne",
+      "cubism"
+    ],
+    "tags": [
+      "decorative",
+      "1920s",
+      "luxury"
+    ]
+  },
+  {
+    "id": "a8_streamline_moderne",
+    "en": "Streamline Moderne",
+    "zh": "流线型现代主义",
+    "aliases": [
+      "Streamlining",
+      "Art Moderne"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Aerodynamic Deco",
+    "era": "1930s-1940s",
+    "origin": "United States",
+    "def_zh": "1930年代美国从装饰艺术分出的分支，把空气动力学转化为圆角、水平速度线与镀铬带，用于工业产品、交通与建筑。",
+    "def_en": "American 1930s offshoot of Art Deco translating aerodynamics into rounded corners, horizontal speed lines and chrome bands for products, transport and architecture.",
+    "cues": [
+      "teardrop rounded forms",
+      "horizontal speed lines",
+      "chrome banding",
+      "pastel industrial enamel",
+      "smooth unornamented shell",
+      "futuristic transport imagery"
+    ],
+    "refs": [
+      "Raymond Loewy - PRR S1 locomotive (1939)",
+      "Norman Bel Geddes - Futurama (1939)",
+      "Chrysler Airflow (1934)"
+    ],
+    "prompt": "streamline moderne, teardrop forms, horizontal speed lines, chrome banding, pastel enamel, aerodynamic industrial design, teardrop rounded forms",
+    "img_q": "Streamline Moderne locomotive",
+    "wiki": "Streamline Moderne",
+    "related": [
+      "art_deco",
+      "mid_century_modern"
+    ],
+    "tags": [
+      "industrial",
+      "american",
+      "1930s"
+    ]
+  },
+  {
+    "id": "a8_international_typographic_style",
+    "en": "International Typographic Style",
+    "zh": "瑞士国际主义风格",
+    "aliases": [
+      "Swiss Style",
+      "International Style (graphic design)"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Objective modernism",
+    "era": "1950s-1960s",
+    "origin": "Switzerland",
+    "def_zh": "1950年代苏黎世与巴塞尔发展出的平面风格，以数学网格、无衬线字体、左对齐右参差与客观摄影追求清晰和中立。",
+    "def_en": "Swiss graphic idiom of the 1950s built on mathematical grids, grotesque sans-serifs, flush-left ragged-right setting and objective photography in pursuit of clarity and neutrality.",
+    "cues": [
+      "flush-left ragged-right text",
+      "mathematical grid",
+      "neutral grotesque type",
+      "generous white space",
+      "objective black-and-white photo",
+      "limited palette",
+      "diagonal poster axis"
+    ],
+    "refs": [
+      "Josef Müller-Brockmann - Beethoven poster (1955)",
+      "Max Miedinger - Helvetica (1957)",
+      "Armin Hofmann - Giselle poster (1959)"
+    ],
+    "prompt": "swiss style poster, mathematical grid, grotesque sans-serif, flush-left ragged-right, white space, objective photography, restrained palette",
+    "img_q": "Swiss International Typographic Style poster",
+    "wiki": "International Typographic Style",
+    "related": [
+      "bauhaus",
+      "swiss_type"
+    ],
+    "tags": [
+      "modernist",
+      "swiss",
+      "grid"
+    ]
+  },
+  {
+    "id": "a8_mid_century_modern",
+    "en": "Mid-Century Modern",
+    "zh": "中世纪现代主义",
+    "aliases": [
+      "MCM",
+      "Midcentury Modern"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Post-war optimistic modernism",
+    "era": "c.1945-1969",
+    "origin": "United States / Scandinavia",
+    "def_zh": "战后1945至60年代的设计潮流，以有机曲线、轻质木材、柔和撞色与抽象图形表达乐观的郊区现代生活，覆盖家具、平面与插画。",
+    "def_en": "Post-war design current of 1945-69 combining organic curves, light timber, soft clashing colour and abstract illustration to picture optimistic suburban modernity across furniture and graphics.",
+    "cues": [
+      "organic kidney curves",
+      "mustard teal and coral",
+      "starburst motifs",
+      "flat textured illustration",
+      "tapered wooden legs",
+      "atomic-era asymmetry"
+    ],
+    "refs": [
+      "Saul Bass - The Man with the Golden Arm poster (1955)",
+      "Charles and Ray Eames - Eames Lounge Chair (1956)",
+      "Saul Bass - Vertigo poster (1958)"
+    ],
+    "prompt": "mid-century modern graphic, organic curves, mustard teal coral palette, starburst motif, flat textured illustration, atomic-era asymmetry",
+    "img_q": "Mid-century modern poster design",
+    "wiki": "Mid-century modern",
+    "related": [
+      "streamline_moderne",
+      "minimalism"
+    ],
+    "tags": [
+      "postwar",
+      "american",
+      "optimistic"
+    ]
+  },
+  {
+    "id": "a8_psychedelic_60s",
+    "en": "Psychedelic 60s",
+    "zh": "迷幻六十年代",
+    "aliases": [
+      "Psychedelic poster art",
+      "San Francisco sound"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Countercultural poster art",
+    "era": "1966-1972",
+    "origin": "United States / Britain",
+    "def_zh": "1960年代中后期旧金山与伦敦的摇滚海报风格，用振动互补色、熔化的字母与万花筒对称模拟迷幻体验。",
+    "def_en": "San Francisco and London rock-poster style of the late 1960s simulating psychedelic experience through vibrating complementary colour, melting letterforms and kaleidoscopic symmetry.",
+    "cues": [
+      "vibrating complementary colour",
+      "melting distorted letterforms",
+      "kaleidoscopic symmetry",
+      "Victorian border revival",
+      "hand-drawn organic line",
+      "high-saturation orange and violet"
+    ],
+    "refs": [
+      "Wes Wilson - Grateful Dead Fillmore poster (1966)",
+      "Victor Moscoso - Neon Rose posters (1967)",
+      "Heinz Edelmann - Yellow Submarine art (1968)"
+    ],
+    "prompt": "psychedelic concert poster, vibrating complementary colours, melting letterforms, kaleidoscopic symmetry, Victorian border, organic hand-drawn line",
+    "img_q": "Psychedelic 1960s concert poster",
+    "wiki": "Psychedelic art",
+    "related": [
+      "art_nouveau",
+      "maximalism"
+    ],
+    "tags": [
+      "counterculture",
+      "1960s",
+      "poster"
+    ]
+  },
+  {
+    "id": "a8_polish_poster_school",
+    "en": "Polish Poster School",
+    "zh": "波兰海报学派",
+    "aliases": [
+      "Polska szkoła plakatu",
+      "Polish School of Posters"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Metaphorical poster art",
+    "era": "1950s-1980s",
+    "origin": "Poland",
+    "def_zh": "1950年代起在国营委托下形成的波兰海报现象，画家以隐喻、拼贴与手绘笔触替代明星肖像，在审查夹缝中保持作者性。",
+    "def_en": "Polish poster phenomenon from the 1950s in which painters replaced star portraiture with metaphor, collage and painterly gesture, preserving authorship under state commissioning and censorship.",
+    "cues": [
+      "painterly metaphor",
+      "torn paper collage",
+      "muted ash and rust palette",
+      "hand-lettered irregular type",
+      "surreal central image",
+      "visible brush and stain"
+    ],
+    "refs": [
+      "Jan Lenica - Wozzeck poster (1964)",
+      "Franciszek Starowieyski - The Saragossa Manuscript poster (1965)",
+      "Henryk Tomaszewski - circus posters (1950s-60s)"
+    ],
+    "prompt": "polish poster, painterly metaphor, torn collage, muted ash and rust palette, hand-lettered type, surreal central image, brush texture",
+    "img_q": "Polish School of Posters Wozzeck",
+    "wiki": "Polish School of Posters",
+    "related": [
+      "surrealism",
+      "cuban_poster"
+    ],
+    "tags": [
+      "poster",
+      "polish",
+      "metaphor"
+    ]
+  },
+  {
+    "id": "a8_cuban_poster",
+    "en": "Cuban Poster",
+    "zh": "古巴海报",
+    "aliases": [
+      "Cuban film poster",
+      "ICAIC poster"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Revolutionary screenprint",
+    "era": "1960s-1970s",
+    "origin": "Cuba",
+    "def_zh": "1960年代古巴革命后由ICAIC电影机构推动的海报运动，用粗网屏照相制版、高对比平涂与政治符号把电影宣传变成大众图形艺术。",
+    "def_en": "Post-1959 Cuban poster movement led by the ICAIC film institute, turning film publicity into popular graphic art through coarse photo-screen halftone, flat high-contrast colour and political iconography.",
+    "cues": [
+      "coarse halftone photo",
+      "flat high-contrast colour",
+      "bold silhouetted figures",
+      "red black and ochre",
+      "hand-cut lettering",
+      "mixed photo and drawn elements"
+    ],
+    "refs": [
+      "Eduardo Muñoz Bachs - ICAIC film posters (1960s)",
+      "Alfredo Rostgaard - Cuba poster series (1960s-70s)",
+      "René Azcuy - ICAIC film poster (1960s)"
+    ],
+    "prompt": "cuban film poster, coarse halftone photograph, flat high-contrast colour, bold silhouette, red black ochre, hand-cut lettering",
+    "img_q": "Cuban ICAIC film poster",
+    "wiki": "Cinema of Cuba",
+    "related": [
+      "soviet_propaganda",
+      "polish_poster_school"
+    ],
+    "tags": [
+      "poster",
+      "cuban",
+      "revolutionary"
+    ]
+  },
+  {
+    "id": "a8_punk",
+    "en": "Punk",
+    "zh": "朋克视觉",
+    "aliases": [
+      "Punk rock graphics",
+      "Punk aesthetic"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "DIY subcultural graphics",
+    "era": "1976-1979",
+    "origin": "United Kingdom / United States",
+    "def_zh": "1976年前后随朋克音乐出现的视觉反叛，以勒索信字体、复印颗粒、撕贴拼贴与安全别针挑战商业设计的整洁规范。",
+    "def_en": "Visual rebellion that arrived with punk rock around 1976, attacking commercial polish with ransom-note type, photocopy grain, torn collage and safety-pin hardware.",
+    "cues": [
+      "ransom-note cut lettering",
+      "photocopy grain",
+      "torn newsprint collage",
+      "black red and bile yellow",
+      "safety pins and tape",
+      "deliberate misregistration"
+    ],
+    "refs": [
+      "Jamie Reid - Never Mind the Bollocks sleeve (1977)",
+      "Jamie Reid - God Save the Queen sleeve (1977)",
+      "Raymond Pettibon - Black Flag flyers (1979-80)"
+    ],
+    "prompt": "punk graphic, ransom-note cut lettering, photocopy grain, torn newsprint collage, black red bile yellow, safety pins, misregistration",
+    "img_q": "Punk zine ransom note collage",
+    "wiki": "Punk visual art",
+    "related": [
+      "grunge",
+      "anti_design"
+    ],
+    "tags": [
+      "subculture",
+      "1970s",
+      "DIY"
+    ]
+  },
+  {
+    "id": "a8_grunge",
+    "en": "Grunge",
+    "zh": "垃圾摇滚设计",
+    "aliases": [
+      "Grunge typography",
+      "Dirty style"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Deconstructed 90s graphics",
+    "era": "1990s",
+    "origin": "United States",
+    "def_zh": "1990年代随另类摇滚与桌面排版兴起的平面风格，用磨损字体、层叠污迹与错版印刷制造手工失序感。",
+    "def_en": "1990s graphic style tied to alternative rock and desktop publishing, using distressed type, layered smudges and misregistered overprint to manufacture handmade disorder.",
+    "cues": [
+      "distressed eroded type",
+      "layered smudged texture",
+      "misregistered overprint",
+      "muddy brown and grey",
+      "torn paper edges",
+      "illegible overlap"
+    ],
+    "refs": [
+      "David Carson - Ray Gun magazine covers (1992-1995)",
+      "Emigre typefaces - Template Gothic (1990)",
+      "Nirvana - In Utero sleeve art (1993)"
+    ],
+    "prompt": "grunge graphic design, distressed eroded type, layered smudges, misregistered overprint, muddy brown grey, torn edges, illegible overlap",
+    "img_q": "Grunge typography Ray Gun cover",
+    "wiki": "Grunge",
+    "related": [
+      "punk",
+      "new_wave_graphic"
+    ],
+    "tags": [
+      "1990s",
+      "deconstruction",
+      "music"
+    ]
+  },
+  {
+    "id": "a8_memphis",
+    "en": "Memphis",
+    "zh": "孟菲斯设计",
+    "aliases": [
+      "Memphis Group",
+      "Memphis Milano"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Postmodern product aesthetic",
+    "era": "1981-1987",
+    "origin": "Italy",
+    "def_zh": "1981年米兰孟菲斯小组的产品与图形风格，以冲突的粉彩色、塑料层压板、不规则几何和装饰图案嘲弄功能主义。",
+    "def_en": "Milan's Memphis Group, 1981-87, mocked functionalism with clashing pastels, plastic laminate, irregular geometry and decorative pattern across furniture and graphics.",
+    "cues": [
+      "clashing pastel palette",
+      "squiggle and confetti pattern",
+      "asymmetric geometric shapes",
+      "plastic laminate surface",
+      "terrazzo speckle",
+      "playful primitive motifs"
+    ],
+    "refs": [
+      "Ettore Sottsass - Carlton bookcase (1981)",
+      "Memphis Group - first exhibition Milan (1981)",
+      "Ettore Sottsass - Tahiti lamp (1981)"
+    ],
+    "prompt": "memphis design, clashing pastels, squiggle confetti pattern, asymmetric geometry, plastic laminate, terrazzo speckle, playful motifs",
+    "img_q": "Memphis Group design pattern",
+    "wiki": "Memphis Group",
+    "related": [
+      "postmodern_graphic",
+      "maximalism"
+    ],
+    "tags": [
+      "1980s",
+      "italian",
+      "postmodern"
+    ]
+  },
+  {
+    "id": "a8_postmodern_graphic",
+    "en": "Postmodern Graphic Design",
+    "zh": "后现代平面设计",
+    "aliases": [
+      "Postmodernism (graphic design)",
+      "Pastiche graphics"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Pluralist appropriation",
+    "era": "1970s-1990s",
+    "origin": "Europe / United States",
+    "def_zh": "1970年代至90年代的平面潮流，以历史引文、戏仿、叠层与任意配色拒绝晚期现代主义的统一法则，强调受众解读的多元。",
+    "def_en": "Graphic current from the 1970s to 1990s that rejected late-modernist unity through historical quotation, parody, layering and arbitrary colour, stressing plural readings.",
+    "cues": [
+      "historical ornament quotation",
+      "layered image and type",
+      "ironic pastiche",
+      "arbitrary bright colour",
+      "cropped classical detail",
+      "mixed typefaces"
+    ],
+    "refs": [
+      "Neville Brody - The Face art direction (1981-86)",
+      "Paula Scher - The Public Theater posters (1994)",
+      "Studio Dumbar - PTT identity (1989)"
+    ],
+    "prompt": "postmodern graphic design, historical quotation, layered image and type, ironic pastiche, arbitrary bright colour, mixed typefaces",
+    "img_q": "Postmodern graphic design poster",
+    "wiki": "Postmodernism",
+    "related": [
+      "memphis",
+      "new_wave_graphic"
+    ],
+    "tags": [
+      "1980s",
+      "pluralism",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a8_new_wave_graphic",
+    "en": "New Wave Graphic Design",
+    "zh": "新浪潮平面设计",
+    "aliases": [
+      "Swiss Punk",
+      "New Wave typography"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Experimental typography",
+    "era": "1970s-1980s",
+    "origin": "Switzerland / United States",
+    "def_zh": "1970年代由魏因加特在巴塞尔发端的排版实验，打破瑞士网格，用拉伸字距、叠印、渐变网点与斜向层叠制造动态张力。",
+    "def_en": "Basel-born typographic experimentation of the 1970s that broke the Swiss grid with expanded spacing, overprint, graduated screens and diagonal layering to create dynamic tension.",
+    "cues": [
+      "expanded letterspacing",
+      "overlapping type layers",
+      "graduated halftone tint",
+      "diagonal composition",
+      "reverse-weight contrast",
+      "cropped and repeated glyphs"
+    ],
+    "refs": [
+      "Wolfgang Weingart - typographic experiments (1970s)",
+      "April Greiman - Does It Make Sense? (1986)",
+      "Dan Friedman - Radical Modernism (1994)"
+    ],
+    "prompt": "new wave typography, expanded letterspacing, overlapping type layers, graduated halftone tint, diagonal composition, cropped glyphs",
+    "img_q": "New Wave typography poster",
+    "wiki": "New Wave (design)",
+    "related": [
+      "international_typographic_style",
+      "grunge"
+    ],
+    "tags": [
+      "typography",
+      "1980s",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a8_y2k",
+    "en": "Y2K Aesthetic",
+    "zh": "千禧风",
+    "aliases": [
+      "Y2K design",
+      "Millennium aesthetic"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Dot-com futurism",
+    "era": "1997-2004",
+    "origin": "United States / Japan",
+    "def_zh": "1997至2004年前后的数字乐观主义视觉，以铬金属渐变、半透明泡泡、像素与镜头光晕想象科技未来。",
+    "def_en": "Dot-com-era visual optimism of roughly 1997-2004, imagining techno-futures through chrome gradients, translucent bubbles, pixels and lens flares.",
+    "cues": [
+      "chrome liquid gradient",
+      "translucent blue bubble",
+      "lens flare highlight",
+      "pixel and wireframe motif",
+      "silver and cyan palette",
+      "blobject rounded form"
+    ],
+    "refs": [
+      "Apple - iMac G3 Bondi Blue (1998)",
+      "Sega - Dreamcast packaging (1998)",
+      "The Matrix - website and promotional design (1999)"
+    ],
+    "prompt": "y2k design, chrome liquid gradient, translucent bubble, lens flare, pixel wireframe motif, silver cyan palette, blobject form",
+    "img_q": "Y2K chrome aesthetic design",
+    "wiki": "Y2K aesthetic",
+    "related": [
+      "frutiger_aero",
+      "vaporwave"
+    ],
+    "tags": [
+      "digital",
+      "2000s",
+      "futurism"
+    ]
+  },
+  {
+    "id": "a8_frutiger_aero",
+    "en": "Frutiger Aero",
+    "zh": "弗鲁迪格玻璃光",
+    "aliases": [
+      "Web 2.0 gloss",
+      "Aero glass"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Ecological tech gloss",
+    "era": "2004-2013",
+    "origin": "Europe / United States",
+    "def_zh": "2004至2013年间主导操作系统与广告的视觉风格，把玻璃高光、水泡、草绿与天蓝渐变、拟物光泽合成一种乐观的生态科技感。",
+    "def_en": "Visual style dominating operating systems and advertising from 2004 to 2013, blending glass highlights, bubbles, grass-green and sky-blue gradients and skeuomorphic gloss into optimistic eco-tech.",
+    "cues": [
+      "glossy aqua gradient",
+      "glass reflection highlight",
+      "floating bubbles",
+      "grass green and sky blue",
+      "skeuomorphic surface detail",
+      "soft drop shadow"
+    ],
+    "refs": [
+      "Microsoft - Windows Vista Aero interface (2006)",
+      "Nintendo - Wii menu interface (2006)",
+      "Apple - iOS 4 interface (2010)"
+    ],
+    "prompt": "frutiger aero, glossy aqua gradient, glass reflection, floating bubbles, grass green sky blue, skeuomorphic detail, soft shadow",
+    "img_q": "Frutiger Aero Windows Vista",
+    "wiki": "Frutiger Aero",
+    "related": [
+      "y2k",
+      "skeuomorphism"
+    ],
+    "tags": [
+      "digital",
+      "2000s",
+      "gloss"
+    ]
+  },
+  {
+    "id": "a8_flat_design",
+    "en": "Flat Design",
+    "zh": "扁平设计",
+    "aliases": [
+      "Flat UI",
+      "Flat style"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Post-skeuomorphic minimalism",
+    "era": "2010-2017",
+    "origin": "United States",
+    "def_zh": "2010年代取代拟物界面的视觉方案，去掉高光、阴影与纹理，只用纯色块、简洁图标与留白建立层级。",
+    "def_en": "2010s interface and graphic approach that removed highlights, shadows and texture, building hierarchy from solid colour blocks, simplified icons and white space.",
+    "cues": [
+      "solid unshaded colour",
+      "no gradient or bevel",
+      "simplified geometric icons",
+      "bright flat swatches",
+      "generous white space",
+      "long soft shadow"
+    ],
+    "refs": [
+      "Microsoft - Windows 8 Start screen (2012)",
+      "Apple - iOS 7 interface (2013)",
+      "Google - Material Design launch (2014)"
+    ],
+    "prompt": "flat design, solid unshaded colour, simplified geometric icons, bright swatches, white space, long shadow, no bevel",
+    "img_q": "Flat design interface",
+    "wiki": "Flat design",
+    "related": [
+      "material_design",
+      "swiss_type"
+    ],
+    "tags": [
+      "digital",
+      "2010s",
+      "minimal"
+    ]
+  },
+  {
+    "id": "a8_material_design",
+    "en": "Material Design",
+    "zh": "材质设计",
+    "aliases": [
+      "Material",
+      "Material Design 1"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Paper-and-ink UI system",
+    "era": "2014",
+    "origin": "United States",
+    "def_zh": "谷歌2014年发布的设计语言，把界面想象成纸张与墨水：卡片、海拔阴影、响应式涟漪与鲜艳主色构成可预测的层级。",
+    "def_en": "Google's 2014 design language imagining interfaces as paper and ink, with cards, elevation shadows, responsive ripples and bold primary colour producing predictable hierarchy.",
+    "cues": [
+      "card surfaces with shadow",
+      "floating action button",
+      "ripple touch feedback",
+      "bold primary colour bar",
+      "8dp spacing grid",
+      "layered elevation"
+    ],
+    "refs": [
+      "Google - Material Design guidelines (2014)",
+      "Google - Android 5.0 Lollipop (2014)",
+      "Google - Play Store redesign (2014)"
+    ],
+    "prompt": "material design interface, paper cards, elevation shadow, floating action button, ripple feedback, bold primary colour, spacing grid",
+    "img_q": "Material Design Android interface",
+    "wiki": "Material Design",
+    "related": [
+      "flat_design",
+      "design_system"
+    ],
+    "tags": [
+      "digital",
+      "google",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a8_neumorphism",
+    "en": "Neumorphism",
+    "zh": "新拟态",
+    "aliases": [
+      "Soft UI",
+      "Neumorphic design"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Soft extruded UI",
+    "era": "2019-2021",
+    "origin": "Global",
+    "def_zh": "2019年前后兴起的界面风格，用同色背景上的双向柔和阴影把控件压出或凸起，形成低对比的「软塑料」触感。",
+    "def_en": "Interface style around 2019 that uses paired soft shadows on a monochrome ground to extrude or press controls, producing a low-contrast soft-plastic tactility.",
+    "cues": [
+      "monochrome surface",
+      "dual soft shadow",
+      "extruded inset control",
+      "low contrast",
+      "rounded pill shapes",
+      "subtle grey gradient"
+    ],
+    "refs": [
+      "Alexander Plyuto - Neumorphism UI concept (2019)",
+      "Samsung - One UI soft-shadow toggles (2019)",
+      "Figma - neumorphic UI kits (2020)"
+    ],
+    "prompt": "neumorphism interface, monochrome surface, dual soft shadow, extruded inset controls, low contrast, rounded pills, subtle grey gradient",
+    "img_q": "Neumorphism soft UI design",
+    "wiki": "Neumorphism",
+    "related": [
+      "skeuomorphism",
+      "glassmorphism"
+    ],
+    "tags": [
+      "digital",
+      "2020s",
+      "soft"
+    ]
+  },
+  {
+    "id": "a8_glassmorphism",
+    "en": "Glassmorphism",
+    "zh": "玻璃拟态",
+    "aliases": [
+      "Frosted glass UI",
+      "Glass UI"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Translucent layered UI",
+    "era": "2020-2021",
+    "origin": "Global",
+    "def_zh": "2020年前后流行的界面与图形风格，以高斯模糊的半透明面板、细白描边与彩色背景透光营造悬浮玻璃层。",
+    "def_en": "Interface and graphic trend around 2020 using Gaussian-blurred translucent panels, thin white borders and coloured light bleeding through to create floating glass layers.",
+    "cues": [
+      "frosted blur panel",
+      "thin white border",
+      "vivid gradient behind glass",
+      "floating layered cards",
+      "soft specular sheen",
+      "depth through transparency"
+    ],
+    "refs": [
+      "Apple - macOS Big Sur interface (2020)",
+      "Microsoft - Windows Vista Aero Glass (2006)",
+      "Apple - iOS 26 Liquid Glass (2025)"
+    ],
+    "prompt": "glassmorphism interface, frosted blur panel, thin white border, vivid gradient behind glass, floating cards, specular sheen",
+    "img_q": "Glassmorphism frosted glass UI",
+    "wiki": "Glassmorphism",
+    "related": [
+      "frutiger_aero",
+      "neumorphism"
+    ],
+    "tags": [
+      "digital",
+      "2020s",
+      "translucent"
+    ]
+  },
+  {
+    "id": "a8_brutalist_web",
+    "en": "Brutalist Web Design",
+    "zh": "粗野主义网页",
+    "aliases": [
+      "Web brutalism",
+      "Neo-brutalist web"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Raw HTML aesthetic",
+    "era": "2014-present",
+    "origin": "Global",
+    "def_zh": "2010年代中期出现的网页反设计倾向，故意保留默认字体、未样式化链接、刺眼原色与暴露结构，以粗糙对抗企业化模板。",
+    "def_en": "Mid-2010s web anti-design tendency that deliberately keeps default type, unstyled links, harsh primaries and exposed structure to resist corporate templates.",
+    "cues": [
+      "default browser serif",
+      "unstyled blue links",
+      "harsh black on white",
+      "exposed HTML hierarchy",
+      "oversized headline",
+      "deliberate broken layout"
+    ],
+    "refs": [
+      "Craigslist - homepage (1995-present)",
+      "Berkshire Hathaway - corporate website (1990s-present)",
+      "Brutalist Websites - gallery archive (2014-present)"
+    ],
+    "prompt": "brutalist web design, default browser serif, unstyled blue links, harsh black white, exposed HTML hierarchy, oversized headline, broken layout",
+    "img_q": "Brutalist web design screenshot",
+    "wiki": "Brutalist web design",
+    "related": [
+      "anti_design",
+      "neobrutalism"
+    ],
+    "tags": [
+      "web",
+      "2010s",
+      "raw"
+    ]
+  },
+  {
+    "id": "a8_anti_design",
+    "en": "Anti-Design",
+    "zh": "反设计",
+    "aliases": [
+      "Radical design",
+      "Controdesigno"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Deliberate bad taste",
+    "era": "1966-1980s",
+    "origin": "Italy",
+    "def_zh": "1960年代意大利激进设计及2010年代图形复兴，故意使用冲突色彩、拙劣排版与低质图像，攻击功能主义与好品味规范。",
+    "def_en": "Italian Radical design of the 1960s and its 2010s graphic revival, deliberately using clashing colour, awkward typography and low-grade imagery to attack functionalism and good taste.",
+    "cues": [
+      "clashing acid colour",
+      "awkward cramped spacing",
+      "low-resolution image",
+      "mismatched typefaces",
+      "wobbly hand-drawn shape",
+      "aggressive decoration"
+    ],
+    "refs": [
+      "Alessandro Mendini - Proust armchair (1978)",
+      "Studio Alchimia - Bauhaus II collection (1980)",
+      "M/M (Paris) - poster commissions (2010s)"
+    ],
+    "prompt": "anti-design graphic, clashing acid colour, awkward spacing, low-resolution image, mismatched typefaces, wobbly shapes, aggressive decoration",
+    "img_q": "Anti-design postmodern graphic",
+    "wiki": "Anti-design",
+    "related": [
+      "memphis",
+      "brutalist_web"
+    ],
+    "tags": [
+      "postmodern",
+      "provocation",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a8_maximalism",
+    "en": "Maximalism",
+    "zh": "极繁主义",
+    "aliases": [
+      "Maximalist design",
+      "Horror vacui"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Decorative abundance",
+    "era": "2010s-present",
+    "origin": "Global",
+    "def_zh": "2010年代复兴的视觉策略，以满版图案、饱和宝石色、层叠装饰与混合纹样拒绝留白，用丰盛本身作为表达。",
+    "def_en": "2010s-revived visual strategy that refuses white space in favour of full-bleed pattern, saturated jewel tones, layered ornament and mixed motifs, making abundance itself the statement.",
+    "cues": [
+      "full-bleed dense pattern",
+      "saturated jewel tones",
+      "mixed ornamental motifs",
+      "layered texture",
+      "no empty space",
+      "gold and emerald accents"
+    ],
+    "refs": [
+      "Alessandro Michele - Gucci campaign art direction (2015-2019)",
+      "Dolce & Gabbana - Maiolica print collection (2016)",
+      "Versace - Home collection patterns (2010s)"
+    ],
+    "prompt": "maximalist design, full-bleed dense pattern, saturated jewel tones, mixed ornamental motifs, layered texture, gold emerald accents",
+    "img_q": "Maximalist pattern interior design",
+    "wiki": "Maximalism",
+    "related": [
+      "memphis",
+      "corporate_memphis"
+    ],
+    "tags": [
+      "decorative",
+      "2020s",
+      "abundance"
+    ]
+  },
+  {
+    "id": "a8_minimalism",
+    "en": "Minimalism",
+    "zh": "极简主义",
+    "aliases": [
+      "Minimal design",
+      "Less is more"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Reductive design",
+    "era": "1960s-present",
+    "origin": "United States / Europe",
+    "def_zh": "1960年代起的艺术与设计立场，通过删减元素、限定色彩与严格网格，让结构、比例与材质本身成为内容。",
+    "def_en": "Art and design position from the 1960s that removes elements and limits colour to a strict grid so structure, proportion and material become the content.",
+    "cues": [
+      "large white space",
+      "single focal object",
+      "restricted neutral palette",
+      "thin sans-serif type",
+      "strict alignment",
+      "subtle material texture"
+    ],
+    "refs": [
+      "Massimo Vignelli - New York City Subway map (1972)",
+      "Dieter Rams - Braun SK 4 radio (1956)",
+      "Muji - brand identity and packaging (1980-present)"
+    ],
+    "prompt": "minimalist graphic design, large white space, single focal object, neutral palette, thin sans-serif, strict alignment, subtle texture",
+    "img_q": "Minimalist design composition",
+    "wiki": "Minimalism",
+    "related": [
+      "international_typographic_style",
+      "swiss_type"
+    ],
+    "tags": [
+      "reduction",
+      "modernist",
+      "white"
+    ]
+  },
+  {
+    "id": "a8_corporate_memphis",
+    "en": "Corporate Memphis",
+    "zh": "企业孟菲斯",
+    "aliases": [
+      "Alegria style",
+      "Big Tech illustration"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Flat corporate illustration",
+    "era": "2017-present",
+    "origin": "United States",
+    "def_zh": "2017年前后科技公司广泛采用的插画体系，用无五官的扁平人物、夸张四肢、紫蓝珊瑚色与抽象色块包装友好与多元。",
+    "def_en": "Illustration system adopted widely by tech firms around 2017, packaging friendliness and diversity through faceless flat figures, oversized limbs, violet-blue-coral palettes and abstract blobs.",
+    "cues": [
+      "faceless flat figures",
+      "oversized rubber limbs",
+      "violet blue coral palette",
+      "abstract blob shapes",
+      "thick uniform outline",
+      "rounded geometric bodies"
+    ],
+    "refs": [
+      "Facebook - Alegria illustration system (2017)",
+      "Slack - marketing illustrations (2018)",
+      "Instagram - brand illustration style (2018)"
+    ],
+    "prompt": "corporate memphis illustration, faceless flat figures, oversized limbs, violet blue coral palette, abstract blobs, rounded geometry",
+    "img_q": "Corporate Memphis flat illustration",
+    "wiki": "Corporate Memphis",
+    "related": [
+      "flat_design",
+      "memphis"
+    ],
+    "tags": [
+      "corporate",
+      "2010s",
+      "illustration"
+    ]
+  },
+  {
+    "id": "a8_dada_photomontage",
+    "en": "Dada Photomontage",
+    "zh": "达达照片蒙太奇",
+    "aliases": [
+      "Dadamontage",
+      "Photomontage (Dada)"
+    ],
+    "domain": "design",
+    "kind": "movement",
+    "category": "Western art movements",
+    "sub": "Anti-art collage",
+    "era": "1916-1920s",
+    "origin": "Switzerland / Germany",
+    "def_zh": "1916年前后苏黎世与柏林达达的拼贴方法，把报刊照片、广告字与碎片并置、旋转、错位，以荒诞破坏艺术与宣传的连贯叙事。",
+    "def_en": "Zurich and Berlin Dada collage from around 1916 that juxtaposes, rotates and misaligns press photos, ad lettering and scraps to wreck coherent artistic and propagandistic narrative.",
+    "cues": [
+      "cut newspaper photograph",
+      "rotated mismatched lettering",
+      "fragmented body parts",
+      "black and off-white newsprint",
+      "absurd scale shifts",
+      "visible scissor edges"
+    ],
+    "refs": [
+      "Hannah Höch - Cut with the Kitchen Knife (1919)",
+      "John Heartfield - AIZ covers (1930s)",
+      "Raoul Hausmann - The Art Critic (1919)"
+    ],
+    "prompt": "dada photomontage, cut newspaper photographs, rotated mismatched lettering, fragmented bodies, newsprint black white, absurd scale, scissor edges",
+    "img_q": "Dada photomontage Hannah Hoch",
+    "wiki": "Dada",
+    "related": [
+      "constructivism",
+      "punk"
+    ],
+    "tags": [
+      "collage",
+      "1920s",
+      "anti-art"
+    ]
+  },
+  {
+    "id": "a8_blackletter",
+    "en": "Blackletter",
+    "zh": "黑体字（哥特体）",
+    "aliases": [
+      "Gothic script",
+      "Fraktur",
+      "Textura"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Medieval manuscript lettering",
+    "era": "c.1150-1500",
+    "origin": "Germany / Western Europe",
+    "def_zh": "12世纪起用于抄本与早期印刷的哥特书写体，笔画密集竖立、转折破碎，分Textura、Rotunda与Fraktur等变体。",
+    "def_en": "Gothic book script and type from the 12th century onward, dense and vertical with broken curves, in variants such as Textura, Rotunda and Fraktur.",
+    "cues": [
+      "dense vertical strokes",
+      "diamond-shaped feet",
+      "broken angular curves",
+      "tight leading",
+      "heavy black texture",
+      "ornamental capitals"
+    ],
+    "refs": [
+      "Johannes Gutenberg - 42-line Bible (1455)",
+      "Peter Schöffer - Mainz Psalter (1457)",
+      "Albrecht Dürer - Apocalypse title page (1498)"
+    ],
+    "prompt": "blackletter typography, dense vertical strokes, diamond feet, broken curves, tight leading, heavy black texture, ornamental capitals",
+    "img_q": "Blackletter Gothic manuscript type",
+    "wiki": "Blackletter",
+    "related": [
+      "wood_type",
+      "victorian_display"
+    ],
+    "tags": [
+      "medieval",
+      "german",
+      "calligraphy"
+    ]
+  },
+  {
+    "id": "a8_humanist_sans",
+    "en": "Humanist Sans",
+    "zh": "人文主义无衬线",
+    "aliases": [
+      "Humanist sans-serif"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Calligraphic sans-serif",
+    "era": "1916-present",
+    "origin": "United Kingdom / Germany",
+    "def_zh": "20世纪初以书写笔势为基础的无衬线体，开口较大、笔画粗细略有变化，兼顾易读与人文温度。",
+    "def_en": "Sans-serif class of the early 20th century built on written stroke rhythm, with open apertures and slight stroke modulation for legibility and warmth.",
+    "cues": [
+      "calligraphic stroke modulation",
+      "open apertures",
+      "double-storey a",
+      "varied x-height",
+      "tapered terminals",
+      "friendly even rhythm"
+    ],
+    "refs": [
+      "Edward Johnston - London Underground typeface (1916)",
+      "Eric Gill - Gill Sans (1928)",
+      "Adrian Frutiger - Frutiger (1976)"
+    ],
+    "prompt": "humanist sans-serif, calligraphic stroke modulation, open apertures, double-storey a, tapered terminals, friendly rhythm, varied x-height",
+    "img_q": "Humanist sans typeface specimen",
+    "wiki": "Sans-serif",
+    "related": [
+      "geometric_sans",
+      "neo_grotesque"
+    ],
+    "tags": [
+      "typography",
+      "legibility",
+      "modern"
+    ]
+  },
+  {
+    "id": "a8_grotesque",
+    "en": "Grotesque",
+    "zh": "怪诞无衬线",
+    "aliases": [
+      "Early grotesque",
+      "Grotesk"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "19th-century sans-serif",
+    "era": "c.1815-1900",
+    "origin": "United Kingdom / Germany",
+    "def_zh": "19世纪英国广告字体中出现的早期无衬线体，笔画近乎等宽、曲线方硬、字腔封闭，最初因怪异而得名。",
+    "def_en": "Early sans-serif class appearing in 19th-century British advertising, with near-uniform strokes, squared curves and closed apertures, originally named for its oddity.",
+    "cues": [
+      "uniform stroke width",
+      "squared-off curves",
+      "closed apertures",
+      "spur on G",
+      "tight sidebearings",
+      "slightly condensed width"
+    ],
+    "refs": [
+      "William Thorowgood - Seven Line Grotesque (1830)",
+      "Berthold - Akzidenz-Grotesk (1898)",
+      "Monotype - Grotesque No. 9 (1900s)"
+    ],
+    "prompt": "grotesque typeface, uniform stroke width, squared curves, closed apertures, tight spacing, condensed width, squared-off curves",
+    "img_q": "Grotesque type specimen",
+    "wiki": "Sans-serif",
+    "related": [
+      "neo_grotesque",
+      "victorian_display"
+    ],
+    "tags": [
+      "typography",
+      "19th-century",
+      "sans"
+    ]
+  },
+  {
+    "id": "a8_neo_grotesque",
+    "en": "Neo-Grotesque",
+    "zh": "新怪诞体",
+    "aliases": [
+      "Neogrotesque",
+      "Helvetica class"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Neutral Swiss sans-serif",
+    "era": "1950s-present",
+    "origin": "Switzerland",
+    "def_zh": "1950年代瑞士发展的无衬线体类别，在怪诞体基础上统一字宽、水平切端与封闭字腔，追求中性与高密度排版。",
+    "def_en": "Sans-serif class developed in 1950s Switzerland, regularising the grotesque with horizontal terminals, closed apertures and uniform widths for neutral, dense setting.",
+    "cues": [
+      "horizontal terminals",
+      "closed apertures",
+      "uniform character width",
+      "neutral even colour",
+      "tight letterspacing",
+      "round dots and square i"
+    ],
+    "refs": [
+      "Max Miedinger - Helvetica (1957)",
+      "Adrian Frutiger - Univers (1957)",
+      "Robin Nicholas - Arial (1982)"
+    ],
+    "prompt": "neo-grotesque typeface, horizontal terminals, closed apertures, uniform widths, neutral colour, tight spacing, uniform character width",
+    "img_q": "Helvetica neo-grotesque specimen",
+    "wiki": "Sans-serif",
+    "related": [
+      "grotesque",
+      "swiss_type"
+    ],
+    "tags": [
+      "typography",
+      "swiss",
+      "neutral"
+    ]
+  },
+  {
+    "id": "a8_geometric_sans",
+    "en": "Geometric Sans",
+    "zh": "几何无衬线",
+    "aliases": [
+      "Geometric sans-serif",
+      "Futura style"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Constructed sans-serif",
+    "era": "1920s-present",
+    "origin": "Germany",
+    "def_zh": "1920年代包豪斯语境下形成的无衬线体，以圆、三角与直线为骨架，单层a、尖顶A、长升部体现几何构成。",
+    "def_en": "Sans-serif class formed in the 1920s Bauhaus context from circles, triangles and straight lines, with single-storey a, pointed apexes and long ascenders.",
+    "cues": [
+      "perfect circle bowls",
+      "single-storey a",
+      "pointed apex A",
+      "long ascenders",
+      "even geometric spacing",
+      "thin monoline stroke"
+    ],
+    "refs": [
+      "Paul Renner - Futura (1927)",
+      "Rudolf Koch - Kabel (1927)",
+      "Jakob Erbar - Erbar-Grotesk (1926)"
+    ],
+    "prompt": "geometric sans-serif, perfect circles, single-storey a, pointed apex, long ascenders, monoline strokes, perfect circle bowls",
+    "img_q": "Geometric sans Futura specimen",
+    "wiki": "Sans-serif",
+    "related": [
+      "bauhaus",
+      "humanist_sans"
+    ],
+    "tags": [
+      "typography",
+      "bauhaus",
+      "geometry"
+    ]
+  },
+  {
+    "id": "a8_slab_serif",
+    "en": "Slab Serif",
+    "zh": "粗衬线体",
+    "aliases": [
+      "Egyptian",
+      "Antique",
+      "Clarendon"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Industrial display serif",
+    "era": "c.1815-present",
+    "origin": "United Kingdom",
+    "def_zh": "19世纪初为广告与海报发明的粗重衬线体，衬线呈矩形厚板、对比极低，兼具强烈远距识别与机械感。",
+    "def_en": "Heavy serif class invented for 19th-century advertising, with thick rectangular slab serifs and very low contrast for distance legibility and mechanical force.",
+    "cues": [
+      "thick rectangular serifs",
+      "low stroke contrast",
+      "sturdy vertical stress",
+      "wide heavy capitals",
+      "unbracketed feet",
+      "billboard scale"
+    ],
+    "refs": [
+      "Vincent Figgins - Antique (1815)",
+      "Robert Besley - Clarendon (1845)",
+      "Monotype - Rockwell (1934)"
+    ],
+    "prompt": "slab serif typeface, thick rectangular serifs, low contrast, heavy capitals, billboard scale, mechanical finish, low stroke contrast",
+    "img_q": "Slab serif Clarendon specimen",
+    "wiki": "Slab serif",
+    "related": [
+      "victorian_display",
+      "wood_type"
+    ],
+    "tags": [
+      "typography",
+      "industrial",
+      "display"
+    ]
+  },
+  {
+    "id": "a8_didone",
+    "en": "Didone",
+    "zh": "迪多体",
+    "aliases": [
+      "Modern serif",
+      "Didot-Bodoni"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "High-contrast modern serif",
+    "era": "c.1784-1810",
+    "origin": "France / Italy",
+    "def_zh": "18世纪末法国与意大利发展出的现代衬线体，以发丝衬线、极端粗细对比和垂直轴线表现启蒙时代的精致印刷。",
+    "def_en": "Late-18th-century French and Italian modern serif with hairline serifs, extreme thick-thin contrast and vertical stress, embodying Enlightenment fine printing.",
+    "cues": [
+      "hairline serifs",
+      "extreme thick-thin contrast",
+      "vertical stress",
+      "ball terminals",
+      "narrow unbracketed serifs",
+      "high-contrast capitals"
+    ],
+    "refs": [
+      "François-Ambroise Didot - Didot (1784)",
+      "Giambattista Bodoni - Bodoni (1798)",
+      "Justus Erich Walbaum - Walbaum (1800)"
+    ],
+    "prompt": "didone typeface, hairline serifs, extreme thick-thin contrast, vertical stress, ball terminals, high-contrast capitals, narrow unbracketed serifs",
+    "img_q": "Didone Bodoni type specimen",
+    "wiki": "Didone",
+    "related": [
+      "transitional_serif",
+      "editorial_grid"
+    ],
+    "tags": [
+      "typography",
+      "fashion",
+      "classical"
+    ]
+  },
+  {
+    "id": "a8_transitional_serif",
+    "en": "Transitional Serif",
+    "zh": "过渡体",
+    "aliases": [
+      "Transitional",
+      "Baskerville class"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Enlightenment serif",
+    "era": "c.1750-1800",
+    "origin": "United Kingdom",
+    "def_zh": "18世纪中叶英国从旧式体向现代体过渡的衬线类别，笔画对比加强但仍带托架衬线，轴线趋于垂直。",
+    "def_en": "Mid-18th-century British serif class bridging old-style and modern, with increased contrast, bracketed serifs and stress moving toward vertical.",
+    "cues": [
+      "moderate stroke contrast",
+      "bracketed serifs",
+      "near-vertical stress",
+      "refined ball terminal",
+      "even page colour",
+      "crisp small caps"
+    ],
+    "refs": [
+      "John Baskerville - Baskerville (1757)",
+      "Pierre-Simon Fournier - Fournier (1742)",
+      "Monotype - Times New Roman (1931)"
+    ],
+    "prompt": "transitional serif typeface, moderate contrast, bracketed serifs, near-vertical stress, refined terminals, even page colour, moderate stroke contrast",
+    "img_q": "Baskerville transitional serif specimen",
+    "wiki": "Serif",
+    "related": [
+      "old_style_serif",
+      "didone"
+    ],
+    "tags": [
+      "typography",
+      "18th-century",
+      "book"
+    ]
+  },
+  {
+    "id": "a8_old_style_serif",
+    "en": "Old-Style Serif",
+    "zh": "旧式衬线",
+    "aliases": [
+      "Humanist serif",
+      "Old face",
+      "Garamond class"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Renaissance book serif",
+    "era": "c.1470-1700",
+    "origin": "Italy / France",
+    "def_zh": "文艺复兴至巴洛克时期的书籍衬线体，源自手写笔势，轴线倾斜、衬线带托架、字面较小，阅读时呈现温暖灰度。",
+    "def_en": "Renaissance-to-baroque book serif derived from handwriting, with oblique stress, bracketed serifs and a small x-height that yields warm grey page texture.",
+    "cues": [
+      "oblique stress",
+      "bracketed organic serifs",
+      "small x-height",
+      "calligraphic bowl",
+      "uneven serif angles",
+      "warm bookish texture"
+    ],
+    "refs": [
+      "Nicolas Jenson - Eusebius (1470)",
+      "Claude Garamond - Garamond (1530s)",
+      "William Caslon - Caslon (1722)"
+    ],
+    "prompt": "old-style serif typeface, oblique stress, bracketed serifs, small x-height, calligraphic bowls, warm book texture, bracketed organic serifs",
+    "img_q": "Garamond old-style serif specimen",
+    "wiki": "Serif",
+    "related": [
+      "transitional_serif",
+      "blackletter"
+    ],
+    "tags": [
+      "typography",
+      "renaissance",
+      "book"
+    ]
+  },
+  {
+    "id": "a8_script_type",
+    "en": "Script Type",
+    "zh": "手写体（花体）",
+    "aliases": [
+      "Formal script",
+      "Roundhand",
+      "Calligraphic type"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Formal connected script",
+    "era": "17th-20th century",
+    "origin": "Europe",
+    "def_zh": "17世纪以来模仿铜版书写与圆体手迹的字体类别，字母连笔、倾斜一致，带圈饰与大写花笔，用于请柬与证书。",
+    "def_en": "Type class from the 17th century onward imitating engraved roundhand, with connected slanted letters, loops and swash capitals for invitations and certificates.",
+    "cues": [
+      "connected cursive strokes",
+      "consistent slant",
+      "looped ascenders",
+      "swash capitals",
+      "fine hairline joins",
+      "ornamental flourish"
+    ],
+    "refs": [
+      "George Bickham - The Universal Penman (1741)",
+      "Snell Roundhand typeface (1966)",
+      "Edwardian Script typeface (1994)"
+    ],
+    "prompt": "formal script typeface, connected cursive strokes, consistent slant, looped ascenders, swash capitals, ornamental flourish, fine hairline joins",
+    "img_q": "Formal script calligraphy specimen",
+    "wiki": "Script typeface",
+    "related": [
+      "copperplate",
+      "spencerian"
+    ],
+    "tags": [
+      "typography",
+      "calligraphy",
+      "formal"
+    ]
+  },
+  {
+    "id": "a8_brush_script",
+    "en": "Brush Script",
+    "zh": "毛笔手写体",
+    "aliases": [
+      "Brush lettering",
+      "Sign painter script"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Sign-painter script",
+    "era": "20th century",
+    "origin": "United States",
+    "def_zh": "20世纪美国招牌画工用扁毛笔写成的连笔字体，笔画有干湿飞白与弹性粗细，基线起伏，带即兴商业气息。",
+    "def_en": "20th-century American sign-painter lettering made with a flat brush, showing dry-brush streaks, elastic stroke weight and a bouncing baseline with commercial spontaneity.",
+    "cues": [
+      "bouncy baseline",
+      "dry-brush streak",
+      "elastic stroke weight",
+      "connected informal letters",
+      "casual slant",
+      "visible brush texture"
+    ],
+    "refs": [
+      "Robert E. Smith - Brush Script (1942)",
+      "House Industries - Sign Painter collection (2009)"
+    ],
+    "prompt": "brush script lettering, bouncy baseline, dry-brush streaks, elastic stroke weight, casual slant, visible brush texture",
+    "img_q": "Brush script sign painting",
+    "wiki": "Brush Script",
+    "related": [
+      "script_type",
+      "letraset"
+    ],
+    "tags": [
+      "typography",
+      "signage",
+      "american"
+    ]
+  },
+  {
+    "id": "a8_copperplate",
+    "en": "Copperplate Script",
+    "zh": "铜版体",
+    "aliases": [
+      "English Roundhand",
+      "Copperplate hand"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Engraved formal script",
+    "era": "c.1700-1900",
+    "origin": "England",
+    "def_zh": "18世纪英国书写大师与铜版雕刻结合的正式手写体，笔画粗细由压力控制，倾斜统一、圈饰精细，常见于证券与名片。",
+    "def_en": "18th-century English formal hand shaped by writing masters and copperplate engraving, with pressure-controlled thicks, uniform slant and precise loops on securities and calling cards.",
+    "cues": [
+      "extreme thin-thick contrast",
+      "uniform 55-degree slant",
+      "delicate hairline",
+      "rounded oval bowls",
+      "flourished capitals",
+      "engraved crisp edge"
+    ],
+    "refs": [
+      "George Bickham - The Universal Penman (1741)",
+      "John Ayres - A Tutor to Penmanship (1698)"
+    ],
+    "prompt": "copperplate script, extreme thin-thick contrast, uniform slant, delicate hairlines, oval bowls, flourished capitals, engraved edge",
+    "img_q": "Copperplate calligraphy specimen",
+    "wiki": "Copperplate script",
+    "related": [
+      "script_type",
+      "spencerian"
+    ],
+    "tags": [
+      "calligraphy",
+      "engraving",
+      "formal"
+    ]
+  },
+  {
+    "id": "a8_spencerian",
+    "en": "Spencerian Script",
+    "zh": "斯宾塞体",
+    "aliases": [
+      "Spencerian penmanship"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "American business script",
+    "era": "c.1848-1920s",
+    "origin": "United States",
+    "def_zh": "1840年代美国普拉特·斯宾塞设计的商业书写体系，以细线为主、重压阴影、快速连笔和优雅椭圆塑造19世纪美国商业信札。",
+    "def_en": "American business hand devised by Platt Rogers Spencer in the 1840s, using hairline shades, pressure swells, rapid joins and elegant ovals for 19th-century correspondence.",
+    "cues": [
+      "hairline with shaded swell",
+      "rapid looping joins",
+      "oval letter bodies",
+      "rightward slant",
+      "ornamental capital flourish",
+      "light airy texture"
+    ],
+    "refs": [
+      "Platt Rogers Spencer - Spencerian Key to Practical Penmanship (1866)",
+      "Spencerian penmanship copybooks (1870s)",
+      "Coca-Cola - Spencerian logotype (1886)"
+    ],
+    "prompt": "spencerian script, hairline shaded strokes, rapid looping joins, oval bodies, rightward slant, ornamental capitals, hairline with shaded swell",
+    "img_q": "Spencerian penmanship specimen",
+    "wiki": "Spencerian script",
+    "related": [
+      "copperplate",
+      "script_type"
+    ],
+    "tags": [
+      "calligraphy",
+      "american",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a8_monospace",
+    "en": "Monospace",
+    "zh": "等宽体",
+    "aliases": [
+      "Fixed-width",
+      "Typewriter type"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Typography",
+    "sub": "Fixed-advance type",
+    "era": "1870s-present",
+    "origin": "United States / Europe",
+    "def_zh": "19世纪打字机与电报时代形成的等宽字体类别，每个字符占据相同宽度，机械节奏强，后成为代码与技术文档的默认语气。",
+    "def_en": "Fixed-advance type class born with typewriters and telegraphy, giving every character equal width, a mechanical rhythm and later the default voice of code and technical documents.",
+    "cues": [
+      "equal character width",
+      "typewriter slab serifs",
+      "mechanical even rhythm",
+      "wide word spacing",
+      "visible ink impression",
+      "monoline strokes"
+    ],
+    "refs": [
+      "Howard Kettler - Courier (1955)",
+      "IBM - Selectric Courier (1961)",
+      "American Type Founders - OCR-A (1968)"
+    ],
+    "prompt": "monospace typewriter font, equal character width, slab serifs, mechanical rhythm, ink impression, monoline strokes, mechanical even rhythm",
+    "img_q": "Typewriter monospace specimen",
+    "wiki": "Monospaced font",
+    "related": [
+      "pixel_type",
+      "display_type"
+    ],
+    "tags": [
+      "typography",
+      "code",
+      "mechanical"
+    ]
+  }
+]

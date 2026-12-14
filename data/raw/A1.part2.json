@@ -1,0 +1,2011 @@
+[
+ {
+  "id": "a1_baroque",
+  "en": "Baroque",
+  "zh": "巴洛克",
+  "aliases": [
+   "Barock",
+   "Barocco"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "European theatrical art",
+  "era": "c.1600-1750",
+  "origin": "Rome, then Catholic Europe",
+  "def_zh": "17世纪起源于罗马的欧洲艺术体系，以戏剧性光影、对角线动势和感官沉浸服务宗教与王权，把观众拉入画面空间。",
+  "def_en": "European art system originating in Rome around 1600, using theatrical light, diagonal movement and sensory immersion to serve church and crown, drawing the viewer into the picture space.",
+  "cues": [
+   "diagonal dynamic composition",
+   "dramatic chiaroscuro",
+   "rich saturated colour",
+   "swelling drapery and cloud",
+   "open composition spilling past frame",
+   "gilded ecstatic religious drama"
+  ],
+  "refs": [
+   "Gian Lorenzo Bernini, Ecstasy of Saint Teresa (1652)",
+   "Peter Paul Rubens, Elevation of the Cross (1610)",
+   "Diego Velázquez, Las Meninas (1656)"
+  ],
+  "prompt": "baroque painting, dramatic chiaroscuro, diagonal dynamic composition, swelling drapery, rich saturated colour, ecstatic religious drama, theatrical light",
+  "img_q": "Bernini Ecstasy of Saint Teresa",
+  "wiki": "Baroque",
+  "related": [],
+  "tags": [
+   "baroque",
+   "theatrical",
+   "european"
+  ]
+ },
+ {
+  "id": "a1_caravaggisti",
+  "en": "Caravaggisti",
+  "zh": "卡拉瓦乔派",
+  "aliases": [
+   "Caravaggism",
+   "Tenebrosi"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Chiaroscuro followers",
+  "era": "c.1600-1650",
+  "origin": "Rome, Naples, Utrecht, Antwerp",
+  "def_zh": "追随卡拉瓦乔的欧洲画家群体，把圣徒画成街头平民，用单一强光源和深黑背景制造粗粝的宗教真实感。",
+  "def_en": "European painters following Caravaggio, depicting saints as street people and using a single harsh light source against deep black to produce gritty religious realism.",
+  "cues": [
+   "single raking light source",
+   "deep black background",
+   "dirty feet and torn clothing",
+   "shallow crowded picture space",
+   "warm flesh against cold shadow",
+   "no idealisation of faces"
+  ],
+  "refs": [
+   "Caravaggio, The Calling of Saint Matthew (1600)",
+   "Artemisia Gentileschi, Judith Slaying Holofernes (1620)",
+   "Gerrit van Honthorst, The Matchmaker (1625)"
+  ],
+  "prompt": "caravaggisti painting, single raking light, deep black shadow, unidealised street models, crowded shallow space, warm flesh, gritty religious realism",
+  "img_q": "Caravaggio Calling of Saint Matthew",
+  "wiki": "Caravaggisti",
+  "related": [],
+  "tags": [
+   "baroque",
+   "chiaroscuro",
+   "realism"
+  ]
+ },
+ {
+  "id": "a1_tenebrism",
+  "en": "Tenebrism",
+  "zh": "暗色调主义",
+  "aliases": [
+   "Tenebroso",
+   "Dark manner"
+  ],
+  "domain": "image",
+  "kind": "technique",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Extreme chiaroscuro",
+  "era": "c.1600-1700",
+  "origin": "Italy",
+  "def_zh": "把大片画面压成近乎纯黑、只让一束光切割出人物的油画技法，源自卡拉瓦乔，用于制造舞台般的宗教震撼。",
+  "def_en": "Oil technique that plunges most of the canvas into near-black and cuts figures out with a single shaft of light, derived from Caravaggio and used for stage-like religious shock.",
+  "cues": [
+   "near-black shadow mass",
+   "hard-edged spotlight",
+   "minimal mid-tones",
+   "figures emerging from darkness",
+   "warm ochre flesh highlight",
+   "theatrical obscurity"
+  ],
+  "refs": [
+   "Caravaggio, The Entombment of Christ (1603)",
+   "Jusepe de Ribera, The Martyrdom of Saint Philip (1639)",
+   "Matthias Stom, Supper at Emmaus (c.1635)"
+  ],
+  "prompt": "tenebrism, near black shadow mass, hard spotlight edge, minimal mid tones, figure emerging from darkness, warm ochre highlight, extreme chiaroscuro",
+  "img_q": "Caravaggio Entombment",
+  "wiki": "Tenebrism",
+  "related": [],
+  "tags": [
+   "baroque",
+   "light",
+   "technique"
+  ]
+ },
+ {
+  "id": "a1_dutch_golden_age_painting",
+  "en": "Dutch Golden Age Painting",
+  "zh": "荷兰黄金时代绘画",
+  "aliases": [
+   "Gouden Eeuw schilderkunst"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Dutch bourgeois realism",
+  "era": "c.1600-1680",
+  "origin": "Dutch Republic",
+  "def_zh": "17世纪荷兰共和国的绘画繁荣，以肖像、风俗、静物、风景与海景满足市民市场，追求冷静观察、局部质感和自然光。",
+  "def_en": "Seventeenth-century painting boom of the Dutch Republic, serving a bourgeois market with portrait, genre, still life, landscape and marine painting marked by cool observation, texture and natural light.",
+  "cues": [
+   "cool grey daylight",
+   "meticulous material texture",
+   "domestic interior with tile floor",
+   "low horizon landscape",
+   "moralising genre scene",
+   "restrained earth palette"
+  ],
+  "refs": [
+   "Johannes Vermeer, The Milkmaid (c.1658)",
+   "Rembrandt, The Night Watch (1642)",
+   "Jacob van Ruisdael, Windmill at Wijk bij Duurstede (c.1670)"
+  ],
+  "prompt": "dutch golden age painting, cool grey daylight, meticulous texture, domestic interior, low horizon landscape, restrained earth palette, bourgeois realism",
+  "img_q": "Vermeer The Milkmaid",
+  "wiki": "Dutch Golden Age painting",
+  "related": [],
+  "tags": [
+   "baroque",
+   "dutch",
+   "realism"
+  ]
+ },
+ {
+  "id": "a1_haarlem_school",
+  "en": "Haarlem School",
+  "zh": "哈勒姆画派",
+  "aliases": [
+   "Haarlemse school"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Dutch local school",
+  "era": "c.1600-1670",
+  "origin": "Haarlem",
+  "def_zh": "荷兰哈勒姆的绘画群体，以弗兰斯·哈尔斯式的迅疾笔触肖像、欢快群像和早期地方风景著称。",
+  "def_en": "Painting circle of Haarlem, known for Frans Hals's rapid brushed portraits, jovial group portraits and early local landscape.",
+  "cues": [
+   "loose rapid brushstroke",
+   "laughing informal sitter",
+   "monochrome tonal landscape",
+   "grey-green dune and sky",
+   "group portrait with overlapping heads",
+   "direct unposed gaze"
+  ],
+  "refs": [
+   "Frans Hals, The Laughing Cavalier (1624)",
+   "Frans Hals, Banquet of the Officers of the St George Militia (1627)",
+   "Jacob van Ruisdael, View of Haarlem (c.1670)"
+  ],
+  "prompt": "haarlem school portrait, loose rapid brushstroke, laughing sitter, monochrome tonal landscape, grey green dune, direct gaze, dutch golden age",
+  "img_q": "Frans Hals Laughing Cavalier",
+  "wiki": "",
+  "related": [],
+  "tags": [
+   "baroque",
+   "dutch",
+   "portrait"
+  ]
+ },
+ {
+  "id": "a1_utrecht_caravaggism",
+  "en": "Utrecht Caravaggism",
+  "zh": "乌得勒支卡拉瓦乔派",
+  "aliases": [
+   "Utrechtse caravaggisten"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Dutch followers of Caravaggio",
+  "era": "c.1615-1635",
+  "origin": "Utrecht",
+  "def_zh": "荷兰乌得勒支画家在罗马受卡拉瓦乔影响后形成的风格，把强烈明暗与近距离半身构图带入荷兰宗教与风俗画。",
+  "def_en": "Style formed by Utrecht painters influenced by Caravaggio in Rome, bringing strong chiaroscuro and close-up half-length composition into Dutch religious and genre painting.",
+  "cues": [
+   "close half-length crop",
+   "candle or single source light",
+   "strong foreshortened gesture",
+   "warm Italianate flesh",
+   "dark neutral backdrop",
+   "musical or merry company subject"
+  ],
+  "refs": [
+   "Gerrit van Honthorst, The Concert (1623)",
+   "Hendrick ter Brugghen, The Duet (1628)",
+   "Dirck van Baburen, The Procuress (1622)"
+  ],
+  "prompt": "utrecht caravaggism, close half length crop, candlelight, strong foreshortening, warm italianate flesh, dark backdrop, merry company, dutch baroque",
+  "img_q": "Honthorst The Concert",
+  "wiki": "Utrecht Caravaggism",
+  "related": [],
+  "tags": [
+   "baroque",
+   "dutch",
+   "chiaroscuro"
+  ]
+ },
+ {
+  "id": "a1_delft_school",
+  "en": "Delft School",
+  "zh": "代尔夫特画派",
+  "aliases": [
+   "Delftse school"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Dutch interior and cityscape",
+  "era": "c.1650-1675",
+  "origin": "Delft",
+  "def_zh": "代尔夫特画家群体，以极精确的室内透视、珍珠般柔光和城市景观著称，维米尔是其中代表。",
+  "def_en": "Group of Delft painters known for extremely precise interior perspective, pearly soft light and city views, with Vermeer as its central figure.",
+  "cues": [
+   "pearly diffused window light",
+   "precise one-point interior perspective",
+   "lead-glazed tile and Delftware",
+   "quiet stilled moment",
+   "cool blue and lemon yellow",
+   "city view with red brick roofs"
+  ],
+  "refs": [
+   "Johannes Vermeer, View of Delft (c.1660)",
+   "Pieter de Hooch, The Courtyard of a House in Delft (1658)",
+   "Carel Fabritius, The Goldfinch (1654)"
+  ],
+  "prompt": "delft school painting, pearly window light, precise interior perspective, delftware tile, quiet stilled moment, cool blue lemon yellow, dutch city view",
+  "img_q": "Vermeer View of Delft",
+  "wiki": "Delft School (painting)",
+  "related": [],
+  "tags": [
+   "baroque",
+   "dutch",
+   "light"
+  ]
+ },
+ {
+  "id": "a1_flemish_baroque",
+  "en": "Flemish Baroque",
+  "zh": "佛兰德斯巴洛克",
+  "aliases": [
+   "Vlaamse barok"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Southern Netherlandish baroque",
+  "era": "c.1600-1680",
+  "origin": "Antwerp, Brussels",
+  "def_zh": "西属尼德兰的巴洛克绘画，以鲁本斯式的丰腴人体、翻滚云团和巨大祭坛画规模著称，色彩热烈、动势磅礴。",
+  "def_en": "Baroque painting of the Spanish Netherlands, known for Rubens's fleshy bodies, tumbling clouds and vast altarpieces, with hot colour and sweeping movement.",
+  "cues": [
+   "fleshy robust nudes",
+   "tumbling cloud and drapery",
+   "vast altarpiece scale",
+   "hot pink and crimson flesh",
+   "energetic spiral composition",
+   "animal and hunt subjects"
+  ],
+  "refs": [
+   "Peter Paul Rubens, The Garden of Love (c.1633)",
+   "Anthony van Dyck, Charles I at the Hunt (c.1635)",
+   "Jacob Jordaens, The Bean Feast (c.1640)"
+  ],
+  "prompt": "flemish baroque painting, fleshy robust nude, tumbling clouds, vast altarpiece, hot pink crimson flesh, spiral composition, hunt scene, rubens style",
+  "img_q": "Rubens Garden of Love",
+  "wiki": "Flemish Baroque painting",
+  "related": [],
+  "tags": [
+   "baroque",
+   "flemish",
+   "colour"
+  ]
+ },
+ {
+  "id": "a1_spanish_baroque",
+  "en": "Spanish Baroque",
+  "zh": "西班牙巴洛克",
+  "aliases": [
+   "Barroco español",
+   "Siglo de Oro painting"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Iberian golden age",
+  "era": "c.1600-1700",
+  "origin": "Spain",
+  "def_zh": "西班牙黄金时代的巴洛克绘画与雕刻，以深暗背景、宗教苦痛、写实乞丐与圣徒，以及极端的明暗对比表现反宗教改革的虔诚。",
+  "def_en": "Painting and sculpture of Spain's Golden Age, expressing Counter-Reformation piety through dark grounds, religious suffering, realistic beggars and saints, and extreme chiaroscuro.",
+  "cues": [
+   "dark earth ground",
+   "gaunt ascetic faces",
+   "bloody devotional realism",
+   "brown and black habit",
+   "dramatic single light",
+   "still life of humble objects"
+  ],
+  "refs": [
+   "Diego Velázquez, The Surrender of Breda (1635)",
+   "Francisco de Zurbarán, Saint Serapion (1628)",
+   "Juan Sánchez Cotán, Still Life with Quince, Cabbage, Melon and Cucumber (c.1602)"
+  ],
+  "prompt": "spanish baroque painting, dark earth ground, gaunt ascetic face, bloody devotional realism, single dramatic light, brown black habit, humble still life",
+  "img_q": "Zurbaran Saint Serapion",
+  "wiki": "",
+  "related": [],
+  "tags": [
+   "baroque",
+   "spanish",
+   "devotion"
+  ]
+ },
+ {
+  "id": "a1_french_classicism",
+  "en": "French Classicism",
+  "zh": "法国古典主义",
+  "aliases": [
+   "Grand Manner",
+   "Classicisme français"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Absolutist academic art",
+  "era": "c.1630-1715",
+  "origin": "France",
+  "def_zh": "路易十三至路易十四时期的法国学院艺术，以普桑式理性构图、历史题材和克制情感对抗巴洛克动感，服务于中央集权审美。",
+  "def_en": "French academic art under Louis XIII and XIV, opposing Baroque movement with Poussin's rational composition, history subjects and restrained emotion in service of absolutist taste.",
+  "cues": [
+   "frieze-like horizontal composition",
+   "clear outlined figures",
+   "antique costume and gesture",
+   "balanced symmetrical landscape",
+   "cool blue and ochre",
+   "rhetorical restrained gesture"
+  ],
+  "refs": [
+   "Nicolas Poussin, Et in Arcadia ego (1638)",
+   "Claude Lorrain, Seaport with the Embarkation of the Queen of Sheba (1648)",
+   "Charles Le Brun, Hall of Mirrors (1684)"
+  ],
+  "prompt": "french classicism painting, frieze composition, clear outlined figures, antique costume, balanced landscape, cool blue ochre, restrained rhetorical gesture",
+  "img_q": "Poussin Et in Arcadia ego",
+  "wiki": "",
+  "related": [],
+  "tags": [
+   "baroque",
+   "french",
+   "academic"
+  ]
+ },
+ {
+  "id": "a1_bolognese_school",
+  "en": "Bolognese School",
+  "zh": "博洛尼亚画派",
+  "aliases": [
+   "Carracci school",
+   "Scuola bolognese"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Italian academic reform",
+  "era": "c.1580-1700",
+  "origin": "Bologna",
+  "def_zh": "卡拉奇家族在博洛尼亚创立的学院派传统，以写生、古典比例与清晰叙事综合文艺复兴遗产，成为巴洛克与学院艺术的模板。",
+  "def_en": "Academic tradition founded by the Carracci in Bologna, synthesising life study, classical proportion and clear narrative into a model for Baroque and academic art.",
+  "cues": [
+   "robust naturalistic anatomy",
+   "clear readable narrative",
+   "warm Venetian colouring",
+   "mythological ceiling fresco",
+   "balanced classical composition",
+   "expressive but controlled faces"
+  ],
+  "refs": [
+   "Annibale Carracci, Farnese Gallery ceiling (1601)",
+   "Ludovico Carracci, Madonna dei Bargellini (1588)",
+   "Guido Reni, Aurora (1614)"
+  ],
+  "prompt": "bolognese school fresco, robust naturalistic anatomy, clear narrative, warm venetian colour, mythological ceiling, balanced classical composition, carracci academy",
+  "img_q": "Annibale Carracci Farnese ceiling",
+  "wiki": "Bolognese School",
+  "related": [],
+  "tags": [
+   "baroque",
+   "italian",
+   "academic"
+  ]
+ },
+ {
+  "id": "a1_rococo",
+  "en": "Rococo",
+  "zh": "洛可可",
+  "aliases": [
+   "Rocaille",
+   "Spätbarock"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "French courtly lightness",
+  "era": "c.1720-1780",
+  "origin": "France (Paris, Versailles)",
+  "def_zh": "18世纪法国宫廷与沙龙艺术，以粉彩、S形涡卷、贝壳与花卉装饰取代巴洛克的沉重，主题转向爱情、游戏与私密享乐。",
+  "def_en": "Eighteenth-century French court and salon art that replaces Baroque weight with pastel colour, S-scroll, shell and floral ornament, turning to love, play and private pleasure.",
+  "cues": [
+   "pastel pink, mint and sky blue",
+   "asymmetric rocaille scroll",
+   "shell and foliate border",
+   "fête galante garden scene",
+   "soft powder brushwork",
+   "porcelain-smooth flesh"
+  ],
+  "refs": [
+   "Jean-Honoré Fragonard, The Swing (1767)",
+   "François Boucher, The Toilette of Venus (1751)",
+   "Antoine Watteau, Pilgrimage to Cythera (1717)"
+  ],
+  "prompt": "rococo painting, pastel pink mint blue, asymmetric rocaille scroll, fete galante garden, soft powder brushwork, porcelain flesh, playful courtly love",
+  "img_q": "Fragonard The Swing",
+  "wiki": "Rococo",
+  "related": [],
+  "tags": [
+   "rococo",
+   "french",
+   "pastel"
+  ]
+ },
+ {
+  "id": "a1_chinoiserie",
+  "en": "Chinoiserie",
+  "zh": "中国风",
+  "aliases": [
+   "Chinois",
+   "Chinese taste"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "European imaginary Asia",
+  "era": "c.1670-1800",
+  "origin": "France, England, Netherlands",
+  "def_zh": "17至18世纪欧洲对中国的想象性装饰风格，用宝塔、柳树、鹦鹉与「中国」人物构成不准确的东方幻景，常见于壁纸、瓷器与漆器。",
+  "def_en": "European decorative style of the seventeenth and eighteenth centuries imagining China through pagodas, willows, parrots and 'Chinese' figures in an inaccurate exotic vision, common in wallpaper, porcelain and lacquer.",
+  "cues": [
+   "pagoda and willow tree",
+   "mandarin figures with parasol",
+   "asymmetric exotic vignette",
+   "lacquer black and gold",
+   "pastel famille rose palette",
+   "fanciful bird and monkey"
+  ],
+  "refs": [
+   "François Boucher, Chinese Garden tapestry (1743)",
+   "Royal Pavilion, Brighton, interiors (c.1815)",
+   "Jean-Antoine Fraisse, Livre de desseins chinois (1735)"
+  ],
+  "prompt": "chinoiserie decoration, pagoda and willow, mandarin figures parasol, lacquer black gold, pastel famille rose, exotic vignette, european imagined china",
+  "img_q": "Chinoiserie wallpaper pagoda",
+  "wiki": "Chinoiserie",
+  "related": [],
+  "tags": [
+   "rococo",
+   "decorative",
+   "exoticism"
+  ]
+ },
+ {
+  "id": "a1_churrigueresque",
+  "en": "Churrigueresque",
+  "zh": "丘里格拉风格",
+  "aliases": [
+   "Churrigueresco",
+   "Spanish Rococo"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Spanish late Baroque ornament",
+  "era": "c.1680-1760",
+  "origin": "Spain and New Spain",
+  "def_zh": "西班牙及其美洲殖民地的晚期巴洛克建筑装饰，以过度密集的灰泥卷草、盾徽、圣徒雕像覆盖整个立面，视觉上近乎狂乱。",
+  "def_en": "Late Baroque architectural ornament of Spain and its American colonies, covering entire façades with hyper-dense stucco scrollwork, shields and saint figures in near-frenzied profusion.",
+  "cues": [
+   "total surface horror vacui",
+   "dense stucco scroll and shell",
+   "estípite column",
+   "saints crowded in niches",
+   "gold and white polychromy",
+   "asymmetric broken pediment"
+  ],
+  "refs": [
+   "José Benito de Churriguera, San Cayetano, Madrid (1722)",
+   "Granada Charterhouse, Sagrario (c.1715)",
+   "Sagrario Metropolitano, Mexico City (1769)"
+  ],
+  "prompt": "churrigueresque facade, total surface horror vacui, dense stucco scroll, estipite column, crowded saints, gold white polychromy, spanish colonial baroque",
+  "img_q": "Churrigueresque facade Mexico City",
+  "wiki": "Churrigueresque",
+  "related": [],
+  "tags": [
+   "baroque",
+   "spanish",
+   "ornament"
+  ]
+ },
+ {
+  "id": "a1_neoclassicism",
+  "en": "Neoclassicism",
+  "zh": "新古典主义",
+  "aliases": [
+   "Neoclassical art",
+   "Néo-classicisme"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Enlightenment classical revival",
+  "era": "c.1760-1830",
+  "origin": "Rome, Paris, London",
+  "def_zh": "启蒙时代对庞贝与温克尔曼的古典理想的重建，以清晰轮廓、考古准确的道具、英雄式裸体和严肃道德主题反对洛可可轻浮。",
+  "def_en": "Enlightenment revival of classical ideals after Pompeii and Winckelmann, opposing Rococo frivolity with clear contour, archaeologically accurate props, heroic nudity and severe moral subjects.",
+  "cues": [
+   "crisp outlined contour",
+   "shallow frieze-like space",
+   "heroic nude or Roman costume",
+   "archaeological props and helmet",
+   "cool marble flesh",
+   "severe stoic gesture"
+  ],
+  "refs": [
+   "Jacques-Louis David, Oath of the Horatii (1784)",
+   "Antonio Canova, Psyche Revived by Cupid's Kiss (1793)",
+   "Angelica Kauffman, Cornelia Presenting Her Children (1785)"
+  ],
+  "prompt": "neoclassical painting, crisp outlined contour, shallow frieze space, heroic roman costume, archaeological props, cool marble flesh, severe stoic gesture",
+  "img_q": "David Oath of the Horatii",
+  "wiki": "Neoclassicism",
+  "related": [],
+  "tags": [
+   "neoclassical",
+   "classical",
+   "moral"
+  ]
+ },
+ {
+  "id": "a1_empire_style",
+  "en": "Empire Style",
+  "zh": "帝国风格",
+  "aliases": [
+   "Style Empire",
+   "Napoleonic style"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Napoleonic imperial decoration",
+  "era": "c.1800-1830",
+  "origin": "France",
+  "def_zh": "拿破仑宫廷推行的新古典装饰风格，以埃及远征带回的母题、棕榈叶、狮身人面像、军徽和深色木皮金饰构建帝国威严。",
+  "def_en": "Neoclassical decorative style of Napoleon's court, building imperial grandeur from Egyptian motifs, palmettes, sphinxes, military emblems and dark wood with gilded bronze.",
+  "cues": [
+   "sphinx and obelisk motif",
+   "gilded bronze mount",
+   "mahogany and ebony veneer",
+   "laurel wreath and eagle",
+   "symmetrical severe furniture",
+   "deep red and gold upholstery"
+  ],
+  "refs": [
+   "Percier and Fontaine, Malmaison interiors (1800)",
+   "Empire style throne of Napoleon (1804)",
+   "Sèvres Egyptian service (1810)"
+  ],
+  "prompt": "empire style interior, sphinx motif, gilded bronze mount, mahogany veneer, laurel wreath eagle, symmetrical furniture, deep red gold, napoleonic grandeur",
+  "img_q": "Empire style furniture gilded",
+  "wiki": "Empire style",
+  "related": [],
+  "tags": [
+   "neoclassical",
+   "french",
+   "decorative"
+  ]
+ },
+ {
+  "id": "a1_biedermeier",
+  "en": "Biedermeier",
+  "zh": "毕德麦雅风格",
+  "aliases": [
+   "Biedermeierstil"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Central European bourgeois domesticity",
+  "era": "c.1815-1848",
+  "origin": "German states, Austria, Denmark",
+  "def_zh": "德意志与奥地利的市民家居与绘画风格，以简洁平滑的木家具、明亮素净的室内和亲切的家庭肖像、室内景取代宫廷浮华。",
+  "def_en": "Bourgeois domestic style in the German states and Austria, replacing courtly splendour with plain smooth-wood furniture, bright uncluttered interiors, intimate portraits and room scenes.",
+  "cues": [
+   "pale cherry and birch veneer",
+   "clean unornamented furniture line",
+   "bright plain wall and curtain",
+   "intimate family interior",
+   "soft even daylight",
+   "modest domestic still life"
+  ],
+  "refs": [
+   "Georg Friedrich Kersting, Man Reading by Lamplight (1814)",
+   "Carl Spitzweg, The Poor Poet (1839)",
+   "Friedrich von Amerling, Portrait of Countess Julie von Woyna (1832)"
+  ],
+  "prompt": "biedermeier interior, pale cherry veneer, plain furniture line, bright curtain, intimate family scene, soft even daylight, modest domestic still life",
+  "img_q": "Biedermeier interior painting",
+  "wiki": "Biedermeier",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "domestic",
+   "german"
+  ]
+ },
+ {
+  "id": "a1_gustavian_style",
+  "en": "Gustavian Style",
+  "zh": "古斯塔夫风格",
+  "aliases": [
+   "Gustaviansk stil"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Swedish neoclassical interior",
+  "era": "c.1772-1810",
+  "origin": "Sweden",
+  "def_zh": "瑞典古斯塔夫三世时期的室内风格，以淡灰蓝、奶白与金色、细长直线家具和古典浮雕营造北欧式轻盈新古典。",
+  "def_en": "Swedish interior style under Gustav III, using pale grey-blue, cream and gold, slender straight-lined furniture and classical relief for a light Nordic neoclassicism.",
+  "cues": [
+   "pale grey blue and cream",
+   "gilt wood mirror frame",
+   "slender tapered leg",
+   "classical urn and swag relief",
+   "light painted panelling",
+   "airy tall window"
+  ],
+  "refs": [
+   "Gustav III's Pavilion, Haga (1790)",
+   "Carl Fredrik Adelcrantz, Royal Swedish Opera (1782)",
+   "Gustavian sofa, Stockholm (c.1790)"
+  ],
+  "prompt": "gustavian interior, pale grey blue cream, gilt mirror, slender tapered leg, classical urn relief, light panelling, airy window, swedish neoclassicism",
+  "img_q": "Gustavian interior Sweden",
+  "wiki": "Gustavian style",
+  "related": [],
+  "tags": [
+   "neoclassical",
+   "swedish",
+   "interior"
+  ]
+ },
+ {
+  "id": "a1_quadratura",
+  "en": "Quadratura",
+  "zh": "错视天顶画",
+  "aliases": [
+   "Painted architecture",
+   "Sotto in su"
+  ],
+  "domain": "image",
+  "kind": "technique",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Illusionistic ceiling painting",
+  "era": "c.1600-1800",
+  "origin": "Italy",
+  "def_zh": "巴洛克天顶画技法，用透视法把真实建筑延伸为画出的假建筑、开向天空的穹顶和悬浮圣徒，制造仰视时的空间幻觉。",
+  "def_en": "Baroque ceiling technique using perspective to extend real architecture into painted fictive architecture, open sky and floating saints, creating an illusion of space seen from below.",
+  "cues": [
+   "steep di sotto in sù perspective",
+   "painted cornice continuing real wall",
+   "open oculus to sky",
+   "foreshortened floating figures",
+   "gilded stucco frame",
+   "dazzling warm light"
+  ],
+  "refs": [
+   "Andrea Pozzo, Sant'Ignazio ceiling, Rome (1694)",
+   "Pietro da Cortona, Palazzo Barberini ceiling (1639)",
+   "Giovanni Battista Tiepolo, Würzburg ceiling (1753)"
+  ],
+  "prompt": "quadratura ceiling fresco, steep di sotto in su perspective, painted cornice, open oculus sky, foreshortened floating figures, gilded stucco, baroque illusion",
+  "img_q": "Andrea Pozzo Sant Ignazio ceiling",
+  "wiki": "Quadratura",
+  "related": [],
+  "tags": [
+   "baroque",
+   "illusion",
+   "ceiling"
+  ]
+ },
+ {
+  "id": "a1_trompe_l_oeil",
+  "en": "Trompe-l'œil",
+  "zh": "错视画",
+  "aliases": [
+   "Trompe l'oeil",
+   "Deceive the eye"
+  ],
+  "domain": "image",
+  "kind": "technique",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Illusionistic realism",
+  "era": "c.1500-present",
+  "origin": "Europe",
+  "def_zh": "以精准透视、投影和材质模仿让平面看起来像真实三维物件的绘画技法，常见于壁板、天顶和静物，挑战观看者的知觉。",
+  "def_en": "Painting technique using exact perspective, cast shadow and material imitation to make a flat surface appear as real three-dimensional objects, often on panelling, ceilings and still life.",
+  "cues": [
+   "cast shadow painted on flat wall",
+   "life-size object at picture edge",
+   "sharp cast shadow consistency",
+   "wood grain and letter rack",
+   "no visible brushwork",
+   "viewer-tricking shallow depth"
+  ],
+  "refs": [
+   "Cornelis Norbertus Gijsbrechts, Trompe l'oeil with Studio Wall (1668)",
+   "Andrea Mantegna, Oculus, Camera degli Sposi (1474)",
+   "William Harnett, The Faithful Colt (1890)"
+  ],
+  "prompt": "trompe l'oeil painting, cast shadow on flat wall, life size object, sharp shadow consistency, wood grain letter rack, invisible brushwork, optical illusion",
+  "img_q": "Gijsbrechts trompe l'oeil studio wall",
+  "wiki": "Trompe-l'œil",
+  "related": [],
+  "tags": [
+   "illusion",
+   "technique",
+   "realism"
+  ]
+ },
+ {
+  "id": "a1_vanitas",
+  "en": "Vanitas",
+  "zh": "虚空派",
+  "aliases": [
+   "Vanitas still life"
+  ],
+  "domain": "image",
+  "kind": "genre",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Memento mori still life",
+  "era": "c.1600-1700",
+  "origin": "Dutch Republic, Flanders",
+  "def_zh": "17世纪欧洲静物画类型，把骷髅、沙漏、蜡烛、乐器与花卉并置，以奢华物件的短暂反衬死亡与虚荣的虚无。",
+  "def_en": "Seventeenth-century European still-life genre juxtaposing skull, hourglass, candle, instruments and flowers, using luxurious objects' transience to argue the emptiness of vanity.",
+  "cues": [
+   "skull at centre",
+   "guttering candle or hourglass",
+   "overturned goblet",
+   "lute with broken string",
+   "dark chiaroscuro ground",
+   "rich but decaying bloom"
+  ],
+  "refs": [
+   "Pieter Claesz, Vanitas with Violin and Glass Ball (c.1628)",
+   "Harmen Steenwijck, Vanitas Still Life (c.1640)",
+   "Jan van Huysum, Flowers in a Vase (1722)"
+  ],
+  "prompt": "vanitas still life, skull centre, guttering candle, hourglass, overturned goblet, broken lute string, dark chiaroscuro, decaying bloom, memento mori",
+  "img_q": "Pieter Claesz vanitas still life",
+  "wiki": "Vanitas",
+  "related": [],
+  "tags": [
+   "baroque",
+   "still-life",
+   "allegory"
+  ]
+ },
+ {
+  "id": "a1_pronkstilleven",
+  "en": "Pronkstilleven",
+  "zh": "华丽静物",
+  "aliases": [
+   "Pronk still life",
+   "Sumptuous still life"
+  ],
+  "domain": "image",
+  "kind": "genre",
+  "category": "Baroque, Rococo and Neoclassicism",
+  "sub": "Dutch ostentatious still life",
+  "era": "c.1640-1700",
+  "origin": "Dutch Republic (Amsterdam, Utrecht)",
+  "def_zh": "荷兰巴洛克中的「炫耀静物」，以银盘、龙虾、削皮柠檬、进口瓷器和垂落桌布堆叠出殖民贸易的财富与质感。",
+  "def_en": "Ostentatious Dutch Baroque still life stacking silver platters, lobster, peeled lemon, imported porcelain and draped cloth to display colonial trade wealth and texture.",
+  "cues": [
+   "peeled spiral lemon rind",
+   "lobster and silver platter",
+   "draped damask tablecloth",
+   "Chinese porcelain bowl",
+   "dark background, high key objects",
+   "meticulous reflective highlights"
+  ],
+  "refs": [
+   "Willem Kalf, Still Life with a Silver Jug (1655)",
+   "Jan Davidsz. de Heem, Festoon of Fruit and Flowers (c.1660)",
+   "Abraham van Beyeren, Banquet Still Life (c.1660)"
+  ],
+  "prompt": "pronkstilleven, peeled lemon spiral, lobster silver platter, draped damask, chinese porcelain, dark background, reflective highlights, dutch sumptuous still life",
+  "img_q": "Willem Kalf still life silver jug",
+  "wiki": "Pronkstilleven",
+  "related": [],
+  "tags": [
+   "baroque",
+   "dutch",
+   "still-life"
+  ]
+ },
+ {
+  "id": "a1_romanticism",
+  "en": "Romanticism",
+  "zh": "浪漫主义",
+  "aliases": [
+   "Romantik",
+   "Romantisme"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Emotional individualism",
+  "era": "c.1780-1850",
+  "origin": "Germany, Britain, France",
+  "def_zh": "18世纪末兴起的欧洲艺术运动，以强烈个人情感、崇高自然、民族历史和中世纪想象对抗启蒙理性与新古典规范。",
+  "def_en": "European movement arising in the late eighteenth century, opposing Enlightenment reason and neoclassical rule with intense personal feeling, sublime nature, national history and medieval imagination.",
+  "cues": [
+   "sublime storm and mountain scale",
+   "tiny human against nature",
+   "dramatic diagonals and mist",
+   "saturated sunset or moonlit blue",
+   "ruined Gothic architecture",
+   "expressive loose brushwork"
+  ],
+  "refs": [
+   "Caspar David Friedrich, Wanderer above the Sea of Fog (1818)",
+   "J. M. W. Turner, The Slave Ship (1840)",
+   "Eugène Delacroix, Liberty Leading the People (1830)"
+  ],
+  "prompt": "romanticism painting, sublime storm mountain, tiny figure against vast nature, dramatic mist, saturated sunset, gothic ruin, expressive loose brushwork",
+  "img_q": "Friedrich Wanderer above the Sea of Fog",
+  "wiki": "Romanticism",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "sublime",
+   "emotion"
+  ]
+ },
+ {
+  "id": "a1_nazarene_movement",
+  "en": "Nazarene Movement",
+  "zh": "拿撒勒派",
+  "aliases": [
+   "Nazarener",
+   "Lukasbund"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "German-Roman religious revival",
+  "era": "c.1809-1850",
+  "origin": "Vienna, Rome",
+  "def_zh": "德意志与奥地利画家在罗马组成的宗教复兴团体，模仿早期意大利与丢勒，追求虔诚、平面化和清晰线条，反对学院派的虚饰。",
+  "def_en": "German and Austrian painters in Rome who revived early Italian and Dürer models, pursuing piety, flatness and clear outline against academic prettiness.",
+  "cues": [
+   "clear linear contour",
+   "flat unmodelled colour",
+   "early Italian gold-ground piety",
+   "outdoor fresco group",
+   "biblical Nazareth costume",
+   "cool pale palette"
+  ],
+  "refs": [
+   "Johann Friedrich Overbeck, Italia and Germania (1828)",
+   "Peter von Cornelius, Last Judgment fresco (1836)",
+   "Franz Pforr, The Entry of Emperor Rudolf of Habsburg (1810)"
+  ],
+  "prompt": "nazarene painting, clear linear contour, flat unmodelled colour, early italian piety, biblical costume, pale cool palette, german romantic religious revival",
+  "img_q": "Overbeck Italia and Germania",
+  "wiki": "Nazarene movement",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "german",
+   "religious"
+  ]
+ },
+ {
+  "id": "a1_hudson_river_school",
+  "en": "Hudson River School",
+  "zh": "哈德逊河画派",
+  "aliases": [
+   "American landscape school"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "19th century",
+  "sub": "American romantic landscape",
+  "era": "c.1825-1875",
+  "origin": "New York, Hudson Valley",
+  "def_zh": "美国第一代本土风景画派，以哈德逊河谷与西部壮丽山川为对象，用巨幅全景和金色光线表达新大陆的崇高与天命扩张。",
+  "def_en": "America's first native landscape school, painting the Hudson Valley and western wilderness in vast panoramas and golden light to express the new continent's sublimity and manifest destiny.",
+  "cues": [
+   "panoramic wide vista",
+   "golden atmospheric glow",
+   "luminous sky and water",
+   "tiny figures and cattle",
+   "meticulous leaf and rock detail",
+   "sunset allegorical light"
+  ],
+  "refs": [
+   "Thomas Cole, The Oxbow (1836)",
+   "Frederic Edwin Church, The Heart of the Andes (1859)",
+   "Albert Bierstadt, Among the Sierra Nevada (1868)"
+  ],
+  "prompt": "hudson river school landscape, panoramic vista, golden atmospheric glow, luminous sky water, tiny figures, meticulous detail, american sublime",
+  "img_q": "Cole The Oxbow",
+  "wiki": "Hudson River School",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "american",
+   "landscape"
+  ]
+ },
+ {
+  "id": "a1_luminism",
+  "en": "Luminism",
+  "zh": "光色主义",
+  "aliases": [
+   "American Luminism"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "19th century",
+  "sub": "American light-centred landscape",
+  "era": "c.1850-1875",
+  "origin": "United States (New England)",
+  "def_zh": "美国风景画分支，以隐藏笔触、平静水面、均匀发光的大气和冥想式静默著称，光本身成为画面的主角。",
+  "def_en": "American landscape branch characterised by hidden brushwork, still water, evenly glowing atmosphere and meditative silence, with light itself as the subject.",
+  "cues": [
+   "invisible brushwork",
+   "still glassy water",
+   "even luminous haze",
+   "horizontal calm composition",
+   "pale gold and silver blue",
+   "sharp distant silhouette"
+  ],
+  "refs": [
+   "Martin Johnson Heade, Thunderstorm over Narragansett Bay (1868)",
+   "Fitz Henry Lane, Lumber Schooners at Evening (1860)",
+   "John Frederick Kensett, Lake George (1869)"
+  ],
+  "prompt": "luminism landscape, invisible brushwork, glassy still water, even luminous haze, horizontal calm, pale gold silver blue, sharp distant silhouette",
+  "img_q": "Fitz Henry Lane luminous seascape",
+  "wiki": "Luminism (American art style)",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "american",
+   "light"
+  ]
+ },
+ {
+  "id": "a1_barbizon_school",
+  "en": "Barbizon School",
+  "zh": "巴比松画派",
+  "aliases": [
+   "École de Barbizon"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "19th century",
+  "sub": "French plein-air landscape",
+  "era": "c.1830-1870",
+  "origin": "Barbizon, Fontainebleau Forest",
+  "def_zh": "法国画家在枫丹白露森林巴比松村形成的风景画派，直接对景写生，以土色、厚涂和真实乡村劳作取代学院式理想风景。",
+  "def_en": "French landscape school formed around Barbizon in the Fontainebleau forest, painting directly from nature with earth tones, impasto and real rural labour instead of academic ideal landscape.",
+  "cues": [
+   "earth brown and grey-green",
+   "loose impasto foliage",
+   "peasant labour figure",
+   "flat overcast sky",
+   "forest edge with cattle",
+   "sketch-like immediacy"
+  ],
+  "refs": [
+   "Théodore Rousseau, The Forest of Fontainebleau: Morning (1850)",
+   "Jean-François Millet, The Gleaners (1857)",
+   "Charles-François Daubigny, The Lock at Optevoz (1859)"
+  ],
+  "prompt": "barbizon school landscape, earth brown grey green, loose impasto foliage, peasant labour, flat overcast sky, forest edge, plein air immediacy",
+  "img_q": "Millet The Gleaners",
+  "wiki": "Barbizon school",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "french",
+   "landscape"
+  ]
+ },
+ {
+  "id": "a1_realism",
+  "en": "Realism",
+  "zh": "现实主义",
+  "aliases": [
+   "Réalisme",
+   "Naturalism in painting"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Social observation",
+  "era": "c.1840-1880",
+  "origin": "France, Britain, Russia",
+  "def_zh": "19世纪中叶艺术运动，拒绝浪漫与学院题材，以当代工人、农民和城市生活为对象，追求可验证的社会真实。",
+  "def_en": "Mid-nineteenth-century movement rejecting romantic and academic subjects for contemporary workers, peasants and city life, pursuing verifiable social truth.",
+  "cues": [
+   "contemporary labour subject",
+   "unidealised coarse faces",
+   "muted muddy palette",
+   "ordinary scale, no heroics",
+   "sharp observed detail",
+   "plain daylight interior"
+  ],
+  "refs": [
+   "Gustave Courbet, The Stone Breakers (1849)",
+   "Jean-François Millet, The Gleaners (1857)",
+   "Ilya Repin, Barge Haulers on the Volga (1873)"
+  ],
+  "prompt": "realism painting, contemporary labour subject, unidealised coarse faces, muted muddy palette, plain daylight, sharp observed detail, social truth",
+  "img_q": "Courbet The Stone Breakers",
+  "wiki": "Realism (arts)",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "social",
+   "observation"
+  ]
+ },
+ {
+  "id": "a1_pre_raphaelite_brotherhood",
+  "en": "Pre-Raphaelite Brotherhood",
+  "zh": "拉斐尔前派",
+  "aliases": [
+   "PRB",
+   "Pre-Raphaelites"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "English medievalist detail",
+  "era": "c.1848-1890",
+  "origin": "London",
+  "def_zh": "英国画家团体，主张回到拉斐尔之前的清晰线条与鲜亮色彩，以文学、中世纪和圣经题材配合户外极端细节写生。",
+  "def_en": "English brotherhood advocating the clear line and bright colour of art before Raphael, pairing literary, medieval and biblical subjects with extreme outdoor detail.",
+  "cues": [
+   "hard bright even colour",
+   "hyper-detailed foliage and hair",
+   "long Pre-Raphaelite red hair",
+   "medieval and Arthurian costume",
+   "cramped shallow space",
+   "symbolic flower and object"
+  ],
+  "refs": [
+   "John Everett Millais, Ophelia (1852)",
+   "Dante Gabriel Rossetti, Beata Beatrix (1870)",
+   "William Holman Hunt, The Awakening Conscience (1853)"
+  ],
+  "prompt": "pre raphaelite painting, hard bright colour, hyper detailed foliage hair, long red hair, arthurian costume, shallow space, symbolic flower, english medievalism",
+  "img_q": "Millais Ophelia",
+  "wiki": "Pre-Raphaelite Brotherhood",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "english",
+   "detail"
+  ]
+ },
+ {
+  "id": "a1_academic_art",
+  "en": "Academic Art",
+  "zh": "学院派艺术",
+  "aliases": [
+   "Art pompier",
+   "Beaux-Arts academicism"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Salon establishment style",
+  "era": "c.1750-1900",
+  "origin": "France, Europe",
+  "def_zh": "欧洲美术学院体系培养的绘画与雕塑，以历史神话为最高题材，讲究解剖正确、光滑笔触和戏剧化构图，长期主导官方沙龙。",
+  "def_en": "Painting and sculpture produced by the European art-academy system, ranking history and myth highest and insisting on correct anatomy, smooth finish and dramatic composition in official Salons.",
+  "cues": [
+   "invisible smooth brushwork",
+   "polished nude anatomy",
+   "mythological or historical tableau",
+   "theatrical spotlight",
+   "idealised drapery",
+   "large Salon canvas scale"
+  ],
+  "refs": [
+   "Alexandre Cabanel, The Birth of Venus (1863)",
+   "William-Adolphe Bouguereau, Nymphs and Satyr (1873)",
+   "Jean-Léon Gérôme, The Snake Charmer (c.1879)"
+  ],
+  "prompt": "academic salon painting, invisible smooth brushwork, polished nude anatomy, mythological tableau, theatrical spotlight, idealised drapery, large canvas",
+  "img_q": "Cabanel Birth of Venus",
+  "wiki": "Academic art",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "academic",
+   "salon"
+  ]
+ },
+ {
+  "id": "a1_orientalism",
+  "en": "Orientalism",
+  "zh": "东方主义",
+  "aliases": [
+   "Orientalist painting"
+  ],
+  "domain": "image",
+  "kind": "genre",
+  "category": "19th century",
+  "sub": "European imagining of the East",
+  "era": "c.1830-1900",
+  "origin": "France, Britain",
+  "def_zh": "19世纪欧洲画家对北非、中东与奥斯曼世界的描绘，常以市场、后宫、浴场和沙漠骑士构成视觉化的东方想象，混合精确民族志细节与情色幻想。",
+  "def_en": "Nineteenth-century European painting of North Africa, the Middle East and the Ottoman world, constructing a visual Orient of bazaars, harems, baths and desert horsemen that mixes ethnographic detail with erotic fantasy.",
+  "cues": [
+   "sun-bleached ochre and turquoise",
+   "tiled courtyard and bazaar",
+   "veiled or reclining figure",
+   "desert horseman silhouette",
+   "minute carpet and brass detail",
+   "harsh directional sun"
+  ],
+  "refs": [
+   "Jean-Auguste-Dominique Ingres, Grande Odalisque (1814)",
+   "Eugène Delacroix, Women of Algiers (1834)",
+   "Jean-Léon Gérôme, The Snake Charmer (c.1879)"
+  ],
+  "prompt": "orientalist painting, sun bleached ochre turquoise, tiled courtyard bazaar, veiled reclining figure, desert horseman, minute carpet detail, harsh sun",
+  "img_q": "Delacroix Women of Algiers",
+  "wiki": "Orientalism",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "colonial",
+   "exoticism"
+  ]
+ },
+ {
+  "id": "a1_japonisme",
+  "en": "Japonisme",
+  "zh": "日本主义",
+  "aliases": [
+   "Japonism",
+   "Japonesque"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "19th century",
+  "sub": "European absorption of Japanese print",
+  "era": "c.1860-1900",
+  "origin": "France, Britain, Netherlands",
+  "def_zh": "19世纪后半叶欧洲艺术对日本浮世绘的吸收，借用平面色块、高视点、截断构图和装饰性轮廓，重塑了西方绘画的空间观念。",
+  "def_en": "European absorption of Japanese ukiyo-e in the later nineteenth century, borrowing flat colour areas, high viewpoint, cropped composition and decorative contour to reshape Western spatial thinking.",
+  "cues": [
+   "flat unmodelled colour areas",
+   "high oblique viewpoint",
+   "cropped off-centre composition",
+   "decorative outline",
+   "empty sky or water field",
+   "visible woodblock texture"
+  ],
+  "refs": [
+   "Vincent van Gogh, Japonaiserie: Oiran (1887)",
+   "James McNeill Whistler, Caprice in Purple and Gold (1864)",
+   "Claude Monet, La Japonaise (1876)"
+  ],
+  "prompt": "japonisme painting, flat colour areas, high oblique viewpoint, cropped composition, decorative outline, empty field, ukiyo e influence, european print",
+  "img_q": "Van Gogh Japonaiserie Oiran",
+  "wiki": "Japonisme",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "japanese",
+   "influence"
+  ]
+ },
+ {
+  "id": "a1_impressionism",
+  "en": "Impressionism",
+  "zh": "印象派",
+  "aliases": [
+   "Impressionnisme"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Optical plein-air painting",
+  "era": "c.1865-1890",
+  "origin": "France",
+  "def_zh": "法国画家群体以户外写生捕捉瞬间光色，用分离的明亮笔触代替固有色与轮廓线，让画面成为视网膜印象的记录。",
+  "def_en": "French group capturing transient light and colour in plein-air painting, replacing local colour and contour with separate bright strokes so the canvas records a retinal impression.",
+  "cues": [
+   "broken visible brushstroke",
+   "coloured shadows, no black",
+   "high-key pastel daylight",
+   "cropped snapshot framing",
+   "atmospheric haze",
+   "serial repetition of one motif"
+  ],
+  "refs": [
+   "Claude Monet, Impression, Sunrise (1872)",
+   "Pierre-Auguste Renoir, Bal du moulin de la Galette (1876)",
+   "Berthe Morisot, The Cradle (1872)"
+  ],
+  "prompt": "impressionist painting, broken visible brushstroke, coloured shadows, high key pastel daylight, cropped snapshot framing, atmospheric haze, plein air",
+  "img_q": "Monet Impression Sunrise",
+  "wiki": "Impressionism",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "french",
+   "light"
+  ]
+ },
+ {
+  "id": "a1_post_impressionism",
+  "en": "Post-Impressionism",
+  "zh": "后印象派",
+  "aliases": [
+   "Post-Impressionnisme"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Structured aftermath of Impressionism",
+  "era": "c.1886-1905",
+  "origin": "France",
+  "def_zh": "印象派之后的一代法国画家，保留明亮色彩但重建结构、轮廓与主观表达，走向象征、几何或强烈笔触。",
+  "def_en": "The generation after Impressionism that kept bright colour but rebuilt structure, contour and subjective expression, moving toward symbolism, geometry or emphatic brushwork.",
+  "cues": [
+   "expressive arbitrary colour",
+   "strong contour outline",
+   "visible directional brushstroke",
+   "flattened decorative space",
+   "symbolic personal iconography",
+   "heightened non-natural palette"
+  ],
+  "refs": [
+   "Vincent van Gogh, The Starry Night (1889)",
+   "Paul Cézanne, Mont Sainte-Victoire (1904)",
+   "Paul Gauguin, Where Do We Come From? (1897)"
+  ],
+  "prompt": "post impressionist painting, expressive arbitrary colour, strong contour, visible directional brushstroke, flattened space, symbolic iconography, heightened palette",
+  "img_q": "Van Gogh Starry Night",
+  "wiki": "Post-Impressionism",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "french",
+   "structure"
+  ]
+ },
+ {
+  "id": "a1_pointillism",
+  "en": "Pointillism",
+  "zh": "点彩派",
+  "aliases": [
+   "Neo-Impressionism",
+   "Pointillisme"
+  ],
+  "domain": "image",
+  "kind": "technique",
+  "category": "19th century",
+  "sub": "Divisionist dots",
+  "era": "c.1885-1905",
+  "origin": "France",
+  "def_zh": "用细小纯色圆点并置、让观者眼睛在远处混合颜色的技法，把印象派的瞬间光色转化为科学化、静止化的画面结构。",
+  "def_en": "Technique of placing small dots of pure colour side by side so the eye mixes them at distance, converting Impressionist transience into a scientific, static picture structure.",
+  "cues": [
+   "uniform small colour dots",
+   "optical mixture at distance",
+   "luminous but frozen surface",
+   "dot-defined contour",
+   "labored even rhythm",
+   "bright complementary vibration"
+  ],
+  "refs": [
+   "Georges Seurat, A Sunday on La Grande Jatte (1886)",
+   "Paul Signac, Portrait of Félix Fénéon (1890)",
+   "Henri-Edmond Cross, The Evening Air (1893)"
+  ],
+  "prompt": "pointillism painting, uniform small colour dots, optical mixture, luminous frozen surface, dot defined contour, complementary vibration, neo impressionism",
+  "img_q": "Seurat Sunday on La Grande Jatte",
+  "wiki": "Pointillism",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "french",
+   "technique"
+  ]
+ },
+ {
+  "id": "a1_divisionism",
+  "en": "Divisionism",
+  "zh": "分色主义",
+  "aliases": [
+   "Chromoluminarism",
+   "Divisionismo"
+  ],
+  "domain": "image",
+  "kind": "technique",
+  "category": "19th century",
+  "sub": "Italian colour separation",
+  "era": "c.1890-1910",
+  "origin": "Italy",
+  "def_zh": "意大利版的新印象派技法，以拉长的分离笔触而非圆点并置色彩，常与象征、社会题材和强烈逆光结合。",
+  "def_en": "Italian variant of Neo-Impressionism using elongated separated strokes rather than dots, often combined with symbolism, social subjects and strong backlight.",
+  "cues": [
+   "long separated colour strokes",
+   "luminous backlit haze",
+   "symbolic allegorical figure",
+   "industrial or peasant labour",
+   "iridescent complementary edge",
+   "soft vibrating contour"
+  ],
+  "refs": [
+   "Giovanni Segantini, The Bad Mothers (1894)",
+   "Giuseppe Pellizza da Volpedo, The Fourth Estate (1901)",
+   "Gaetano Previati, Maternity (1891)"
+  ],
+  "prompt": "divisionism painting, long separated colour strokes, luminous backlit haze, symbolic figure, peasant labour, iridescent complementary edge, italian neo impressionism",
+  "img_q": "Pellizza da Volpedo Fourth Estate",
+  "wiki": "Divisionism",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "italian",
+   "technique"
+  ]
+ },
+ {
+  "id": "a1_macchiaioli",
+  "en": "Macchiaioli",
+  "zh": "斑痕画派",
+  "aliases": [
+   "Macchia"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Italian tonal realism",
+  "era": "c.1855-1880",
+  "origin": "Florence",
+  "def_zh": "托斯卡纳画家团体，用明显的色斑（macchie）构建光影与形体，描绘乡村、军队与日常风景，比法国印象派更早关注色块。",
+  "def_en": "Tuscan group building light and form from distinct patches of colour (macchie), painting countryside, soldiers and daily life, anticipating Impressionism's colour patches.",
+  "cues": [
+   "patchwork of flat colour spots",
+   "strong tonal contrast",
+   "sunlit Tuscan wall",
+   "soldier or peasant vignette",
+   "sketch-like broad touch",
+   "warm ochre and olive"
+  ],
+  "refs": [
+   "Giovanni Fattori, The Rotonda di Palmieri (1866)",
+   "Silvestro Lega, The Pergola (1868)",
+   "Telemaco Signorini, The Ghetto of Florence (1882)"
+  ],
+  "prompt": "macchiaioli painting, patchwork flat colour spots, strong tonal contrast, sunlit tuscan wall, peasant vignette, broad sketch touch, warm ochre olive",
+  "img_q": "Fattori Rotonda di Palmieri",
+  "wiki": "Macchiaioli",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "italian",
+   "tonal"
+  ]
+ },
+ {
+  "id": "a1_les_nabis",
+  "en": "Les Nabis",
+  "zh": "纳比派",
+  "aliases": [
+   "Nabis",
+   "The Prophets"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "French intimist symbolism",
+  "era": "c.1888-1905",
+  "origin": "Paris, Brittany",
+  "def_zh": "法国青年画家团体，受高更与日本版画启发，用平涂色块、装饰性曲线和日常私密场景，把绘画推向近乎挂毯的平面。",
+  "def_en": "Group of young French painters inspired by Gauguin and Japanese prints, using flat colour areas, decorative curve and intimate domestic scenes to push painting toward tapestry-like flatness.",
+  "cues": [
+   "flat matte colour areas",
+   "decorative arabesque curve",
+   "intimate domestic interior",
+   "patterned wallpaper and dress",
+   "muted warm palette",
+   "cropped decorative border"
+  ],
+  "refs": [
+   "Maurice Denis, September Evening (1891)",
+   "Pierre Bonnard, The Terrasse Family (1898)",
+   "Édouard Vuillard, The Large Interior (1893)"
+  ],
+  "prompt": "les nabis painting, flat matte colour areas, decorative arabesque, intimate domestic interior, patterned wallpaper, muted warm palette, decorative border",
+  "img_q": "Vuillard interior Nabis",
+  "wiki": "Les Nabis",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "french",
+   "decorative"
+  ]
+ },
+ {
+  "id": "a1_symbolism_arts",
+  "en": "Symbolism",
+  "zh": "象征主义",
+  "aliases": [
+   "Symbolisme",
+   "Symbolist movement"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Dream and idea painting",
+  "era": "c.1885-1910",
+  "origin": "France, Belgium, Russia, Austria",
+  "def_zh": "19世纪末艺术运动，拒绝自然主义描述，用神话、梦境、女性形象和模糊色象征内在精神状态，画面常笼罩在幽暗或金色光中。",
+  "def_en": "Late nineteenth-century movement rejecting naturalist description, using myth, dream, femme fatale imagery and ambiguous colour to symbolise inner states, often veiled in dim or golden light.",
+  "cues": [
+   "dreamlike ambiguous space",
+   "femme fatale or androgyne",
+   "sickly green and gold haze",
+   "symbolic flower and skull",
+   "flattened mystical landscape",
+   "soft dissolving contour"
+  ],
+  "refs": [
+   "Gustave Moreau, Salome Dancing before Herod (1876)",
+   "Arnold Böcklin, Isle of the Dead (1880)",
+   "Odilon Redon, The Cyclops (1914)"
+  ],
+  "prompt": "symbolist painting, dreamlike ambiguous space, femme fatale, sickly green gold haze, symbolic flower, flattened mystical landscape, soft dissolving contour",
+  "img_q": "Bocklin Isle of the Dead",
+  "wiki": "Symbolism (arts)",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "dream",
+   "allegory"
+  ]
+ },
+ {
+  "id": "a1_decadent_movement",
+  "en": "Decadent Movement",
+  "zh": "颓废主义",
+  "aliases": [
+   "Décadence",
+   "Decadentism"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Fin-de-siècle pessimism",
+  "era": "c.1880-1900",
+  "origin": "France, Britain",
+  "def_zh": "19世纪末的文学与视觉潮流，迷恋颓败、病态、人工感与世纪末焦虑，图像常出现蛇、兰花、美少年与奢华衰朽的室内。",
+  "def_en": "Fin-de-siècle literary and visual current fascinated by decay, sickness, artificiality and end-of-century anxiety, its images full of snakes, orchids, androgynes and opulent decaying interiors.",
+  "cues": [
+   "sickly orchid and serpent",
+   "androgynous languid figure",
+   "opulent cluttered interior",
+   "poison green and mauve",
+   "decaying luxury texture",
+   "perverse religious iconography"
+  ],
+  "refs": [
+   "Aubrey Beardsley, Salome illustrations (1894)",
+   "Franz von Stuck, The Sin (1893)",
+   "Jan Toorop, The Three Brides (1893)"
+  ],
+  "prompt": "decadent art, sickly orchid serpent, androgynous languid figure, opulent interior, poison green mauve, decaying luxury, fin de siecle perversity",
+  "img_q": "Beardsley Salome illustration",
+  "wiki": "Decadent movement",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "fin-de-siecle",
+   "grotesque"
+  ]
+ },
+ {
+  "id": "a1_art_nouveau",
+  "en": "Art Nouveau",
+  "zh": "新艺术运动",
+  "aliases": [
+   "Jugendstil",
+   "Stile Liberty",
+   "Modern Style"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Decorative modernism",
+  "era": "c.1890-1910",
+  "origin": "Belgium, France, Europe",
+  "def_zh": "横跨欧洲的装饰现代主义运动，以鞭形曲线、植物卷须和平面海报色彩把建筑、家具与图形统一为整体艺术，反对历史折衷主义。",
+  "def_en": "Pan-European decorative modernist movement unifying architecture, furniture and graphics through whiplash curve, plant tendril and flat poster colour, against historicist eclecticism.",
+  "cues": [
+   "whiplash S-curve",
+   "organic floral tendril",
+   "flat poster colour areas",
+   "asymmetric ornamental border",
+   "muted gold and olive",
+   "elongated decorative female figure"
+  ],
+  "refs": [
+   "Alphonse Mucha, Gismonda poster (1894)",
+   "Victor Horta, Tassel House (1893)",
+   "Hector Guimard, Paris Métro entrances (1900)"
+  ],
+  "prompt": "art nouveau poster, whiplash curves, organic floral ornament, flat colour, asymmetric decorative border, muted gold olive, elongated female figure",
+  "img_q": "Mucha Gismonda poster",
+  "wiki": "Art Nouveau",
+  "related": [],
+  "tags": [
+   "decorative",
+   "19th-century",
+   "poster"
+  ]
+ },
+ {
+  "id": "a1_vienna_secession",
+  "en": "Vienna Secession",
+  "zh": "维也纳分离派",
+  "aliases": [
+   "Secession",
+   "Sezession"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Austrian art nouveau",
+  "era": "c.1897-1910",
+  "origin": "Vienna",
+  "def_zh": "奥地利艺术家脱离学院成立的团体，以几何化新艺术、金色装饰、黑白对比和整体艺术展览空间著称，克里姆特为核心人物。",
+  "def_en": "Austrian group that broke from the academy, known for geometric Art Nouveau, gold ornament, black-and-white contrast and total-art exhibition spaces, with Klimt at its centre.",
+  "cues": [
+   "gold leaf mosaic surface",
+   "geometric checker and spiral",
+   "black white contrast",
+   "decorative square border",
+   "flattened ornamental portrait",
+   "Beethoven frieze allegory"
+  ],
+  "refs": [
+   "Gustav Klimt, The Kiss (1908)",
+   "Josef Maria Olbrich, Secession Building (1898)",
+   "Gustav Klimt, Beethoven Frieze (1902)"
+  ],
+  "prompt": "vienna secession, gold leaf mosaic, geometric checker spiral, black white contrast, decorative square border, flattened ornamental portrait, austrian art nouveau",
+  "img_q": "Klimt The Kiss",
+  "wiki": "Vienna Secession",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "austrian",
+   "gold"
+  ]
+ },
+ {
+  "id": "a1_munich_secession",
+  "en": "Munich Secession",
+  "zh": "慕尼黑分离派",
+  "aliases": [
+   "Münchner Secession"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "German reform art",
+  "era": "c.1892-1910",
+  "origin": "Munich",
+  "def_zh": "慕尼黑艺术家脱离官方展览的团体，推动德国印象派与象征主义的融合，展览设计强调简洁的白色空间与平面海报。",
+  "def_en": "Munich group that broke from official exhibitions, promoting a German blend of Impressionism and Symbolism, with exhibition design stressing clean white space and flat poster graphics.",
+  "cues": [
+   "plein-air German impressionism",
+   "symbolist allegory in cool light",
+   "flat lithographic poster",
+   "white gallery wall",
+   "decorative linear frame",
+   "muted greys and lilac"
+  ],
+  "refs": [
+   "Franz von Stuck, The Guardian of Paradise (1889)",
+   "Lovis Corinth, Slaughtered Ox (1893)",
+   "Jugend magazine cover, Munich (1896)"
+  ],
+  "prompt": "munich secession, german impressionism, symbolist allegory, flat lithograph poster, white gallery, decorative linear frame, muted grey lilac",
+  "img_q": "Franz von Stuck Guardian of Paradise",
+  "wiki": "Munich Secession",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "german",
+   "reform"
+  ]
+ },
+ {
+  "id": "a1_glasgow_school",
+  "en": "Glasgow School",
+  "zh": "格拉斯哥学派",
+  "aliases": [
+   "Glasgow Four",
+   "Glasgow Style"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "19th century",
+  "sub": "Scottish art nouveau",
+  "era": "c.1890-1910",
+  "origin": "Glasgow",
+  "def_zh": "以麦金托什与「格拉斯哥四人」为核心的苏格兰设计团体，用修长直线、几何玫瑰、淡紫与银白创造冷峻优雅的新艺术变体。",
+  "def_en": "Scottish design circle around Mackintosh and the Glasgow Four, creating a cool elegant Art Nouveau variant from tall straight lines, geometric roses and pale lilac and silver.",
+  "cues": [
+   "elongated vertical line",
+   "stylised geometric rose",
+   "pale lilac and silver white",
+   "high-backed chair silhouette",
+   "sparse negative space",
+   "subtle celtic knot reference"
+  ],
+  "refs": [
+   "Charles Rennie Mackintosh, Hill House (1904)",
+   "Margaret Macdonald Mackintosh, The May Queen (1900)",
+   "Charles Rennie Mackintosh, Glasgow School of Art (1899)"
+  ],
+  "prompt": "glasgow style interior, elongated vertical line, geometric rose, pale lilac silver, high backed chair, sparse negative space, scottish art nouveau",
+  "img_q": "Mackintosh Hill House interior",
+  "wiki": "Glasgow School",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "scottish",
+   "design"
+  ]
+ },
+ {
+  "id": "a1_les_xx",
+  "en": "Les XX",
+  "zh": "二十人团",
+  "aliases": [
+   "Les Vingt",
+   "The Twenty"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Belgian avant-garde exhibiting society",
+  "era": "c.1883-1893",
+  "origin": "Brussels",
+  "def_zh": "布鲁塞尔的先锋展览团体，每年邀请欧洲前卫艺术家参展，把修拉、高更与凡高引入比利时，推动新艺术与象征主义传播。",
+  "def_en": "Brussels avant-garde exhibiting society that invited European innovators each year, bringing Seurat, Gauguin and Van Gogh to Belgium and spreading Art Nouveau and Symbolism.",
+  "cues": [
+   "neo-impressionist dotting",
+   "symbolist haze and silhouette",
+   "decorative poster lettering",
+   "muted bruxellois green and violet",
+   "flat japoniste framing",
+   "social anarchist subject"
+  ],
+  "refs": [
+   "Théo van Rysselberghe, The Lecture (1903)",
+   "James Ensor, The Entry of Christ into Brussels (1889)",
+   "Fernand Khnopff, Memories (1889)"
+  ],
+  "prompt": "les xx brussels avant garde, neo impressionist dotting, symbolist haze, decorative poster lettering, muted green violet, japoniste framing, belgian modernism",
+  "img_q": "Ensor Entry of Christ into Brussels",
+  "wiki": "Les XX",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "belgian",
+   "avant-garde"
+  ]
+ },
+ {
+  "id": "a1_tonalism",
+  "en": "Tonalism",
+  "zh": "色调主义",
+  "aliases": [
+   "American Tonalism"
+  ],
+  "domain": "image",
+  "kind": "style",
+  "category": "19th century",
+  "sub": "American atmospheric mood",
+  "era": "c.1880-1915",
+  "origin": "United States",
+  "def_zh": "美国风景与人物画风格，以统一笼罩的灰褐、蓝灰调子和柔边轮廓营造黄昏、雾气与内省情绪，取代清晰叙事。",
+  "def_en": "American landscape and figure style using a unifying veil of grey-brown and blue-grey tones and soft edges to evoke dusk, mist and introspection instead of clear narrative.",
+  "cues": [
+   "monochrome grey-brown veil",
+   "soft vanished horizon",
+   "dusk or mist mood",
+   "blurred edges",
+   "muted blue-green",
+   "empty quiet landscape"
+  ],
+  "refs": [
+   "George Inness, The Lackawanna Valley (1855)",
+   "James McNeill Whistler, Nocturne in Black and Gold (1875)",
+   "Dwight Tryon, Dawn (1893)"
+  ],
+  "prompt": "tonalist painting, monochrome grey brown veil, soft vanished horizon, dusk mist, blurred edges, muted blue green, quiet empty landscape, american mood",
+  "img_q": "Whistler Nocturne in Black and Gold",
+  "wiki": "Tonalism",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "american",
+   "mood"
+  ]
+ },
+ {
+  "id": "a1_heidelberg_school",
+  "en": "Heidelberg School",
+  "zh": "海德堡画派",
+  "aliases": [
+   "Australian Impressionism",
+   "Heidelberg School of Art"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "19th century",
+  "sub": "Australian plein-air nationalism",
+  "era": "c.1885-1900",
+  "origin": "Melbourne, Heidelberg",
+  "def_zh": "澳大利亚第一代本土印象派，在墨尔本郊外直接写生，以干燥明亮的光、桉树灰绿和丛林工人生活塑造国家身份。",
+  "def_en": "Australia's first native Impressionist group, painting en plein air around Melbourne with dry brilliant light, eucalyptus grey-green and bush-worker life to forge national identity.",
+  "cues": [
+   "dry harsh Australian light",
+   "eucalyptus grey-green",
+   "golden paddock and dust",
+   "bushman or swagman figure",
+   "broad impressionist touch",
+   "high pale blue sky"
+  ],
+  "refs": [
+   "Tom Roberts, Shearing the Rams (1890)",
+   "Arthur Streeton, Golden Summer, Eaglemont (1889)",
+   "Charles Conder, A Holiday at Mentone (1888)"
+  ],
+  "prompt": "heidelberg school painting, dry harsh australian light, eucalyptus grey green, golden paddock dust, bushman figure, broad impressionist touch, pale blue sky",
+  "img_q": "Tom Roberts Shearing the Rams",
+  "wiki": "Heidelberg School",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "australian",
+   "landscape"
+  ]
+ },
+ {
+  "id": "a1_peredvizhniki",
+  "en": "Peredvizhniki",
+  "zh": "巡回展览画派",
+  "aliases": [
+   "The Wanderers",
+   "Itinerants"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Russian realist dissent",
+  "era": "c.1870-1900",
+  "origin": "Russian Empire",
+  "def_zh": "俄国现实主义画家团体，脱离学院、组织全国巡回展览，以农民贫困、社会不公和俄国风景揭露现实并教育公众。",
+  "def_en": "Russian realist society that left the academy and toured exhibitions nationwide, exposing poverty and injustice and educating the public through peasant genre and Russian landscape.",
+  "cues": [
+   "narrative social grievance",
+   "grey Russian light",
+   "peasant misery detail",
+   "vast Volga or forest landscape",
+   "sombre earth palette",
+   "psychological portrait gaze"
+  ],
+  "refs": [
+   "Ilya Repin, Barge Haulers on the Volga (1873)",
+   "Vasily Perov, The Troika (1866)",
+   "Ivan Shishkin, Morning in a Pine Forest (1889)"
+  ],
+  "prompt": "peredvizhniki russian realism, narrative social grievance, grey light, peasant misery, vast volga landscape, sombre earth palette, psychological portrait",
+  "img_q": "Repin Barge Haulers on the Volga",
+  "wiki": "Peredvizhniki",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "russian",
+   "realism"
+  ]
+ },
+ {
+  "id": "a1_hague_school",
+  "en": "Hague School",
+  "zh": "海牙画派",
+  "aliases": [
+   "Haagse School"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "19th century",
+  "sub": "Dutch tonal realism",
+  "era": "c.1860-1900",
+  "origin": "The Hague",
+  "def_zh": "荷兰海牙画家群体，以低平地平线、厚重灰云、运河水道和灰调色层描绘荷兰阴天风景与渔民生活，影响凡高早期。",
+  "def_en": "Group of painters in The Hague depicting the Dutch grey-weather landscape and fisherfolk with low horizons, heavy cloud, canals and tonal grey layers, influencing early Van Gogh.",
+  "cues": [
+   "low flat horizon",
+   "heavy grey cloud mass",
+   "canal reflection",
+   "thick tonal paint layer",
+   "fisherfolk and cattle",
+   "muted grey green brown"
+  ],
+  "refs": [
+   "Jozef Israëls, Children of the Sea (1863)",
+   "Anton Mauve, Morning Ride along the Beach (1876)",
+   "Hendrik Willem Mesdag, Panorama Mesdag (1881)"
+  ],
+  "prompt": "hague school painting, low flat horizon, heavy grey cloud, canal reflection, thick tonal paint, fisherfolk cattle, muted grey green brown, dutch landscape",
+  "img_q": "Mauve Morning Ride along the Beach",
+  "wiki": "Hague School",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "dutch",
+   "landscape"
+  ]
+ },
+ {
+  "id": "a1_skagen_painters",
+  "en": "Skagen Painters",
+  "zh": "斯卡恩画派",
+  "aliases": [
+   "Skagensmalerne"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "19th century",
+  "sub": "Danish plein-air colony",
+  "era": "c.1875-1900",
+  "origin": "Skagen, Denmark",
+  "def_zh": "聚集在丹麦最北端斯卡恩的北欧画家群体，以明亮的北海光、白色沙滩、渔民和自由社交场景记录短暂的北欧夏夜。",
+  "def_en": "Nordic painters gathered at Denmark's northern tip, recording the bright North Sea light, white beaches, fishermen and free social life of the brief Nordic summer night.",
+  "cues": [
+   "bleached white sand and blue sea",
+   "long low Nordic light",
+   "fishermen on beach",
+   "loose plein-air brushwork",
+   "pale blonde and blue palette",
+   "summer evening blue hour"
+  ],
+  "refs": [
+   "Anna Ancher, Interior with Clematis (1913)",
+   "Michael Ancher, The Lifeboat is Taken through the Dunes (1883)",
+   "P. S. Krøyer, Summer Evening on Skagen's Beach (1893)"
+  ],
+  "prompt": "skagen painters, bleached white sand blue sea, long low nordic light, fishermen beach, loose plein air brush, pale blonde blue, summer evening",
+  "img_q": "Kroyer Summer Evening Skagen Beach",
+  "wiki": "Skagen Painters",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "danish",
+   "plein-air"
+  ]
+ },
+ {
+  "id": "a1_dusseldorf_school",
+  "en": "Düsseldorf School",
+  "zh": "杜塞尔多夫画派",
+  "aliases": [
+   "Düsseldorfer Malerschule"
+  ],
+  "domain": "image",
+  "kind": "school",
+  "category": "19th century",
+  "sub": "German academic landscape",
+  "era": "c.1820-1870",
+  "origin": "Düsseldorf",
+  "def_zh": "杜塞尔多夫学院的风景与历史画传统，以精确地形细节、文学化叙事和冷峻光线影响欧美一代画家。",
+  "def_en": "Landscape and history tradition of the Düsseldorf academy, influencing a generation across Europe and America with precise topography, literary narrative and cool light.",
+  "cues": [
+   "precise topographic detail",
+   "cool silvery light",
+   "literary or biblical staffage",
+   "romantic forest and ruin",
+   "smooth academic finish",
+   "wide panoramic format"
+  ],
+  "refs": [
+   "Emanuel Leutze, Washington Crossing the Delaware (1851)",
+   "Albert Bierstadt, The Rocky Mountains, Lander's Peak (1863)",
+   "Worthington Whittredge, The Old Hunting Grounds (1864)"
+  ],
+  "prompt": "dusseldorf school landscape, precise topography, cool silvery light, literary staffage, romantic forest ruin, smooth academic finish, panoramic format",
+  "img_q": "Andreas Achenbach Clearing Up",
+  "wiki": "Düsseldorf school of painting",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "german",
+   "landscape"
+  ]
+ },
+ {
+  "id": "a1_aestheticism",
+  "en": "Aestheticism",
+  "zh": "唯美主义",
+  "aliases": [
+   "Art for Art's sake",
+   "Aesthetic movement"
+  ],
+  "domain": "image",
+  "kind": "movement",
+  "category": "19th century",
+  "sub": "Beauty as autonomy",
+  "era": "c.1860-1900",
+  "origin": "Britain, France",
+  "def_zh": "维多利亚晚期运动，主张艺术只服从美而非道德或叙事，图像以孔雀蓝、百合、屏风和唯美倦怠的室内构成感官氛围。",
+  "def_en": "Late Victorian movement holding that art answers to beauty rather than morality or narrative, its images building sensuous atmosphere from peacock blue, lilies, screens and languid interiors.",
+  "cues": [
+   "peacock blue and gold",
+   "lily and sunflower motif",
+   "languid posed figure",
+   "japoniste screen and fan",
+   "rich patterned surface",
+   "ambiguous sensual mood"
+  ],
+  "refs": [
+   "James McNeill Whistler, Symphony in White, No. 1 (1862)",
+   "Albert Moore, Azaleas (1868)",
+   "Frederic Leighton, Cimabue's Celebrated Madonna (1855)"
+  ],
+  "prompt": "aesthetic movement painting, peacock blue gold, lily sunflower motif, languid figure, japoniste screen, rich pattern, ambiguous sensual mood, art for arts sake",
+  "img_q": "Whistler Symphony in White",
+  "wiki": "Aestheticism",
+  "related": [],
+  "tags": [
+   "19th-century",
+   "british",
+   "beauty"
+  ]
+ }
+]

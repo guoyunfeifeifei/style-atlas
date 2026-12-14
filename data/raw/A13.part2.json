@@ -1,0 +1,2793 @@
+[
+  {
+    "id": "a13_monochrome",
+    "en": "Monochrome",
+    "zh": "黑白摄影",
+    "aliases": [
+      "black and white",
+      "B&W",
+      "monochrome photography"
+    ],
+    "domain": "lexicon",
+    "kind": "style",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "photography from 1839; dominant until colour print, mid-20th c.",
+    "origin": "Global",
+    "def_zh": "以单一明度通道呈现画面，去掉色相干扰，靠明暗、形状与质感建构图像；既是早期摄影的默认，也是刻意的抽象选择。",
+    "def_en": "An image built from a single luminance channel, removing hue so that tone, shape and texture carry the picture; both the default of early photography and a deliberate abstraction.",
+    "cues": [
+      "no hue",
+      "tonal contrast",
+      "silver-grey midtones",
+      "deep blacks",
+      "graphic shape",
+      "texture emphasis"
+    ],
+    "refs": [
+      "Ansel Adams - Moonrise, Hernandez (1941)",
+      "Henri Cartier-Bresson - Behind the Gare Saint-Lazare (1932)",
+      "Frank Miller and Robert Rodriguez - Sin City (2005)"
+    ],
+    "prompt": "black and white photography, tonal contrast, deep blacks, silver highlights, graphic shapes, grain, no hue",
+    "img_q": "black and white photograph",
+    "wiki": "Monochrome photography",
+    "related": [
+      "low_key",
+      "film_grain",
+      "ilford_hp5"
+    ],
+    "tags": [
+      "colour",
+      "monochrome",
+      "classic"
+    ]
+  },
+  {
+    "id": "a13_duotone",
+    "en": "Duotone",
+    "zh": "双色调",
+    "aliases": [
+      "two-tone",
+      "duograph"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "halftone printing, late 19th c.; digital revival 2000s",
+    "origin": "Global",
+    "def_zh": "用两种油墨或两个颜色通道叠印同一图像，通常一深一浅，让中间调由两色混合生成；形成有限的、海报式的色彩层次。",
+    "def_en": "Two inks or colour channels print one image, usually a dark and a light, with midtones mixed from both; the result is a limited, poster-like tonal palette.",
+    "cues": [
+      "two inks",
+      "limited palette",
+      "posterised midtones",
+      "strong figure-ground",
+      "screenprint texture",
+      "political punch"
+    ],
+    "refs": [
+      "Shepard Fairey - Hope (2008)",
+      "Andy Warhol - Marilyn Diptych (1962)"
+    ],
+    "prompt": "duotone poster, two-colour print, limited palette, posterised midtones, strong contrast, graphic, two inks, strong figure-ground",
+    "img_q": "duotone poster portrait",
+    "wiki": "Duotone",
+    "related": [
+      "monochrome",
+      "1950s_advertising"
+    ],
+    "tags": [
+      "colour",
+      "print",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a13_split_tone",
+    "en": "Split toning",
+    "zh": "分离色调",
+    "aliases": [
+      "split tone",
+      "duotone grading"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Grading",
+    "era": "darkroom toning; digital grading 2000s",
+    "origin": "Global",
+    "def_zh": "在暗房或后期中给阴影和高光分别着色，例如冷蓝阴影配暖橙高光，而中间调保持中性；用互补色温制造电影感。",
+    "def_en": "Shadows and highlights are tinted separately, for example cool blue shadows against warm orange highlights while midtones stay neutral; the complementary temperatures create a cinematic feel.",
+    "cues": [
+      "cool shadows",
+      "warm highlights",
+      "neutral midtones",
+      "subtle colour cast",
+      "film still look",
+      "tonal separation"
+    ],
+    "refs": [
+      "Sebastiao Salgado - Genesis (2005)",
+      "Emmanuel Lubezki - The Revenant (2015)"
+    ],
+    "prompt": "split toning, cool blue shadows, warm orange highlights, neutral midtones, cinematic grade, film still, cool shadows",
+    "img_q": "split toned cinematic portrait",
+    "wiki": "Split toning",
+    "related": [
+      "teal_and_orange",
+      "cross_processing",
+      "film_grain"
+    ],
+    "tags": [
+      "colour",
+      "grading",
+      "cinematic"
+    ]
+  },
+  {
+    "id": "a13_pastel_palette",
+    "en": "Pastel palette",
+    "zh": "粉彩色调",
+    "aliases": [
+      "pastel colours",
+      "powder colours"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "Rococo and 18th-century portraiture; revived in 1980s design",
+    "origin": "Europe / global",
+    "def_zh": "以高亮度、低饱和的粉红、薄荷、天蓝、淡黄为主，色相柔和、对比低；传达甜美、青春、梦幻或怀旧。",
+    "def_en": "High-value, low-saturation pinks, mints, sky blues and creams with soft contrast; the palette signals sweetness, youth, dreaminess or nostalgia.",
+    "cues": [
+      "pale pink",
+      "mint green",
+      "powder blue",
+      "low contrast",
+      "soft light",
+      "sugary mood"
+    ],
+    "refs": [
+      "Wes Anderson - The Grand Budapest Hotel (2014)",
+      "Sofia Coppola - Marie Antoinette (2006)",
+      "Mary Cassatt - The Child's Bath (1893)"
+    ],
+    "prompt": "pastel palette, pale pink mint blue, low contrast, soft light, dreamy, confectionery, mint green, powder blue",
+    "img_q": "pastel colour palette",
+    "wiki": "Pastel (color)",
+    "related": [
+      "high_key",
+      "cottagecore",
+      "muted_palette"
+    ],
+    "tags": [
+      "colour",
+      "soft",
+      "nostalgic"
+    ]
+  },
+  {
+    "id": "a13_muted_palette",
+    "en": "Muted palette",
+    "zh": "低饱和色调",
+    "aliases": [
+      "muted colours",
+      "subdued palette"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "painterly tradition; art-house cinema 1960s onward",
+    "origin": "Global",
+    "def_zh": "降低整体饱和度并压暗明度，颜色像蒙了一层灰，避免鲜艳刺激；营造忧郁、历史感、现实主义或北方寒意。",
+    "def_en": "Overall saturation is lowered and values darkened so colours seem veiled in grey; the effect is melancholy, historical, realist or northern cold.",
+    "cues": [
+      "grey veil",
+      "low saturation",
+      "dusty tones",
+      "soft contrast",
+      "overcast light",
+      "quiet mood"
+    ],
+    "refs": [
+      "Andrei Tarkovsky - Stalker (1979)",
+      "Vilhelm Hammershoi - interior paintings (1900s)",
+      "Lars von Trier - Melancholia (2011)"
+    ],
+    "prompt": "muted colour palette, dusty grey tones, low saturation, soft contrast, melancholic, overcast, grey veil, dusty tones",
+    "img_q": "muted colour film still",
+    "wiki": "",
+    "related": [
+      "desaturated",
+      "overcast_light",
+      "earthy_palette"
+    ],
+    "tags": [
+      "colour",
+      "muted",
+      "melancholy"
+    ]
+  },
+  {
+    "id": "a13_desaturated",
+    "en": "Desaturated",
+    "zh": "去饱和",
+    "aliases": [
+      "colour reduction",
+      "washed-out colour"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Grading",
+    "era": "digital grading, late 20th-21st c.",
+    "origin": "Global",
+    "def_zh": "大幅削减颜色浓度，使画面接近灰褐或冷灰，只保留少量色彩线索；常用于战争、灾难与反乌托邦。",
+    "def_en": "Colour intensity is heavily reduced toward grey-brown or cool grey, leaving only sparse colour cues; common in war, disaster and dystopian imagery.",
+    "cues": [
+      "near-grey image",
+      "faded colour",
+      "brown-grey cast",
+      "grim realism",
+      "low chroma",
+      "dust and smoke"
+    ],
+    "refs": [
+      "Steven Spielberg - Saving Private Ryan (1998)",
+      "John Hillcoat - The Road (2009)"
+    ],
+    "prompt": "desaturated colour, near grey, faded brown, grim realism, dust, dystopian, near-grey image, faded colour, brown-grey cast",
+    "img_q": "desaturated war film still",
+    "wiki": "Colorfulness",
+    "related": [
+      "muted_palette",
+      "bleach_bypass",
+      "cool_palette"
+    ],
+    "tags": [
+      "colour",
+      "grading",
+      "grim"
+    ]
+  },
+  {
+    "id": "a13_saturated",
+    "en": "Saturated",
+    "zh": "高饱和",
+    "aliases": [
+      "vivid colour",
+      "hyper-saturated"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Grading",
+    "era": " Technicolor era onward; digital push 2000s",
+    "origin": "Global",
+    "def_zh": "把颜色浓度推到接近极限，红、黄、蓝互相争夺注意力，色块平而响；制造热烈、民俗、情节剧或广告式的视觉。",
+    "def_en": "Colour intensity is pushed near its limit so reds, yellows and blues compete, often as flat loud areas; it produces passion, folkloric excess, melodrama or advertising punch.",
+    "cues": [
+      "vivid red",
+      "pure yellow",
+      "strong blue",
+      "flat colour blocks",
+      "high impact",
+      "folkloric heat"
+    ],
+    "refs": [
+      "Zhang Yimou - Raise the Red Lantern (1991)",
+      "Pedro Almodovar - Women on the Verge of a Nervous Breakdown (1988)"
+    ],
+    "prompt": "saturated colours, vivid red yellow blue, flat colour blocks, high impact, melodrama, pure yellow, strong blue",
+    "img_q": "saturated red film still",
+    "wiki": "Colorfulness",
+    "related": [
+      "technicolor",
+      "jewel_tones",
+      "warm_palette"
+    ],
+    "tags": [
+      "colour",
+      "vivid",
+      "drama"
+    ]
+  },
+  {
+    "id": "a13_neon_palette",
+    "en": "Neon palette",
+    "zh": "霓虹色调",
+    "aliases": [
+      "neon colours",
+      "fluoro palette"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "1980s neon signage and club culture; digital revival 2010s",
+    "origin": "Global",
+    "def_zh": "以电光粉、青、绿、紫等高亮度荧光色并置，常配深黑背景形成发光边缘；不是光源本身，而是整幅图的色彩制度。",
+    "def_en": "Electric pink, cyan, green and violet are juxtaposed at high brightness, usually on black so edges seem to glow; a colour system rather than a light source.",
+    "cues": [
+      "electric pink",
+      "cyan",
+      "acid green",
+      "black ground",
+      "glowing edges",
+      "high contrast"
+    ],
+    "refs": [
+      "Wong Kar-wai - Fallen Angels (1995)",
+      "Nicolas Winding Refn - The Neon Demon (2016)"
+    ],
+    "prompt": "neon colour palette, electric pink cyan, glowing edges, black background, high contrast, night, acid green",
+    "img_q": "neon colour palette abstract",
+    "wiki": "Neon",
+    "related": [
+      "neon_lighting",
+      "1980s_neon",
+      "acid_colours"
+    ],
+    "tags": [
+      "colour",
+      "neon",
+      "night"
+    ]
+  },
+  {
+    "id": "a13_acid_colours",
+    "en": "Acid colours",
+    "zh": "酸性色",
+    "aliases": [
+      "acid palette",
+      "rave colours"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "rave and club flyers, late 1980s-90s",
+    "origin": "United Kingdom / global",
+    "def_zh": "荧光黄绿、亮橙与电紫等高刺激色以不和谐比例并置，像化学染料或警示标识；制造亢奋、廉价未来感与视觉噪声。",
+    "def_en": "Fluorescent yellow-green, hot orange and electric violet clash in deliberately discordant proportions, like chemical dyes or warning tape; it produces euphoria, cheap futurism and visual noise.",
+    "cues": [
+      "fluorescent yellow-green",
+      "hot orange",
+      "electric violet",
+      "clashing saturation",
+      "black outlines",
+      "rave energy"
+    ],
+    "refs": [
+      "Gaspar Noe - Enter the Void (2009)",
+      "Harmony Korine - Spring Breakers (2012)",
+      "1990s rave flyers"
+    ],
+    "prompt": "acid colours, fluorescent yellow green, hot orange, electric violet, clashing saturation, rave, fluorescent yellow-green, black outlines",
+    "img_q": "acid graphic colour palette",
+    "wiki": "",
+    "related": [
+      "neon_palette",
+      "1960s_psychedelia",
+      "gel_lighting"
+    ],
+    "tags": [
+      "colour",
+      "rave",
+      "loud"
+    ]
+  },
+  {
+    "id": "a13_earthy_palette",
+    "en": "Earthy palette",
+    "zh": "大地色",
+    "aliases": [
+      "earth tones",
+      "natural palette"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "agrarian painting tradition; 1970s interior revival",
+    "origin": "Global",
+    "def_zh": "以赭石、赭红、橄榄绿、土黄、深褐为主，颜色像来自土壤、陶器与干草；传达质朴、恒久、土地与手工感。",
+    "def_en": "Ochre, burnt sienna, olive, clay yellow and deep brown drawn from soil, pottery and hay; the palette conveys rusticity, endurance, land and craft.",
+    "cues": [
+      "ochre",
+      "burnt sienna",
+      "olive green",
+      "clay brown",
+      "dry texture",
+      "warm dust"
+    ],
+    "refs": [
+      "Jean-Francois Millet - The Gleaners (1857)",
+      "Terrence Malick - Days of Heaven (1978)",
+      "Akira Kurosawa - Dersu Uzala (1975)"
+    ],
+    "prompt": "earthy palette, ochre, burnt sienna, olive green, clay brown, dry dust, rustic, dry texture, warm dust",
+    "img_q": "earthy colour palette landscape",
+    "wiki": "Earth tone",
+    "related": [
+      "muted_palette",
+      "cottagecore",
+      "warm_palette"
+    ],
+    "tags": [
+      "colour",
+      "natural",
+      "rustic"
+    ]
+  },
+  {
+    "id": "a13_jewel_tones",
+    "en": "Jewel tones",
+    "zh": "宝石色调",
+    "aliases": [
+      "jewel colours",
+      "gem tones"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "Byzantine mosaics and Gothic stained glass; fashion revival 2010s",
+    "origin": "Europe / global",
+    "def_zh": "以祖母绿、蓝宝石、红宝石、紫晶等深沉而高贵的饱和色为主，常配金线或深色底；传达奢华、神秘与仪式感。",
+    "def_en": "Deep saturated emerald, sapphire, ruby and amethyst, often set against gold or near-black; the palette conveys luxury, mystery and ceremony.",
+    "cues": [
+      "emerald green",
+      "sapphire blue",
+      "ruby red",
+      "amethyst",
+      "gold accents",
+      "dark ground"
+    ],
+    "refs": [
+      "Gustav Klimt - Portrait of Adele Bloch-Bauer I (1907)",
+      "Yorgos Lanthimos - The Favourite (2018)"
+    ],
+    "prompt": "jewel tones, emerald sapphire ruby, gold accents, dark background, luxurious, ceremonial, emerald green, sapphire blue",
+    "img_q": "jewel tone portrait",
+    "wiki": "",
+    "related": [
+      "saturated",
+      "technicolor",
+      "stained_glass"
+    ],
+    "tags": [
+      "colour",
+      "luxury",
+      "saturated"
+    ]
+  },
+  {
+    "id": "a13_monochromatic",
+    "en": "Monochromatic",
+    "zh": "单色配色",
+    "aliases": [
+      "single-hue palette",
+      "monochromatic colour"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "colour theory; modernist painting and cinema",
+    "origin": "Global",
+    "def_zh": "整幅图只用一个色相，通过明度与饱和度变化区分对象；产生高度统一、情绪化或图形化的画面。",
+    "def_en": "One hue alone, varied only in value and saturation, distinguishes every object; the result is highly unified, emotional or graphic.",
+    "cues": [
+      "one hue",
+      "value steps",
+      "saturation shifts",
+      "tonal unity",
+      "mood immersion",
+      "graphic clarity"
+    ],
+    "refs": [
+      "Pablo Picasso - The Old Guitarist (1903)",
+      "Zhang Yimou - Hero (2002)",
+      "Derek Jarman - Blue (1993)"
+    ],
+    "prompt": "monochromatic blue, single hue, value steps, tonal unity, moody, graphic, one hue, saturation shifts, mood immersion",
+    "img_q": "monochromatic blue image",
+    "wiki": "Monochromatic color",
+    "related": [
+      "monochrome",
+      "cool_palette",
+      "minimal_composition"
+    ],
+    "tags": [
+      "colour",
+      "unity",
+      "mood"
+    ]
+  },
+  {
+    "id": "a13_complementary_colours",
+    "en": "Complementary colours",
+    "zh": "互补色",
+    "aliases": [
+      "opposing colours",
+      "complementary scheme"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "colour theory, 18th-19th c.; Impressionism onward",
+    "origin": "Europe / global",
+    "def_zh": "色轮上相对的两色并置，如红与绿、蓝与橙，互相提高亮度并制造张力；用于强调主体、冲突或节庆感。",
+    "def_en": "Two hues opposite on the colour wheel, such as red-green or blue-orange, intensify each other and create tension; used for emphasis, conflict or festivity.",
+    "cues": [
+      "opposite hues",
+      "simultaneous contrast",
+      "vibration at edges",
+      "strong focal point",
+      "bold balance",
+      "heightened intensity"
+    ],
+    "refs": [
+      "Vincent van Gogh - Cafe Terrace at Night (1888)",
+      "Jean-Luc Godard - Pierrot le Fou (1965)",
+      "Alfred Hitchcock - Vertigo (1958)"
+    ],
+    "prompt": "complementary colours, red and green, blue and orange, simultaneous contrast, bold focal point, opposite hues",
+    "img_q": "complementary colour painting",
+    "wiki": "Complementary colors",
+    "related": [
+      "triadic_colours",
+      "teal_and_orange",
+      "saturated"
+    ],
+    "tags": [
+      "colour",
+      "contrast",
+      "theory"
+    ]
+  },
+  {
+    "id": "a13_analogous_colours",
+    "en": "Analogous colours",
+    "zh": "类似色",
+    "aliases": [
+      "adjacent colours",
+      "harmonious palette"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "colour theory; Impressionist practice",
+    "origin": "Europe / global",
+    "def_zh": "色轮上相邻的两到四色，如蓝、蓝绿、绿，过渡自然、冲突低；营造和谐、沉浸与空气感。",
+    "def_en": "Two to four neighbouring hues on the colour wheel, such as blue, teal and green, transition smoothly with little conflict; the effect is harmony, immersion and atmosphere.",
+    "cues": [
+      "neighbouring hues",
+      "smooth transitions",
+      "low conflict",
+      "atmospheric unity",
+      "gentle gradient",
+      "calm mood"
+    ],
+    "refs": [
+      "Claude Monet - Water Lilies (1906)",
+      "Wes Anderson - Moonrise Kingdom (2012)"
+    ],
+    "prompt": "analogous colours, blue green teal, smooth transitions, harmonious, atmospheric, calm, neighbouring hues, low conflict, atmospheric unity",
+    "img_q": "analogous colour landscape",
+    "wiki": "Analogous colors",
+    "related": [
+      "monochromatic",
+      "complementary_colours",
+      "cool_palette"
+    ],
+    "tags": [
+      "colour",
+      "harmony",
+      "theory"
+    ]
+  },
+  {
+    "id": "a13_triadic_colours",
+    "en": "Triadic colours",
+    "zh": "三色组",
+    "aliases": [
+      "triad colour scheme",
+      "triadic palette"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "colour theory; De Stijl and Pop art",
+    "origin": "Europe / global",
+    "def_zh": "色轮上等距的三种颜色，如红、黄、蓝或橙、绿、紫，彼此平衡又鲜明；适合图形、海报与波普式画面。",
+    "def_en": "Three hues evenly spaced on the colour wheel, such as red-yellow-blue or orange-green-violet, balance yet stay vivid; suited to graphics, posters and Pop imagery.",
+    "cues": [
+      "three equal hues",
+      "balanced triangle",
+      "vivid primaries",
+      "graphic flatness",
+      "playful energy",
+      "strong separation"
+    ],
+    "refs": [
+      "Piet Mondrian - Composition with Red, Blue and Yellow (1930)",
+      "Roy Lichtenstein - Whaam! (1963)",
+      "Luc Besson - The Fifth Element (1997)"
+    ],
+    "prompt": "triadic colours, red yellow blue, balanced primaries, graphic flatness, playful, bold, three equal hues, balanced triangle",
+    "img_q": "triadic colour graphic",
+    "wiki": "Color theory",
+    "related": [
+      "complementary_colours",
+      "saturated",
+      "flat_design"
+    ],
+    "tags": [
+      "colour",
+      "graphic",
+      "theory"
+    ]
+  },
+  {
+    "id": "a13_warm_palette",
+    "en": "Warm palette",
+    "zh": "暖色调",
+    "aliases": [
+      "warm colours",
+      "hot palette"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "universal; codified in colour psychology",
+    "origin": "Global",
+    "def_zh": "以红、橙、黄、棕为主，视觉上向前、靠近、升温；常与阳光、皮肤、火焰、家庭与怀旧联系在一起。",
+    "def_en": "Reds, oranges, yellows and browns advance toward the viewer and raise perceived temperature; they evoke sunlight, skin, fire, home and nostalgia.",
+    "cues": [
+      "amber",
+      "terracotta",
+      "golden light",
+      "orange cast",
+      "cozy interior",
+      "advancing colour"
+    ],
+    "refs": [
+      "Jean-Pierre Jeunet - Amelie (2001)",
+      "Terrence Malick - Days of Heaven (1978)"
+    ],
+    "prompt": "warm colour palette, amber, terracotta, golden light, cozy, nostalgic, orange cast, cozy interior, advancing colour",
+    "img_q": "warm colour interior",
+    "wiki": "Color temperature",
+    "related": [
+      "golden_hour",
+      "tungsten_light",
+      "earthy_palette"
+    ],
+    "tags": [
+      "colour",
+      "warm",
+      "mood"
+    ]
+  },
+  {
+    "id": "a13_cool_palette",
+    "en": "Cool palette",
+    "zh": "冷色调",
+    "aliases": [
+      "cool colours",
+      "cold palette"
+    ],
+    "domain": "lexicon",
+    "kind": "aesthetic",
+    "category": "Colour & finish",
+    "sub": "Palette",
+    "era": "universal; codified in colour psychology",
+    "origin": "Global",
+    "def_zh": "以蓝、青、绿、紫为主，视觉上后退、收缩、降温；常与夜、水、科技、孤独和临床空间联系在一起。",
+    "def_en": "Blues, cyans, greens and violets recede and lower perceived temperature; they evoke night, water, technology, solitude and clinical space.",
+    "cues": [
+      "steel blue",
+      "cyan",
+      "teal shadow",
+      "violet",
+      "cold light",
+      "receding space"
+    ],
+    "refs": [
+      "Michael Mann - Heat (1995)",
+      "David Fincher - The Girl with the Dragon Tattoo (2011)"
+    ],
+    "prompt": "cool colour palette, steel blue, cyan, teal shadows, cold light, clinical, nocturnal, violet, receding space",
+    "img_q": "cool blue film still",
+    "wiki": "Color temperature",
+    "related": [
+      "blue_hour",
+      "moonlight",
+      "teal_and_orange"
+    ],
+    "tags": [
+      "colour",
+      "cool",
+      "mood"
+    ]
+  },
+  {
+    "id": "a13_teal_and_orange",
+    "en": "Teal and orange",
+    "zh": "青橙色调",
+    "aliases": [
+      "orange and teal",
+      "teal-orange grading"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Grading",
+    "era": "digital colour grading, 2000s",
+    "origin": "Hollywood / global",
+    "def_zh": "把肤色推向暖橙、阴影与背景推向青蓝，利用互补色把人物从环境中拉出；是2000年代大片与动作片最常见的调色公式。",
+    "def_en": "Skin is pushed toward warm orange while shadows and backgrounds shift to teal, using complementary contrast to lift figures from the scene; the dominant 2000s blockbuster grade.",
+    "cues": [
+      "orange skin",
+      "teal shadows",
+      "complementary separation",
+      "blockbuster look",
+      "clean highlights",
+      "cool background"
+    ],
+    "refs": [
+      "Michael Bay - Transformers (2007)",
+      "Joss Whedon - The Avengers (2012)"
+    ],
+    "prompt": "teal and orange colour grade, warm skin, cyan shadows, blockbuster, complementary contrast, cinematic, orange skin",
+    "img_q": "teal and orange movie still",
+    "wiki": "Teal and orange",
+    "related": [
+      "complementary_colours",
+      "split_tone",
+      "cool_palette"
+    ],
+    "tags": [
+      "colour",
+      "grading",
+      "blockbuster"
+    ]
+  },
+  {
+    "id": "a13_cross_processing",
+    "en": "Cross processing",
+    "zh": "交叉冲洗",
+    "aliases": [
+      "XPro",
+      "E-6 in C-41"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Film process",
+    "era": "1980s-90s fashion and music photography",
+    "origin": "Global",
+    "def_zh": "把反转片用负片药水冲洗，或反之，产生高对比、偏青绿阴影与偏黄高光的失控色彩；后被数码预设模仿。",
+    "def_en": "Slide film developed in negative chemicals, or vice versa, yields unpredictable high contrast, cyan-green shadows and yellow highlights; later mimicked by digital presets.",
+    "cues": [
+      "cyan-green shadows",
+      "yellow highlights",
+      "blown contrast",
+      "colour shift",
+      "vintage club look",
+      "unpredictable cast"
+    ],
+    "refs": [
+      "Lomographic Society - cross-processed film (1990s)",
+      "Oliviero Toscani - Benetton campaigns (1990s)"
+    ],
+    "prompt": "cross processed film, cyan green shadows, yellow highlights, high contrast, colour shift, 1990s fashion, cyan-green shadows",
+    "img_q": "cross processed fashion photo",
+    "wiki": "Cross processing",
+    "related": [
+      "toy_camera",
+      "split_tone",
+      "acid_colours"
+    ],
+    "tags": [
+      "colour",
+      "process",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a13_bleach_bypass",
+    "en": "Bleach bypass",
+    "zh": "漂白旁路",
+    "aliases": [
+      "skip bleach",
+      "ENR"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Film process",
+    "era": "developed by Technicolor; used from 1960s, popular 1990s",
+    "origin": "Global",
+    "def_zh": "冲洗时跳过漂白步骤，保留银盐，使画面对比极高、颜色去饱和并带金属灰；常用于战争、暴力和反乌托邦。",
+    "def_en": "Skipping the bleach step retains silver, producing extreme contrast, desaturated colour and a metallic grey sheen; common in war, violence and dystopia.",
+    "cues": [
+      "metallic grey",
+      "crushed blacks",
+      "desaturated colour",
+      "harsh highlights",
+      "gritty texture",
+      "silver sheen"
+    ],
+    "refs": [
+      "Steven Spielberg - Saving Private Ryan (1998)",
+      "David Fincher - Fight Club (1999)",
+      "David Fincher - Se7en (1995)"
+    ],
+    "prompt": "bleach bypass, metallic grey, crushed blacks, desaturated colour, gritty, harsh light, harsh highlights, gritty texture",
+    "img_q": "bleach bypass film still",
+    "wiki": "Bleach bypass",
+    "related": [
+      "desaturated",
+      "low_key",
+      "film_noir"
+    ],
+    "tags": [
+      "colour",
+      "process",
+      "gritty"
+    ]
+  },
+  {
+    "id": "a13_technicolor",
+    "en": "Technicolor",
+    "zh": "特艺七彩",
+    "aliases": [
+      "three-strip Technicolor",
+      "Technicolor process"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Film process",
+    "era": "three-strip process 1932; peak 1930s-50s",
+    "origin": "Hollywood / global",
+    "def_zh": "用分光棱镜同时拍摄红绿蓝三条黑白底片，再转印成染料拷贝，色彩浓艳、黑位扎实、红绿特别华美；是经典彩色片的代名词。",
+    "def_en": "A prism split the image onto three black-and-white negatives, one per primary, which were dye-transfer printed into gorgeously saturated colour with rich blacks; the look of classic colour cinema.",
+    "cues": [
+      "lush saturated colour",
+      "strong reds and greens",
+      "rich black",
+      "dye-transfer glow",
+      "studio fantasy",
+      "even Technicolor light"
+    ],
+    "refs": [
+      "Victor Fleming - The Wizard of Oz (1939)",
+      "Michael Powell - The Red Shoes (1948)",
+      "Stanley Donen - Singin' in the Rain (1952)"
+    ],
+    "prompt": "Technicolor, lush saturated colour, strong reds and greens, rich blacks, studio musical, 1940s, dye-transfer glow",
+    "img_q": "Technicolor movie still",
+    "wiki": "Technicolor",
+    "related": [
+      "saturated",
+      "jewel_tones",
+      "1950s_advertising"
+    ],
+    "tags": [
+      "colour",
+      "process",
+      "classic"
+    ]
+  },
+  {
+    "id": "a13_kodachrome",
+    "en": "Kodachrome",
+    "zh": "柯达克罗姆",
+    "aliases": [
+      "Kodachrome 64",
+      "K-14"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Colour & finish",
+    "sub": "Film stock",
+    "era": "Kodak, 1935-2009",
+    "origin": "United States / global",
+    "def_zh": "早期成功的彩色反转片，色彩浓郁而偏暖，红色厚实、蓝色深沉、肤色健康；是20世纪中叶旅行、杂志与家庭幻灯的代名词。",
+    "def_en": "A pioneering colour reversal film with warm, dense colour, robust reds, deep blues and healthy skin; the medium of mid-century travel, magazines and family slides.",
+    "cues": [
+      "warm rich colour",
+      "strong red",
+      "deep blue",
+      "fine grain",
+      "slight contrast",
+      "nostalgic Americana"
+    ],
+    "refs": [
+      "Steve McCurry - Afghan Girl (1984)",
+      "William Eggleston - The Democratic Forest (1989)"
+    ],
+    "prompt": "Kodachrome colour, warm rich reds, deep blues, fine grain, 1970s Americana, nostalgic, warm rich colour",
+    "img_q": "Kodachrome colour photograph",
+    "wiki": "Kodachrome",
+    "related": [
+      "1970s_kodachrome",
+      "portra_film",
+      "velvia_film"
+    ],
+    "tags": [
+      "colour",
+      "film",
+      "nostalgic"
+    ]
+  },
+  {
+    "id": "a13_portra_film",
+    "en": "Portra film",
+    "zh": "波特拉胶片",
+    "aliases": [
+      "Kodak Portra",
+      "Portra 400"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Colour & finish",
+    "sub": "Film stock",
+    "era": "Kodak, 1998",
+    "origin": "United States / global",
+    "def_zh": "为婚礼与人像设计的彩色负片，宽容度高、肤色柔润、色彩低对比且略偏暖；扫描后呈现自然、温和、当代婚礼摄影感。",
+    "def_en": "A colour negative designed for weddings and portraits with wide latitude, creamy skin, low contrast and gentle warmth; scanned, it defines natural contemporary wedding photography.",
+    "cues": [
+      "creamy skin",
+      "low contrast",
+      "soft warm cast",
+      "fine grain",
+      "pastel highlights",
+      "natural light"
+    ],
+    "refs": [
+      "Alec Soth - Sleeping by the Mississippi (2004)",
+      "Rineke Dijkstra - Beach Portraits (1992-1994)"
+    ],
+    "prompt": "Kodak Portra look, creamy skin, soft warm tones, low contrast, natural light, fine grain, soft warm cast",
+    "img_q": "Portra film portrait",
+    "wiki": "Kodak Portra",
+    "related": [
+      "pastel_palette",
+      "polaroid",
+      "film_grain"
+    ],
+    "tags": [
+      "colour",
+      "film",
+      "portrait"
+    ]
+  },
+  {
+    "id": "a13_velvia_film",
+    "en": "Velvia film",
+    "zh": "维尔维亚胶片",
+    "aliases": [
+      "Fujifilm Velvia",
+      "Velvia 50"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Colour & finish",
+    "sub": "Film stock",
+    "era": "Fujifilm, 1990",
+    "origin": "Japan / global",
+    "def_zh": "高饱和反转片，绿色与红色极为浓烈，天空深蓝、 foliage 发光，对比高；是1990年代风光摄影的夸张色彩标准。",
+    "def_en": "A high-saturation slide film with electric greens and reds, deep blue skies and glowing foliage; the exaggerated colour standard of 1990s landscape photography.",
+    "cues": [
+      "electric green",
+      "deep blue sky",
+      "high saturation",
+      "strong contrast",
+      "glowing foliage",
+      "crisp detail"
+    ],
+    "refs": [
+      "Galen Rowell - Mountain Light (1986)",
+      "Fujifilm - Velvia (1990)"
+    ],
+    "prompt": "Velvia film landscape, electric green, deep blue sky, high saturation, strong contrast, crisp, glowing foliage",
+    "img_q": "Velvia landscape photograph",
+    "wiki": "Velvia",
+    "related": [
+      "saturated",
+      "jewel_tones",
+      "1970s_kodachrome"
+    ],
+    "tags": [
+      "colour",
+      "film",
+      "landscape"
+    ]
+  },
+  {
+    "id": "a13_cinestill",
+    "en": "Cinestill",
+    "zh": "电影卷",
+    "aliases": [
+      "Cinestill 800T",
+      "CineStill"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Colour & finish",
+    "sub": "Film stock",
+    "era": "CineStill, 2012",
+    "origin": "United States / global",
+    "def_zh": "把电影钨丝灯负片去掉碳黑层后分装的胶片，可在普通冲洗店处理；钨平衡带来青蓝夜色，高光因无碳黑层而产生红色光晕。",
+    "def_en": "Motion-picture tungsten negative repackaged without its remjet layer for still processing; tungsten balance gives cyan night skies and the missing layer causes red halation around highlights.",
+    "cues": [
+      "tungsten cyan night",
+      "red halation",
+      "soft grain",
+      "neon reflections",
+      "warm practicals",
+      "cinematic night"
+    ],
+    "refs": [
+      "CineStill 800T film stock (2012-)",
+      "Wong Kar-wai - Fallen Angels (1995)"
+    ],
+    "prompt": "CineStill 800T, tungsten night, cyan shadows, red halation, neon reflections, cinematic, tungsten cyan night, soft grain",
+    "img_q": "CineStill night photograph",
+    "wiki": "CineStill",
+    "related": [
+      "halation",
+      "neon_palette",
+      "night_vision"
+    ],
+    "tags": [
+      "colour",
+      "film",
+      "night"
+    ]
+  },
+  {
+    "id": "a13_ilford_hp5",
+    "en": "Ilford HP5",
+    "zh": "依尔福HP5",
+    "aliases": [
+      "HP5 Plus",
+      "Ilford HP5 Plus"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Colour & finish",
+    "sub": "Film stock",
+    "era": "Ilford, 1976; HP5 Plus 1989",
+    "origin": "United Kingdom / global",
+    "def_zh": "经典400度黑白负片，宽容度大、颗粒明显、影调厚实，可推拍到1600以上；是纪实、街头与战地摄影的常用底片。",
+    "def_en": "A classic ISO 400 black-and-white negative with wide latitude, visible grain and robust midtones, pushable beyond 1600; a staple of documentary, street and war photography.",
+    "cues": [
+      "visible grain",
+      "thick midtones",
+      "wide latitude",
+      "contrasty shadows",
+      "monochrome",
+      "reportage texture"
+    ],
+    "refs": [
+      "Don McCullin - Vietnam War photographs (1968)",
+      "Ilford - HP5 Plus (1989)"
+    ],
+    "prompt": "Ilford HP5, black and white, visible grain, thick midtones, documentary, available light, wide latitude, contrasty shadows",
+    "img_q": "Ilford HP5 black and white photo",
+    "wiki": "Ilford HP5",
+    "related": [
+      "film_grain",
+      "monochrome",
+      "low_key"
+    ],
+    "tags": [
+      "colour",
+      "film",
+      "documentary"
+    ]
+  },
+  {
+    "id": "a13_polaroid",
+    "en": "Polaroid",
+    "zh": "宝丽来",
+    "aliases": [
+      "instant film",
+      "Polaroid SX-70"
+    ],
+    "domain": "lexicon",
+    "kind": "format",
+    "category": "Colour & finish",
+    "sub": "Film stock",
+    "era": "Edwin Land, 1948; SX-70 1972",
+    "origin": "United States / global",
+    "def_zh": "即时成像胶片在相机内完成显影，画面方形、边缘带白框，色彩偏青或偏暖、对比柔和且常有不均匀显影；自带私密与记忆感。",
+    "def_en": "Instant film develops inside the camera into a square print with a white border, shifted colour, soft contrast and uneven chemistry; it carries intimacy and memory.",
+    "cues": [
+      "square white border",
+      "soft focus",
+      "shifted colour",
+      "low contrast",
+      "chemical stains",
+      "snapshot intimacy"
+    ],
+    "refs": [
+      "Andy Warhol - Polaroids (1970s-1980s)",
+      "Andrei Tarkovsky - Polaroids (1979-1984)"
+    ],
+    "prompt": "Polaroid photo, square white border, soft focus, shifted colour, low contrast, intimate snapshot, chemical stains",
+    "img_q": "Polaroid instant photo",
+    "wiki": "Instant film",
+    "related": [
+      "portra_film",
+      "film_grain",
+      "dreamcore"
+    ],
+    "tags": [
+      "colour",
+      "film",
+      "instant"
+    ]
+  },
+  {
+    "id": "a13_film_grain",
+    "en": "Film grain",
+    "zh": "胶片颗粒",
+    "aliases": [
+      "grain",
+      "film texture"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Texture",
+    "era": "photographic film, 20th c.; digital emulation 2000s",
+    "origin": "Global",
+    "def_zh": "银盐颗粒在显影后随机分布，形成细密的明暗噪点，暗部尤其明显；让画面有化学质感、纪录感与年代感。",
+    "def_en": "Developed silver halide crystals form random luminance noise, densest in shadows; the texture reads as chemical, documentary and period-specific.",
+    "cues": [
+      "random speckle",
+      "denser in shadows",
+      "organic texture",
+      "softened edges",
+      "analog warmth",
+      "documentary feel"
+    ],
+    "refs": [
+      "Ingmar Bergman - Persona (1966)",
+      "Sally Mann - Immediate Family (1992)"
+    ],
+    "prompt": "film grain, organic speckle, visible texture, black and white, analog, documentary, random speckle, denser in shadows",
+    "img_q": "film grain texture",
+    "wiki": "Film grain",
+    "related": [
+      "ilford_hp5",
+      "vhs",
+      "halation"
+    ],
+    "tags": [
+      "texture",
+      "film",
+      "analog"
+    ]
+  },
+  {
+    "id": "a13_halation",
+    "en": "Halation",
+    "zh": "胶片光晕",
+    "aliases": [
+      "red halation",
+      "film bloom"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Texture",
+    "era": "film optics; emulated in digital 2010s",
+    "origin": "Global",
+    "def_zh": "强光在胶片片基上反射后再次曝光，在亮点周围形成红色或橙色柔晕，边缘像呼吸一样散开；常见于夜景灯源与逆光。",
+    "def_en": "Strong light reflects off the film base and re-exposes the emulsion, leaving a red-orange halo that breathes around highlights; common around night lights and backlight.",
+    "cues": [
+      "red-orange halo",
+      "soft highlight bleed",
+      "night lights",
+      "glowing edges",
+      "analog imperfection",
+      "dreamy bloom"
+    ],
+    "refs": [
+      "CineStill 800T film stock (2012-)",
+      "Denis Villeneuve - Blade Runner 2049 (2017)"
+    ],
+    "prompt": "halation, red orange glow around highlights, night lights, soft bloom, analog film, cinematic, red-orange halo",
+    "img_q": "halation film night lights",
+    "wiki": "Halation",
+    "related": [
+      "cinestill",
+      "lens_flare",
+      "film_grain"
+    ],
+    "tags": [
+      "texture",
+      "film",
+      "night"
+    ]
+  },
+  {
+    "id": "a13_chromatic_aberration",
+    "en": "Chromatic aberration",
+    "zh": "色差",
+    "aliases": [
+      "CA",
+      "colour fringing"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Colour & finish",
+    "sub": "Lens defect",
+    "era": "observed in early optics; corrected 18th-19th c.",
+    "origin": "Global",
+    "def_zh": "镜头无法把不同波长的光聚焦到同一点，在高对比边缘出现红青或蓝紫色边；可被刻意保留以制造廉价、迷幻或复古感。",
+    "def_en": "A lens fails to focus all wavelengths at one point, leaving red-cyan or blue-violet fringes on high-contrast edges; deliberately kept for cheap, psychedelic or retro effect.",
+    "cues": [
+      "colour fringing",
+      "red cyan edges",
+      "soft corners",
+      "prismatic blur",
+      "high-contrast outlines",
+      "optical unease"
+    ],
+    "refs": [
+      "Ernst Abbe - chromatic aberration studies (1860s)",
+      "Gaspar Noe - Enter the Void (2009)"
+    ],
+    "prompt": "chromatic aberration, red cyan fringing, high contrast edges, prismatic blur, psychedelic, retro, colour fringing, red cyan edges",
+    "img_q": "chromatic aberration portrait",
+    "wiki": "Chromatic aberration",
+    "related": [
+      "lens_flare",
+      "vhs_glitch",
+      "acid_colours"
+    ],
+    "tags": [
+      "optics",
+      "defect",
+      "retro"
+    ]
+  },
+  {
+    "id": "a13_rule_of_thirds",
+    "en": "Rule of thirds",
+    "zh": "三分法",
+    "aliases": [
+      "thirds composition",
+      "rule of thirds grid"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Placement",
+    "era": "codified in 18th-century painting manuals; photographic standard 20th c.",
+    "origin": "Europe / global",
+    "def_zh": "把画面横竖各分三等份，将主体或地平线放在分割线或交点上，留出呼吸空间并制造不对称平衡；是最普及的构图捷径。",
+    "def_en": "The frame is divided into thirds and key elements placed on the lines or intersections, creating asymmetric balance and breathing room; the most widely taught compositional shortcut.",
+    "cues": [
+      "subject on intersection",
+      "horizon on third",
+      "asymmetric balance",
+      "lead room",
+      "open space",
+      "dynamic off-centre"
+    ],
+    "refs": [
+      "Sergio Leone - The Good, the Bad and the Ugly (1966)",
+      "Andrew Wyeth - Christina's World (1948)"
+    ],
+    "prompt": "rule of thirds composition, subject on intersection, horizon on third line, asymmetric balance, open space",
+    "img_q": "rule of thirds landscape",
+    "wiki": "Rule of thirds",
+    "related": [
+      "golden_ratio_composition",
+      "leading_lines",
+      "asymmetrical_composition"
+    ],
+    "tags": [
+      "composition",
+      "grid",
+      "balance"
+    ]
+  },
+  {
+    "id": "a13_golden_ratio_composition",
+    "en": "Golden ratio composition",
+    "zh": "黄金分割构图",
+    "aliases": [
+      "golden section",
+      "phi grid"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Placement",
+    "era": "Euclid; Renaissance codification",
+    "origin": "Europe / global",
+    "def_zh": "按约1:1.618的比例分割画面或安排形体，让主次关系落在黄金分割点或螺旋线上；追求有机、古典的视觉和谐。",
+    "def_en": "The frame or forms are divided near 1:1.618, placing key elements on the golden section or spiral; it aims at organic, classical harmony.",
+    "cues": [
+      "phi spiral",
+      "1:1.618 division",
+      "classical balance",
+      "organic curve",
+      "harmonious proportion",
+      "quiet focal point"
+    ],
+    "refs": [
+      "Leonardo da Vinci - The Last Supper (1495-1498)",
+      "Katsushika Hokusai - The Great Wave off Kanagawa (1831)"
+    ],
+    "prompt": "golden ratio composition, phi spiral, classical balance, harmonious proportion, quiet focal point, 1:1.618 division, organic curve",
+    "img_q": "golden ratio composition",
+    "wiki": "Golden ratio",
+    "related": [
+      "rule_of_thirds",
+      "symmetrical_composition",
+      "centred_composition"
+    ],
+    "tags": [
+      "composition",
+      "proportion",
+      "classical"
+    ]
+  },
+  {
+    "id": "a13_centred_composition",
+    "en": "Centred composition",
+    "zh": "中心构图",
+    "aliases": [
+      "central composition",
+      "dead-centre framing"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Placement",
+    "era": "timeless; modernist revival 20th c.",
+    "origin": "Global",
+    "def_zh": "把主体放在画面正中央，左右留白近乎相等，视线被直接钉在中心；产生正面、仪式化、冷面或图形化的力量。",
+    "def_en": "The subject sits exactly at the centre with near-equal margins, pinning the gaze; it produces frontal, ceremonial, deadpan or graphic force.",
+    "cues": [
+      "dead centre",
+      "equal margins",
+      "frontal address",
+      "static balance",
+      "graphic symmetry",
+      "ritual focus"
+    ],
+    "refs": [
+      "Wes Anderson - The Royal Tenenbaums (2001)",
+      "Stanley Kubrick - 2001: A Space Odyssey (1968)"
+    ],
+    "prompt": "centred composition, subject in middle, equal margins, frontal, symmetrical, deadpan, dead centre, frontal address, static balance",
+    "img_q": "centred symmetrical portrait",
+    "wiki": "",
+    "related": [
+      "symmetrical_composition",
+      "minimal_composition",
+      "flat_lay"
+    ],
+    "tags": [
+      "composition",
+      "balance",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a13_symmetrical_composition",
+    "en": "Symmetrical composition",
+    "zh": "对称构图",
+    "aliases": [
+      "symmetry",
+      "mirror composition"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Placement",
+    "era": "classical and religious art; modernist revival",
+    "origin": "Global",
+    "def_zh": "左右或上下以中轴镜像对应，形体、光暗与色彩成对出现；带来秩序、庄严、仪式感，也可能显得压迫或超现实。",
+    "def_en": "Left and right or top and bottom mirror around an axis, with forms, light and colour repeated in pairs; it gives order, solemnity and ritual, or pressure and surrealism.",
+    "cues": [
+      "mirror axis",
+      "paired forms",
+      "central vanishing point",
+      "ceremonial order",
+      "static balance",
+      "frontal architecture"
+    ],
+    "refs": [
+      "Stanley Kubrick - The Shining (1980)",
+      "Wes Anderson - The Grand Budapest Hotel (2014)",
+      "Andrea Palladio - Villa Rotonda (1567)"
+    ],
+    "prompt": "symmetrical composition, mirror axis, paired forms, central perspective, ceremonial, architectural, central vanishing point, ceremonial order",
+    "img_q": "symmetrical architecture photo",
+    "wiki": "Symmetry",
+    "related": [
+      "centred_composition",
+      "asymmetrical_composition",
+      "brutalist"
+    ],
+    "tags": [
+      "composition",
+      "order",
+      "ritual"
+    ]
+  },
+  {
+    "id": "a13_asymmetrical_composition",
+    "en": "Asymmetrical composition",
+    "zh": "不对称构图",
+    "aliases": [
+      "asymmetry",
+      "unbalanced composition"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Placement",
+    "era": "modern painting and photography, 19th-20th c.",
+    "origin": "Global",
+    "def_zh": "左右重量刻意不等，用大小、明暗、方向或空白互相制衡，画面因此有动势与张力；与对称的静止感相对。",
+    "def_en": "Left and right are deliberately unequal, balanced instead through size, tone, direction or empty space; the frame gains movement and tension rather than symmetry's stillness.",
+    "cues": [
+      "unequal weights",
+      "off-centre mass",
+      "dynamic balance",
+      "directional pull",
+      "irregular shapes",
+      "visual tension"
+    ],
+    "refs": [
+      "Katsushika Hokusai - The Great Wave off Kanagawa (1831)",
+      "Edgar Degas - The Ballet Class (c.1880)"
+    ],
+    "prompt": "asymmetrical composition, off-centre mass, dynamic balance, diagonal pull, irregular shapes, tension, unequal weights, directional pull",
+    "img_q": "asymmetrical painting composition",
+    "wiki": "Asymmetry",
+    "related": [
+      "symmetrical_composition",
+      "rule_of_thirds",
+      "leading_lines"
+    ],
+    "tags": [
+      "composition",
+      "balance",
+      "dynamic"
+    ]
+  },
+  {
+    "id": "a13_leading_lines",
+    "en": "Leading lines",
+    "zh": "引导线",
+    "aliases": [
+      "leading line",
+      "converging lines"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Lines",
+    "era": "perspective painting; photographic standard 20th c.",
+    "origin": "Global",
+    "def_zh": "道路、栏杆、河岸或建筑边缘形成向画面深处汇聚的线，把视线从前景引向主体或消失点；强化纵深与方向。",
+    "def_en": "Roads, rails, rivers or building edges converge into depth and pull the eye from foreground to subject or vanishing point; they intensify space and direction.",
+    "cues": [
+      "converging lines",
+      "deep vanishing point",
+      "foreground entry",
+      "directional pull",
+      "perspective depth",
+      "path to subject"
+    ],
+    "refs": [
+      "Stanley Kubrick - 2001: A Space Odyssey (1968)",
+      "Sergio Leone - Once Upon a Time in the West (1968)"
+    ],
+    "prompt": "leading lines, converging perspective, road into distance, strong vanishing point, deep space, converging lines, deep vanishing point",
+    "img_q": "leading lines road perspective",
+    "wiki": "Leading lines",
+    "related": [
+      "deep_focus",
+      "wide_angle",
+      "golden_ratio_composition"
+    ],
+    "tags": [
+      "composition",
+      "perspective",
+      "depth"
+    ]
+  },
+  {
+    "id": "a13_frame_within_frame",
+    "en": "Frame within a frame",
+    "zh": "框式构图",
+    "aliases": [
+      "framing",
+      "frame in frame"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Framing",
+    "era": "Renaissance painting; cinematic standard",
+    "origin": "Global",
+    "def_zh": "用门、窗、镜子或拱廊在画面内再框出一个区域，把主体嵌入第二层边界；既强调主体，也暗示窥视、禁锢或内部空间。",
+    "def_en": "Doors, windows, mirrors or arcades create a second boundary inside the image, nesting the subject; it emphasises the figure while suggesting voyeurism, confinement or inner space.",
+    "cues": [
+      "inner rectangle",
+      "doorway or window",
+      "nested space",
+      "dark surround",
+      "voyeuristic distance",
+      "layered depth"
+    ],
+    "refs": [
+      "Johannes Vermeer - The Art of Painting (1666-1668)",
+      "Alfred Hitchcock - Rear Window (1954)",
+      "Wong Kar-wai - In the Mood for Love (2000)"
+    ],
+    "prompt": "frame within a frame, doorway, window, nested space, dark foreground, cinematic, inner rectangle, doorway or window",
+    "img_q": "frame within a frame photo",
+    "wiki": "Framing (visual arts)",
+    "related": [
+      "negative_space",
+      "deep_staging",
+      "over_the_shoulder"
+    ],
+    "tags": [
+      "composition",
+      "framing",
+      "depth"
+    ]
+  },
+  {
+    "id": "a13_negative_space",
+    "en": "Negative space",
+    "zh": "负空间",
+    "aliases": [
+      "white space",
+      "empty space"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Space",
+    "era": "modernist design and photography, 20th c.",
+    "origin": "Global",
+    "def_zh": "主体周围留出大片空白或低信息区域，让形状被孤立、呼吸；空白本身成为构图重量，制造安静、孤独或高级感。",
+    "def_en": "Large empty or low-information areas surround the subject, isolating its shape and letting the void carry compositional weight; it produces quiet, solitude or refinement.",
+    "cues": [
+      "large empty field",
+      "isolated subject",
+      "clean silhouette",
+      "breathing room",
+      "tonal flatness",
+      "quiet tension"
+    ],
+    "refs": [
+      "Andrew Wyeth - Christina's World (1948)",
+      "Hiroshi Sugimoto - Seascapes (1980-)",
+      "Sofia Coppola - Lost in Translation (2003)"
+    ],
+    "prompt": "negative space, isolated subject, large empty field, minimal, quiet, breathing room, clean silhouette, tonal flatness",
+    "img_q": "negative space minimal photo",
+    "wiki": "Negative space",
+    "related": [
+      "minimal_composition",
+      "silhouette_lighting",
+      "centred_composition"
+    ],
+    "tags": [
+      "composition",
+      "space",
+      "minimal"
+    ]
+  },
+  {
+    "id": "a13_minimal_composition",
+    "en": "Minimal composition",
+    "zh": "极简构图",
+    "aliases": [
+      "minimalist composition",
+      "reductive framing"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Space",
+    "era": "Minimalism, 1960s; design revival 2000s",
+    "origin": "Global",
+    "def_zh": "只保留一两个必要元素，删除纹理、细节与次要对象，用大块纯色、简单几何和大量空白构成；强调秩序与克制。",
+    "def_en": "Only one or two necessary elements remain, with texture, detail and incident removed in favour of flat colour, simple geometry and empty space; it asserts order and restraint.",
+    "cues": [
+      "few elements",
+      "flat colour field",
+      "simple geometry",
+      "large empty space",
+      "precise alignment",
+      "calm restraint"
+    ],
+    "refs": [
+      "Barnett Newman - Vir Heroicus Sublimis (1950-1951)",
+      "Hiroshi Sugimoto - Seascapes (1980-)"
+    ],
+    "prompt": "minimal composition, few elements, flat colour field, simple geometry, empty space, calm, large empty space",
+    "img_q": "minimalist composition artwork",
+    "wiki": "Minimalism",
+    "related": [
+      "negative_space",
+      "minimalism",
+      "flat_design"
+    ],
+    "tags": [
+      "composition",
+      "minimal",
+      "restraint"
+    ]
+  },
+  {
+    "id": "a13_maximalist_composition",
+    "en": "Maximalist composition",
+    "zh": "极繁构图",
+    "aliases": [
+      "maximalism",
+      "horror vacui"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Density",
+    "era": " Baroque and Victorian ornament; postmodern revival",
+    "origin": "Global",
+    "def_zh": "画面被图案、物件、文字与颜色填满，几乎不留空白，靠重复、层叠与饱和制造视觉过载；强调丰盛、迷醉与叙事密度。",
+    "def_en": "Pattern, objects, text and colour fill the frame with almost no void, using repetition, layering and saturation to create overload; it asserts abundance, ecstasy and narrative density.",
+    "cues": [
+      "horror vacui",
+      "layered pattern",
+      "saturated detail",
+      "repetition",
+      "no empty space",
+      "visual overload"
+    ],
+    "refs": [
+      "Hieronymus Bosch - The Garden of Earthly Delights (1490-1510)",
+      "Baz Luhrmann - Moulin Rouge! (2001)"
+    ],
+    "prompt": "maximalist composition, dense pattern, layered detail, saturated colour, horror vacui, overload, layered pattern, saturated detail",
+    "img_q": "maximalist patterned interior",
+    "wiki": "Maximalism",
+    "related": [
+      "cluttered_composition",
+      "maximalism",
+      "jewel_tones"
+    ],
+    "tags": [
+      "composition",
+      "density",
+      "ornament"
+    ]
+  },
+  {
+    "id": "a13_cluttered_composition",
+    "en": "Cluttered composition",
+    "zh": "杂乱构图",
+    "aliases": [
+      "clutter",
+      "busy composition"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Density",
+    "era": "documentary and vernacular photography",
+    "origin": "Global",
+    "def_zh": "大量日常物件、人物与信息无序堆叠，视线没有单一入口，画面像未经整理的生活现场；制造真实、幽默或压迫。",
+    "def_en": "Everyday objects, people and information pile up without a single entry point, like an unedited scene of life; it produces realism, humour or pressure.",
+    "cues": [
+      "many objects",
+      "no focal hierarchy",
+      "overlapping detail",
+      "busy texture",
+      "accidental framing",
+      "lived-in mess"
+    ],
+    "refs": [
+      "Martin Parr - The Last Resort (1986)",
+      "Pieter Bruegel the Elder - Netherlandish Proverbs (1559)",
+      "Terry Gilliam - Brazil (1985)"
+    ],
+    "prompt": "cluttered composition, many objects, busy detail, no focal hierarchy, lived-in mess, humorous, overlapping detail, busy texture",
+    "img_q": "cluttered interior photograph",
+    "wiki": "",
+    "related": [
+      "maximalist_composition",
+      "flat_lay"
+    ],
+    "tags": [
+      "composition",
+      "density",
+      "realism"
+    ]
+  },
+  {
+    "id": "a13_flat_lay",
+    "en": "Flat lay",
+    "zh": "平铺俯拍",
+    "aliases": [
+      "knolling",
+      "overhead flat lay"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Angle",
+    "era": "editorial and social media photography, 2010s",
+    "origin": "Global",
+    "def_zh": "相机垂直向下，物件在同一平面上整齐或看似随意地排列，阴影短、透视弱；强调图形、分类与消费品的陈列感。",
+    "def_en": "The camera looks straight down onto objects arranged on one plane, with short shadows and little perspective; it emphasises graphic order, taxonomy and product display.",
+    "cues": [
+      "top-down plane",
+      "arranged objects",
+      "short shadows",
+      "graphic order",
+      "even light",
+      "catalogue display"
+    ],
+    "refs": [
+      "Carl Kleiner - IKEA cookbook (2010)",
+      "Emily Blincoe - Arrangements (2010s)"
+    ],
+    "prompt": "flat lay, top-down objects, arranged grid, short shadows, even light, catalogue, top-down plane, arranged objects",
+    "img_q": "flat lay objects overhead",
+    "wiki": "Flat lay",
+    "related": [
+      "birds_eye_view",
+      "minimal_composition"
+    ],
+    "tags": [
+      "composition",
+      "product",
+      "graphic"
+    ]
+  },
+  {
+    "id": "a13_birds_eye_view",
+    "en": "Bird's-eye view",
+    "zh": "鸟瞰视角",
+    "aliases": [
+      "aerial view",
+      "overhead view"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Angle",
+    "era": "cartography and landscape painting; aerial photography 20th c.",
+    "origin": "Global",
+    "def_zh": "从高处垂直或近乎垂直向下看，地面变成图案，人物缩小为点，空间关系一目了然；带来全知、战略或疏离感。",
+    "def_en": "A high, near-vertical downward view turns the ground into pattern, reduces figures to dots and makes spatial relations legible; it implies omniscience, strategy or detachment.",
+    "cues": [
+      "top-down",
+      "patterned ground",
+      "tiny figures",
+      "map-like",
+      "no horizon",
+      "strategic overview"
+    ],
+    "refs": [
+      "Yann Arthus-Bertrand - Earth from Above (1999)",
+      "Stanley Kubrick - The Shining (1980)"
+    ],
+    "prompt": "bird's-eye view, top-down, patterned ground, tiny figures, map-like, strategic, no horizon, strategic overview, high detail",
+    "img_q": "bird's eye view city",
+    "wiki": "Bird's-eye view",
+    "related": [
+      "drone_aerial",
+      "satellite_imagery",
+      "flat_lay"
+    ],
+    "tags": [
+      "composition",
+      "angle",
+      "overview"
+    ]
+  },
+  {
+    "id": "a13_worms_eye_view",
+    "en": "Worm's-eye view",
+    "zh": "虫眼视角",
+    "aliases": [
+      "worm's eye",
+      "low-angle view"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Angle",
+    "era": "painting and photography; cinematic standard",
+    "origin": "Global",
+    "def_zh": "相机贴近地面向上仰拍，主体被拉高、变巨，背景天空占据大面积；制造压迫、崇高或英雄化。",
+    "def_en": "The camera sits near the ground and looks up, elongating and enlarging the subject while sky fills the frame; it produces pressure, sublimity or heroism.",
+    "cues": [
+      "extreme low angle",
+      "towering subject",
+      "sky background",
+      "converging verticals",
+      "monumental scale",
+      "upward thrust"
+    ],
+    "refs": [
+      "Orson Welles - Citizen Kane (1941)",
+      "Fritz Lang - Metropolis (1927)"
+    ],
+    "prompt": "worm's-eye view, low angle, towering figure, sky background, monumental, dramatic, extreme low angle, towering subject",
+    "img_q": "worm's eye view skyscraper",
+    "wiki": "Worm's-eye view",
+    "related": [
+      "birds_eye_view",
+      "dutch_angle",
+      "uplighting"
+    ],
+    "tags": [
+      "composition",
+      "angle",
+      "power"
+    ]
+  },
+  {
+    "id": "a13_dutch_angle",
+    "en": "Dutch angle",
+    "zh": "荷兰角",
+    "aliases": [
+      "canted angle",
+      "oblique angle"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Angle",
+    "era": "German Expressionism, 1920s",
+    "origin": "Germany / Hollywood",
+    "def_zh": "相机绕光轴倾斜，使地平线歪斜，空间失去稳定；制造不安、醉意、疯狂或动感，是表现主义与黑色电影的标志。",
+    "def_en": "The camera tilts around its axis so the horizon slants and space loses stability; it produces unease, drunkenness, madness or momentum, a mark of Expressionism and noir.",
+    "cues": [
+      "tilted horizon",
+      "diagonal frame",
+      "unstable space",
+      "off-balance",
+      "expressionist unease",
+      "dynamic tension"
+    ],
+    "refs": [
+      "Robert Wiene - The Cabinet of Dr. Caligari (1920)",
+      "Carol Reed - The Third Man (1949)",
+      "Tim Burton - Batman (1989)"
+    ],
+    "prompt": "Dutch angle, tilted horizon, diagonal composition, unstable space, expressionist, unease, diagonal frame, off-balance, expressionist unease",
+    "img_q": "Dutch angle film still",
+    "wiki": "Dutch angle",
+    "related": [
+      "asymmetrical_composition",
+      "film_noir"
+    ],
+    "tags": [
+      "composition",
+      "angle",
+      "unease"
+    ]
+  },
+  {
+    "id": "a13_close_up",
+    "en": "Close-up",
+    "zh": "特写",
+    "aliases": [
+      "close shot",
+      "CU"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Shot size",
+    "era": "cinema grammar codified early 20th c.",
+    "origin": "Global",
+    "def_zh": "镜头靠近人物面部或物体局部，背景被压缩或虚化，表情与细节成为全部；用于情感强度、揭示与强调。",
+    "def_en": "The camera moves close to a face or object so background recedes and expression or detail fills the frame; it concentrates emotion, revelation and emphasis.",
+    "cues": [
+      "face fills frame",
+      "background blurred",
+      "micro-expression",
+      "skin texture",
+      "emotional intensity",
+      "intimate scale"
+    ],
+    "refs": [
+      "Carl Theodor Dreyer - The Passion of Joan of Arc (1928)",
+      "Sergio Leone - The Good, the Bad and the Ugly (1966)",
+      "Ingmar Bergman - Persona (1966)"
+    ],
+    "prompt": "close-up face, emotional intensity, blurred background, skin texture, cinematic, intimate, face fills frame, background blurred",
+    "img_q": "close-up film still",
+    "wiki": "Close-up",
+    "related": [
+      "extreme_close_up",
+      "medium_shot",
+      "shallow_depth_of_field"
+    ],
+    "tags": [
+      "composition",
+      "shot-size",
+      "emotion"
+    ]
+  },
+  {
+    "id": "a13_extreme_close_up",
+    "en": "Extreme close-up",
+    "zh": "大特写",
+    "aliases": [
+      "ECU",
+      "detail shot"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Shot size",
+    "era": "cinema grammar, 20th c.",
+    "origin": "Global",
+    "def_zh": "只拍眼睛、嘴唇、手指或物体的一小块，超出日常观看尺度，纹理与细节被放大到抽象；制造震惊、执念或微观恐怖。",
+    "def_en": "Only an eye, mouth, finger or fragment fills the frame at a scale beyond normal vision, enlarging texture into abstraction; it produces shock, obsession or microscopic dread.",
+    "cues": [
+      "fragment of face",
+      "extreme detail",
+      "abstract texture",
+      "shallow focus",
+      "uncomfortable intimacy",
+      "graphic scale"
+    ],
+    "refs": [
+      "Luis Bunuel - Un Chien Andalou (1929)",
+      "Sergio Leone - Once Upon a Time in the West (1968)"
+    ],
+    "prompt": "extreme close-up eye, macro detail, abstract texture, intense, uncomfortable intimacy, fragment of face, extreme detail",
+    "img_q": "extreme close-up eye",
+    "wiki": "Close-up",
+    "related": [
+      "close_up",
+      "macro",
+      "photomicrography"
+    ],
+    "tags": [
+      "composition",
+      "shot-size",
+      "detail"
+    ]
+  },
+  {
+    "id": "a13_medium_shot",
+    "en": "Medium shot",
+    "zh": "中景",
+    "aliases": [
+      "MS",
+      "waist shot"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Shot size",
+    "era": "cinema and television grammar, 20th c.",
+    "origin": "Global",
+    "def_zh": "从腰部或胸部以上取景，兼顾人物姿态、手势与部分环境；是最接近日常交谈距离的叙事镜头。",
+    "def_en": "Framing from the waist or chest up shows gesture, posture and some surroundings; it approximates conversational distance and carries most narrative action.",
+    "cues": [
+      "waist-up framing",
+      "gesture visible",
+      "some background",
+      "balanced scale",
+      "conversational distance",
+      "ensemble staging"
+    ],
+    "refs": [
+      "Edward Hopper - Nighthawks (1942)",
+      "Jean-Luc Godard - Breathless (1960)"
+    ],
+    "prompt": "medium shot, waist-up framing, gesture, background context, conversational, cinematic, gesture visible, some background, balanced scale",
+    "img_q": "medium shot film still",
+    "wiki": "Medium shot",
+    "related": [
+      "wide_shot",
+      "close_up",
+      "over_the_shoulder"
+    ],
+    "tags": [
+      "composition",
+      "shot-size",
+      "narrative"
+    ]
+  },
+  {
+    "id": "a13_wide_shot",
+    "en": "Wide shot",
+    "zh": "远景",
+    "aliases": [
+      "WS",
+      "long shot"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Shot size",
+    "era": "cinema grammar, early 20th c.",
+    "origin": "Global",
+    "def_zh": "人物在画面中只占较小比例，环境、地貌与空间关系成为主角；强调孤立、尺度与处境。",
+    "def_en": "Figures occupy a small part of the frame while landscape, architecture and spatial relations dominate; it stresses isolation, scale and circumstance.",
+    "cues": [
+      "small figure",
+      "vast environment",
+      "scale contrast",
+      "contextual detail",
+      "deep space",
+      "isolation"
+    ],
+    "refs": [
+      "David Lean - Lawrence of Arabia (1962)",
+      "John Ford - The Searchers (1956)"
+    ],
+    "prompt": "wide shot, small figure, vast landscape, scale contrast, isolation, cinematic, vast environment, contextual detail, deep space",
+    "img_q": "wide shot landscape film still",
+    "wiki": "Long shot",
+    "related": [
+      "establishing_shot",
+      "wide_angle",
+      "negative_space"
+    ],
+    "tags": [
+      "composition",
+      "shot-size",
+      "scale"
+    ]
+  },
+  {
+    "id": "a13_establishing_shot",
+    "en": "Establishing shot",
+    "zh": "建立镜头",
+    "aliases": [
+      "establishing view",
+      "scene setter"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Shot size",
+    "era": "classical Hollywood continuity, 1930s",
+    "origin": "Hollywood / global",
+    "def_zh": "段落开头用大景别交代地点、时间与人物关系，让观众先建立空间地图；常为城市天际线、建筑全景或地貌。",
+    "def_en": "An opening wide view establishes place, time and relationships before the action, giving the audience a spatial map; often a skyline, building or landscape.",
+    "cues": [
+      "wide location view",
+      "context first",
+      "spatial map",
+      "sense of place",
+      "scale",
+      "transition into action"
+    ],
+    "refs": [
+      "Fritz Lang - Metropolis (1927)",
+      "Sergio Leone - Once Upon a Time in the West (1968)",
+      "Ridley Scott - Blade Runner (1982)"
+    ],
+    "prompt": "establishing shot, wide city view, sense of place, spatial context, cinematic, atmospheric, wide location view",
+    "img_q": "establishing shot city skyline",
+    "wiki": "Establishing shot",
+    "related": [
+      "wide_shot",
+      "birds_eye_view",
+      "deep_focus"
+    ],
+    "tags": [
+      "composition",
+      "cinema",
+      "place"
+    ]
+  },
+  {
+    "id": "a13_over_the_shoulder",
+    "en": "Over-the-shoulder",
+    "zh": "过肩镜头",
+    "aliases": [
+      "OTS",
+      "over shoulder shot"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Framing",
+    "era": "classical Hollywood dialogue staging",
+    "origin": "Hollywood / global",
+    "def_zh": "从一个角色的肩后拍对面人物，前景肩部或头部形成暗框，观众被放在旁观者位置；用于对话、对峙与窥视。",
+    "def_en": "The camera looks past one figure's shoulder or head toward another, using the foreground body as a dark frame; it places the viewer as witness in dialogue, confrontation or voyeurism.",
+    "cues": [
+      "foreground shoulder",
+      "framed listener",
+      "two-shot depth",
+      "conversational space",
+      "slight over-shoulder blur",
+      "intimacy"
+    ],
+    "refs": [
+      "John Ford - The Searchers (1956)",
+      "Michael Curtiz - Casablanca (1942)"
+    ],
+    "prompt": "over-the-shoulder shot, foreground shoulder, framed face, dialogue, cinematic intimacy, framed listener, two-shot depth, conversational space",
+    "img_q": "over the shoulder film shot",
+    "wiki": "Over-the-shoulder shot",
+    "related": [
+      "frame_within_frame",
+      "medium_shot",
+      "pov_shot"
+    ],
+    "tags": [
+      "composition",
+      "cinema",
+      "dialogue"
+    ]
+  },
+  {
+    "id": "a13_pov_shot",
+    "en": "POV shot",
+    "zh": "主观镜头",
+    "aliases": [
+      "point of view shot",
+      "first-person view"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Framing",
+    "era": "cinema grammar, 1920s-40s; game standard 1990s",
+    "origin": "Global",
+    "def_zh": "镜头代替角色的眼睛，看到角色所见，常配手持晃动、呼吸声或手部入画；让观众与角色共享视野和危险。",
+    "def_en": "The camera becomes a character's eyes, showing what they see, often with handheld sway, breath or hands entering frame; it forces the viewer to share their vision and danger.",
+    "cues": [
+      "first-person view",
+      "hands in frame",
+      "handheld sway",
+      "eye-level",
+      "limited field",
+      "immediate threat"
+    ],
+    "refs": [
+      "Robert Montgomery - Lady in the Lake (1947)",
+      "Kathryn Bigelow - Strange Days (1995)",
+      "Ilya Naishuller - Hardcore Henry (2015)"
+    ],
+    "prompt": "POV shot, first-person view, hands in frame, handheld, immediate, immersive, handheld sway, eye-level, limited field",
+    "img_q": "first person POV film still",
+    "wiki": "Point of view shot",
+    "related": [
+      "over_the_shoulder",
+      "action_camera",
+      "close_up"
+    ],
+    "tags": [
+      "composition",
+      "cinema",
+      "immersion"
+    ]
+  },
+  {
+    "id": "a13_forced_perspective",
+    "en": "Forced perspective",
+    "zh": "强制透视",
+    "aliases": [
+      "forced perspective illusion",
+      "scale trick"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Illusion",
+    "era": "theatre and early cinema; photography 20th c.",
+    "origin": "Global",
+    "def_zh": "利用近大远小和精确机位，把不同距离的物体接合成同一空间，使人物变小、变大或与巨物互动；观众只有在特定角度才被骗。",
+    "def_en": "Near-far scaling and a fixed camera merge objects at different distances into one space, making figures tiny, giant or interacting with monsters; the illusion holds only from one viewpoint.",
+    "cues": [
+      "aligned foreground and background",
+      "miniature giant",
+      "scale mismatch",
+      "single camera position",
+      "practical trick",
+      "playful illusion"
+    ],
+    "refs": [
+      "Peter Jackson - The Lord of the Rings (2001-2003)",
+      "Georges Melies - The Diabolic Tenant (1909)"
+    ],
+    "prompt": "forced perspective, giant and tiny figures, aligned camera, practical illusion, playful scale, aligned foreground and background",
+    "img_q": "forced perspective photography",
+    "wiki": "Forced perspective",
+    "related": [
+      "tilt_shift",
+      "diorama",
+      "low_poly"
+    ],
+    "tags": [
+      "composition",
+      "illusion",
+      "scale"
+    ]
+  },
+  {
+    "id": "a13_diorama",
+    "en": "Diorama",
+    "zh": "微缩景箱",
+    "aliases": [
+      "miniature set",
+      "model box"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Illusion",
+    "era": "invented by Daguerre, 1822; museum and film use",
+    "origin": "France / global",
+    "def_zh": "在盒状空间里搭建微缩场景，用单向光、透视与景深让模型看起来像真实世界；观众像窥视一个被封存的时刻。",
+    "def_en": "A boxed miniature set is lit from one side and photographed so the model reads as a real world; the viewer peers into a sealed, frozen moment.",
+    "cues": [
+      "miniature buildings",
+      "forced scale",
+      "tabletop lighting",
+      "shallow set",
+      "artificial sky",
+      "frozen narrative"
+    ],
+    "refs": [
+      "Hiroshi Sugimoto - Dioramas (1976-)",
+      "Lori Nix - The City (2005-)"
+    ],
+    "prompt": "diorama, miniature set, tabletop lighting, artificial landscape, sealed world, uncanny, miniature buildings, forced scale, shallow set",
+    "img_q": "diorama miniature scene",
+    "wiki": "Diorama",
+    "related": [
+      "forced_perspective",
+      "clay_render",
+      "isometric_render"
+    ],
+    "tags": [
+      "composition",
+      "miniature",
+      "uncanny"
+    ]
+  },
+  {
+    "id": "a13_deep_staging",
+    "en": "Deep staging",
+    "zh": "纵深调度",
+    "aliases": [
+      "staging in depth",
+      "plan américain depth"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Composition & framing",
+    "sub": "Staging",
+    "era": "theatre and cinema, 1930s-40s",
+    "origin": "Europe / Hollywood",
+    "def_zh": "演员与道具沿镜头纵深分布，前中后景同时发生动作，镜头不动而场面自己展开；强调空间政治与多线叙事。",
+    "def_en": "Actors and props are distributed along the camera axis so action unfolds simultaneously in foreground, middle ground and background while the camera stays still; space itself becomes dramatic.",
+    "cues": [
+      "layered action",
+      "foreground back",
+      "multiple planes",
+      "stationary camera",
+      "spatial storytelling",
+      "social geography"
+    ],
+    "refs": [
+      "Jean Renoir - The Rules of the Game (1939)",
+      "Orson Welles - Citizen Kane (1941)",
+      "Luchino Visconti - The Leopard (1963)"
+    ],
+    "prompt": "deep staging, layered action, foreground background, stationary camera, spatial storytelling, cinematic, multiple planes, social geography",
+    "img_q": "deep staging film still",
+    "wiki": "",
+    "related": [
+      "deep_focus",
+      "wide_angle",
+      "frame_within_frame"
+    ],
+    "tags": [
+      "composition",
+      "staging",
+      "space"
+    ]
+  },
+  {
+    "id": "a13_oil_paint",
+    "en": "Oil paint",
+    "zh": "油画",
+    "aliases": [
+      "oil on canvas",
+      "oil painting"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "European panel and canvas painting, 15th c. onward",
+    "origin": "Europe / global",
+    "def_zh": "以亚麻籽油等干性油调和颜料，干燥慢、可反复罩染与厚涂，能表现从透明釉层到立体笔触的丰富表面；是西方架上绘画的主体媒介。",
+    "def_en": "Pigment bound in drying oil stays workable for days, allowing translucent glazes, scumbles and thick impasto; the dominant Western easel medium from the Renaissance onward.",
+    "cues": [
+      "slow blending",
+      "glossy glaze",
+      "visible brushwork",
+      "rich dark ground",
+      "impasto highlights",
+      "deep colour"
+    ],
+    "refs": [
+      "Jan van Eyck - Arnolfini Portrait (1434)",
+      "Rembrandt - The Night Watch (1642)",
+      "Lucian Freud - Benefits Supervisor Sleeping (1995)"
+    ],
+    "prompt": "oil painting, visible brushwork, glossy glaze, rich dark ground, impasto highlights, classical, slow blending, deep colour",
+    "img_q": "oil painting portrait",
+    "wiki": "Oil painting",
+    "related": [
+      "impasto",
+      "chiaroscuro",
+      "hyperrealistic"
+    ],
+    "tags": [
+      "medium",
+      "painting",
+      "classical"
+    ]
+  },
+  {
+    "id": "a13_acrylic_paint",
+    "en": "Acrylic paint",
+    "zh": "丙烯画",
+    "aliases": [
+      "acrylics",
+      "acrylic on canvas"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "commercial acrylics, 1950s",
+    "origin": "United States / global",
+    "def_zh": "以丙烯酸树脂乳液为粘合剂的快干颜料，可用水稀释，干后防水且颜色鲜亮；既能模仿水彩薄涂，也能厚涂成塑料质感的色块。",
+    "def_en": "Fast-drying pigment in acrylic polymer emulsion thins with water, dries waterproof and stays vivid; it can mimic watercolour washes or build opaque, plastic-looking colour fields.",
+    "cues": [
+      "fast drying",
+      "flat opaque colour",
+      "plastic sheen",
+      "sharp edges",
+      "vivid pigment",
+      "visible weave"
+    ],
+    "refs": [
+      "David Hockney - A Bigger Splash (1967)",
+      "Mark Rothko - No. 61 (Rust and Blue) (1953)"
+    ],
+    "prompt": "acrylic painting, flat opaque colour, sharp edges, vivid pigment, plastic sheen, modern, fast drying, visible weave",
+    "img_q": "acrylic painting abstract",
+    "wiki": "Acrylic paint",
+    "related": [
+      "oil_paint",
+      "gouache",
+      "flat_design"
+    ],
+    "tags": [
+      "medium",
+      "painting",
+      "modern"
+    ]
+  },
+  {
+    "id": "a13_watercolour",
+    "en": "Watercolour",
+    "zh": "水彩",
+    "aliases": [
+      "watercolor",
+      "aquarelle"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "European watercolour practice, 15th-18th c.; East Asian traditions older",
+    "origin": "Europe / East Asia / global",
+    "def_zh": "以水溶性颜料薄涂于纸面，靠纸白透光、水痕与晕染形成透明层次；难以覆盖修改，因此笔触轻快、边缘自然。",
+    "def_en": "Transparent pigment suspended in water is washed over paper, using the white support as light; blooms, tide marks and soft edges make revision difficult and spontaneity visible.",
+    "cues": [
+      "transparent wash",
+      "paper white",
+      "wet blooms",
+      "soft edges",
+      "granulation",
+      "light-filled colour"
+    ],
+    "refs": [
+      "J. M. W. Turner - The Blue Rigi (1842)",
+      "John Singer Sargent - Venetian watercolours (1900s)"
+    ],
+    "prompt": "watercolour painting, transparent wash, paper white, wet blooms, soft edges, light, granulation, light-filled colour, high detail",
+    "img_q": "watercolour landscape painting",
+    "wiki": "Watercolor painting",
+    "related": [
+      "gouache",
+      "ink_wash",
+      "painterly"
+    ],
+    "tags": [
+      "medium",
+      "painting",
+      "transparent"
+    ]
+  },
+  {
+    "id": "a13_gouache",
+    "en": "Gouache",
+    "zh": "水粉",
+    "aliases": [
+      "opaque watercolour",
+      "body colour"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "European manuscript and theatre design; modern illustration",
+    "origin": "Europe / global",
+    "def_zh": "在水彩颜料中加入白粉或增稠剂，使其不透明、可覆盖，干后呈哑光平色；适合插画、海报与戏剧布景的清晰色块。",
+    "def_en": "Watercolour pigments made opaque with white or a binder so they cover and dry to a matte flat colour; suited to illustration, poster and stage design with crisp colour areas.",
+    "cues": [
+      "opaque matte colour",
+      "flat coverage",
+      "chalky surface",
+      "crisp edges",
+      "muted brightness",
+      "decorative illustration"
+    ],
+    "refs": [
+      "Arthur Rackham - book illustrations (1900s)",
+      "Tove Jansson - Moomin illustrations (1945-)",
+      "Henri Matisse - Jazz (1947)"
+    ],
+    "prompt": "gouache illustration, opaque matte colour, flat coverage, chalky surface, decorative, storybook, crisp edges, muted brightness",
+    "img_q": "gouache illustration artwork",
+    "wiki": "Gouache",
+    "related": [
+      "watercolour",
+      "acrylic_paint",
+      "flat_design"
+    ],
+    "tags": [
+      "medium",
+      "painting",
+      "illustration"
+    ]
+  },
+  {
+    "id": "a13_ink_wash",
+    "en": "Ink wash",
+    "zh": "水墨",
+    "aliases": [
+      "sumi-e",
+      "shuimo",
+      "India ink wash"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "Chinese Tang dynasty onward; Japanese sumi-e",
+    "origin": "China / Japan / East Asia",
+    "def_zh": "以墨加水在宣纸上晕染，靠墨色浓淡、水分与笔压表现形体，留白即空间；强调气韵、笔势与偶然渗化。",
+    "def_en": "Ink diluted in water spreads on absorbent paper, with tone, moisture and brush pressure describing form while untouched paper becomes space; it prizes gesture, breath and controlled accident.",
+    "cues": [
+      "black ink gradients",
+      "wet bleeding",
+      "dry brush",
+      "paper negative space",
+      "calligraphic stroke",
+      "monochrome atmosphere"
+    ],
+    "refs": [
+      "Sesshu Toyo - Haboku Sansui (1495)",
+      "Qi Baishi - shrimp paintings (20th c.)"
+    ],
+    "prompt": "ink wash painting, black ink gradients, wet bleeding, dry brush, negative space, calligraphic, paper negative space",
+    "img_q": "ink wash landscape painting",
+    "wiki": "Ink wash painting",
+    "related": [
+      "watercolour",
+      "monochrome",
+      "minimal_composition"
+    ],
+    "tags": [
+      "medium",
+      "painting",
+      "East-Asian"
+    ]
+  },
+  {
+    "id": "a13_charcoal",
+    "en": "Charcoal",
+    "zh": "炭笔",
+    "aliases": [
+      "charcoal drawing",
+      "vine charcoal"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "prehistoric drawing; academic study from Renaissance",
+    "origin": "Global",
+    "def_zh": "烧制的柳枝或压缩炭条在纸上留下柔软、易擦除的黑色粉末，可迅速铺大面积明暗，也可用橡皮提亮；质感粗粝、对比强。",
+    "def_en": "Burned willow or compressed charcoal leaves soft, erasable black dust that covers large areas quickly and lifts with an eraser; the surface is coarse and contrast heavy.",
+    "cues": [
+      "soft black dust",
+      "smudged shadow",
+      "erasable highlights",
+      "rough texture",
+      "rapid gesture",
+      "high contrast"
+    ],
+    "refs": [
+      "Robert Longo - Men in the Cities (1979-)",
+      "William Kentridge - charcoal animations (1989-)"
+    ],
+    "prompt": "charcoal drawing, soft black dust, smudged shadows, rough texture, high contrast, expressive, erasable highlights, rapid gesture",
+    "img_q": "charcoal drawing portrait",
+    "wiki": "Charcoal",
+    "related": [
+      "graphite",
+      "chiaroscuro",
+      "film_grain"
+    ],
+    "tags": [
+      "medium",
+      "drawing",
+      "expressive"
+    ]
+  },
+  {
+    "id": "a13_graphite",
+    "en": "Graphite",
+    "zh": "石墨铅笔",
+    "aliases": [
+      "pencil drawing",
+      "lead pencil"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "graphite deposit discovered 1560s; modern pencil 18th-19th c.",
+    "origin": "England / global",
+    "def_zh": "石墨与黏土混合成笔芯，在纸上留下可控制、可叠加的灰色线条与细腻明暗；从速写到精密素描都适用。",
+    "def_en": "Graphite mixed with clay leaves controllable grey lines that layer into fine tonal modelling; it spans quick sketches and precise academic drawing.",
+    "cues": [
+      "grey tonal range",
+      "fine hatching",
+      "erasable line",
+      "paper texture",
+      "silvery sheen",
+      "precise detail"
+    ],
+    "refs": [
+      "Pablo Picasso - studies for Guernica (1937)",
+      "Egon Schiele - drawings (1910s)"
+    ],
+    "prompt": "graphite pencil drawing, fine hatching, grey tones, paper texture, precise line, sketch, grey tonal range",
+    "img_q": "pencil drawing study",
+    "wiki": "Graphite",
+    "related": [
+      "charcoal",
+      "coloured_pencil",
+      "blueprint"
+    ],
+    "tags": [
+      "medium",
+      "drawing",
+      "precise"
+    ]
+  },
+  {
+    "id": "a13_coloured_pencil",
+    "en": "Coloured pencil",
+    "zh": "彩色铅笔",
+    "aliases": [
+      "colored pencil",
+      "pencil crayon"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "artist-grade coloured pencils, 20th c.",
+    "origin": "Europe / global",
+    "def_zh": "蜡质或油性彩色笔芯在纸上叠色，线条细密、颜色可层层混合但不易完全覆盖；适合精细插画、写实与手账式图像。",
+    "def_en": "Wax- or oil-based coloured cores layer fine lines that blend gradually without fully covering; suited to detailed illustration, realism and sketchbook imagery.",
+    "cues": [
+      "fine coloured lines",
+      "layered hatching",
+      "waxy sheen",
+      "soft edges",
+      "delicate detail",
+      "visible paper tooth"
+    ],
+    "refs": [
+      "David Hockney - coloured pencil drawings (1970s)",
+      "Faber-Castell - Polychromos (1908)"
+    ],
+    "prompt": "coloured pencil drawing, fine hatching, layered colour, waxy sheen, detailed illustration, fine coloured lines, layered hatching",
+    "img_q": "coloured pencil drawing",
+    "wiki": "Colored pencil",
+    "related": [
+      "graphite",
+      "crayon",
+      "marker_art"
+    ],
+    "tags": [
+      "medium",
+      "drawing",
+      "illustration"
+    ]
+  },
+  {
+    "id": "a13_soft_pastel",
+    "en": "Soft pastel",
+    "zh": "粉彩",
+    "aliases": [
+      "pastel",
+      "dry pastel"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "18th-century European portraiture; Impressionist revival",
+    "origin": "Europe / global",
+    "def_zh": "干粉颜料压成棒状，直接在纸或布上摩擦，色彩粉末感强、边缘柔软，可手指晕开；明度高、质感粉雾。",
+    "def_en": "Dry pigment pressed into sticks is rubbed directly onto paper or canvas, giving powdery colour, soft edges and blendable haze; the surface is luminous and velvety.",
+    "cues": [
+      "powdery texture",
+      "soft edges",
+      "luminous colour",
+      "finger blending",
+      "chalky highlights",
+      "velvet surface"
+    ],
+    "refs": [
+      "Edgar Degas - The Star (c.1878)",
+      "Odilon Redon - pastels (1900s)"
+    ],
+    "prompt": "soft pastel drawing, powdery texture, soft edges, luminous colour, velvet surface, Impressionist, finger blending, chalky highlights",
+    "img_q": "pastel drawing ballerina",
+    "wiki": "Pastel",
+    "related": [
+      "crayon",
+      "gouache",
+      "painterly"
+    ],
+    "tags": [
+      "medium",
+      "drawing",
+      "soft"
+    ]
+  },
+  {
+    "id": "a13_crayon",
+    "en": "Crayon",
+    "zh": "蜡笔",
+    "aliases": [
+      "wax crayon",
+      "oil crayon"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "wax crayons, 19th-20th c.; children's art standard",
+    "origin": "Global",
+    "def_zh": "蜡与颜料混合成棒，笔触粗、颜色厚、易断，常留下纸纹与蜡光；带有童年、朴素、直接的表现力。",
+    "def_en": "Wax mixed with pigment forms a stick that lays down thick, broken colour with paper tooth and a slight sheen; it carries childhood, naivety and directness.",
+    "cues": [
+      "thick waxy line",
+      "paper tooth",
+      "broken colour",
+      "childlike drawing",
+      "visible scribble",
+      "matte sheen"
+    ],
+    "refs": [
+      "Crayola - crayons (1903)",
+      "Pablo Picasso - crayon drawings (1900s)"
+    ],
+    "prompt": "wax crayon drawing, thick line, paper texture, childlike, naive, bright colour, thick waxy line, paper tooth",
+    "img_q": "crayon child drawing",
+    "wiki": "Crayon",
+    "related": [
+      "coloured_pencil",
+      "marker_art",
+      "papercut"
+    ],
+    "tags": [
+      "medium",
+      "drawing",
+      "naive"
+    ]
+  },
+  {
+    "id": "a13_marker_art",
+    "en": "Marker art",
+    "zh": "马克笔绘画",
+    "aliases": [
+      "marker drawing",
+      "felt-tip art"
+    ],
+    "domain": "lexicon",
+    "kind": "technique",
+    "category": "Medium & render",
+    "sub": "Traditional medium",
+    "era": "felt-tip pens, 1950s-60s; design and graffiti",
+    "origin": "Japan / global",
+    "def_zh": "酒精或水性墨水通过纤维笔头流出，线条均匀、颜色透明可叠，干得快且边缘锐利；常见于设计草图、漫画与街头涂鸦。",
+    "def_en": "Alcohol or water-based ink flows through a fibre tip for even, translucent, fast-drying lines with sharp edges; common in design sketches, comics and graffiti.",
+    "cues": [
+      "even ink line",
+      "translucent layering",
+      "sharp edges",
+      "flat colour",
+      "bleed marks",
+      "graphic immediacy"
+    ],
+    "refs": [
+      "David Shrigley - drawings (1990s-)",
+      "Barry McGee - marker drawings (1990s-)"
+    ],
+    "prompt": "marker drawing, even ink line, flat translucent colour, sharp edges, graphic, sketchbook, translucent layering, flat colour",
+    "img_q": "marker drawing illustration",
+    "wiki": "Marker pen",
+    "related": [
+      "coloured_pencil",
+      "vector_art",
+      "flat_design"
+    ],
+    "tags": [
+      "medium",
+      "drawing",
+      "graphic"
+    ]
+  }
+]

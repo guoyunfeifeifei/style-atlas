@@ -1,0 +1,1759 @@
+[
+  {
+    "id": "a8_emblem",
+    "en": "Emblem",
+    "zh": "徽章标志",
+    "aliases": [
+      "Crest",
+      "Badge logo"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Enclosed heraldic mark",
+    "era": "12th century-present",
+    "origin": "Europe / Global",
+    "def_zh": "把图形与文字封闭在盾形、圆形或徽章边框内的标志类型，源自家族纹章与行会印记，靠围合轮廓与格言带建立权威感。",
+    "def_en": "Mark type enclosing image and text within a shield, roundel or badge border, descended from heraldry and guild seals and relying on the enclosing contour and motto band for authority.",
+    "cues": [
+      "enclosed shield or roundel",
+      "motto band",
+      "heraldic beast",
+      "symmetrical crest",
+      "limited flat tinctures",
+      "embroidered or enamel finish"
+    ],
+    "refs": [
+      "Harvard University - Veritas shield (1643)",
+      "Starbucks - siren logo (1971)",
+      "Harley-Davidson - bar and shield logo (1910)"
+    ],
+    "prompt": "emblem logo, enclosed shield, motto band, heraldic beast, symmetrical crest, flat tinctures, enamel finish, heraldic badge, enclosed crest",
+    "img_q": "Heraldic emblem logo design",
+    "wiki": "Emblem",
+    "related": [
+      "logo_monogram",
+      "pictorial_mark"
+    ],
+    "tags": [
+      "branding",
+      "heraldry",
+      "badge"
+    ]
+  },
+  {
+    "id": "a8_mascot_logo",
+    "en": "Mascot Logo",
+    "zh": "吉祥物标志",
+    "aliases": [
+      "Character mark",
+      "Mascot brand"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Character brand mark",
+    "era": "19th century-present",
+    "origin": "United States / Japan",
+    "def_zh": "以拟人角色作为品牌化身的标志类型，通过夸张表情、固定服装与动作让品牌可被儿童识别并延展为动画与周边。",
+    "def_en": "Brand mark built on an anthropomorphic character whose exaggerated expression, fixed costume and pose make the brand recognisable to children and extensible into animation and merchandise.",
+    "cues": [
+      "anthropomorphic character",
+      "exaggerated expression",
+      "fixed costume",
+      "dynamic pose",
+      "thick outline",
+      "bright flat colour"
+    ],
+    "refs": [
+      "Kellogg's - Tony the Tiger (1952)",
+      "Disney - Mickey Mouse (1928)",
+      "McDonald's - Ronald McDonald (1963)"
+    ],
+    "prompt": "mascot logo, anthropomorphic character, exaggerated expression, fixed costume, dynamic pose, thick outline, flat colour, brand character mascot, cartoon figure",
+    "img_q": "Brand mascot character logo",
+    "wiki": "Mascot",
+    "related": [
+      "pictorial_mark",
+      "avatar_style"
+    ],
+    "tags": [
+      "branding",
+      "character",
+      "pop"
+    ]
+  },
+  {
+    "id": "a8_abstract_mark",
+    "en": "Abstract Mark",
+    "zh": "抽象标志",
+    "aliases": [
+      "Geometric mark",
+      "Symbol mark"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Non-representational brand mark",
+    "era": "20th century-present",
+    "origin": "United States / Europe",
+    "def_zh": "不描摹具体对象、只以几何形与动态线条构成的企业标志，靠形状 memorability 与可缩放性承载品牌联想，而非直接图示业务。",
+    "def_en": "Corporate mark built from geometry and dynamic line rather than a depicted object, carrying brand association through shape memorability and scalability instead of literal description.",
+    "cues": [
+      "geometric construction",
+      "single continuous gesture",
+      "dynamic asymmetry",
+      "negative-space balance",
+      "scalable silhouette",
+      "one-colour reproduction"
+    ],
+    "refs": [
+      "Carolyn Davidson - Nike swoosh (1971)",
+      "Chermayeff & Geismar - Chase Manhattan octagon (1960)",
+      "Paul Rand - ABC logo (1962)"
+    ],
+    "prompt": "abstract logo mark, geometric construction, continuous gesture, dynamic asymmetry, negative space, scalable silhouette, negative-space balance",
+    "img_q": "Abstract geometric logo design",
+    "wiki": "Abstract mark",
+    "related": [
+      "pictorial_mark",
+      "logo_monogram"
+    ],
+    "tags": [
+      "branding",
+      "geometry",
+      "mark"
+    ]
+  },
+  {
+    "id": "a8_pictorial_mark",
+    "en": "Pictorial Mark",
+    "zh": "图形标志",
+    "aliases": [
+      "Brand symbol",
+      "Iconic logo"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Literal pictorial mark",
+    "era": "20th century-present",
+    "origin": "United States / Europe",
+    "def_zh": "直接描绘一个被高度简化的物体或生物作为品牌符号，图形与品牌名分离但互相强化，如苹果、贝壳或靶心。",
+    "def_en": "Brand symbol that directly depicts a highly simplified object or creature, separate from but reinforcing the name, such as an apple, shell or bullseye.",
+    "cues": [
+      "simplified literal object",
+      "silhouette clarity",
+      "single focal shape",
+      "flat or single-colour",
+      "recognisable at small size",
+      "iconic contour"
+    ],
+    "refs": [
+      "Rob Janoff - Apple logo (1977)",
+      "Target - bullseye logo (1962)",
+      "Shell - shell logo (1901)"
+    ],
+    "prompt": "pictorial logo, simplified object, clear silhouette, single focal shape, flat colour, iconic contour, simplified literal object",
+    "img_q": "Apple pictorial logo design",
+    "wiki": "Pictorial mark",
+    "related": [
+      "abstract_mark",
+      "emblem"
+    ],
+    "tags": [
+      "branding",
+      "icon",
+      "mark"
+    ]
+  },
+  {
+    "id": "a8_lettermark",
+    "en": "Lettermark",
+    "zh": "字母标志",
+    "aliases": [
+      "Initialism mark"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Initials-based brand mark",
+    "era": "20th century-present",
+    "origin": "United States",
+    "def_zh": "以品牌全称的首字母并排组成的标志，字母各自独立而非交织，靠定制字形与紧凑字距把缩写变成可记忆符号。",
+    "def_en": "Brand mark made from the initials of a full name set side by side rather than interlaced, turning the abbreviation into a memorable symbol through custom letterforms and tight spacing.",
+    "cues": [
+      "separate initials",
+      "custom letter drawing",
+      "tight horizontal lockup",
+      "uniform cap height",
+      "single-colour weight",
+      "compact square proportion"
+    ],
+    "refs": [
+      "Ivan Chermayeff - MoMA logo (1964)",
+      "HBO - logo (1975)",
+      "CNN - logo (1980)"
+    ],
+    "prompt": "lettermark logo, separate initials, custom letters, tight lockup, uniform cap height, compact proportions, custom letter drawing",
+    "img_q": "Lettermark logo design",
+    "wiki": "Lettermark",
+    "related": [
+      "logo_monogram",
+      "wordmark"
+    ],
+    "tags": [
+      "branding",
+      "letters",
+      "mark"
+    ]
+  },
+  {
+    "id": "a8_rebrand",
+    "en": "Rebrand",
+    "zh": "品牌重塑",
+    "aliases": [
+      "Identity refresh",
+      "Brand refresh"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Branding & editorial",
+    "sub": "Identity overhaul",
+    "era": "20th century-present",
+    "origin": "Global",
+    "def_zh": "对既有品牌识别进行系统性替换或更新的过程，可能保留核心符号、简化图形或彻底改写，并同步所有触点与规范。",
+    "def_en": "Systematic replacement or refresh of an existing brand identity, sometimes retaining a core symbol, simplifying the mark or rewriting it entirely, synchronised across every touchpoint and guideline.",
+    "cues": [
+      "before-after comparison",
+      "retained core symbol",
+      "simplified geometry",
+      "updated colour palette",
+      "new typeface pairing",
+      "application mockup spread"
+    ],
+    "refs": [
+      "Landor - FedEx rebrand (1994)",
+      "Pentagram - Mastercard rebrand (2016)",
+      "Instagram - rebrand (2016)"
+    ],
+    "prompt": "rebrand identity, before-after comparison, retained symbol, simplified geometry, updated palette, new typeface, application mockups, retained core symbol",
+    "img_q": "Brand identity rebrand presentation",
+    "wiki": "Rebranding",
+    "related": [
+      "corporate_identity",
+      "brand_guideline"
+    ],
+    "tags": [
+      "branding",
+      "strategy",
+      "identity"
+    ]
+  },
+  {
+    "id": "a8_brand_guideline",
+    "en": "Brand Guideline",
+    "zh": "品牌规范手册",
+    "aliases": [
+      "Brand manual",
+      "Identity guidelines"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Identity specification manual",
+    "era": "1960s-present",
+    "origin": "United States / Europe",
+    "def_zh": "规定标志用法、安全空间、标准色、字体与版式的品牌手册，以网格图示和正误示例保证跨媒介输出的一致性。",
+    "def_en": "Brand manual specifying logo usage, clear space, standard colour, typography and layout, using diagrammed grids and do-and-don't examples to secure consistency across media.",
+    "cues": [
+      "clear-space diagram",
+      "colour swatch codes",
+      "logo grid construction",
+      "do and don't examples",
+      "type scale specimen",
+      "application mockup page"
+    ],
+    "refs": [
+      "NASA - Graphics Standards Manual (1975)",
+      "New York City Transit Authority - Graphics Standards Manual (1970)",
+      "IBM - design guidelines (1960s)"
+    ],
+    "prompt": "brand guideline manual, clear-space diagram, colour codes, logo grid, do and don't examples, type specimen, application page",
+    "img_q": "Brand guidelines manual spread",
+    "wiki": "Brand guidelines",
+    "related": [
+      "corporate_identity",
+      "design_system"
+    ],
+    "tags": [
+      "branding",
+      "documentation",
+      "system"
+    ]
+  },
+  {
+    "id": "a8_packaging",
+    "en": "Packaging Design",
+    "zh": "包装设计",
+    "aliases": [
+      "Product packaging",
+      "Packaging graphics"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Product container and graphics",
+    "era": "19th century-present",
+    "origin": "Global",
+    "def_zh": "产品容器的结构与表面设计，同时解决保护、运输、货架识别与开箱体验，图形、材料与成型工艺必须一体考虑。",
+    "def_en": "Structural and surface design of product containers, solving protection, transport, shelf recognition and unboxing at once, with graphics, material and forming process designed together.",
+    "cues": [
+      "dieline structure",
+      "front-of-pack hierarchy",
+      "shelf contrast",
+      "material finish",
+      "window or cutout",
+      "opening ritual"
+    ],
+    "refs": [
+      "Tiffany & Co. - Blue Box (1837-present)",
+      "Coca-Cola - contour bottle (1915)",
+      "Apple - iPod packaging (2001)"
+    ],
+    "prompt": "packaging design, dieline structure, front-of-pack hierarchy, shelf contrast, material finish, window cutout, opening ritual, window or cutout",
+    "img_q": "Product packaging design studio",
+    "wiki": "Packaging",
+    "related": [
+      "die_cut",
+      "brand_guideline"
+    ],
+    "tags": [
+      "branding",
+      "product",
+      "print"
+    ]
+  },
+  {
+    "id": "a8_editorial_grid",
+    "en": "Editorial Grid",
+    "zh": "编辑网格",
+    "aliases": [
+      "Layout grid",
+      "Modular grid"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Branding & editorial",
+    "sub": "Page construction system",
+    "era": "1920s-present",
+    "origin": "Europe / Switzerland",
+    "def_zh": "把页面划分为栏、基线、边距与模块的排版骨架，用可重复的比例关系组织文字与图像，使长文档保持节奏与一致性。",
+    "def_en": "Page armature dividing space into columns, baseline and modules, using repeatable proportion to organise text and image and keep long documents rhythmic and consistent.",
+    "cues": [
+      "visible column grid",
+      "baseline rhythm",
+      "consistent margins",
+      "modular image blocks",
+      "hanging indents",
+      "asymmetric text column"
+    ],
+    "refs": [
+      "Josef Müller-Brockmann - Grid Systems in Graphic Design (1981)",
+      "Karl Gerstner - Designing Programmes (1964)",
+      "Jan Tschichold - The Form of the Book (1975)"
+    ],
+    "prompt": "editorial grid layout, column grid, baseline rhythm, consistent margins, modular image blocks, hanging indents, asymmetric text column",
+    "img_q": "Editorial grid layout spread",
+    "wiki": "Grid (graphic design)",
+    "related": [
+      "international_typographic_style",
+      "magazine_layout"
+    ],
+    "tags": [
+      "editorial",
+      "layout",
+      "system"
+    ]
+  },
+  {
+    "id": "a8_magazine_layout",
+    "en": "Magazine Layout",
+    "zh": "杂志版面",
+    "aliases": [
+      "Magazine spread",
+      "Editorial spread"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Periodical page composition",
+    "era": "1890s-present",
+    "origin": "United States / Europe",
+    "def_zh": "杂志跨页的编排格式，以开篇大图、栏间文字、引文、页码与栏目节奏组织阅读，允许比报纸更强的实验与留白。",
+    "def_en": "Magazine spread composition using an opening image, column text, pull quotes, folios and department rhythm to stage reading, allowing more experiment and white space than newspapers.",
+    "cues": [
+      "double-page spread",
+      "full-bleed opener",
+      "pull quote",
+      "multi-column text",
+      "folio and running head",
+      "image-text counterpoint"
+    ],
+    "refs": [
+      "Alexey Brodovitch - Harper's Bazaar art direction (1934-58)",
+      "Willy Fleckhaus - twen magazine (1959-70)",
+      "David Carson - Ray Gun layout (1992-95)"
+    ],
+    "prompt": "magazine spread layout, full-bleed opener, pull quote, multi-column text, folio, image-text counterpoint, double-page spread, editorial spread, cover story opener",
+    "img_q": "Magazine editorial spread design",
+    "wiki": "Magazine",
+    "related": [
+      "editorial_grid",
+      "newspaper_layout"
+    ],
+    "tags": [
+      "editorial",
+      "layout",
+      "print"
+    ]
+  },
+  {
+    "id": "a8_newspaper_layout",
+    "en": "Newspaper Layout",
+    "zh": "报纸版面",
+    "aliases": [
+      "Newspaper page design",
+      "News design"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "News page composition",
+    "era": "17th century-present",
+    "origin": "Europe / United States",
+    "def_zh": "报纸页面的编排体系，以报头、栏数、标题层级、图片说明与模块化新闻块在有限黑白印刷中建立快速扫描秩序。",
+    "def_en": "Newspaper page system using masthead, column count, headline hierarchy, captions and modular news blocks to create rapid scanning order within constrained monochrome printing.",
+    "cues": [
+      "masthead",
+      "multi-column justified text",
+      "headline size hierarchy",
+      "modular story blocks",
+      "caption and credit line",
+      "dense black-and-white texture"
+    ],
+    "refs": [
+      "The Times - Monotype redesign (1932)",
+      "USA Today - launch design (1982)",
+      "The Guardian - Berliner redesign (2005)"
+    ],
+    "prompt": "newspaper layout, masthead, justified columns, headline hierarchy, modular story blocks, captions, dense black white, multi-column justified text",
+    "img_q": "Newspaper front page layout",
+    "wiki": "Newspaper",
+    "related": [
+      "editorial_grid",
+      "magazine_layout"
+    ],
+    "tags": [
+      "editorial",
+      "news",
+      "print"
+    ]
+  },
+  {
+    "id": "a8_brochure",
+    "en": "Brochure",
+    "zh": "宣传册",
+    "aliases": [
+      "Booklet",
+      "Pamphlet"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Folded promotional print",
+    "era": "19th century-present",
+    "origin": "Europe / United States",
+    "def_zh": "折叠式宣传印刷品，以封面、内页跨页与折页顺序控制信息节奏，常见三折、四折或骑马钉小册。",
+    "def_en": "Folded promotional print whose cover, inner spreads and fold sequence control the pace of information, commonly a tri-fold, gatefold or saddle-stitched booklet.",
+    "cues": [
+      "folded panel sequence",
+      "cover teaser",
+      "spread continuity",
+      "controlled image scale",
+      "contact and call to action",
+      "uncoated paper stock"
+    ],
+    "refs": [
+      "Bradbury Thompson - Westvaco Inspirations (1940s-60s)",
+      "Massimo Vignelli - Knoll brochures (1960s)",
+      "Pentagram - cultural brochures (1990s)"
+    ],
+    "prompt": "brochure design, folded panels, cover teaser, spread continuity, image scale, call to action, paper stock",
+    "img_q": "Tri-fold brochure design",
+    "wiki": "Brochure",
+    "related": [
+      "editorial_grid",
+      "annual_report"
+    ],
+    "tags": [
+      "print",
+      "promotion",
+      "layout"
+    ]
+  },
+  {
+    "id": "a8_annual_report",
+    "en": "Annual Report",
+    "zh": "年度报告",
+    "aliases": [
+      "Corporate annual report",
+      "Yearbook report"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Corporate financial publication",
+    "era": "20th century-present",
+    "origin": "United States / Europe",
+    "def_zh": "上市公司向股东发布的年度出版物，把财务表格、主席信、业务摄影与图表编成叙事，是数据与品牌形象的双重展示。",
+    "def_en": "Corporate publication issued to shareholders, weaving financial tables, chairman's letter, business photography and charts into a narrative that displays both data and brand image.",
+    "cues": [
+      "financial table spread",
+      "chairman portrait",
+      "chart and caption pairing",
+      "heavy coated stock",
+      "formal grid",
+      "annual theme photography"
+    ],
+    "refs": [
+      "IBM - annual reports (1950s-60s)",
+      "Pentagram - annual report design (1980s-2000s)",
+      "Mohawk Paper - annual report promotions (1980s)"
+    ],
+    "prompt": "annual report design, financial tables, chairman portrait, charts, formal grid, coated stock, corporate photography, financial table spread",
+    "img_q": "Corporate annual report spread",
+    "wiki": "Annual report",
+    "related": [
+      "brochure",
+      "data_visualisation"
+    ],
+    "tags": [
+      "corporate",
+      "print",
+      "data"
+    ]
+  },
+  {
+    "id": "a8_wayfinding",
+    "en": "Wayfinding",
+    "zh": "导向系统",
+    "aliases": [
+      "Signage system",
+      "Environmental wayfinding"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Environmental signage system",
+    "era": "1960s-present",
+    "origin": "United States / Europe",
+    "def_zh": "建筑与城市环境中的导向标识系统，以统一箭头、编号、地图、字体与安装高度帮助人在空间中连续决策。",
+    "def_en": "System of signs in buildings and cities using consistent arrows, numbering, maps, typography and mounting heights to support continuous spatial decisions.",
+    "cues": [
+      "directional arrow",
+      "consistent sign module",
+      "letter and numeral code",
+      "mounted map panel",
+      "high-contrast pictogram",
+      "repeated mounting height"
+    ],
+    "refs": [
+      "Unimark - New York City Subway signage (1966-70)",
+      "Lance Wyman - Mexico City Metro signage (1969)",
+      "Otl Aicher - Munich Airport signage (1992)"
+    ],
+    "prompt": "wayfinding system, directional arrows, sign modules, letter codes, map panel, high-contrast pictograms, mounting heights, consistent sign module",
+    "img_q": "Airport wayfinding signage system",
+    "wiki": "Wayfinding",
+    "related": [
+      "pictogram",
+      "map_design"
+    ],
+    "tags": [
+      "environment",
+      "signage",
+      "system"
+    ]
+  },
+  {
+    "id": "a8_pictogram",
+    "en": "Pictogram",
+    "zh": "象形符号",
+    "aliases": [
+      "Pictogramme",
+      "Public information symbol"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Universal symbol design",
+    "era": "1920s-present",
+    "origin": "Europe / Japan",
+    "def_zh": "以极简轮廓表达对象、动作或设施的公共图形符号，须在无文字、远距离、多语言条件下保持即时识别与风格统一。",
+    "def_en": "Public symbol reducing an object, action or facility to a minimal contour, required to stay instantly legible at distance, without language and within a consistent set.",
+    "cues": [
+      "minimal silhouette",
+      "uniform stroke weight",
+      "human figure proportion",
+      "filled or outlined set",
+      "grid-consistent curves",
+      "high contrast ground"
+    ],
+    "refs": [
+      "Otl Aicher - Munich 1972 Olympic pictograms (1972)",
+      "Lance Wyman - Mexico 1968 Olympic pictograms (1968)",
+      "ISO - ISO 7001 public information symbols (1980s)"
+    ],
+    "prompt": "pictogram set, minimal silhouette, uniform stroke, human figure, consistent grid, high contrast, public symbol, filled or outlined set",
+    "img_q": "Olympic pictogram system",
+    "wiki": "Pictogram",
+    "related": [
+      "isotype",
+      "iconography"
+    ],
+    "tags": [
+      "symbol",
+      "public",
+      "system"
+    ]
+  },
+  {
+    "id": "a8_isotype",
+    "en": "Isotype",
+    "zh": "国际文字图像教育系统",
+    "aliases": [
+      "International System of Typographic Picture Education"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Branding & editorial",
+    "sub": "Pictorial statistics system",
+    "era": "1925-1940s",
+    "origin": "Austria",
+    "def_zh": "1925年奥托·诺伊拉特在维也纳开发的图像统计语言，用重复等大图标数量化社会数据，并以固定语法排列成可比较的图版。",
+    "def_en": "Pictorial statistics language developed by Otto Neurath in Vienna from 1925, quantifying social data with repeated equal icons and a fixed syntax of comparable chart panels.",
+    "cues": [
+      "repeated unit pictogram",
+      "quantity by count",
+      "flat silhouette",
+      "uniform icon scale",
+      "horizontal comparison rows",
+      "neutral sans labels"
+    ],
+    "refs": [
+      "Otto Neurath - Gesellschaft und Wirtschaft (1930)",
+      "Gerd Arntz - Isotype pictograms (1930s)",
+      "Otto Neurath - Modern Man in the Making (1939)"
+    ],
+    "prompt": "isotype chart, repeated unit pictograms, quantity by count, flat silhouettes, horizontal rows, neutral sans labels",
+    "img_q": "Isotype pictorial statistics chart",
+    "wiki": "Isotype",
+    "related": [
+      "pictogram",
+      "infographic"
+    ],
+    "tags": [
+      "data",
+      "modernist",
+      "symbol"
+    ]
+  },
+  {
+    "id": "a8_infographic",
+    "en": "Infographic",
+    "zh": "信息图",
+    "aliases": [
+      "Information graphic",
+      "Explanatory diagram"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Branding & editorial",
+    "sub": "Narrative information graphic",
+    "era": "19th century-present",
+    "origin": "Europe / United States",
+    "def_zh": "把数据、示意图、标注与插图合成单幅解释性图形的体裁，重在讲故事与降低理解门槛，而非仅呈现统计关系。",
+    "def_en": "Explanatory graphic genre combining data, diagram, labels and illustration into one image, prioritising story and reduced comprehension cost over statistical relations alone.",
+    "cues": [
+      "mixed chart and illustration",
+      "numbered sequence",
+      "callout labels",
+      "narrative title",
+      "illustrated icons",
+      "colour-coded legend"
+    ],
+    "refs": [
+      "W. E. B. Du Bois - Paris Exposition charts (1900)",
+      "Florence Nightingale - Diagram of the Causes of Mortality (1858)",
+      "Nigel Holmes - Time magazine graphics (1980s)"
+    ],
+    "prompt": "infographic, mixed chart and illustration, numbered sequence, callout labels, narrative title, icons, colour legend, colour-coded legend",
+    "img_q": "Explanatory infographic design",
+    "wiki": "Infographic",
+    "related": [
+      "data_visualisation",
+      "isotype"
+    ],
+    "tags": [
+      "data",
+      "explanation",
+      "editorial"
+    ]
+  },
+  {
+    "id": "a8_data_visualisation",
+    "en": "Data Visualisation",
+    "zh": "数据可视化",
+    "aliases": [
+      "Data viz",
+      "Statistical graphics"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Branding & editorial",
+    "sub": "Analytical data graphics",
+    "era": "18th century-present",
+    "origin": "Europe / United States",
+    "def_zh": "以位置、长度、面积、颜色等视觉编码呈现定量关系的图形实践，强调比例准确、图例清楚与可比较性。",
+    "def_en": "Graphic practice encoding quantitative relations through position, length, area and colour, prioritising accurate proportion, clear legend and comparability.",
+    "cues": [
+      "cartesian axes",
+      "proportional encoding",
+      "scale and legend",
+      "small multiples",
+      "network or flow diagram",
+      "restrained analytic colour"
+    ],
+    "refs": [
+      "William Playfair - Commercial and Political Atlas (1786)",
+      "Charles Joseph Minard - Napoleon's Russian campaign map (1869)",
+      "Edward Tufte - The Visual Display of Quantitative Information (1983)"
+    ],
+    "prompt": "data visualisation, cartesian axes, proportional encoding, legend, small multiples, flow diagram, analytic colour, statistical chart, encoded values",
+    "img_q": "Statistical data visualisation chart",
+    "wiki": "Data visualization",
+    "related": [
+      "infographic",
+      "dashboard"
+    ],
+    "tags": [
+      "data",
+      "chart",
+      "analysis"
+    ]
+  },
+  {
+    "id": "a8_dashboard",
+    "en": "Dashboard",
+    "zh": "数据仪表盘",
+    "aliases": [
+      "Analytics dashboard",
+      "KPI dashboard"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Monitoring interface",
+    "era": "1990s-present",
+    "origin": "United States",
+    "def_zh": "把关键指标、趋势图、警报与筛选控件集中在一屏的监控界面，用固定卡片布局支持快速状态判断而非深度阅读。",
+    "def_en": "Single-screen monitoring interface gathering key metrics, trend charts, alerts and filters into fixed card zones for rapid status judgement rather than deep reading.",
+    "cues": [
+      "KPI tiles",
+      "sparkline row",
+      "traffic-light status",
+      "fixed card grid",
+      "date filter bar",
+      "dense small type"
+    ],
+    "refs": [
+      "Stephen Few - Information Dashboard Design (2006)",
+      "Google Analytics - dashboard (2005)",
+      "Tableau - dashboard views (2000s)"
+    ],
+    "prompt": "dashboard interface, KPI tiles, sparklines, traffic-light status, card grid, filter bar, dense small type, sparkline row",
+    "img_q": "Analytics dashboard interface",
+    "wiki": "Dashboard (computing)",
+    "related": [
+      "data_visualisation",
+      "design_system"
+    ],
+    "tags": [
+      "data",
+      "interface",
+      "monitoring"
+    ]
+  },
+  {
+    "id": "a8_map_design",
+    "en": "Map Design",
+    "zh": "地图设计",
+    "aliases": [
+      "Cartographic design",
+      "Cartography"
+    ],
+    "domain": "design",
+    "kind": "genre",
+    "category": "Branding & editorial",
+    "sub": "Cartographic composition",
+    "era": "16th century-present",
+    "origin": "Global",
+    "def_zh": "地图的视觉设计，通过投影、比例尺、分级符号、色彩与注记层级把空间数据转成可导航的平面，兼顾准确与可读。",
+    "def_en": "Visual design of maps, turning spatial data into a navigable plane through projection, scale, graded symbols, colour and label hierarchy while balancing accuracy and readability.",
+    "cues": [
+      "projection grid",
+      "scale bar",
+      "graded road hierarchy",
+      "contour shading",
+      "label placement",
+      "legend and north arrow"
+    ],
+    "refs": [
+      "Harry Beck - London Underground map (1933)",
+      "Massimo Vignelli - New York City Subway map (1972)",
+      "John Ogilby - Britannia road atlas (1675)"
+    ],
+    "prompt": "map design, projection grid, scale bar, road hierarchy, contour shading, label placement, legend, cartographic layout, geographic labels",
+    "img_q": "Cartographic map design",
+    "wiki": "Cartography",
+    "related": [
+      "wayfinding",
+      "data_visualisation"
+    ],
+    "tags": [
+      "map",
+      "information",
+      "space"
+    ]
+  },
+  {
+    "id": "a8_exhibition_graphics",
+    "en": "Exhibition Graphics",
+    "zh": "展览视觉设计",
+    "aliases": [
+      "Exhibition graphics",
+      "Museum graphics"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Branding & editorial",
+    "sub": "Environmental exhibition design",
+    "era": "1920s-present",
+    "origin": "Europe / United States",
+    "def_zh": "博物馆与博览会的墙面图形系统，把标题、说明文字、图像、时间线与空间动线整合，字号与安装高度服从站立观看。",
+    "def_en": "Wall-based graphic system for museums and expositions integrating titles, labels, images and timelines with spatial circulation, sized and mounted for standing viewing.",
+    "cues": [
+      "oversized wall title",
+      "hierarchical label text",
+      "timeline band",
+      "image and caption pairing",
+      "viewing-height alignment",
+      "controlled contrast"
+    ],
+    "refs": [
+      "Herbert Bayer - Bauhaus 1919-1928 exhibition (1938)",
+      "Philip Johnson - Machine Art exhibition at MoMA (1934)",
+      "Otl Aicher - exhibition graphics (1970s)"
+    ],
+    "prompt": "exhibition graphics, oversized wall title, hierarchical labels, timeline band, caption pairing, viewing height, controlled contrast",
+    "img_q": "Museum exhibition wall graphics",
+    "wiki": "Exhibition design",
+    "related": [
+      "wayfinding",
+      "editorial_grid"
+    ],
+    "tags": [
+      "environment",
+      "museum",
+      "type"
+    ]
+  },
+  {
+    "id": "a8_supergraphics",
+    "en": "Supergraphics",
+    "zh": "超大型环境图形",
+    "aliases": [
+      "Environmental supergraphics",
+      "Architectural graphics"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Branding & editorial",
+    "sub": "Architectural-scale graphics",
+    "era": "1960s-1970s",
+    "origin": "United States",
+    "def_zh": "1960年代把字体与色带放大到建筑尺度的环境图形实践，用整面墙、楼梯或地面的大色块改变空间感知与方向感。",
+    "def_en": "1960s practice of scaling type and colour bands to architectural size, using whole walls, stairs or floors as graphic fields that alter spatial perception and orientation.",
+    "cues": [
+      "architectural-scale letterform",
+      "bold diagonal stripe",
+      "single saturated colour",
+      "painted wall field",
+      "forced perspective",
+      "graphic floor plane"
+    ],
+    "refs": [
+      "Barbara Stauffacher Solomon - Sea Ranch supergraphics (1966)",
+      "Corita Kent - Rainbow Swash gas tank (1971)"
+    ],
+    "prompt": "supergraphics, architectural-scale lettering, bold diagonal stripes, saturated colour field, painted wall, forced perspective, architectural-scale letterform",
+    "img_q": "Supergraphic painted wall typography",
+    "wiki": "Supergraphics",
+    "related": [
+      "wayfinding",
+      "exhibition_graphics"
+    ],
+    "tags": [
+      "environment",
+      "graphic",
+      "1960s"
+    ]
+  },
+  {
+    "id": "a8_skeuomorphism",
+    "en": "Skeuomorphism",
+    "zh": "拟物化设计",
+    "aliases": [
+      "Skeuomorphic UI",
+      "Realism UI"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Real-world material interface",
+    "era": "1980s-2012",
+    "origin": "United States",
+    "def_zh": "界面设计模拟真实材质与物理行为的做法，用皮革、木纹、毛毡、玻璃与缝线提示功能，让数字控件看起来可触摸。",
+    "def_en": "Interface design that imitates real materials and physical behaviour, using leather, wood, felt, glass and stitching to suggest function and make digital controls feel touchable.",
+    "cues": [
+      "leather and felt texture",
+      "glossy bevelled button",
+      "stitched seam",
+      "wood grain panel",
+      "paper page turn",
+      "photorealistic shadow"
+    ],
+    "refs": [
+      "Apple - Mac OS X Aqua (2000)",
+      "Microsoft - Windows Media Center (2002)",
+      "Apple - iOS 6 (2012)"
+    ],
+    "prompt": "skeuomorphic interface, leather texture, bevelled glossy button, stitched seam, wood grain, paper page turn, realistic shadow",
+    "img_q": "Skeuomorphic iOS interface",
+    "wiki": "Skeuomorphism",
+    "related": [
+      "frutiger_aero",
+      "neumorphism"
+    ],
+    "tags": [
+      "interface",
+      "realism",
+      "2000s"
+    ]
+  },
+  {
+    "id": "a8_flat_ui",
+    "en": "Flat UI",
+    "zh": "扁平界面",
+    "aliases": [
+      "Metro design language",
+      "Microsoft Metro"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Tile-based interface",
+    "era": "2010-2013",
+    "origin": "United States",
+    "def_zh": "微软2010年前后推出的界面语言，把内容做成全出血色块磁贴，去掉边框与立体装饰，以字体层级和横向滑动组织信息。",
+    "def_en": "Microsoft interface language around 2010 that turns content into full-bleed colour tiles, removing borders and dimensional decoration in favour of typographic hierarchy and horizontal panning.",
+    "cues": [
+      "full-bleed colour tile",
+      "lowercase heading",
+      "sans-serif label",
+      "no border or bevel",
+      "horizontal panning",
+      "edge-to-edge layout"
+    ],
+    "refs": [
+      "Microsoft - Windows Phone 7 (2010)",
+      "Microsoft - Windows 8 Start screen (2012)",
+      "Microsoft - Xbox 360 dashboard (2008)"
+    ],
+    "prompt": "flat UI, full-bleed colour tiles, lowercase headings, no bevel, horizontal panning, edge-to-edge layout, sans-serif label",
+    "img_q": "Metro flat UI tiles",
+    "wiki": "Metro (design language)",
+    "related": [
+      "flat_design",
+      "fluent_design"
+    ],
+    "tags": [
+      "interface",
+      "microsoft",
+      "tiles"
+    ]
+  },
+  {
+    "id": "a8_fluent_design",
+    "en": "Fluent Design",
+    "zh": "流畅设计体系",
+    "aliases": [
+      "Microsoft Fluent",
+      "Fluent 2"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Depth-and-material interface",
+    "era": "2017-present",
+    "origin": "United States",
+    "def_zh": "微软2017年发布的设计体系，用亚克力半透明、光标揭示高光、景深与连贯动效把扁平界面重新赋予材质和空间层次。",
+    "def_en": "Microsoft design system launched in 2017, regiving flat interfaces material and spatial depth through acrylic translucency, reveal highlight, layering and connected animation.",
+    "cues": [
+      "acrylic blur panel",
+      "reveal highlight edge",
+      "layered depth shadow",
+      "connected motion",
+      "rounded corner",
+      "mica background tint"
+    ],
+    "refs": [
+      "Microsoft - Fluent Design System (2017)",
+      "Microsoft - Windows 11 interface (2021)"
+    ],
+    "prompt": "fluent design interface, acrylic blur, reveal highlight, layered depth, connected motion, rounded corners, mica tint",
+    "img_q": "Microsoft Fluent Design interface",
+    "wiki": "Fluent Design System",
+    "related": [
+      "flat_ui",
+      "glassmorphism"
+    ],
+    "tags": [
+      "interface",
+      "microsoft",
+      "depth"
+    ]
+  },
+  {
+    "id": "a8_human_interface",
+    "en": "Human Interface",
+    "zh": "人机界面指南",
+    "aliases": [
+      "Apple Human Interface Guidelines",
+      "HIG"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Platform interface language",
+    "era": "1984-present",
+    "origin": "United States",
+    "def_zh": "苹果从Macintosh延续的界面设计规范，以清晰、让位于内容与纵深三层为原则，形成圆角控件、SF字体、半透明侧栏与交通灯按钮。",
+    "def_en": "Apple's platform design doctrine since the Macintosh, organised around clarity, deference and depth, producing rounded controls, SF type, translucent sidebars and traffic-light buttons.",
+    "cues": [
+      "rounded rectangular control",
+      "SF Pro typeface",
+      "translucent sidebar",
+      "traffic-light window buttons",
+      "generous touch target",
+      "subtle depth shadow"
+    ],
+    "refs": [
+      "Apple - Human Interface Guidelines (1987)",
+      "Apple - Macintosh System 1 (1984)",
+      "Apple - iOS 7 (2013)"
+    ],
+    "prompt": "apple human interface, rounded controls, SF Pro type, translucent sidebar, traffic lights, large touch targets, subtle depth",
+    "img_q": "Apple Human Interface Guidelines",
+    "wiki": "Human interface guidelines",
+    "related": [
+      "flat_ui",
+      "spatial_ui"
+    ],
+    "tags": [
+      "interface",
+      "apple",
+      "platform"
+    ]
+  },
+  {
+    "id": "a8_neobrutalism",
+    "en": "Neobrutalism",
+    "zh": "新粗野主义界面",
+    "aliases": [
+      "Neo-brutalist UI",
+      "Neubrutalism"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Hard-edged web interface",
+    "era": "2020s-present",
+    "origin": "Global",
+    "def_zh": "2020年代网页与产品界面的风格，用粗黑描边、硬边偏移阴影、撞色块与未修饰字体刻意暴露结构，制造反精致的数字海报感。",
+    "def_en": "2020s web and product interface style using thick black outlines, hard offset shadows, clashing colour blocks and unrefined type to expose structure and create an anti-polish digital poster feel.",
+    "cues": [
+      "thick black border",
+      "hard offset shadow",
+      "clashing primary colour",
+      "unrefined sans or serif",
+      "visible component grid",
+      "sticker-like badge"
+    ],
+    "refs": [
+      "Gumroad - website redesign (2021)",
+      "Neobrutalism.dev - component library (2023)",
+      "Figma - neobrutalist UI kits (2021)"
+    ],
+    "prompt": "neobrutalist UI, thick black borders, hard offset shadows, clashing primaries, raw type, visible grid, sticker badges",
+    "img_q": "Neobrutalist web interface",
+    "wiki": "Neubrutalism",
+    "related": [
+      "brutalist_web",
+      "flat_ui"
+    ],
+    "tags": [
+      "web",
+      "interface",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a8_dark_mode",
+    "en": "Dark Mode",
+    "zh": "深色模式",
+    "aliases": [
+      "Dark theme",
+      "Night mode"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Low-luminance interface",
+    "era": "2019-present",
+    "origin": "United States",
+    "def_zh": "2019年前后普及的界面配色模式，以深灰或纯黑为底、降低白色亮度、用较亮的灰阶表达层级，减少夜间眩光并适配OLED。",
+    "def_en": "Interface colour mode popularised around 2019, using dark grey or black grounds, dimmed whites and lighter grey steps for hierarchy to reduce night glare and suit OLED screens.",
+    "cues": [
+      "near-black background",
+      "off-white text",
+      "lighter grey elevation",
+      "desaturated accent",
+      "glowing focus ring",
+      "low-luminance photography"
+    ],
+    "refs": [
+      "Apple - iOS 13 dark mode (2019)",
+      "Google - Android 10 dark theme (2019)",
+      "Google - Material dark theme (2019)"
+    ],
+    "prompt": "dark mode interface, near-black background, off-white text, grey elevation, desaturated accents, glowing focus, low-luminance photography",
+    "img_q": "Dark mode app interface",
+    "wiki": "Dark mode",
+    "related": [
+      "human_interface",
+      "material_you"
+    ],
+    "tags": [
+      "interface",
+      "night",
+      "contrast"
+    ]
+  },
+  {
+    "id": "a8_spatial_ui",
+    "en": "Spatial UI",
+    "zh": "空间界面",
+    "aliases": [
+      "visionOS interface",
+      "Spatial computing UI"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Three-dimensional interface",
+    "era": "2023-present",
+    "origin": "United States",
+    "def_zh": "为头显与空间计算设计的界面范式，把窗口、面板与控件悬浮在真实空间中，用视线、手势与深度而非平面坐标交互。",
+    "def_en": "Interface paradigm for headsets and spatial computing that floats windows, panels and controls in real space, interacting through gaze, gesture and depth instead of flat coordinates.",
+    "cues": [
+      "floating translucent window",
+      "depth-layered panel",
+      "gaze hover highlight",
+      "pinch gesture target",
+      "soft ambient shadow",
+      "unbounded workspace"
+    ],
+    "refs": [
+      "Apple - visionOS interface (2024)",
+      "Meta - Quest 3 passthrough interface (2023)"
+    ],
+    "prompt": "spatial UI, floating translucent windows, depth layers, gaze hover, pinch gesture, ambient shadow, unbounded workspace",
+    "img_q": "Spatial computing interface",
+    "wiki": "Spatial computing",
+    "related": [
+      "glassmorphism",
+      "vr_ui"
+    ],
+    "tags": [
+      "interface",
+      "spatial",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a8_design_system",
+    "en": "Design System",
+    "zh": "设计系统",
+    "aliases": [
+      "Component library",
+      "UI system"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Digital & UI",
+    "sub": "Reusable interface system",
+    "era": "2010s-present",
+    "origin": "United States",
+    "def_zh": "把颜色、字体、间距、组件与交互规则编码为可复用资产和文档的工程化设计方法，常以设计令牌连接设计与代码。",
+    "def_en": "Engineering approach that codifies colour, type, spacing, components and interaction rules into reusable assets and documentation, often linking design and code through tokens.",
+    "cues": [
+      "token colour palette",
+      "component states sheet",
+      "spacing scale",
+      "typography specimen",
+      "anatomy diagram",
+      "documentation page"
+    ],
+    "refs": [
+      "Brad Frost - Atomic Design (2013)",
+      "Google - Material Design system (2014)",
+      "Shopify - Polaris design system (2016)"
+    ],
+    "prompt": "design system, design tokens, component states, spacing scale, typography specimen, anatomy diagram, documentation, token colour palette",
+    "img_q": "Design system component library",
+    "wiki": "Design system",
+    "related": [
+      "brand_guideline",
+      "dashboard"
+    ],
+    "tags": [
+      "interface",
+      "components",
+      "system"
+    ]
+  },
+  {
+    "id": "a8_iconography",
+    "en": "Iconography",
+    "zh": "图标设计",
+    "aliases": [
+      "UI icons",
+      "Icon set"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Interface icon design",
+    "era": "1980s-present",
+    "origin": "United States",
+    "def_zh": "界面图标的绘制体系，以统一网格、线宽、圆角与隐喻构建可识别的小尺寸符号，兼顾像素对齐与光学平衡。",
+    "def_en": "Interface icon drawing system that builds recognisable small-scale symbols from a shared grid, stroke weight, corner radius and metaphor, balancing pixel alignment with optical correction.",
+    "cues": [
+      "unified icon grid",
+      "consistent stroke weight",
+      "rounded corner radius",
+      "filled and outline variants",
+      "metaphorical silhouette",
+      "optical size correction"
+    ],
+    "refs": [
+      "Susan Kare - Macintosh icons (1984)",
+      "Apple - SF Symbols (2019)",
+      "Google - Material Icons (2014)"
+    ],
+    "prompt": "UI icon set, unified grid, consistent stroke, rounded corners, outline variants, metaphoric silhouette, optical correction",
+    "img_q": "Interface icon set design",
+    "wiki": "Icon design",
+    "related": [
+      "pictogram",
+      "emoji"
+    ],
+    "tags": [
+      "interface",
+      "icons",
+      "system"
+    ]
+  },
+  {
+    "id": "a8_emoji",
+    "en": "Emoji",
+    "zh": "绘文字",
+    "aliases": [
+      "Emoji characters",
+      "Emojis"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Digital & UI",
+    "sub": "Pictographic character set",
+    "era": "1999-present",
+    "origin": "Japan",
+    "def_zh": "1999年起源于日本手机文化的彩色表情字符，以12×12像素网格起步，经Unicode标准化成为跨平台的小型象形文字系统。",
+    "def_en": "Colour pictographic characters originating in Japanese mobile culture in 1999, starting on a 12x12 pixel grid and standardised by Unicode into a cross-platform miniature pictographic writing system.",
+    "cues": [
+      "small square glyph",
+      "bright colour fill",
+      "expressive face",
+      "compact silhouette",
+      "standardised code point",
+      "platform-specific rendering"
+    ],
+    "refs": [
+      "Shigetaka Kurita - emoji set for NTT DoCoMo (1999)",
+      "Apple - emoji font (2011)",
+      "Unicode Consortium - Emoji 1.0 (2015)"
+    ],
+    "prompt": "emoji design, small square glyph, bright colour, expressive face, compact silhouette, platform rendering, standardised code point",
+    "img_q": "Emoji character set",
+    "wiki": "Emoji",
+    "related": [
+      "pictogram",
+      "sticker_pack"
+    ],
+    "tags": [
+      "digital",
+      "symbol",
+      "unicode"
+    ]
+  },
+  {
+    "id": "a8_sticker_pack",
+    "en": "Sticker Pack",
+    "zh": "表情贴纸包",
+    "aliases": [
+      "Chat stickers",
+      "Messaging stickers"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Digital & UI",
+    "sub": "Messaging sticker set",
+    "era": "2013-present",
+    "origin": "Japan / Global",
+    "def_zh": "聊天应用中的成套贴纸，通常带白色描边、夸张表情与透明背景，按情绪和场景成组发布，在对话气泡上叠加使用。",
+    "def_en": "Sets of chat stickers, usually with a white die-cut outline, exaggerated expression and transparent background, released in emotion and situation groups and layered over message bubbles.",
+    "cues": [
+      "white die-cut outline",
+      "exaggerated expression",
+      "transparent background",
+      "consistent character set",
+      "thick flat colour",
+      "chat-scale legibility"
+    ],
+    "refs": [
+      "LINE - sticker market (2014)",
+      "Telegram - sticker sets (2013)",
+      "Apple - iMessage stickers (2016)"
+    ],
+    "prompt": "chat sticker pack, white die-cut outline, exaggerated expression, transparent background, flat colour, character set, chat-scale legibility",
+    "img_q": "Messaging sticker pack design",
+    "wiki": "Sticker (messaging)",
+    "related": [
+      "emoji",
+      "avatar_style"
+    ],
+    "tags": [
+      "chat",
+      "illustration",
+      "digital"
+    ]
+  },
+  {
+    "id": "a8_avatar_style",
+    "en": "Avatar Style",
+    "zh": "头像风格",
+    "aliases": [
+      "Profile avatar",
+      "Userpic style"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Profile image convention",
+    "era": "1990s-present",
+    "origin": "Global",
+    "def_zh": "网络身份头像的视觉惯例，包括扁平矢量半身像、像素人像、Memoji与几何identicon，在圆形裁切中保持小尺寸可辨。",
+    "def_en": "Visual conventions for online identity images, including flat vector busts, pixel portraits, Memoji and geometric identicons, kept legible at small size within a circular crop.",
+    "cues": [
+      "circular crop",
+      "flat vector bust",
+      "oversized head",
+      "limited palette",
+      "pixel or geometric construction",
+      "neutral background"
+    ],
+    "refs": [
+      "Nintendo - Mii avatars (2006)",
+      "GitHub - identicons (2008)",
+      "Apple - Memoji (2018)"
+    ],
+    "prompt": "avatar design, circular crop, flat vector bust, oversized head, limited palette, geometric construction, neutral background",
+    "img_q": "Flat vector avatar illustration",
+    "wiki": "Avatar (computing)",
+    "related": [
+      "mascot_logo",
+      "iconography"
+    ],
+    "tags": [
+      "identity",
+      "social",
+      "digital"
+    ]
+  },
+  {
+    "id": "a8_game_ui",
+    "en": "Game UI",
+    "zh": "游戏界面",
+    "aliases": [
+      "HUD",
+      "Heads-up display"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Digital & UI",
+    "sub": "Game interface overlay",
+    "era": "1970s-present",
+    "origin": "Japan / United States",
+    "def_zh": "电子游戏叠加在画面上的信息层，用血条、弹药数、迷你地图、任务提示与准星传递状态，分屏幕空间与叙事内两种逻辑。",
+    "def_en": "Information layer overlaid on a game view, conveying state through health bars, ammo counts, minimaps, quest prompts and reticles, split between screen-space and diegetic logic.",
+    "cues": [
+      "health bar",
+      "ammo counter",
+      "minimap corner",
+      "quest tracker",
+      "reticle",
+      "diegetic versus overlay styling"
+    ],
+    "refs": [
+      "Nintendo - The Legend of Zelda HUD (1986)",
+      "Bungie - Halo HUD (2001)",
+      "CD Projekt - The Witcher 3 HUD (2015)"
+    ],
+    "prompt": "game HUD, health bar, ammo counter, minimap, quest tracker, reticle, diegetic overlay, diegetic versus overlay styling",
+    "img_q": "Video game HUD interface",
+    "wiki": "HUD (video gaming)",
+    "related": [
+      "dashboard",
+      "ar_ui"
+    ],
+    "tags": [
+      "game",
+      "interface",
+      "overlay"
+    ]
+  },
+  {
+    "id": "a8_ar_ui",
+    "en": "AR UI",
+    "zh": "增强现实界面",
+    "aliases": [
+      "Augmented reality UI",
+      "Camera overlay UI"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Digital & UI",
+    "sub": "World-anchored interface",
+    "era": "2010s-present",
+    "origin": "United States",
+    "def_zh": "叠加在相机实景上的界面层，用世界锚定标签、扫描平面、准星与遮挡关系把数字信息固定到物理位置。",
+    "def_en": "Interface layer overlaid on live camera imagery, pinning digital information to physical places through world-anchored labels, plane detection, reticles and occlusion.",
+    "cues": [
+      "camera live view",
+      "world-anchored label",
+      "scan plane grid",
+      "centre reticle",
+      "occlusion shadow",
+      "floating info card"
+    ],
+    "refs": [
+      "Pokémon GO - AR capture screen (2016)",
+      "Apple - ARKit (2017)",
+      "Snapchat - Lenses (2016)"
+    ],
+    "prompt": "AR interface, live camera view, world-anchored labels, plane grid, reticle, occlusion, floating info card, camera live view",
+    "img_q": "Augmented reality interface overlay",
+    "wiki": "Augmented reality",
+    "related": [
+      "vr_ui",
+      "game_ui"
+    ],
+    "tags": [
+      "interface",
+      "AR",
+      "spatial"
+    ]
+  },
+  {
+    "id": "a8_vr_ui",
+    "en": "VR UI",
+    "zh": "虚拟现实界面",
+    "aliases": [
+      "Virtual reality UI",
+      "Diegetic VR interface"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Digital & UI",
+    "sub": "Immersive 3D interface",
+    "era": "2016-present",
+    "origin": "United States",
+    "def_zh": "头显内的三维界面系统，用手柄射线、手腕菜单与空间面板操作，强调可读距离、深度层次与晕动控制。",
+    "def_en": "Three-dimensional interface system inside headsets, operated through controller rays, wrist menus and spatial panels, with emphasis on readable distance, depth layers and motion comfort.",
+    "cues": [
+      "floating 3D panel",
+      "controller ray",
+      "wrist menu",
+      "diegetic button",
+      "curved UI surface",
+      "comfortable viewing distance"
+    ],
+    "refs": [
+      "Oculus - Home environment (2016)",
+      "Valve - SteamVR dashboard (2016)",
+      "Owlchemy Labs - Job Simulator UI (2016)"
+    ],
+    "prompt": "VR interface, floating 3D panels, controller ray, wrist menu, diegetic buttons, curved surface, viewing distance",
+    "img_q": "Virtual reality interface design",
+    "wiki": "Virtual reality",
+    "related": [
+      "spatial_ui",
+      "ar_ui"
+    ],
+    "tags": [
+      "interface",
+      "VR",
+      "3D"
+    ]
+  },
+  {
+    "id": "a8_voice_ui",
+    "en": "Voice UI",
+    "zh": "语音界面",
+    "aliases": [
+      "Voice user interface",
+      "VUI"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Digital & UI",
+    "sub": "Screenless conversational interface",
+    "era": "2011-present",
+    "origin": "United States",
+    "def_zh": "以语音为主要输入输出的界面范式，用聆听光环、波形、转写文字与建议选项反馈状态，设计重点是对话节奏与错误恢复。",
+    "def_en": "Interface paradigm with voice as primary input and output, signalling state through listening rings, waveforms, transcripts and suggestion chips, designed around conversational pacing and error recovery.",
+    "cues": [
+      "listening ring",
+      "waveform pulse",
+      "transcript card",
+      "suggestion chip",
+      "minimal screen chrome",
+      "soft ambient colour"
+    ],
+    "refs": [
+      "Apple - Siri (2011)",
+      "Amazon - Echo Alexa interface (2014)",
+      "Google - Assistant (2016)"
+    ],
+    "prompt": "voice UI, listening ring, waveform pulse, transcript card, suggestion chips, minimal chrome, ambient colour, minimal screen chrome",
+    "img_q": "Voice assistant interface",
+    "wiki": "Voice user interface",
+    "related": [
+      "human_interface",
+      "spatial_ui"
+    ],
+    "tags": [
+      "interface",
+      "voice",
+      "conversation"
+    ]
+  },
+  {
+    "id": "a8_material_you",
+    "en": "Material You",
+    "zh": "动态材质设计",
+    "aliases": [
+      "Material 3",
+      "Dynamic colour"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Personalised adaptive interface",
+    "era": "2021-present",
+    "origin": "United States",
+    "def_zh": "2021年Android 12引入的设计方向，从用户壁纸提取色调生成整套动态配色，配合大圆角、柔和色块与可变字体实现个性化界面。",
+    "def_en": "Design direction introduced with Android 12 in 2021, extracting a tonal palette from the user's wallpaper and applying it to large rounded shapes, soft colour blocks and variable type for personalised interfaces.",
+    "cues": [
+      "wallpaper-derived palette",
+      "large rounded shape",
+      "tonal colour surface",
+      "soft pastel container",
+      "variable type weight",
+      "generous touch padding"
+    ],
+    "refs": [
+      "Google - Material You (2021)",
+      "Google - Android 12 (2021)"
+    ],
+    "prompt": "material you interface, wallpaper-derived palette, large rounded shapes, tonal surfaces, pastel containers, variable type, tonal colour surface",
+    "img_q": "Material You dynamic colour interface",
+    "wiki": "Material Design",
+    "related": [
+      "material_design",
+      "dark_mode"
+    ],
+    "tags": [
+      "interface",
+      "android",
+      "colour"
+    ]
+  },
+  {
+    "id": "a8_bento_grid",
+    "en": "Bento Grid",
+    "zh": "便当盒网格",
+    "aliases": [
+      "Bento layout",
+      "Bento box layout"
+    ],
+    "domain": "design",
+    "kind": "format",
+    "category": "Digital & UI",
+    "sub": "Mixed-size tile layout",
+    "era": "2020s-present",
+    "origin": "United States / Japan",
+    "def_zh": "2020年代流行的页面布局，把内容装进同一网格中大小不一的圆角卡片，像日式便当分格，用模块对比替代线性阅读。",
+    "def_en": "2020s layout that packs content into rounded cards of different sizes on one shared grid, like a Japanese bento box, replacing linear reading with modular contrast.",
+    "cues": [
+      "mixed tile sizes",
+      "shared gutter grid",
+      "rounded card corner",
+      "isolated feature tile",
+      "dense information mosaic",
+      "consistent padding"
+    ],
+    "refs": [
+      "Apple - product marketing pages (2020s)",
+      "Bento grid - design trend (2022)"
+    ],
+    "prompt": "bento grid layout, mixed tile sizes, shared gutters, rounded cards, feature tile, dense mosaic, consistent padding",
+    "img_q": "Bento grid layout design",
+    "wiki": "Bento box layout",
+    "related": [
+      "design_system",
+      "dashboard"
+    ],
+    "tags": [
+      "layout",
+      "web",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a8_terminal_ui",
+    "en": "Terminal UI",
+    "zh": "终端界面",
+    "aliases": [
+      "TUI",
+      "Text user interface"
+    ],
+    "domain": "design",
+    "kind": "style",
+    "category": "Digital & UI",
+    "sub": "Character-cell interface",
+    "era": "1970s-present",
+    "origin": "United States",
+    "def_zh": "以等宽字符网格构成的文本界面，用ASCII边框、ANSI十六色、光标与键盘命令操作，视觉受制于终端行列与字体。",
+    "def_en": "Text interface built on a monospaced character grid, operated through ASCII borders, ANSI sixteen-colour codes, a cursor and keyboard commands, visually constrained by terminal rows and font.",
+    "cues": [
+      "monospaced character cell",
+      "ASCII box border",
+      "ANSI colour pair",
+      "blinking block cursor",
+      "dense text menu",
+      "no proportional type"
+    ],
+    "refs": [
+      "IBM - 3270 terminal (1971)",
+      "Norton Commander (1986)",
+      "Midnight Commander (1994)"
+    ],
+    "prompt": "terminal UI, monospaced character grid, ASCII borders, ANSI colours, block cursor, text menu, monospaced character cell",
+    "img_q": "Terminal text interface",
+    "wiki": "Text-based user interface",
+    "related": [
+      "monospace",
+      "dark_mode"
+    ],
+    "tags": [
+      "interface",
+      "terminal",
+      "retro"
+    ]
+  },
+  {
+    "id": "a8_responsive_web_design",
+    "en": "Responsive Web Design",
+    "zh": "响应式网页设计",
+    "aliases": [
+      "RWD",
+      "Mobile-first design"
+    ],
+    "domain": "design",
+    "kind": "technique",
+    "category": "Digital & UI",
+    "sub": "Adaptive web layout",
+    "era": "2010-present",
+    "origin": "United States",
+    "def_zh": "2010年提出的网页构建方法，用流式网格、弹性图片与媒体查询让同一页面在手机、平板与桌面间重排，而非另做独立站点。",
+    "def_en": "Web construction method proposed in 2010, using fluid grids, flexible images and media queries so one page reflows across phone, tablet and desktop instead of separate sites.",
+    "cues": [
+      "fluid percentage grid",
+      "breakpoint reflow",
+      "stacked mobile column",
+      "flexible image crop",
+      "touch-sized target",
+      "content-first order"
+    ],
+    "refs": [
+      "Ethan Marcotte - Responsive Web Design article (2010)",
+      "The Boston Globe - responsive redesign (2011)",
+      "Bootstrap - framework (2011)"
+    ],
+    "prompt": "responsive web design, fluid grid, breakpoints, stacked mobile columns, flexible images, touch targets, fluid percentage grid",
+    "img_q": "Responsive website layout",
+    "wiki": "Responsive web design",
+    "related": [
+      "flat_ui",
+      "design_system"
+    ],
+    "tags": [
+      "web",
+      "layout",
+      "mobile"
+    ]
+  }
+]

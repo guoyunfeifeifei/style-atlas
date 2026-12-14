@@ -1,0 +1,1940 @@
+[
+  {
+    "id": "a11_beaux_arts_architecture",
+    "en": "Beaux-Arts Architecture",
+    "zh": "布杂艺术建筑",
+    "aliases": [
+      "École des Beaux-Arts style",
+      "Beaux-Arts"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "19th & early 20th century architecture",
+    "sub": "French academic classicism",
+    "era": "c.1860–1930",
+    "origin": "Paris / France",
+    "def_zh": "巴黎美术学院体系的建筑，把古典构图、双轴对称、丰富雕刻与曼萨尔屋顶组合成宏大的公共建筑，强调平面先行的构图训练。",
+    "def_en": "Architecture of the Paris École des Beaux-Arts, composing classical orders, dual-axis symmetry, rich sculpture and mansard roofs into grand public buildings designed plan-first.",
+    "cues": [
+      "grand axial staircase",
+      "paired columns",
+      "sculpted allegorical relief",
+      "mansard roof",
+      "stone and iron galleria",
+      "rich gilded interior"
+    ],
+    "refs": [
+      "Palais Garnier, Paris (1861–1875)",
+      "Grand Central Terminal, New York (1903–1913)",
+      "Ny Carlsberg Glyptotek, Copenhagen (1897)"
+    ],
+    "prompt": "Beaux-Arts building, grand staircase, paired columns, allegorical sculpture, mansard roof, gilded interior, opulent civic scale",
+    "img_q": "Palais Garnier grand staircase",
+    "wiki": "Beaux-Arts architecture",
+    "related": [
+      "neoclassical_architecture",
+      "second_empire_architecture",
+      "art_deco"
+    ],
+    "tags": [
+      "academic",
+      "classical",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a11_art_deco",
+    "en": "Art Deco",
+    "zh": "装饰艺术风格",
+    "aliases": [
+      "Art Déco",
+      "Style Moderne",
+      "Poiret style"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "Machine-age decorative modernism",
+    "era": "c.1910–1939",
+    "origin": "France / United States",
+    "def_zh": "两次大战之间的装饰现代主义，用阶梯状退台、几何化花卉、流线型金属与异域漆艺表现机器时代的奢华，兼顾古典对称与工业材料。",
+    "def_en": "Interwar decorative modernism using stepped setbacks, geometricised flora, streamlined metalwork and exotic lacquer to express machine-age luxury, balancing classical symmetry with industrial materials.",
+    "cues": [
+      "stepped ziggurat setback",
+      "geometric sunburst motif",
+      "streamlined metal banding",
+      "lacquered exotic veneer",
+      "chevron and fan pattern",
+      "polished stone cladding"
+    ],
+    "refs": [
+      "Chrysler Building, New York (1928–1930)",
+      "Villa Cavrois, Croix (1929–1932)",
+      "Palais de Tokyo, Paris (1937)"
+    ],
+    "prompt": "Art Deco skyscraper lobby, stepped setback, sunburst motif, polished brass, geometric chevron, lacquered wood, glamorous lighting",
+    "img_q": "Chrysler Building Art Deco",
+    "wiki": "Art Deco",
+    "related": [
+      "art_nouveau_architecture",
+      "streamline_moderne",
+      "art_deco_interior"
+    ],
+    "tags": [
+      "deco",
+      "geometric",
+      "interwar"
+    ]
+  },
+  {
+    "id": "a11_prairie_school",
+    "en": "Prairie School",
+    "zh": "草原学派",
+    "aliases": [
+      "Prairie style"
+    ],
+    "domain": "architecture",
+    "kind": "school",
+    "category": "19th & early 20th century architecture",
+    "sub": "American Midwest modernism",
+    "era": "c.1895–1920",
+    "origin": "Chicago, United States",
+    "def_zh": "赖特及芝加哥同侪发展的住宅学派，用低缓四坡屋顶、深远出檐、横向窗带和连续水平线把建筑压向中西部草原。",
+    "def_en": "Chicago-group house style developed by Wright and peers, pressing buildings into the Midwestern prairie with low hipped roofs, deep eaves, horizontal window bands and continuous horizontals.",
+    "cues": [
+      "low hipped roof",
+      "deep cantilevered eaves",
+      "horizontal ribbon windows",
+      "central chimney mass",
+      "open plan",
+      "earth-toned stucco and oak"
+    ],
+    "refs": [
+      "Robie House, Chicago (1908–1910)",
+      "Unity Temple, Oak Park (1905–1908)",
+      "Larkin Administration Building, Buffalo (1904, demolished)"
+    ],
+    "prompt": "Prairie School house, low hipped roof, deep eaves, horizontal window bands, central chimney, open plan, autumn prairie light",
+    "img_q": "Robie House Frank Lloyd Wright",
+    "wiki": "Prairie School",
+    "related": [
+      "organic_architecture",
+      "mid_century_modern"
+    ],
+    "tags": [
+      "american",
+      "residential",
+      "horizontal"
+    ]
+  },
+  {
+    "id": "a11_deutscher_werkbund",
+    "en": "Deutscher Werkbund",
+    "zh": "德国制造联盟",
+    "aliases": [
+      "Werkbund",
+      "DWB"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "German design reform",
+    "era": "c.1907–1934",
+    "origin": "Munich / Germany",
+    "def_zh": "1907年成立的德国工业与设计联盟，主张以标准化和优质批量生产取代历史装饰，推动玻璃与钢的工业建筑美学。",
+    "def_en": "German alliance of industry and design founded in 1907, arguing for standardisation and quality mass production over historic ornament, and promoting a glass-and-steel industrial aesthetic.",
+    "cues": [
+      "exposed steel frame",
+      "large industrial glazing",
+      "flat unornamented wall",
+      "standardised components",
+      "crisp geometric massing",
+      "grey and white palette"
+    ],
+    "refs": [
+      "AEG Turbine Factory, Berlin (1908–1909)",
+      "Werkbund Exhibition, Cologne (1914)",
+      "Weißenhofsiedlung, Stuttgart (1927)"
+    ],
+    "prompt": "Werkbund industrial hall, exposed steel frame, large glass windows, flat unornamented walls, standardised geometry, cool industrial light",
+    "img_q": "AEG Turbine Factory Berlin",
+    "wiki": "Deutscher Werkbund",
+    "related": [
+      "bauhaus",
+      "international_style"
+    ],
+    "tags": [
+      "german",
+      "industrial",
+      "reform"
+    ]
+  },
+  {
+    "id": "a11_vienna_secession",
+    "en": "Vienna Secession",
+    "zh": "维也纳分离派",
+    "aliases": [
+      "Sezession",
+      "Wiener Secession"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "Austrian art nouveau",
+    "era": "c.1897–1910",
+    "origin": "Vienna, Austria",
+    "def_zh": "1897年维也纳艺术家脱离学院派形成的运动，以几何化的新艺术、金色月桂与方格装饰、平整墙面和整体艺术理念著称。",
+    "def_en": "Viennese movement of artists seceding from the academy in 1897, combining geometric Art Nouveau, gilded laurel and grid ornament, flat wall surfaces and a total-work-of-art ideal.",
+    "cues": [
+      "geometric floral ornament",
+      "gilded laurel motif",
+      "flat white wall",
+      "grid of square panels",
+      "stylised female heads",
+      "black and gold contrast"
+    ],
+    "refs": [
+      "Secession Building, Vienna (1897–1898)",
+      "Majolika House, Vienna (1898–1899)",
+      "Karlsplatz Stadtbahn Station (1898–1899)"
+    ],
+    "prompt": "Vienna Secession building, geometric gold ornament, flat white walls, laurel motif, square panel grid, austere elegance",
+    "img_q": "Vienna Secession building",
+    "wiki": "Vienna Secession",
+    "related": [
+      "art_nouveau_architecture",
+      "bauhaus"
+    ],
+    "tags": [
+      "austrian",
+      "secession",
+      "1900s"
+    ]
+  },
+  {
+    "id": "a11_amsterdam_school",
+    "en": "Amsterdam School",
+    "zh": "阿姆斯特丹学派",
+    "aliases": [
+      "Amsterdamse School"
+    ],
+    "domain": "architecture",
+    "kind": "school",
+    "category": "19th & early 20th century architecture",
+    "sub": "Dutch expressionist brick",
+    "era": "c.1915–1930",
+    "origin": "Amsterdam, Netherlands",
+    "def_zh": "荷兰以砖为雕塑材料的表现主义学派，用圆滑的砖砌体量、无装饰的波浪墙面、深色砖缝与集体住宅平面塑造有机城市街区。",
+    "def_en": "Dutch expressionist school sculpting in brick: rounded masonry masses, undulating unornamented walls, dark mortar joints and communal housing plans forming organic urban blocks.",
+    "cues": [
+      "rounded brick massing",
+      "undulating facade",
+      "dark recessed mortar",
+      "sculptural brickwork",
+      "tall thin window slit",
+      "communal courtyard"
+    ],
+    "refs": [
+      "Het Schip, Amsterdam (1919–1921)",
+      "Eigen Haard housing, Amsterdam (1913–1920)",
+      "De Dageraad housing, Amsterdam (1920–1923)"
+    ],
+    "prompt": "Amsterdam School housing block, rounded brick massing, wavy facade, dark mortar, sculptural masonry, communal courtyard, Dutch light",
+    "img_q": "Het Schip Amsterdam School",
+    "wiki": "Amsterdam School",
+    "related": [
+      "expressionist_architecture",
+      "national_romantic_style"
+    ],
+    "tags": [
+      "dutch",
+      "brick",
+      "expressionist"
+    ]
+  },
+  {
+    "id": "a11_national_romantic_style",
+    "en": "National Romantic Style",
+    "zh": "民族浪漫主义建筑",
+    "aliases": [
+      "Nordic National Romanticism",
+      "Jugendstil (Nordic)"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "Nordic national revival",
+    "era": "c.1890–1920",
+    "origin": "Sweden / Norway / Finland / Denmark",
+    "def_zh": "北欧以中世纪本土材料与史诗为灵感的建筑运动，用粗砌花岗岩、陡坡瓦顶、龙纹雕刻与厚重门洞构造民族身份。",
+    "def_en": "Nordic movement drawing on medieval local building and sagas, using rough granite, steep tiled roofs, dragon-carved ornament and heavy portals to construct national identity.",
+    "cues": [
+      "rough granite masonry",
+      "steep tiled roof",
+      "dragon-head carving",
+      "heavy stone portal",
+      "romantic asymmetry",
+      "dark timber interior"
+    ],
+    "refs": [
+      "Stockholm City Hall (1911–1923)",
+      "National Theatre, Oslo (1899)",
+      "Hvitträsk, Kirkkonummi (1902)"
+    ],
+    "prompt": "National Romantic building, rough granite walls, steep roof, dragon carving, heavy portal, Nordic landscape, cool northern light",
+    "img_q": "Stockholm City Hall",
+    "wiki": "National Romantic style",
+    "related": [
+      "amsterdam_school",
+      "art_nouveau_architecture"
+    ],
+    "tags": [
+      "nordic",
+      "romantic",
+      "national"
+    ]
+  },
+  {
+    "id": "a11_expressionist_architecture",
+    "en": "Expressionist Architecture",
+    "zh": "表现主义建筑",
+    "aliases": [
+      "German Expressionism (architecture)",
+      "Expressionismus"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "German sculptural modernism",
+    "era": "c.1910–1930",
+    "origin": "Germany / Netherlands",
+    "def_zh": "一战后德国的建筑运动，以尖锐的角、玻璃棱柱、洞穴般混凝土和戏剧性光影表达内在情绪，常带乌托邦与电影感。",
+    "def_en": "Post-First-World-War German movement expressing inner states through sharp angles, glass prisms, cavernous concrete and theatrical light, often utopian and cinematic.",
+    "cues": [
+      "sharp angular forms",
+      "glass prism",
+      "cavernous concrete",
+      "dramatic light and shadow",
+      "sculptural stair tower",
+      "distorted scale"
+    ],
+    "refs": [
+      "Einstein Tower, Potsdam (1919–1924)",
+      "Chilehaus, Hamburg (1922–1924)",
+      "Grosses Schauspielhaus, Berlin (1919, demolished)"
+    ],
+    "prompt": "Expressionist building, sharp angular forms, glass prism, cavernous concrete, dramatic shadows, distorted scale, silent-film mood",
+    "img_q": "Einstein Tower Potsdam",
+    "wiki": "Expressionist architecture",
+    "related": [
+      "amsterdam_school",
+      "futurist_architecture"
+    ],
+    "tags": [
+      "german",
+      "expressionist",
+      "1920s"
+    ]
+  },
+  {
+    "id": "a11_constructivist_architecture",
+    "en": "Constructivist Architecture",
+    "zh": "构成主义建筑",
+    "aliases": [
+      "Soviet Constructivism",
+      "Konstruktivizm"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "Soviet avant-garde",
+    "era": "c.1920–1934",
+    "origin": "Soviet Union",
+    "def_zh": "苏联先锋派建筑，把建筑理解为装配起来的几何构件，用悬浮体块、带状窗、外露楼梯和红黑白构成强调集体生活与动态。",
+    "def_en": "Soviet avant-garde architecture treating buildings as assembled geometric components, using floating volumes, ribbon windows, external stairs and red-black-white contrast for collective life.",
+    "cues": [
+      "floating rectangular volumes",
+      "horizontal ribbon windows",
+      "exposed circulation",
+      "red black and white palette",
+      "asymmetric composition",
+      "thin concrete slab"
+    ],
+    "refs": [
+      "Tatlin's Tower (1919, model)",
+      "Shukhov Tower, Moscow (1922)",
+      "Narkomfin Building, Moscow (1928–1930)"
+    ],
+    "prompt": "Constructivist building, floating rectangular volumes, ribbon windows, exposed staircase, red and black accents, dynamic asymmetry",
+    "img_q": "Narkomfin Building Moscow",
+    "wiki": "Constructivist architecture",
+    "related": [
+      "bauhaus",
+      "international_style",
+      "stalinist_architecture"
+    ],
+    "tags": [
+      "soviet",
+      "avant-garde",
+      "geometry"
+    ]
+  },
+  {
+    "id": "a11_bauhaus",
+    "en": "Bauhaus",
+    "zh": "包豪斯",
+    "aliases": [
+      "Staatliches Bauhaus",
+      "Bauhaus school"
+    ],
+    "domain": "architecture",
+    "kind": "school",
+    "category": "19th & early 20th century architecture",
+    "sub": "German design and architecture school",
+    "era": "c.1919–1933",
+    "origin": "Weimar / Dessau / Berlin, Germany",
+    "def_zh": "1919年成立的德国设计学校，把工艺、艺术与工业标准化结合，建筑以白墙、玻璃幕墙、平屋顶和功能分区为标志。",
+    "def_en": "German school founded in 1919 uniting craft, art and industrial standardisation; its buildings are marked by white walls, glass curtain walls, flat roofs and functional zoning.",
+    "cues": [
+      "white rendered wall",
+      "glass curtain wall",
+      "flat roof",
+      "asymmetric functional wing",
+      "primary-colour accents",
+      "exposed steel window frame"
+    ],
+    "refs": [
+      "Bauhaus Building, Dessau (1925–1926)",
+      "Haus am Horn, Weimar (1923)",
+      "Master Houses, Dessau (1925–1926)"
+    ],
+    "prompt": "Bauhaus building, white walls, glass curtain wall, flat roof, asymmetric wings, primary colour accents, clean functional geometry",
+    "img_q": "Bauhaus Dessau building",
+    "wiki": "Bauhaus",
+    "related": [
+      "deutscher_werkbund",
+      "international_style",
+      "bauhaus_interior"
+    ],
+    "tags": [
+      "german",
+      "modernist",
+      "school"
+    ]
+  },
+  {
+    "id": "a11_international_style",
+    "en": "International Style",
+    "zh": "国际风格",
+    "aliases": [
+      "International Style (architecture)",
+      "Modern Movement"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "19th & early 20th century architecture",
+    "sub": "Twentieth-century modernist canon",
+    "era": "c.1925–1970",
+    "origin": "Europe / United States",
+    "def_zh": "由希区柯克与约翰逊命名的现代主义正统，以体量而非装饰、平屋顶、自由平面、横向窗带和白色抹灰为识别特征。",
+    "def_en": "Modernist canon named by Hitchcock and Johnson, identified by volume rather than ornament, flat roofs, free plans, horizontal window bands and white render.",
+    "cues": [
+      "white rendered volume",
+      "flat roof",
+      "horizontal ribbon window",
+      "free plan",
+      "pilotis",
+      "no applied ornament"
+    ],
+    "refs": [
+      "Villa Savoye, Poissy (1929–1931)",
+      "Barcelona Pavilion (1929)",
+      "Seagram Building, New York (1954–1958)"
+    ],
+    "prompt": "International Style villa, white rendered volume, flat roof, ribbon windows, pilotis, free plan, crisp modern geometry, bright light",
+    "img_q": "Villa Savoye Poissy",
+    "wiki": "International Style",
+    "related": [
+      "bauhaus",
+      "architectural_minimalism",
+      "late_modern_architecture"
+    ],
+    "tags": [
+      "modernist",
+      "canon",
+      "white"
+    ]
+  },
+  {
+    "id": "a11_streamline_moderne",
+    "en": "Streamline Moderne",
+    "zh": "流线型现代主义",
+    "aliases": [
+      "Streamline style",
+      "Art Moderne"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "19th & early 20th century architecture",
+    "sub": "American late Art Deco",
+    "era": "c.1930–1945",
+    "origin": "United States / Europe",
+    "def_zh": "1930年代从装饰艺术派生的风格，借空气动力学把转角做成圆角、墙面加水平凹槽与舷窗，模仿远洋轮船与汽车的流线。",
+    "def_en": "1930s offshoot of Art Deco applying aerodynamics to buildings — rounded corners, horizontal speed lines and porthole windows — imitating ocean liners and automobiles.",
+    "cues": [
+      "rounded corner",
+      "horizontal speed lines",
+      "porthole window",
+      "flat roof with parapet",
+      "chrome railing",
+      "pale stucco"
+    ],
+    "refs": [
+      "Pan-Pacific Auditorium, Los Angeles (1935, demolished)",
+      "Daily Express Building, London (1931–1933)",
+      "SS Normandie interiors (1935)"
+    ],
+    "prompt": "Streamline Moderne building, rounded corners, horizontal speed lines, porthole windows, chrome railings, pale stucco, 1930s glamour",
+    "img_q": "Pan-Pacific Auditorium Los Angeles",
+    "wiki": "Streamline Moderne",
+    "related": [
+      "art_deco",
+      "googie_architecture"
+    ],
+    "tags": [
+      "american",
+      "streamlined",
+      "1930s"
+    ]
+  },
+  {
+    "id": "a11_futurist_architecture",
+    "en": "Futurist Architecture",
+    "zh": "未来主义建筑",
+    "aliases": [
+      "Futurism (architecture)",
+      "Architettura futurista"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "Italian avant-garde",
+    "era": "c.1912–1930",
+    "origin": "Italy",
+    "def_zh": "意大利未来主义者在纸上构想的新城市，用巨型阶梯、外置电梯、斜向桥体与未完成的动态体量讴歌速度、机械与战争。",
+    "def_en": "Italian Futurist visions of a new city drawn on paper: monumental terraces, external lifts, diagonal bridges and unfinished dynamic masses celebrating speed, machine and war.",
+    "cues": [
+      "monumental stepped terrace",
+      "external elevator shaft",
+      "diagonal bridge",
+      "unfinished raw mass",
+      "dynamic diagonal composition",
+      "industrial grey"
+    ],
+    "refs": [
+      "Antonio Sant'Elia – La Città Nuova drawings (1914)",
+      "Virgilio Marchi – futuristic architectural drawings (1919–1920)"
+    ],
+    "prompt": "Futurist architecture drawing, monumental stepped terraces, external elevators, diagonal bridges, dynamic massing, industrial grey, ink and wash",
+    "img_q": "Sant'Elia Citta Nuova drawing",
+    "wiki": "Futurist architecture",
+    "related": [
+      "constructivist_architecture",
+      "expressionist_architecture",
+      "archigram"
+    ],
+    "tags": [
+      "italian",
+      "avant-garde",
+      "paper-architecture"
+    ]
+  },
+  {
+    "id": "a11_organic_architecture",
+    "en": "Organic Architecture",
+    "zh": "有机建筑",
+    "aliases": [
+      "Wrightian organic architecture"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "19th & early 20th century architecture",
+    "sub": "Twentieth-century integration with site",
+    "era": "c.1900–1970",
+    "origin": "United States / Europe",
+    "def_zh": "强调建筑与场地、材料与使用者生活有机统一的流派，以悬挑平台、天然石材、木材和流动平面让结构仿佛从地形中生长。",
+    "def_en": "Approach insisting on organic unity of building, site, material and use, using cantilevered terraces, natural stone and timber, and flowing plans so structure seems to grow from terrain.",
+    "cues": [
+      "cantilevered terrace",
+      "rough stone chimney mass",
+      "exposed timber",
+      "flowing open plan",
+      "low ceiling",
+      "site-specific horizontal"
+    ],
+    "refs": [
+      "Fallingwater, Pennsylvania (1935–1939)",
+      "Taliesin West, Arizona (1937)",
+      "TWA Flight Center, New York (1956–1962)"
+    ],
+    "prompt": "Organic architecture, cantilevered terrace over water, rough stone chimney, timber ceiling, flowing plan, landscape integration, warm light",
+    "img_q": "Fallingwater Frank Lloyd Wright",
+    "wiki": "Organic architecture",
+    "related": [
+      "prairie_school",
+      "critical_regionalism"
+    ],
+    "tags": [
+      "organic",
+      "site",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a11_brutalism",
+    "en": "Brutalism",
+    "zh": "粗野主义",
+    "aliases": [
+      "New Brutalism",
+      "Béton brut"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Modern architecture",
+    "sub": "Post-war concrete modernism",
+    "era": "c.1950–1975",
+    "origin": "Britain / France / global",
+    "def_zh": "战后以清水混凝土为主的建筑运动，保留木模板痕与骨料质感，用巨大几何体块、深凹窗和暴露结构表达诚实的建造。",
+    "def_en": "Post-war movement working in raw fair-faced concrete, retaining formwork grain and aggregate, using massive geometric blocks, deep-set windows and exposed structure as honest construction.",
+    "cues": [
+      "board-marked concrete",
+      "massive geometric volume",
+      "deep recessed window",
+      "exposed structure",
+      "monolithic stair",
+      "grey monochrome"
+    ],
+    "refs": [
+      "Unité d'Habitation, Marseille (1947–1952)",
+      "Boston City Hall (1962–1968)",
+      "Barbican Estate, London (1965–1976)"
+    ],
+    "prompt": "Brutalist building, board-marked concrete, massive geometric volumes, deep window recesses, exposed structure, grey monochrome, hard shadow",
+    "img_q": "Boston City Hall brutalism",
+    "wiki": "Brutalist architecture",
+    "related": [
+      "late_modern_architecture",
+      "eco_brutalism",
+      "brutalist_interior"
+    ],
+    "tags": [
+      "concrete",
+      "postwar",
+      "monumental"
+    ]
+  },
+  {
+    "id": "a11_metabolism",
+    "en": "Metabolism",
+    "zh": "新陈代谢派",
+    "aliases": [
+      "Metabolists",
+      "Japanese Metabolism"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Modern architecture",
+    "sub": "Japanese post-war avant-garde",
+    "era": "c.1960–1975",
+    "origin": "Japan",
+    "def_zh": "日本战后建筑运动，把城市视为可生长更替的生物体，用巨型结构骨架、可替换胶囊单元和暴露的交通核实现永久与临时的分离。",
+    "def_en": "Japanese post-war movement treating the city as a growing organism, separating permanent megastructure from replaceable capsules and exposed circulation cores.",
+    "cues": [
+      "megastructural frame",
+      "plug-in capsule units",
+      "exposed circulation tower",
+      "prefabricated pod",
+      "industrial detailing",
+      "plug-in impermanence"
+    ],
+    "refs": [
+      "Nakagin Capsule Tower, Tokyo (1970–1972)",
+      "Yamanashi Press and Broadcasting Center, Kofu (1961–1966)",
+      "Takara Beautilion, Osaka Expo (1970)"
+    ],
+    "prompt": "Japanese Metabolist architecture, megastructural frame, plug-in capsules, exposed circulation tower, prefabricated pods, futuristic 1960s city",
+    "img_q": "Nakagin Capsule Tower",
+    "wiki": "Metabolism (architecture)",
+    "related": [
+      "structuralism_architecture",
+      "archigram",
+      "high_tech_architecture"
+    ],
+    "tags": [
+      "japanese",
+      "megastructure",
+      "postwar"
+    ]
+  },
+  {
+    "id": "a11_structuralism_architecture",
+    "en": "Structuralism (Architecture)",
+    "zh": "结构主义建筑",
+    "aliases": [
+      "Dutch Structuralism",
+      "Structuralist architecture"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Modern architecture",
+    "sub": "Dutch and European grid design",
+    "era": "c.1955–1980",
+    "origin": "Netherlands / Europe",
+    "def_zh": "以重复模数和可生长网格组织建筑的荷兰学派，用方形单元、内外模糊的街巷和可被居民改写的空间取代单一功能体量。",
+    "def_en": "Dutch school organising buildings as repeatable modules on a growable grid, replacing single-function masses with square units, interior streets and space open to inhabitant change.",
+    "cues": [
+      "repeating square module",
+      "growable grid",
+      "internal street",
+      "brick and concrete",
+      "ambiguous inside-outside",
+      "modular courtyard"
+    ],
+    "refs": [
+      "Orphanage, Amsterdam (1955–1960)",
+      "Centraal Beheer, Apeldoorn (1970–1972)"
+    ],
+    "prompt": "Structuralist building, repeating square modules, growable grid, internal street, brick and concrete, modular courtyard, humane modernism",
+    "img_q": "Centraal Beheer Apeldoorn",
+    "wiki": "Structuralism (architecture)",
+    "related": [
+      "metabolism",
+      "brutalism"
+    ],
+    "tags": [
+      "dutch",
+      "grid",
+      "modular"
+    ]
+  },
+  {
+    "id": "a11_high_tech_architecture",
+    "en": "High-Tech Architecture",
+    "zh": "高技派建筑",
+    "aliases": [
+      "Structural Expressionism",
+      "High-tech"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Modern architecture",
+    "sub": "Late twentieth-century technological expression",
+    "era": "c.1970–1995",
+    "origin": "Britain / Europe",
+    "def_zh": "1970年代英国兴起的建筑倾向，把钢架、管道、电梯与设备全部外露并涂上鲜艳色彩，让建筑像可维修的机器一样运作。",
+    "def_en": "1970s British tendency exposing steel frames, ducts, lifts and services on the facade in bright colours, making the building legible as a serviceable machine.",
+    "cues": [
+      "exposed steel exoskeleton",
+      "colour-coded pipes",
+      "external lift",
+      "glass curtain wall",
+      "diagonal bracing",
+      "industrial detailing"
+    ],
+    "refs": [
+      "Centre Pompidou, Paris (1971–1977)",
+      "Lloyd's Building, London (1978–1986)",
+      "Hong Kong and Shanghai Bank (1979–1985)"
+    ],
+    "prompt": "High-tech architecture, exposed steel exoskeleton, colour-coded ducts, external lifts, glass curtain wall, industrial detailing, techno optimism",
+    "img_q": "Centre Pompidou exterior",
+    "wiki": "High-tech architecture",
+    "related": [
+      "metabolism",
+      "late_modern_architecture"
+    ],
+    "tags": [
+      "technological",
+      "steel",
+      "1970s"
+    ]
+  },
+  {
+    "id": "a11_late_modern_architecture",
+    "en": "Late Modern Architecture",
+    "zh": "晚期现代建筑",
+    "aliases": [
+      "Late Modernism",
+      "Neo-modern"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Modern architecture",
+    "sub": "Post-war continuation of modernism",
+    "era": "c.1960–1990",
+    "origin": "United States / Europe",
+    "def_zh": "现代主义在战后的技术化延续，保留抽象几何与玻璃幕墙，却以巨型尺度、镜面反射、雕塑式体量和宏大的中庭制造纪念性。",
+    "def_en": "Technological continuation of modernism after the war, keeping abstract geometry and glass walls but adding monumental scale, mirrored surfaces, sculptural mass and vast atria.",
+    "cues": [
+      "sculptural abstract mass",
+      "mirrored glass",
+      "granite cladding",
+      "soaring atrium",
+      "sharp triangular geometry",
+      "sleek machine finish"
+    ],
+    "refs": [
+      "National Gallery of Art East Building, Washington (1971–1978)",
+      "Louvre Pyramid, Paris (1983–1989)"
+    ],
+    "prompt": "Late modern building, sculptural abstract geometry, mirrored glass, granite cladding, soaring atrium, sleek finish, corporate grandeur",
+    "img_q": "National Gallery East Building Washington",
+    "wiki": "Late modern architecture",
+    "related": [
+      "international_style",
+      "high_tech_architecture",
+      "postmodern_architecture"
+    ],
+    "tags": [
+      "modernist",
+      "monumental",
+      "glass"
+    ]
+  },
+  {
+    "id": "a11_postmodern_architecture",
+    "en": "Postmodern Architecture",
+    "zh": "后现代主义建筑",
+    "aliases": [
+      "Postmodernism (architecture)",
+      "PoMo"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Modern architecture",
+    "sub": "Late twentieth-century pluralism",
+    "era": "c.1965–1995",
+    "origin": "United States / Europe",
+    "def_zh": "对现代主义纯粹性的反叛，重新引入历史母题、鲜艳色彩、装饰片断与双重编码，让建筑同时对大众与专业观众说话。",
+    "def_en": "Revolt against modernist purity that reintroduces historical motifs, bright colour, applied fragments and double coding so a building speaks to both public and profession.",
+    "cues": [
+      "historical quotation",
+      "bright pastel colour",
+      "applied ornament",
+      "broken pediment",
+      "ironic scale shift",
+      "patterned facade"
+    ],
+    "refs": [
+      "Piazza d'Italia, New Orleans (1978)",
+      "AT&T Building, New York (1978–1984)",
+      "Portland Building, Oregon (1980–1982)"
+    ],
+    "prompt": "Postmodern building, historical quotation, bright pastel colours, applied ornament, broken pediment, ironic scale, graphic facade",
+    "img_q": "Portland Building postmodern",
+    "wiki": "Postmodern architecture",
+    "related": [
+      "late_modern_architecture",
+      "deconstructivism",
+      "memphis_interior"
+    ],
+    "tags": [
+      "postmodern",
+      "pluralist",
+      "1980s"
+    ]
+  },
+  {
+    "id": "a11_deconstructivism",
+    "en": "Deconstructivism",
+    "zh": "解构主义建筑",
+    "aliases": [
+      "Deconstructivist architecture",
+      "Deconstruction"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Modern architecture",
+    "sub": "Late twentieth-century fragmented form",
+    "era": "c.1980–2000",
+    "origin": "Europe / United States",
+    "def_zh": "1980年代受解构哲学影响的建筑，用倾斜平面、断裂体量、非欧几里得曲线和看似失重的构件拆解稳定结构感。",
+    "def_en": "1980s architecture influenced by deconstruction, dismantling structural stability through tilted planes, fractured volumes, non-Euclidean curves and seemingly floating components.",
+    "cues": [
+      "tilted plane",
+      "fractured volume",
+      "non-Euclidean curve",
+      "apparent structural instability",
+      "metallic skin",
+      "colliding geometries"
+    ],
+    "refs": [
+      "Parc de la Villette folies, Paris (1982–1998)",
+      "Vitra Fire Station, Weil am Rhein (1990–1993)",
+      "Guggenheim Bilbao (1993–1997)"
+    ],
+    "prompt": "contemporary Deconstructivist building, tilted planes, fractured volumes, colliding geometries, metallic skin, unstable equilibrium, dramatic angle",
+    "img_q": "Guggenheim Bilbao titanium",
+    "wiki": "Deconstructivism",
+    "related": [
+      "postmodern_architecture",
+      "parametricism"
+    ],
+    "tags": [
+      "fragmented",
+      "1980s",
+      "form"
+    ]
+  },
+  {
+    "id": "a11_parametricism",
+    "en": "Parametricism",
+    "zh": "参数化主义",
+    "aliases": [
+      "Parametric architecture",
+      "Computational architecture"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Modern architecture",
+    "sub": "Computational design paradigm",
+    "era": "c.1995–present",
+    "origin": "Global / architectural computation",
+    "def_zh": "以算法和参数驱动形态生成的当代范式，用连续曲率、渐变构件、流线型表皮和无重复的差异化系统取代标准楼层。",
+    "def_en": "Contemporary paradigm generating form from algorithms and parameters, replacing standard floors with continuous curvature, gradient components and non-repeating differentiated systems.",
+    "cues": [
+      "continuous curvature",
+      "gradient component pattern",
+      "fluid surface",
+      "non-repeating tessellation",
+      "smooth white skin",
+      "seamless interior flow"
+    ],
+    "refs": [
+      "Heydar Aliyev Center, Baku (2007–2012)",
+      "Beijing National Stadium (2003–2008)",
+      "MAXXI, Rome (1998–2009)"
+    ],
+    "prompt": "Parametric architecture, continuous curvature, gradient component pattern, fluid white surface, non-repeating tessellation, seamless interior, futuristic",
+    "img_q": "Heydar Aliyev Center Baku",
+    "wiki": "Parametricism",
+    "related": [
+      "deconstructivism",
+      "blobitecture",
+      "parametric_facade"
+    ],
+    "tags": [
+      "computational",
+      "curved",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a11_blobitecture",
+    "en": "Blobitecture",
+    "zh": "团块建筑",
+    "aliases": [
+      "Blob architecture",
+      "Blobism"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Modern architecture",
+    "sub": "Amorphous digital formalism",
+    "era": "c.1995–2010",
+    "origin": "United States / Europe",
+    "def_zh": "1990年代数字建模催生的建筑形态，以无棱角的单一膨胀体量、泡泡状表皮和有机曲线模仿液态或生物形态。",
+    "def_en": "1990s digital-model-driven architecture of single inflated masses without corners, bubble-like skins and organic curves imitating liquid or biological form.",
+    "cues": [
+      "inflated amorphous mass",
+      "bubble-like skin",
+      "no visible corners",
+      "organic bulge",
+      "reflective or translucent surface",
+      "single continuous volume"
+    ],
+    "refs": [
+      "Kunsthaus Graz (2000–2003)",
+      "Experience Music Project, Seattle (1998–2000)",
+      "Allianz Arena, Munich (2002–2005)"
+    ],
+    "prompt": "Blob architecture, inflated amorphous mass, bubble-like skin, no corners, reflective surface, organic bulge, digital futurism",
+    "img_q": "Kunsthaus Graz blob",
+    "wiki": "Blobitecture",
+    "related": [
+      "parametricism",
+      "deconstructivism"
+    ],
+    "tags": [
+      "digital",
+      "organic",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a11_architectural_minimalism",
+    "en": "Architectural Minimalism",
+    "zh": "极简主义建筑",
+    "aliases": [
+      "Minimalist architecture",
+      "Minimalism (architecture)"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Modern architecture",
+    "sub": "Reductive contemporary architecture",
+    "era": "c.1965–present",
+    "origin": "Japan / Europe / United States",
+    "def_zh": "以删减到最少要素为策略的建筑，用纯白或素混凝土平面、无框开口、隐藏节点与均质光线让空间和身体感知成为主角。",
+    "def_en": "Architecture of radical reduction: plain white or fair-faced concrete planes, frameless openings, hidden joints and even light, so space and bodily perception become the subject.",
+    "cues": [
+      "pure white plane",
+      "hidden door frame",
+      "flush floor",
+      "diffuse even light",
+      "single material",
+      "empty uncluttered volume"
+    ],
+    "refs": [
+      "Koshino House, Ashiya (1979–1981)",
+      "Church of the Light, Ibaraki (1987–1989)",
+      "Therme Vals, Switzerland (1990–1996)"
+    ],
+    "prompt": "Minimalist architecture, pure white planes, frameless opening, flush floor, diffuse light, single material, silent empty volume",
+    "img_q": "Church of the Light Tadao Ando",
+    "wiki": "Minimalism",
+    "related": [
+      "international_style",
+      "japandi",
+      "wabi_sabi"
+    ],
+    "tags": [
+      "minimal",
+      "reduction",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a11_critical_regionalism",
+    "en": "Critical Regionalism",
+    "zh": "批判地域主义",
+    "aliases": [
+      "Critical regionalism"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Modern architecture",
+    "sub": "Place-conscious modern architecture",
+    "era": "c.1980–present",
+    "origin": "Global theory / Europe, Asia, Latin America",
+    "def_zh": "以现代技术回应特定气候、地形与建造传统的主张与实践，用本地材料、深遮阳和地形嵌入抵抗全球化均质空间。",
+    "def_en": "Theory and practice of answering modern technique to specific climate, terrain and building tradition, using local materials, deep shading and topographic embedding against homogenised global space.",
+    "cues": [
+      "local stone or timber",
+      "deep sun shading",
+      "topographic stepping",
+      "thick tactile wall",
+      "regional craft detail",
+      "climate-responsive opening"
+    ],
+    "refs": [
+      "Casa Gilardi, Mexico City (1975–1977)",
+      "Magney House, New South Wales (1982–1984)",
+      "Church of the Light, Ibaraki (1987–1989)"
+    ],
+    "prompt": "Critical regionalist house, local stone and timber, deep shading, stepped on terrain, tactile wall, climate-responsive, quiet modern form",
+    "img_q": "Casa Gilardi Luis Barragan",
+    "wiki": "Critical regionalism",
+    "related": [
+      "tropical_modernism",
+      "organic_architecture"
+    ],
+    "tags": [
+      "regional",
+      "climate",
+      "tectonic"
+    ]
+  },
+  {
+    "id": "a11_new_urbanism",
+    "en": "New Urbanism",
+    "zh": "新城市主义",
+    "aliases": [
+      "Neotraditional planning",
+      "Traditional Neighborhood Development"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Modern architecture",
+    "sub": "North American urban reform",
+    "era": "c.1980–present",
+    "origin": "United States",
+    "def_zh": "1980年代美国兴起的规划运动，以可步行街区、混合用途、前廊与巷道、传统街墙和公共广场取代郊区蔓延。",
+    "def_en": "American planning movement from the 1980s replacing suburban sprawl with walkable blocks, mixed uses, front porches and alleys, continuous street walls and public squares.",
+    "cues": [
+      "front porch",
+      "detached garage on alley",
+      "narrow walkable street",
+      "traditional pitched roof",
+      "mixed-use main street",
+      "pocket park"
+    ],
+    "refs": [
+      "Seaside, Florida (1981–)",
+      "Poundbury, Dorset (1993–)",
+      "Celebration, Florida (1994–)"
+    ],
+    "prompt": "New Urbanist neighbourhood, front porches, narrow walkable street, picket fence, mixed-use main street, traditional roofs, warm evening light",
+    "img_q": "Seaside Florida new urbanism",
+    "wiki": "New Urbanism",
+    "related": [
+      "tactical_urbanism",
+      "cottagecore"
+    ],
+    "tags": [
+      "urbanism",
+      "walkable",
+      "traditional"
+    ]
+  },
+  {
+    "id": "a11_eco_brutalism",
+    "en": "Eco-Brutalism",
+    "zh": "生态粗野主义",
+    "aliases": [
+      "Green brutalism",
+      "Brutalist greening"
+    ],
+    "domain": "architecture",
+    "kind": "aesthetic",
+    "category": "Modern architecture",
+    "sub": "Concrete-and-vegetation aesthetic",
+    "era": "c.2010s–present (referring to 1960s–70s buildings)",
+    "origin": "Internet visual culture / global",
+    "def_zh": "2010年代网络视觉文化对混凝土粗野建筑与旺盛绿植并置的再命名，强调灰色体块被藤蔓、盆栽和杂树吞没的反乌托邦生机。",
+    "def_en": "2010s internet recategorisation of brutalist concrete overgrown with vegetation, foregrounding the dystopian vitality of grey masses swallowed by vines, planters and self-sown trees.",
+    "cues": [
+      "board-marked concrete",
+      "overgrown ivy",
+      "ferns in balcony planters",
+      "moss-stained surface",
+      "grey and green contrast",
+      "self-seeded tree"
+    ],
+    "refs": [
+      "Barbican Estate, London (1965–1976)",
+      "Alexandra Road Estate, London (1968–1978)"
+    ],
+    "prompt": "Eco-brutalist building, board-marked concrete, overgrown ivy, ferns on balconies, moss stains, grey and green contrast, humid light",
+    "img_q": "Barbican Estate plants concrete",
+    "wiki": "",
+    "related": [
+      "brutalism",
+      "biophilic_design",
+      "vertical_forest"
+    ],
+    "tags": [
+      "concrete",
+      "greenery",
+      "retro-aesthetic"
+    ]
+  },
+  {
+    "id": "a11_soviet_modernism",
+    "en": "Soviet Modernism",
+    "zh": "苏联现代主义",
+    "aliases": [
+      "Soviet modernist architecture",
+      "Sovremennaya arkhitektura"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Modern architecture",
+    "sub": "Post-war Soviet architecture",
+    "era": "c.1955–1991",
+    "origin": "Soviet Union",
+    "def_zh": "赫鲁晓夫去装饰化之后的苏联建筑，以预制混凝土板、巨型马赛克壁画、宇宙主题和塑性混凝土构成国家现代性的纪念物。",
+    "def_en": "Post-Stalin Soviet architecture after de-ornamentation, combining precast concrete panels, giant mosaic murals, cosmic motifs and plastic concrete into monuments of state modernity.",
+    "cues": [
+      "precast concrete panel",
+      "giant mosaic mural",
+      "cosmic motif",
+      "sculptural concrete curve",
+      "repetitive balcony grid",
+      "monumental stair"
+    ],
+    "refs": [
+      "Kazakhstan Hotel, Almaty (1977)",
+      "Palace of Rituals, Tbilisi (1984)",
+      "Hotel Salyut, Kyiv (1984)"
+    ],
+    "prompt": "Soviet modernist building, precast concrete panels, giant mosaic mural, cosmic motif, sculptural curve, monumental stair, grey sky",
+    "img_q": "Palace of Rituals Tbilisi",
+    "wiki": "",
+    "related": [
+      "brutalism",
+      "stalinist_architecture",
+      "plattenbau"
+    ],
+    "tags": [
+      "soviet",
+      "modernist",
+      "concrete"
+    ]
+  },
+  {
+    "id": "a11_stalinist_architecture",
+    "en": "Stalinist Architecture",
+    "zh": "斯大林式建筑",
+    "aliases": [
+      "Socialist Classicism",
+      "Stalinka"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Modern architecture",
+    "sub": "Soviet monumental classicism",
+    "era": "c.1933–1955",
+    "origin": "Soviet Union",
+    "def_zh": "苏联1930至50年代的官方建筑，把古典柱式、俄罗斯塔楼与摩天楼尺度合成「婚礼蛋糕」式层叠体量，顶部必设尖塔或雕塑。",
+    "def_en": "Official Soviet architecture of the 1930s–50s, fusing classical orders with Russian tower forms at skyscraper scale into wedding-cake tiers crowned by a spire or statue.",
+    "cues": [
+      "tiered wedding-cake massing",
+      "classical colonnade",
+      "central spire",
+      "sculptural crown",
+      "red granite and white stone",
+      "symmetric processional axis"
+    ],
+    "refs": [
+      "Moscow State University (1949–1953)",
+      "Hotel Ukraina, Moscow (1953–1957)",
+      "Palace of Culture and Science, Warsaw (1952–1955)"
+    ],
+    "prompt": "Stalinist skyscraper, tiered wedding-cake massing, classical colonnade, central spire, red granite, socialist realism, monumental symmetry",
+    "img_q": "Moscow State University main building",
+    "wiki": "Stalinist architecture",
+    "related": [
+      "soviet_modernism",
+      "baroque_architecture"
+    ],
+    "tags": [
+      "soviet",
+      "classical",
+      "monumental"
+    ]
+  },
+  {
+    "id": "a11_plattenbau",
+    "en": "Plattenbau",
+    "zh": "预制板建筑",
+    "aliases": [
+      "Plattenbauweise",
+      "Panel building",
+      "Khrushchyovka (related)"
+    ],
+    "domain": "architecture",
+    "kind": "format",
+    "category": "Modern architecture",
+    "sub": "Prefabricated socialist housing",
+    "era": "c.1955–1990",
+    "origin": "East Germany / Eastern Europe",
+    "def_zh": "东欧社会主义国家以大型预制混凝土板批量装配的住宅类型，重复的阳台网格、瓷砖饰面与巨型板式体量构成计划经济城市景观。",
+    "def_en": "Large-panel prefabricated housing type of socialist Eastern Europe, its repeated balcony grids, tiled facades and giant slab blocks forming the planned-economy urban landscape.",
+    "cues": [
+      "repeated balcony grid",
+      "precast concrete slab",
+      "tiled facade patchwork",
+      "flat roofline",
+      "serial block repetition",
+      "grey and pastel panels"
+    ],
+    "refs": [
+      "Halle-Neustadt (1964–1990)",
+      "Marzahn, Berlin (1977–1989)",
+      "Leipzig-Grünau (1970s–1980s)"
+    ],
+    "prompt": "Plattenbau housing estate, repeated balcony grid, precast concrete slabs, tiled facade, flat roofline, serial blocks, overcast socialist city",
+    "img_q": "Plattenbau Marzahn Berlin",
+    "wiki": "Plattenbau",
+    "related": [
+      "soviet_modernism",
+      "modular_construction"
+    ],
+    "tags": [
+      "prefab",
+      "eastern-europe",
+      "housing"
+    ]
+  },
+  {
+    "id": "a11_tropical_modernism",
+    "en": "Tropical Modernism",
+    "zh": "热带现代主义",
+    "aliases": [
+      "Tropical Modern",
+      "Climate-responsive modernism"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Modern architecture",
+    "sub": "Modernism adapted to hot humid climates",
+    "era": "c.1945–1975",
+    "origin": "West Africa / South Asia / Latin America",
+    "def_zh": "二战后在湿热地区发展的现代主义分支，用深挑檐、遮阳格栅、穿堂通风和对流庭院把白色现代体量改造成适应当地气候的形式。",
+    "def_en": "Post-war modernist branch in hot humid regions, adapting white modern volumes with deep overhangs, brise-soleil, cross-ventilation and flow-through courtyards.",
+    "cues": [
+      "deep overhanging eave",
+      "breeze-block screen",
+      "louvred shading",
+      "cross-ventilated plan",
+      "exposed concrete and timber",
+      "lush planting"
+    ],
+    "refs": [
+      "Mill Owners' Association Building, Ahmedabad (1951–1954)",
+      "Lunuganga, Sri Lanka (1948–1998)",
+      "University of Ibadan, Nigeria (1950s)"
+    ],
+    "prompt": "Tropical modernist building, deep eaves, breeze-block screens, louvres, cross ventilation, concrete and timber, lush tropical planting",
+    "img_q": "Mill Owners Association Building Ahmedabad",
+    "wiki": "Tropical modernism",
+    "related": [
+      "critical_regionalism",
+      "mid_century_modern"
+    ],
+    "tags": [
+      "tropical",
+      "climate",
+      "modernist"
+    ]
+  },
+  {
+    "id": "a11_scandinavian_modern",
+    "en": "Scandinavian Modern",
+    "zh": "北欧现代主义",
+    "aliases": [
+      "Nordic modernism",
+      "Scandinavian design"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Modern architecture",
+    "sub": "Nordic welfare-state modernism",
+    "era": "c.1930–1970",
+    "origin": "Sweden / Denmark / Finland / Norway",
+    "def_zh": "北欧福利国家的现代建筑，以浅色木材、白墙、柔和曲线、充足日光和民主化细部，把功能主义转成温暖人性化的日常环境。",
+    "def_en": "Nordic welfare-state modernism turning functionalism humane through pale timber, white walls, soft curves, generous daylight and democratically detailed everyday environments.",
+    "cues": [
+      "pale birch and pine",
+      "white plaster wall",
+      "soft curved corner",
+      "large daylight window",
+      "simple bentwood detail",
+      "muted natural palette"
+    ],
+    "refs": [
+      "Stockholm Exhibition (1930)",
+      "Villa Mairea, Noormarkku (1937–1939)",
+      "SAS Royal Hotel, Copenhagen (1956–1960)"
+    ],
+    "prompt": "Scandinavian modern interior, pale birch wood, white walls, soft curves, large windows, muted natural palette, gentle northern daylight",
+    "img_q": "Villa Mairea Alvar Aalto",
+    "wiki": "Scandinavian design",
+    "related": [
+      "mid_century_modern",
+      "scandinavian_interior",
+      "japandi"
+    ],
+    "tags": [
+      "nordic",
+      "humanist",
+      "modernist"
+    ]
+  },
+  {
+    "id": "a11_mid_century_modern",
+    "en": "Mid-Century Modern",
+    "zh": "世纪中期现代主义",
+    "aliases": [
+      "MCM",
+      "Mid-century modernism"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Modern architecture",
+    "sub": "Post-war American modernism",
+    "era": "c.1945–1969",
+    "origin": "United States / Europe",
+    "def_zh": "战后至1960年代的建筑与室内风格，以平屋顶、落地玻璃、暴露钢柱、开放平面和室内外连续，配合低矮家具与图形化织物。",
+    "def_en": "Post-war to 1960s architectural and interior manner of flat roofs, floor-to-ceiling glass, exposed steel posts, open plans and indoor-outdoor continuity with low furniture and graphic textiles.",
+    "cues": [
+      "flat or butterfly roof",
+      "floor-to-ceiling glass",
+      "exposed steel post",
+      "open plan",
+      "clerestory window",
+      "low furniture and graphic textile"
+    ],
+    "refs": [
+      "Kaufmann Desert House, Palm Springs (1946)",
+      "Eames House, Los Angeles (1949)",
+      "Miller House, Columbus (1953–1957)"
+    ],
+    "prompt": "Mid-century modern house, flat roof, floor-to-ceiling glass, exposed steel posts, open plan, low furniture, desert light, 1950s optimism",
+    "img_q": "Eames House Los Angeles",
+    "wiki": "Mid-century modern",
+    "related": [
+      "scandinavian_modern",
+      "mid_century_interior",
+      "googie_architecture"
+    ],
+    "tags": [
+      "postwar",
+      "american",
+      "modernist"
+    ]
+  },
+  {
+    "id": "a11_googie_architecture",
+    "en": "Googie Architecture",
+    "zh": "古奇建筑",
+    "aliases": [
+      "Googie",
+      "Space Age architecture",
+      "Coffee-shop modern"
+    ],
+    "domain": "architecture",
+    "kind": "style",
+    "category": "Modern architecture",
+    "sub": "American roadside futurism",
+    "era": "c.1945–1970",
+    "origin": "Southern California, United States",
+    "def_zh": "美国战后汽车文化的商业建筑，用上翘的斜屋顶、星爆图案、霓虹灯管、玻璃幕墙和太空时代造型吸引公路上的驾驶者。",
+    "def_en": "American post-war car-culture commercial architecture using upswept cantilever roofs, starbursts, neon tubing, glass walls and Space Age shapes to catch the driver's eye.",
+    "cues": [
+      "upswept cantilever roof",
+      "starburst motif",
+      "neon tubing",
+      "boomerang shape",
+      "glass curtain wall",
+      "Space Age sign"
+    ],
+    "refs": [
+      "Googie's Coffee Shop, Los Angeles (1949, demolished)",
+      "Theme Building, LAX (1957–1961)"
+    ],
+    "prompt": "Googie coffee shop, upswept cantilever roof, starburst sign, neon tubing, glass walls, Space Age optimism, dusk highway light",
+    "img_q": "Theme Building LAX Googie",
+    "wiki": "Googie architecture",
+    "related": [
+      "streamline_moderne",
+      "mid_century_modern",
+      "dingbat"
+    ],
+    "tags": [
+      "american",
+      "roadside",
+      "space-age"
+    ]
+  },
+  {
+    "id": "a11_dingbat",
+    "en": "Dingbat",
+    "zh": "丁巴特公寓",
+    "aliases": [
+      "Dingbat apartment",
+      "Dingbat court"
+    ],
+    "domain": "architecture",
+    "kind": "format",
+    "category": "Modern architecture",
+    "sub": "Los Angeles apartment typology",
+    "era": "c.1955–1980",
+    "origin": "Los Angeles, United States",
+    "def_zh": "洛杉矶特有的两三层公寓类型：方盒体量架在停车位上，正面挂夸张的装饰性招牌与主题名，背面是公共泳池庭院。",
+    "def_en": "Los Angeles apartment type: a boxy two- or three-storey block raised over carports, its street face carrying an oversized decorative sign and theme name, with a pool courtyard behind.",
+    "cues": [
+      "boxy stucco block",
+      "carport under building",
+      "oversized decorative sign",
+      "thematic name lettering",
+      "pool courtyard",
+      "street-facing symmetry"
+    ],
+    "refs": [
+      "Dingbat apartments, Los Angeles (1950s–1970s)",
+      "Learning from Las Vegas, Venturi, Scott Brown & Izenour (1972)"
+    ],
+    "prompt": "Dingbat apartment, boxy stucco block, carport below, oversized decorative sign, pool courtyard, Los Angeles street, bright sun",
+    "img_q": "Dingbat apartment Los Angeles",
+    "wiki": "Dingbat (building)",
+    "related": [
+      "googie_architecture",
+      "postmodern_architecture"
+    ],
+    "tags": [
+      "american",
+      "housing",
+      "roadside"
+    ]
+  },
+  {
+    "id": "a11_ranch_house",
+    "en": "Ranch House",
+    "zh": "牧场式住宅",
+    "aliases": [
+      "Rambler",
+      "California ranch"
+    ],
+    "domain": "architecture",
+    "kind": "format",
+    "category": "Modern architecture",
+    "sub": "American suburban house type",
+    "era": "c.1935–1975",
+    "origin": "United States",
+    "def_zh": "美国战后郊区住宅类型，单层横向展开、低坡屋顶、前后贯通视线、附建车库，并以大面积景窗把起居室朝向草坪。",
+    "def_en": "American post-war suburban type: single-storey and wide, low-pitched roof, front-to-back sightlines, attached garage and a large picture window opening the living room to lawn.",
+    "cues": [
+      "single-storey horizontal mass",
+      "low-pitched roof",
+      "picture window",
+      "attached garage",
+      "open living plan",
+      "lawn-facing facade"
+    ],
+    "refs": [
+      "Cliff May – Carefree ranch houses, California (1930s–1950s)",
+      "Levittown, New York (1947–1951)"
+    ],
+    "prompt": "Ranch house, single-storey horizontal mass, low roof, picture window, attached garage, green lawn, suburban afternoon light",
+    "img_q": "Ranch style house 1950s",
+    "wiki": "Ranch-style house",
+    "related": [
+      "mid_century_modern",
+      "new_urbanism"
+    ],
+    "tags": [
+      "american",
+      "suburban",
+      "housing"
+    ]
+  },
+  {
+    "id": "a11_a_frame_house",
+    "en": "A-Frame House",
+    "zh": "A 形屋",
+    "aliases": [
+      "A-frame cabin",
+      "Aframe"
+    ],
+    "domain": "architecture",
+    "kind": "format",
+    "category": "Modern architecture",
+    "sub": "Triangular recreational cabin",
+    "era": "c.1930–1980",
+    "origin": "United States / Europe",
+    "def_zh": "以两根斜梁落地构成三角形剖面的度假小屋，陡坡屋顶同时是墙与结构，正面整片玻璃，阁楼夹层悬于起居空间之上。",
+    "def_en": "Recreational cabin with a triangular section: two steep rafters act as both roof and wall, the gable end is all glass, and a sleeping loft overlooks the double-height living space.",
+    "cues": [
+      "triangular section",
+      "steep roof-as-wall",
+      "full-height glazed gable",
+      "exposed rafter",
+      "sleeping loft",
+      "timber and shingle"
+    ],
+    "refs": [
+      "Andrew Geller – Reese House, Sagaponack (1958)",
+      "A-frame vacation cabins, Lake Tahoe (1950s–1970s)"
+    ],
+    "prompt": "A-frame cabin, steep triangular roof, glass gable end, exposed timber rafters, sleeping loft, pine forest, warm interior glow",
+    "img_q": "A-frame cabin forest",
+    "wiki": "A-frame house",
+    "related": [
+      "ranch_house",
+      "cottagecore"
+    ],
+    "tags": [
+      "cabin",
+      "triangular",
+      "recreational"
+    ]
+  },
+  {
+    "id": "a11_archigram",
+    "en": "Archigram",
+    "zh": "建筑电讯派",
+    "aliases": [
+      "Archigram group",
+      "Plug-in City"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Modern architecture",
+    "sub": "British neo-futurist paper architecture",
+    "era": "c.1961–1974",
+    "origin": "London, United Kingdom",
+    "def_zh": "伦敦建筑团体以拼贴与漫画提出的可移动城市愿景，用插入式舱体、行走城市、充气结构与消费图像反对固定纪念性建筑。",
+    "def_en": "London group's collage-and-comic visions of a movable city — plug-in capsules, walking cities, inflatable structures and consumer imagery — against fixed monumental architecture.",
+    "cues": [
+      "plug-in capsule",
+      "walking tripod city",
+      "inflatable structure",
+      "comic-book collage",
+      "bright pop colour",
+      "technical annotation"
+    ],
+    "refs": [
+      "Plug-in City (1964)",
+      "Walking City (1964)",
+      "Instant City (1968–1970)"
+    ],
+    "prompt": "Archigram collage, plug-in capsules, walking city tripod, inflatable structure, pop colour, comic-book technical annotation, 1960s futurism",
+    "img_q": "Archigram Plug-in City collage",
+    "wiki": "Archigram",
+    "related": [
+      "metabolism",
+      "futurist_architecture",
+      "high_tech_architecture"
+    ],
+    "tags": [
+      "british",
+      "paper-architecture",
+      "neo-futurist"
+    ]
+  },
+  {
+    "id": "a11_biophilic_design",
+    "en": "Biophilic Design",
+    "zh": "亲生物设计",
+    "aliases": [
+      "Biophilia",
+      "Biophilic architecture"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Contemporary architecture",
+    "sub": "Nature-integrated design",
+    "era": "c.1990–present",
+    "origin": "United States / global",
+    "def_zh": "把自然光、植物、水、天然材料与景观视野系统性地嵌入建筑，以改善身心状态为目标的当代设计取向。",
+    "def_en": "Contemporary approach systematically embedding daylight, plants, water, natural materials and landscape views into buildings to improve physiological and psychological wellbeing.",
+    "cues": [
+      "planted facade",
+      "interior green wall",
+      "daylight and shadow play",
+      "natural timber surface",
+      "water feature",
+      "view to vegetation"
+    ],
+    "refs": [
+      "Bosco Verticale, Milan (2009–2014)",
+      "School of Art, Design and Media, NTU Singapore (2006)",
+      "Amazon Spheres, Seattle (2018)"
+    ],
+    "prompt": "Biophilic building, planted facade, interior green wall, natural timber, daylight patterns, water feature, lush vegetation, calm atmosphere",
+    "img_q": "Bosco Verticale Milan",
+    "wiki": "Biophilic design",
+    "related": [
+      "vertical_forest",
+      "eco_brutalism",
+      "japanese_zen_garden"
+    ],
+    "tags": [
+      "nature",
+      "wellbeing",
+      "contemporary"
+    ]
+  },
+  {
+    "id": "a11_passive_house",
+    "en": "Passive House",
+    "zh": "被动式房屋",
+    "aliases": [
+      "Passivhaus",
+      "Passive building standard"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Contemporary architecture",
+    "sub": "Superinsulated building standard",
+    "era": "c.1990–present",
+    "origin": "Darmstadt, Germany",
+    "def_zh": "德国起源的超低能耗建筑标准，靠极厚保温、无热桥节点、三层玻璃气密外壳与热回收通风，几乎不用主动采暖。",
+    "def_en": "German-origin ultra-low-energy standard using extreme insulation, thermal-bridge-free detailing, triple-glazed airtight envelopes and heat-recovery ventilation to nearly eliminate active heating.",
+    "cues": [
+      "very thick insulated wall",
+      "deep window reveal",
+      "triple-glazed window",
+      "compact cubic form",
+      "no thermal bridge",
+      "matte rendered facade"
+    ],
+    "refs": [
+      "Passive House, Darmstadt-Kranichstein (1990–1991)",
+      "Bahnstadt, Heidelberg (2010s)"
+    ],
+    "prompt": "Passive house, thick insulated walls, deep window reveals, triple glazing, compact cubic form, matte render, quiet energy-efficient architecture",
+    "img_q": "Passivhaus Darmstadt Kranichstein",
+    "wiki": "Passive house",
+    "related": [
+      "net_zero_building",
+      "biophilic_design"
+    ],
+    "tags": [
+      "energy",
+      "standard",
+      "efficient"
+    ]
+  },
+  {
+    "id": "a11_container_architecture",
+    "en": "Container Architecture",
+    "zh": "集装箱建筑",
+    "aliases": [
+      "Shipping container architecture",
+      "Cargotecture"
+    ],
+    "domain": "architecture",
+    "kind": "format",
+    "category": "Contemporary architecture",
+    "sub": "Reused freight-container building",
+    "era": "c.1990–present",
+    "origin": "Global / Netherlands, Britain",
+    "def_zh": "用回收海运集装箱堆叠组合而成的建筑类型，保留波纹钢板、角件与标准模数，以切割开口和堆叠错位形成临时或低成本空间。",
+    "def_en": "Building type stacking reused shipping containers, keeping corrugated steel, corner castings and modular dimensions, with cut openings and offset stacking for temporary or low-cost space.",
+    "cues": [
+      "corrugated steel skin",
+      "container corner casting",
+      "stacked offset box",
+      "cut circular opening",
+      "industrial paint colour",
+      "exposed steel frame"
+    ],
+    "refs": [
+      "Container City, London (2001)",
+      "Keetwonen, Amsterdam (2005–2006)",
+      "Freitag Tower, Zurich (2006)"
+    ],
+    "prompt": "Container architecture, stacked shipping containers, corrugated steel, cut openings, offset boxes, industrial colours, urban yard",
+    "img_q": "Container City London",
+    "wiki": "Shipping container architecture",
+    "related": [
+      "modular_construction",
+      "adaptive_reuse"
+    ],
+    "tags": [
+      "reuse",
+      "modular",
+      "industrial"
+    ]
+  },
+  {
+    "id": "a11_tiny_house",
+    "en": "Tiny House",
+    "zh": "微型住宅",
+    "aliases": [
+      "Tiny house movement",
+      "Tiny home"
+    ],
+    "domain": "architecture",
+    "kind": "movement",
+    "category": "Contemporary architecture",
+    "sub": "Small-footprint dwelling movement",
+    "era": "c.1997–present",
+    "origin": "United States",
+    "def_zh": "以极小面积（常低于30平方米）换取低债务与低能耗的居住运动，多为木构坡顶、夹层睡眠区与多功能收纳墙。",
+    "def_en": "Dwelling movement trading minimal floor area, often under 30 square metres, for low debt and low energy, typically timber-framed with a pitched roof, sleeping loft and multi-purpose storage walls.",
+    "cues": [
+      "compact gabled box",
+      "sleeping loft",
+      "multi-purpose storage wall",
+      "wood cladding",
+      "large window for illusion of space",
+      "trailer chassis"
+    ],
+    "refs": [
+      "Jay Shafer – Tumbleweed Tiny House (1999)",
+      "KODA by Kodasema (2015)"
+    ],
+    "prompt": "Tiny house, compact gabled timber box, sleeping loft, storage wall, large window, wood cladding, simple sustainable living",
+    "img_q": "tiny house on wheels",
+    "wiki": "Tiny house movement",
+    "related": [
+      "a_frame_house",
+      "earthship"
+    ],
+    "tags": [
+      "small",
+      "sustainable",
+      "housing"
+    ]
+  },
+  {
+    "id": "a11_earthship",
+    "en": "Earthship",
+    "zh": "地球船建筑",
+    "aliases": [
+      "Earthship Biotecture",
+      "Rammed-earth tyre house"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Contemporary architecture",
+    "sub": "Self-built off-grid earth shelter",
+    "era": "c.1970–present",
+    "origin": "Taos, New Mexico, United States",
+    "def_zh": "用废旧轮胎填土夯成承重墙、玻璃瓶嵌墙与南向温室组成的自建离网住宅，靠热质量、被动太阳能和雨水收集维持运转。",
+    "def_en": "Self-built off-grid dwelling of rammed-earth tyres, bottle walls and a south-facing greenhouse, sustained by thermal mass, passive solar gain and rainwater catchment.",
+    "cues": [
+      "rammed-earth tyre wall",
+      "bottle wall inset",
+      "south-facing greenhouse",
+      "curved organic plan",
+      "earthy plaster",
+      "solar panel and water tank"
+    ],
+    "refs": [
+      "Thumb House, Taos (1970s)",
+      "Greater World Earthship Community, Taos (1990s–)"
+    ],
+    "prompt": "Earthship house, rammed-earth tyre walls, bottle wall, south-facing greenhouse, curved organic plan, earthen plaster, desert sustainability",
+    "img_q": "Earthship Taos New Mexico",
+    "wiki": "Earthship",
+    "related": [
+      "tiny_house",
+      "biophilic_design",
+      "pueblo_architecture"
+    ],
+    "tags": [
+      "off-grid",
+      "earth",
+      "self-built"
+    ]
+  },
+  {
+    "id": "a11_adaptive_reuse",
+    "en": "Adaptive Reuse",
+    "zh": "适应性再利用",
+    "aliases": [
+      "Building conversion",
+      "Retrofit reuse"
+    ],
+    "domain": "architecture",
+    "kind": "technique",
+    "category": "Contemporary architecture",
+    "sub": "Heritage transformation",
+    "era": "c.1970–present",
+    "origin": "Europe / North America",
+    "def_zh": "保留既有建筑主体结构、改造其功能的策略，刻意让旧工业壳体、砖墙与桁架同插入的新体量并置，形成时间层叠。",
+    "def_en": "Strategy of retaining a building's structure while changing its use, deliberately juxtaposing old industrial shells, brickwork and trusses with inserted new volumes to show layered time.",
+    "cues": [
+      "retained brick shell",
+      "exposed old truss",
+      "inserted glass box",
+      "raw and new contrast",
+      "industrial window reused",
+      "patina and clean detail"
+    ],
+    "refs": [
+      "Tate Modern, London (1995–2000)",
+      "CaixaForum Madrid (2001–2008)",
+      "Zeitz MOCAA, Cape Town (2013–2017)"
+    ],
+    "prompt": "Adaptive reuse museum, retained brick shell, exposed steel trusses, inserted glass volume, old and new contrast, industrial patina, dramatic light",
+    "img_q": "Tate Modern turbine hall",
+    "wiki": "Adaptive reuse",
+    "related": [
+      "industrial_loft",
+      "container_architecture"
+    ],
+    "tags": [
+      "heritage",
+      "conversion",
+      "sustainable"
+    ]
+  },
+  {
+    "id": "a11_industrial_loft",
+    "en": "Industrial Loft",
+    "zh": "工业阁楼",
+    "aliases": [
+      "SoHo loft",
+      "Warehouse conversion"
+    ],
+    "domain": "architecture",
+    "kind": "format",
+    "category": "Contemporary architecture",
+    "sub": "Converted warehouse dwelling",
+    "era": "c.1950–present",
+    "origin": "New York / global cities",
+    "def_zh": "由旧工厂或仓库改造的开敞居住空间，保留铸铁柱、裸露砖墙、木梁、大工业窗与管道，用可移动家具划分无隔墙平面。",
+    "def_en": "Open dwelling converted from a factory or warehouse, keeping cast-iron columns, exposed brick, timber beams, large industrial windows and ducts, partitioned only by movable furniture.",
+    "cues": [
+      "exposed brick wall",
+      "cast-iron column",
+      "large factory window",
+      "exposed ductwork",
+      "open unpartitioned plan",
+      "timber beam ceiling"
+    ],
+    "refs": [
+      "SoHo loft conversions, New York (1960s–1980s)",
+      "Andy Warhol's Factory, New York (1962–1968)"
+    ],
+    "prompt": "Industrial loft, exposed brick, cast-iron columns, huge factory windows, ductwork, open plan, raw materials, warm afternoon light",
+    "img_q": "SoHo loft interior brick",
+    "wiki": "",
+    "related": [
+      "adaptive_reuse",
+      "brutalist_interior"
+    ],
+    "tags": [
+      "loft",
+      "warehouse",
+      "urban"
+    ]
+  },
+  {
+    "id": "a11_co_living",
+    "en": "Co-Living",
+    "zh": "共享居住",
+    "aliases": [
+      "Coliving",
+      "Co-living space"
+    ],
+    "domain": "architecture",
+    "kind": "format",
+    "category": "Contemporary architecture",
+    "sub": "Shared urban housing",
+    "era": "c.2010–present",
+    "origin": "United States / Europe / Asia",
+    "def_zh": "以独立小卧室加大型共享厨房、客厅与工作区组织的租赁住宅模式，空间强调社交可见性与酒店式服务。",
+    "def_en": "Rental housing model pairing small private bedrooms with large shared kitchens, lounges and workspaces, designed for social visibility and hotel-like service.",
+    "cues": [
+      "compact private pod",
+      "large shared kitchen",
+      "communal lounge",
+      "visible social seating",
+      "industrial concrete finish",
+      "graphic wayfinding"
+    ],
+    "refs": [
+      "WeLive, New York (2016)",
+      "The Collective Old Oak, London (2016)"
+    ],
+    "prompt": "Co-living interior, compact sleeping pod, large shared kitchen, communal lounge, social seating, concrete finish, graphic signage, young urban",
+    "img_q": "co-living shared kitchen",
+    "wiki": "Co-living",
+    "related": [
+      "industrial_loft",
+      "modular_construction"
+    ],
+    "tags": [
+      "shared",
+      "urban",
+      "housing"
+    ]
+  }
+]

@@ -1,0 +1,2166 @@
+[
+  {
+    "id": "a3_seascape_photography",
+    "en": "Seascape Photography",
+    "zh": "海景摄影",
+    "aliases": [
+      "marine landscape photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "1850s-",
+    "origin": "Global",
+    "def_zh": "以海洋、海岸线与水面为对象的类型，从19世纪湿版海景到杉本博司的长曝光海平线，视觉核心是水平线、水面质感与天空比例。",
+    "def_en": "The photography of sea, shoreline and water surface, from wet-plate marine views to Sugimoto's long-exposure horizons; its visual core is the horizon line, water texture and sky proportion.",
+    "cues": [
+      "level horizon",
+      "long-exposure silky water",
+      "minimal sky and sea division",
+      "salt spray and wet rock",
+      "cool blue-grey palette",
+      "lonely scale"
+    ],
+    "refs": [
+      "Gustave Le Gray - The Great Wave (1857)",
+      "Hiroshi Sugimoto - Seascapes (1980-)"
+    ],
+    "prompt": "seascape, level horizon, long exposure, silky water, minimal composition, cool blue grey, minimal sky and sea division",
+    "img_q": "seascape ocean long exposure",
+    "wiki": "Seascape",
+    "related": [
+      "landscape_photography",
+      "long_exposure"
+    ],
+    "tags": [
+      "nature",
+      "marine",
+      "fine-art"
+    ]
+  },
+  {
+    "id": "a3_aerial_photography",
+    "en": "Aerial Photography",
+    "zh": "航空摄影",
+    "aliases": [
+      "air photography",
+      "aerials"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "1858-",
+    "origin": "France / Global",
+    "def_zh": "从气球、飞机、直升机或无人机向下拍摄的类型，1858年纳达尔首次从气球拍摄巴黎；以平面化地景、几何田块与尺度对比为特征。",
+    "def_en": "Photography looking down from balloons, aircraft, helicopters or drones, first made by Nadar from a balloon over Paris in 1858; characterised by flattened terrain, geometric fields and scale contrast.",
+    "cues": [
+      "top-down flattened terrain",
+      "geometric field patterns",
+      "tiny vehicles and buildings",
+      "long shadows",
+      "haze between layers",
+      "abstract river lines"
+    ],
+    "refs": [
+      "Nadar - Aerial view of Paris from a balloon (1858)",
+      "Yann Arthus-Bertrand - Earth from Above (1999)",
+      "Edward Burtynsky - aerial industrial landscapes (2000s)"
+    ],
+    "prompt": "aerial photography, top-down view, geometric fields, tiny buildings, long shadows, landscape, geometric field patterns, haze between layers",
+    "img_q": "aerial photograph landscape from above",
+    "wiki": "Aerial photography",
+    "related": [
+      "drone_photography",
+      "satellite_imagery",
+      "landscape_photography"
+    ],
+    "tags": [
+      "nature",
+      "technology",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_astrophotography",
+    "en": "Astrophotography",
+    "zh": "天文摄影",
+    "aliases": [
+      "astronomical photography",
+      "astro photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "记录天体与夜空的类型，从1840年德拉珀的月面银版到现代多帧叠加的深空影像；以长曝光、赤道仪跟踪、星点与星云色彩为特征。",
+    "def_en": "The imaging of celestial bodies and the night sky, from Draper's 1840 daguerreotype of the Moon to modern stacked deep-sky work; defined by long exposure, tracking mounts, star points and nebular colour.",
+    "cues": [
+      "star trails or pinpoint stars",
+      "deep black sky",
+      "magenta and teal nebulae",
+      "Milky Way band",
+      "silhouetted foreground",
+      "long-exposure noise"
+    ],
+    "refs": [
+      "John William Draper - Moon daguerreotype (1840)",
+      "Edward Emerson Barnard - Milky Way photographs (1905)",
+      "NASA/ESA - Hubble Deep Field (1995)"
+    ],
+    "prompt": "astrophotography, Milky Way, star field, nebula, long exposure, night sky, star trails or pinpoint stars",
+    "img_q": "astrophotography Milky Way night sky",
+    "wiki": "Astrophotography",
+    "related": [
+      "long_exposure",
+      "night_vision"
+    ],
+    "tags": [
+      "space",
+      "night",
+      "science"
+    ]
+  },
+  {
+    "id": "a3_macro_photography",
+    "en": "Macro Photography",
+    "zh": "微距摄影",
+    "aliases": [
+      "close-up photography",
+      "photomacrography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "1890s-",
+    "origin": "Global",
+    "def_zh": "以接近1:1或更大放大倍率拍摄微小对象的类型，19世纪末随显微与近摄镜头发展；以极浅景深、放大纹理和脱离尺度的抽象感为特征。",
+    "def_en": "Photography at around 1:1 or greater magnification of small subjects, developed with close-focus and microscope lenses in the late 19th century; marked by very shallow depth, enlarged texture and scale-less abstraction.",
+    "cues": [
+      "extreme magnification",
+      "razor-thin depth of field",
+      "dew and surface texture",
+      "insect compound eye",
+      "petal translucency",
+      "out-of-focus bokeh wash"
+    ],
+    "refs": [
+      "Robert Mapplethorpe - Calla Lily (1986)",
+      "Karl Blossfeldt - Urformen der Kunst (1928)",
+      "Lennart Nilsson - A Child Is Born (1965)"
+    ],
+    "prompt": "macro photography, extreme close-up, shallow depth of field, insect detail, dew, bokeh, dew and surface texture",
+    "img_q": "macro photograph insect detail",
+    "wiki": "Macro photography",
+    "related": [
+      "focus_stacking",
+      "bokeh",
+      "scientific_photography"
+    ],
+    "tags": [
+      "nature",
+      "detail",
+      "science"
+    ]
+  },
+  {
+    "id": "a3_wildlife_photography",
+    "en": "Wildlife Photography",
+    "zh": "野生动物摄影",
+    "aliases": [
+      "nature photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "1890s-",
+    "origin": "Global",
+    "def_zh": "在自然栖息地拍摄野生动物的类型，1890年代乔治·希拉斯用闪光灯首创夜间野生动物摄影；以长焦压缩、眼神光、行为瞬间与伪装视角为特征。",
+    "def_en": "The photography of wild animals in habitat, pioneered at night with flash by George Shiras in the 1890s; characterised by telephoto compression, catchlight in the eye, behaviour peaks and a hidden observer's viewpoint.",
+    "cues": [
+      "telephoto compression",
+      "animal eye catchlight",
+      "camouflaged low viewpoint",
+      "dawn or dusk light",
+      "motion-stopping shutter",
+      "natural habitat context"
+    ],
+    "refs": [
+      "George Shiras - Flashlight photographs of wildlife (1906)",
+      "Frans Lanting - wildlife photographs (1980s-)",
+      "Nick Brandt - On This Earth (2005)"
+    ],
+    "prompt": "wildlife photography, telephoto animal portrait, eye catchlight, natural habitat, dawn light, camouflaged low viewpoint, motion-stopping shutter",
+    "img_q": "wildlife photograph animal habitat",
+    "wiki": "Wildlife photography",
+    "related": [
+      "macro_photography",
+      "sports_photography",
+      "aerial_photography"
+    ],
+    "tags": [
+      "nature",
+      "animal",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_sports_photography",
+    "en": "Sports Photography",
+    "zh": "体育摄影",
+    "aliases": [
+      "action sports photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "1900s-",
+    "origin": "Global",
+    "def_zh": "记录竞技运动瞬间的类型，20世纪随长焦镜头与高速快门成熟；以峰值动作、凝固汗珠、背景压缩和场边低视角为特征。",
+    "def_en": "The photography of competitive sport, matured in the 20th century with telephoto lenses and fast shutters; defined by peak action, frozen sweat, compressed backgrounds and low sideline viewpoints.",
+    "cues": [
+      "peak action",
+      "frozen sweat and water",
+      "telephoto background compression",
+      "low sideline angle",
+      "motion blur panning",
+      "stadium floodlight"
+    ],
+    "refs": [
+      "Neil Leifer - Ali vs. Liston (1965)",
+      "Harold Edgerton - stroboscopic sports studies (1930s)"
+    ],
+    "prompt": "sports photography, peak action, frozen motion, telephoto compression, stadium lights, athlete, frozen sweat and water",
+    "img_q": "sports action photograph stadium",
+    "wiki": "Sports photography",
+    "related": [
+      "high_speed_photography",
+      "photojournalism",
+      "wildlife_photography"
+    ],
+    "tags": [
+      "sport",
+      "action",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_concert_photography",
+    "en": "Concert Photography",
+    "zh": "演唱会摄影",
+    "aliases": [
+      "live music photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "1960s-",
+    "origin": "Global",
+    "def_zh": "在演出场地拍摄音乐人的类型，随摇滚乐与便携相机兴起；以舞台逆光、彩色烟雾、高感光颗粒和汗湿的特写为特征。",
+    "def_en": "The photography of musicians performing live, rising with rock culture and portable cameras; characterised by stage backlight, coloured haze, high-ISO grain and sweat-soaked close-ups.",
+    "cues": [
+      "stage backlight",
+      "coloured smoke and beams",
+      "high-ISO grain",
+      "sweat and motion",
+      "silhouetted crowd",
+      "wide-angle stage view"
+    ],
+    "refs": [
+      "Jim Marshall - Johnny Cash at Folsom Prison (1968)",
+      "Pennie Smith - The Clash, London Calling cover (1979)"
+    ],
+    "prompt": "concert photography, stage backlight, coloured smoke, high ISO grain, musician silhouette, live, sweat and motion",
+    "img_q": "concert live music photograph",
+    "wiki": "Concert photography",
+    "related": [
+      "low_key_lighting",
+      "film_grain",
+      "event_photography"
+    ],
+    "tags": [
+      "music",
+      "live",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_travel_photography",
+    "en": "Travel Photography",
+    "zh": "旅行摄影",
+    "aliases": [
+      "voyage photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Landscape & nature",
+    "era": "1850s-",
+    "origin": "Global",
+    "def_zh": "为旅行者、杂志与旅游局拍摄异地风土的类型，从19世纪东方主义远征摄影到现代旅游广告；以地标、地方色彩与「异域」凝视的构图为特征。",
+    "def_en": "Photography of foreign places for travellers, magazines and tourist boards, from 19th-century expeditionary work to modern destination advertising; marked by landmarks, local colour and the touristic gaze.",
+    "cues": [
+      "iconic landmark",
+      "local colour and costume",
+      "golden-hour postcard light",
+      "wide travel vista",
+      "market and street life",
+      "saturated blue sky"
+    ],
+    "refs": [
+      "Maxime Du Camp - Egypte, Nubie, Palestine et Syrie (1852)",
+      "Martin Parr - Small World (1995)"
+    ],
+    "prompt": "travel photography, landmark, local colour, postcard light, wide vista, tourist gaze, market and street life",
+    "img_q": "travel photograph landmark destination",
+    "wiki": "Travel photography",
+    "related": [
+      "landscape_photography",
+      "documentary_photography",
+      "stock_photography"
+    ],
+    "tags": [
+      "travel",
+      "place",
+      "global"
+    ]
+  },
+  {
+    "id": "a3_nude_photography",
+    "en": "Nude Photography",
+    "zh": "人体摄影",
+    "aliases": [
+      "art nude",
+      "figure photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "People",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "以裸露或半裸人体为对象、强调形体与光线的类型，从19世纪学院派人体习作到现代艺术裸像，介于雕塑感与情色之间。",
+    "def_en": "The photography of the nude or semi-nude body as form and light, from 19th-century academic studies to modern art nude, moving between sculptural abstraction and eroticism.",
+    "cues": [
+      "sculptural body contour",
+      "studio black background",
+      "raking side light",
+      "smooth skin highlight",
+      "abstract crop",
+      "classical contrapposto"
+    ],
+    "refs": [
+      "Edward Weston - Nude (1925)",
+      "Bill Brandt - Perspective of Nudes (1961)"
+    ],
+    "prompt": "nude photography, sculptural body, raking light, black background, abstract crop, studio, smooth skin highlight, classical contrapposto",
+    "img_q": "art nude photograph studio",
+    "wiki": "Nude photography",
+    "related": [
+      "boudoir_photography",
+      "portrait_photography",
+      "low_key_lighting"
+    ],
+    "tags": [
+      "body",
+      "fine-art",
+      "studio"
+    ]
+  },
+  {
+    "id": "a3_boudoir_photography",
+    "en": "Boudoir Photography",
+    "zh": "私房摄影",
+    "aliases": [
+      "intimate portraiture"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "People",
+    "era": "1970s-",
+    "origin": "United States / Europe",
+    "def_zh": "在卧室或私密室内为被摄者拍摄的亲密肖像，多用于婚礼礼物或个人纪念；以柔软床品、蕾丝、窗光与私密低视角为特征。",
+    "def_en": "Intimate portraiture made in a bedroom or private interior, often as a wedding gift or personal record; characterised by soft bedding, lace, window light and a private, low viewpoint.",
+    "cues": [
+      "soft window light",
+      "lace and satin texture",
+      "bedroom setting",
+      "warm skin tones",
+      "shallow depth of field",
+      "intimate low angle"
+    ],
+    "refs": [
+      "Ellen von Unwerth - lingerie editorials (1990s)",
+      "Helmut Newton - bedroom scenes (1970s-80s)"
+    ],
+    "prompt": "boudoir photography, soft window light, lace, bedroom, warm skin tones, intimate, lace and satin texture",
+    "img_q": "boudoir intimate bedroom portrait",
+    "wiki": "",
+    "related": [
+      "nude_photography",
+      "natural_window_light",
+      "wedding_photography"
+    ],
+    "tags": [
+      "intimate",
+      "people",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a3_wedding_photography",
+    "en": "Wedding Photography",
+    "zh": "婚礼摄影",
+    "aliases": [
+      "bridal photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "People",
+    "era": "1860s-",
+    "origin": "Global",
+    "def_zh": "记录婚礼仪式与新人肖像的类型，从19世纪照相馆婚纱照到现代全天候纪实加摆拍的双轨模式；以白纱、花束、仪式瞬间与暖色宴会光为特征。",
+    "def_en": "The photography of wedding ceremonies and couple portraits, from 19th-century studio bridal images to today's mix of all-day reportage and directed portraits; marked by white dress, bouquet, ritual moments and warm reception light.",
+    "cues": [
+      "white dress and veil",
+      "bouquet detail",
+      "ceremony peak moment",
+      "warm reception lighting",
+      "group lineup",
+      "golden-hour couple portrait"
+    ],
+    "refs": [
+      "Unidentified photographer - Victorian wedding portrait (c.1880)",
+      "Jeff Ascough - documentary wedding photographs (2000s)"
+    ],
+    "prompt": "wedding photography, bride and groom, white dress, bouquet, ceremony, warm reception light, group lineup, golden-hour couple portrait",
+    "img_q": "wedding photograph bride groom",
+    "wiki": "Wedding photography",
+    "related": [
+      "event_photography",
+      "family_photography",
+      "natural_window_light"
+    ],
+    "tags": [
+      "ceremony",
+      "people",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a3_family_photography",
+    "en": "Family Photography",
+    "zh": "家庭摄影",
+    "aliases": [
+      "family portraiture"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "People",
+    "era": "1850s-",
+    "origin": "Global",
+    "def_zh": "拍摄家庭单位及其日常关系的类型，从维多利亚全家福到当代家庭纪实；以群体排列、代际关系、居家环境与真实互动为特征。",
+    "def_en": "The photography of the family unit and its everyday relationships, from Victorian group portraits to contemporary family documentary; marked by grouping, generations, domestic setting and unposed interaction.",
+    "cues": [
+      "group arrangement",
+      "generations together",
+      "domestic interior",
+      "matching clothing",
+      "candid interaction",
+      "warm ambient light"
+    ],
+    "refs": [
+      "Sally Mann - Immediate Family (1992)",
+      "Nicholas Nixon - The Brown Sisters (1975-)",
+      "Tina Barney - The Europeans (2005)"
+    ],
+    "prompt": "family photography, group portrait, generations, domestic interior, candid interaction, matching clothing, warm ambient light, fine detail, tonal range, direct observation",
+    "img_q": "family portrait photograph home",
+    "wiki": "",
+    "related": [
+      "wedding_photography",
+      "newborn_photography",
+      "vernacular_photography"
+    ],
+    "tags": [
+      "family",
+      "people",
+      "domestic"
+    ]
+  },
+  {
+    "id": "a3_newborn_photography",
+    "en": "Newborn Photography",
+    "zh": "新生儿摄影",
+    "aliases": [
+      "newborn portraiture"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "People",
+    "era": "1990s-",
+    "origin": "United States / Australia",
+    "def_zh": "在出生后数日拍摄婴儿的类型，商业上于1990年代随安妮·格迪斯风格普及；以蜷曲睡姿、包裹布、柔光与道具场景为特征。",
+    "def_en": "The commercial photography of infants in their first days, popularised in the 1990s by the Anne Geddes style; characterised by curled sleeping poses, swaddling, very soft light and prop sets.",
+    "cues": [
+      "curled sleeping pose",
+      "swaddling fabric",
+      "very soft diffused light",
+      "pastel palette",
+      "prop basket or nest",
+      "macro skin detail"
+    ],
+    "refs": [
+      "Anne Geddes - Down in the Garden (1996)",
+      "Unidentified studio - posed newborn portrait (2000s)"
+    ],
+    "prompt": "newborn photography, sleeping infant, swaddled, soft light, pastel, prop basket, curled sleeping pose, swaddling fabric",
+    "img_q": "newborn baby photograph studio",
+    "wiki": "",
+    "related": [
+      "family_photography",
+      "high_key_lighting",
+      "beauty_photography"
+    ],
+    "tags": [
+      "baby",
+      "studio",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a3_pet_photography",
+    "en": "Pet Photography",
+    "zh": "宠物摄影",
+    "aliases": [
+      "animal portraiture"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "People",
+    "era": "1860s-",
+    "origin": "Global",
+    "def_zh": "以家养动物为对象的类型，从维多利亚时代与主人合影的宠物肖像到现代工作室宠物摄影；以低机位、眼神对焦和拟人化造型为特征。",
+    "def_en": "The photography of domesticated animals, from Victorian portraits of pets with owners to modern studio pet work; characterised by low camera height, focus on the eyes and anthropomorphic styling.",
+    "cues": [
+      "low camera height",
+      "eye-level animal gaze",
+      "studio seamless backdrop",
+      "fur texture detail",
+      "costume or prop",
+      "playful motion"
+    ],
+    "refs": [
+      "William Wegman - Man Ray portraits (1970s)",
+      "Elliott Erwitt - DogDogs (1998)"
+    ],
+    "prompt": "pet photography, dog portrait, low angle, studio backdrop, fur detail, eye contact, low camera height",
+    "img_q": "pet dog studio portrait",
+    "wiki": "",
+    "related": [
+      "wildlife_photography",
+      "family_photography",
+      "portrait_photography"
+    ],
+    "tags": [
+      "animal",
+      "studio",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a3_event_photography",
+    "en": "Event Photography",
+    "zh": "活动摄影",
+    "aliases": [
+      "event coverage"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "People",
+    "era": "1900s-",
+    "origin": "Global",
+    "def_zh": "为典礼、会议、宴会与公关活动提供现场记录的商业类型；以快速抓拍、闪光补光、人群反应和标志性背景板为特征。",
+    "def_en": "Commercial coverage of ceremonies, conferences, banquets and PR events; characterised by fast candid shooting, flash fill, crowd reactions and branded backdrops.",
+    "cues": [
+      "candid crowd reaction",
+      "flash fill",
+      "branded backdrop",
+      "speech podium",
+      "wide room establishing shot",
+      "mixed colour temperature"
+    ],
+    "refs": [
+      "Henri Cartier-Bresson - Coronation of George VI (1937)",
+      "Unidentified press photographer - state banquet (1950s)"
+    ],
+    "prompt": "event photography, crowd reaction, flash fill, podium, banquet room, candid, branded backdrop, wide room establishing shot",
+    "img_q": "event photograph crowd celebration",
+    "wiki": "",
+    "related": [
+      "wedding_photography",
+      "photojournalism",
+      "flash_photography"
+    ],
+    "tags": [
+      "event",
+      "commercial",
+      "people"
+    ]
+  },
+  {
+    "id": "a3_real_estate_photography",
+    "en": "Real Estate Photography",
+    "zh": "房产摄影",
+    "aliases": [
+      "property photography",
+      "MLS photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Commercial",
+    "era": "1900s-",
+    "origin": "United States",
+    "def_zh": "为房屋销售与租赁拍摄室内外的商业类型，随MLS房源系统普及；以超广角、HDR合成、垂直校正和明亮均匀的室内光为特征。",
+    "def_en": "Commercial photography of properties for sale or rent, spreading with the MLS listing system; characterised by ultra-wide lenses, HDR blending, vertical correction and bright even interior light.",
+    "cues": [
+      "ultra-wide interior",
+      "corrected verticals",
+      "HDR window detail",
+      "bright even fill",
+      "twilight exterior",
+      "decluttered staging"
+    ],
+    "refs": [
+      "Julius Shulman - Case Study House #22 (1960)",
+      "Mike Kelley - architectural photography (2010s)"
+    ],
+    "prompt": "real estate photography, wide interior, HDR, corrected verticals, bright staging, twilight exterior, HDR window detail",
+    "img_q": "real estate interior photograph",
+    "wiki": "",
+    "related": [
+      "interior_photography",
+      "architectural_photography",
+      "hdr_real_estate"
+    ],
+    "tags": [
+      "property",
+      "commercial",
+      "digital"
+    ]
+  },
+  {
+    "id": "a3_stock_photography",
+    "en": "Stock Photography",
+    "zh": "图库摄影",
+    "aliases": [
+      "stock images",
+      "microstock"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Commercial",
+    "era": "1920s-",
+    "origin": "United States / Global",
+    "def_zh": "为广告与编辑按需授权、可重复销售的通用影像库，从1920年代商业图库到1990年代微图库；以概念化摆拍、留白构图和通用情绪为特征。",
+    "def_en": "Generic, licensable imagery made for repeated advertising and editorial use, from 1920s commercial libraries to 1990s microstock; characterised by conceptual staging, copy space and generic emotion.",
+    "cues": [
+      "concept-driven staging",
+      "copy space",
+      "generic smiling model",
+      "white or grey background",
+      "over-lit clarity",
+      "business props"
+    ],
+    "refs": [
+      "Jon Feingersh - stock photography (2000s)",
+      "Bettmann Archive - editorial stock photographs (1930s-)"
+    ],
+    "prompt": "stock photography, smiling model, copy space, white background, business concept, generic, concept-driven staging, over-lit clarity",
+    "img_q": "stock photograph business handshake",
+    "wiki": "Stock photography",
+    "related": [
+      "product_photography",
+      "lifestyle_brand_photography",
+      "e_commerce_packshot"
+    ],
+    "tags": [
+      "commercial",
+      "generic",
+      "digital"
+    ]
+  },
+  {
+    "id": "a3_forensic_photography",
+    "en": "Forensic Photography",
+    "zh": "法医摄影",
+    "aliases": [
+      "crime scene photography",
+      "evidence photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Science & specialist",
+    "era": "1880s-",
+    "origin": "France / Global",
+    "def_zh": "为警务与司法记录犯罪现场、伤情与物证的类型，1880年代由贝蒂永系统化；以比例尺、正面与俯拍、无阴影补光和严格编号为特征。",
+    "def_en": "Photography recording crime scenes, injuries and evidence for police and courts, systematised by Bertillon in the 1880s; characterised by scales, frontal and overhead views, shadowless fill and strict numbering.",
+    "cues": [
+      "evidence scale ruler",
+      "overhead flat view",
+      "shadowless flash",
+      "numbered markers",
+      "clinical colour",
+      "wide scene plus macro detail"
+    ],
+    "refs": [
+      "Alphonse Bertillon - Crime scene and mugshot photographs (1880s-90s)",
+      "Weegee - crime scene photographs (1930s-40s)"
+    ],
+    "prompt": "forensic photography, crime scene, evidence scale, overhead view, flash, numbered markers, clinical colour, wide scene plus macro detail",
+    "img_q": "forensic crime scene photograph",
+    "wiki": "Forensic photography",
+    "related": [
+      "medical_photography",
+      "scientific_photography",
+      "cctv_aesthetic"
+    ],
+    "tags": [
+      "forensic",
+      "documentary",
+      "science"
+    ]
+  },
+  {
+    "id": "a3_scientific_photography",
+    "en": "Scientific Photography",
+    "zh": "科学摄影",
+    "aliases": [
+      "research photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Science & specialist",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "为科学研究记录与测量现象的类型，涵盖高速、显微、天文与多光谱成像；以可标定的尺度、受控条件和揭示肉眼不可见过程为特征。",
+    "def_en": "Photography used to record and measure phenomena for research, spanning high-speed, microscopic, astronomical and multispectral imaging; characterised by calibratable scale, controlled conditions and visibility of processes unseen by eye.",
+    "cues": [
+      "calibration scale",
+      "frozen invisible motion",
+      "microscopic detail",
+      "false colour",
+      "controlled black background",
+      "sequential frames"
+    ],
+    "refs": [
+      "Eadweard Muybridge - Animal Locomotion (1887)",
+      "Wilson Bentley - Snowflake photographs (1885)",
+      "Harold Edgerton - Milk Drop Coronet (1957)"
+    ],
+    "prompt": "scientific photography, high-speed, microscopic, false colour, sequential frames, laboratory, calibration scale, frozen invisible motion, controlled black background",
+    "img_q": "scientific high-speed photograph",
+    "wiki": "",
+    "related": [
+      "high_speed_photography",
+      "macro_photography",
+      "thermal_imaging"
+    ],
+    "tags": [
+      "science",
+      "technical",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_medical_photography",
+    "en": "Medical Photography",
+    "zh": "医学摄影",
+    "aliases": [
+      "clinical photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Science & specialist",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "用于诊断、教学与病历记录的医学影像实践，从1840年代临床银版到X光、内窥与MRI；以标准化体位、无影照明和可比较的序列为特征。",
+    "def_en": "Medical imaging for diagnosis, teaching and records, from 1840s clinical daguerreotypes to X-ray, endoscopy and MRI; characterised by standardised positioning, shadowless illumination and comparable series.",
+    "cues": [
+      "standardised body position",
+      "shadowless clinical light",
+      "black background",
+      "X-ray bone contrast",
+      "false-colour scan",
+      "before-and-after pairing"
+    ],
+    "refs": [
+      "Wilhelm Röntgen - Hand with Ring (1895)",
+      "Lennart Nilsson - A Child Is Born (1965)"
+    ],
+    "prompt": "medical photography, clinical, X-ray, standardised position, shadowless light, scan, black background, false-colour scan, before-and-after pairing",
+    "img_q": "medical X-ray photograph hand",
+    "wiki": "Medical photography",
+    "related": [
+      "scientific_photography",
+      "thermal_imaging",
+      "forensic_photography"
+    ],
+    "tags": [
+      "medical",
+      "science",
+      "technical"
+    ]
+  },
+  {
+    "id": "a3_underwater_photography",
+    "en": "Underwater Photography",
+    "zh": "水下摄影",
+    "aliases": [
+      "marine photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Science & specialist",
+    "era": "1856-",
+    "origin": "France / Global",
+    "def_zh": "在水下拍摄的类型，1856年威廉·汤普森首次成功，1893年布唐造出可用的水下相机；以蓝绿衰减、悬浮颗粒、折射变形和人造补光为特征。",
+    "def_en": "Photography made beneath water, first achieved by William Thompson in 1856 and made practical by Louis Boutan's camera in 1893; characterised by blue-green falloff, suspended particles, refraction and artificial fill.",
+    "cues": [
+      "blue-green colour cast",
+      "suspended particles",
+      "refracted distorted edges",
+      "artificial strobe falloff",
+      "silhouetted diver",
+      "surface light rays"
+    ],
+    "refs": [
+      "William Thompson - First underwater photographs (1856)",
+      "Louis Boutan - Underwater photographs (1893)",
+      "David Doubilet - coral reef photographs (1980s-)"
+    ],
+    "prompt": "underwater photography, blue-green water, diver silhouette, strobe light, coral reef, suspended particles, refracted distorted edges",
+    "img_q": "underwater photograph coral reef",
+    "wiki": "Underwater photography",
+    "related": [
+      "wildlife_photography",
+      "seascape_photography",
+      "scientific_photography"
+    ],
+    "tags": [
+      "marine",
+      "technical",
+      "nature"
+    ]
+  },
+  {
+    "id": "a3_post_mortem_photography",
+    "en": "Post-mortem Photography",
+    "zh": "遗容摄影",
+    "aliases": [
+      "mourning photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Science & specialist",
+    "era": "1840s-1900s",
+    "origin": "United States / Europe",
+    "def_zh": "19世纪中叶至20世纪初为逝者拍摄的纪念像，常让死者看似安睡或与家人合影；以床榻、鲜花、闭合双眼和长时间曝光带来的静穆感为特征。",
+    "def_en": "Memorial portraits of the dead made from the 1840s to the early 1900s, often posing the deceased as if asleep or with relatives; characterised by beds, flowers, closed eyes and the stillness of long exposure.",
+    "cues": [
+      "deceased posed as sleeping",
+      "bed and pillow",
+      "white flowers",
+      "closed eyes",
+      "family grouping around body",
+      "soft window light"
+    ],
+    "refs": [
+      "Southworth & Hawes - Post-mortem portrait (c.1850)",
+      "Unidentified photographer - Post-mortem portrait of a child (c.1860)"
+    ],
+    "prompt": "post-mortem photography, deceased at rest, bed, flowers, 19th century, soft light, deceased posed as sleeping",
+    "img_q": "post-mortem memorial photograph",
+    "wiki": "Post-mortem photography",
+    "related": [
+      "portrait_photography",
+      "vernacular_photography",
+      "low_key_lighting"
+    ],
+    "tags": [
+      "historical",
+      "mourning",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a3_paparazzi",
+    "en": "Paparazzi",
+    "zh": "狗仔队摄影",
+    "aliases": [
+      "celebrity candid photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "People",
+    "era": "1950s-",
+    "origin": "Italy / Global",
+    "def_zh": "以长焦偷拍名人在公共场合的私密瞬间、供小报与八卦媒体使用的类型，源自1950年代罗马；以遮挡、远距压缩、直闪和冲突感为特征。",
+    "def_en": "The long-lens, unposed pursuit of celebrities in public for tabloids and gossip media, originating in 1950s Rome; characterised by obstructions, telephoto compression, harsh flash and a sense of intrusion.",
+    "cues": [
+      "telephoto compression",
+      "harsh on-camera flash",
+      "obstruction and blur",
+      "celebrity caught off-guard",
+      "crowded street",
+      "high-contrast tabloid crop"
+    ],
+    "refs": [
+      "Tazio Secchiaroli - Anita Ekberg (1958)",
+      "Ron Galella - Jackie Onassis (1971)"
+    ],
+    "prompt": "paparazzi, telephoto celebrity candid, harsh flash, street, intrusion, tabloid, obstruction and blur, celebrity caught off-guard",
+    "img_q": "paparazzi celebrity candid photograph",
+    "wiki": "Paparazzi",
+    "related": [
+      "street_photography",
+      "flash_photography",
+      "event_photography"
+    ],
+    "tags": [
+      "celebrity",
+      "tabloid",
+      "20th-century"
+    ]
+  },
+  {
+    "id": "a3_spirit_photography",
+    "en": "Spirit Photography",
+    "zh": "灵魂摄影",
+    "aliases": [
+      "ghost photography"
+    ],
+    "domain": "image",
+    "kind": "genre",
+    "category": "Photographic genres",
+    "sub": "Science & specialist",
+    "era": "1860s-1930s",
+    "origin": "United States / United Kingdom",
+    "def_zh": "1860年代起流行、声称拍到亡灵的超自然摄影，实际多用二次曝光或蒙版；以半透明「幽灵」、裹白布的灵媒和肃穆的坐姿为特征。",
+    "def_en": "A paranormal photography popular from the 1860s that claimed to capture the dead, usually achieved by double exposure or masking; characterised by translucent 'ghosts', draped mediums and solemn sitters.",
+    "cues": [
+      "translucent ghost figure",
+      "double-exposed veil",
+      "draped medium",
+      "dim séance room",
+      "Victorian mourning dress",
+      "cabinet card mount"
+    ],
+    "refs": [
+      "William H. Mumler - Mary Todd Lincoln with the ghost of Abraham Lincoln (c.1872)",
+      "Édouard Isidore Buguet - Spirit photographs (1870s)"
+    ],
+    "prompt": "spirit photography, translucent ghost, double exposure, séance, Victorian mourning, cabinet card, double-exposed veil, draped medium",
+    "img_q": "spirit photograph ghost double exposure",
+    "wiki": "Spirit photography",
+    "related": [
+      "double_exposure",
+      "post_mortem_photography",
+      "surrealist_photography"
+    ],
+    "tags": [
+      "historical",
+      "paranormal",
+      "19th-century"
+    ]
+  },
+  {
+    "id": "a3_rembrandt_lighting",
+    "en": "Rembrandt Lighting",
+    "zh": "伦勃朗光",
+    "aliases": [
+      "Rembrandt light",
+      "rembrandt pattern"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Portrait lighting",
+    "sub": "Studio patterns",
+    "era": "17th century / 20th century",
+    "origin": "Netherlands / Global",
+    "def_zh": "源自伦勃朗油画的人像布光：主光高于眼位并偏侧约45度，使远侧脸颊形成三角形亮斑，其余面部落入柔和阴影。",
+    "def_en": "A portrait lighting pattern derived from Rembrandt's paintings: the key light sits above eye level and about 45 degrees to the side, leaving a small triangle of light on the far cheek while the rest of the face falls into soft shadow.",
+    "cues": [
+      "triangle of light on the far cheek",
+      "key light high and at 45 degrees",
+      "one side of face in shadow",
+      "catchlight at eleven o'clock",
+      "deep but open shadows",
+      "warm chiaroscuro skin"
+    ],
+    "refs": [
+      "Rembrandt van Rijn - Self-Portrait with Two Circles (c.1665)",
+      "Yousuf Karsh - Winston Churchill (1941)"
+    ],
+    "prompt": "Rembrandt lighting, triangle of light on cheek, 45 degree key light, chiaroscuro, dramatic portrait, one side of face in shadow",
+    "img_q": "Rembrandt lighting portrait",
+    "wiki": "Rembrandt lighting",
+    "related": [
+      "low_key_lighting",
+      "split_lighting",
+      "portrait_photography"
+    ],
+    "tags": [
+      "lighting",
+      "studio",
+      "classical"
+    ]
+  },
+  {
+    "id": "a3_loop_lighting",
+    "en": "Loop Lighting",
+    "zh": "循环光",
+    "aliases": [
+      "loop light",
+      "45 degree lighting"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Portrait lighting",
+    "sub": "Studio patterns",
+    "era": "20th century",
+    "origin": "Global",
+    "def_zh": "最通用的商业人像布光：主光略高于眼位、偏离鼻轴约30至45度，在鼻翼旁投下不接触唇线的小环形阴影。",
+    "def_en": "The most common commercial portrait pattern: the key light sits slightly above eye level and 30-45 degrees off the nose axis, casting a small loop shadow beside the nose that does not touch the lip line.",
+    "cues": [
+      "small loop shadow beside nose",
+      "shadow does not reach lip",
+      "both eyes lit",
+      "gentle cheek shadow",
+      "catchlight at ten or two o'clock",
+      "natural rounded face"
+    ],
+    "refs": [
+      "Irving Penn - Vogue portraits (1950s)",
+      "Richard Avedon - Jacob Israel Avedon (1969)"
+    ],
+    "prompt": "loop lighting, small nose shadow, 45 degree key, flattering portrait, studio, shadow does not reach lip",
+    "img_q": "loop lighting portrait",
+    "wiki": "",
+    "related": [
+      "rembrandt_lighting",
+      "broad_lighting",
+      "short_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "studio",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a3_split_lighting",
+    "en": "Split Lighting",
+    "zh": "分割光",
+    "aliases": [
+      "split light",
+      "half-face lighting"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Portrait lighting",
+    "sub": "Studio patterns",
+    "era": "20th century",
+    "origin": "Global",
+    "def_zh": "把主光置于人物正侧方90度，使脸一半受光、一半完全落入阴影，以强烈的明暗分界制造戏剧性或道德暧昧。",
+    "def_en": "A pattern placing the key light at 90 degrees to the side so that one half of the face is lit and the other falls entirely into shadow, using a hard division of light for drama or ambiguity.",
+    "cues": [
+      "exact half-face division",
+      "90 degree side key",
+      "one eye in shadow",
+      "hard shadow edge",
+      "no fill on dark side",
+      "sculptural cheekbone"
+    ],
+    "refs": [
+      "Yousuf Karsh - Winston Churchill (1941)",
+      "Bill Brandt - portrait studies (1940s)"
+    ],
+    "prompt": "split lighting, half face in shadow, 90 degree side light, hard edge, dramatic portrait, one eye in shadow",
+    "img_q": "split lighting half face",
+    "wiki": "",
+    "related": [
+      "low_key_lighting",
+      "rembrandt_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "studio",
+      "dramatic"
+    ]
+  },
+  {
+    "id": "a3_butterfly_lighting",
+    "en": "Butterfly Lighting",
+    "zh": "蝴蝶光",
+    "aliases": [
+      "Paramount lighting",
+      "glamour lighting"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Portrait lighting",
+    "sub": "Studio patterns",
+    "era": "1930s",
+    "origin": "United States",
+    "def_zh": "好莱坞 glamour 的经典布光：主光位于相机正上方、略高于额头，在鼻下投出对称蝴蝶状小阴影，使颧骨上扬、面部对称。",
+    "def_en": "The classic Hollywood glamour pattern: the key light is centred above the camera and slightly above the forehead, casting a symmetrical butterfly shadow under the nose and lifting the cheekbones.",
+    "cues": [
+      "butterfly shadow under nose",
+      "symmetrical face",
+      "key light centred above camera",
+      "defined cheekbones",
+      "catchlights at twelve o'clock",
+      "glossy Hollywood skin"
+    ],
+    "refs": [
+      "George Hurrell - Jean Harlow (1934)",
+      "Irving Penn - beauty photographs (1950s)"
+    ],
+    "prompt": "butterfly lighting, Paramount light, symmetrical face, shadow under nose, glamour portrait, key light centred above camera",
+    "img_q": "butterfly lighting glamour portrait",
+    "wiki": "",
+    "related": [
+      "clamshell_lighting",
+      "beauty_photography",
+      "high_key_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "studio",
+      "glamour"
+    ]
+  },
+  {
+    "id": "a3_broad_lighting",
+    "en": "Broad Lighting",
+    "zh": "宽光",
+    "aliases": [
+      "broad light"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Portrait lighting",
+    "sub": "Studio patterns",
+    "era": "20th century",
+    "origin": "Global",
+    "def_zh": "让人物转向光源，使靠近相机的一侧脸颊受光面积更大；会加宽脸型，常用于窄脸或需要开放、友善表情的肖像。",
+    "def_en": "A pattern in which the sitter turns toward the light so the side of the face nearer the camera is more broadly lit; it widens the face and suits narrow faces or an open, friendly expression.",
+    "cues": [
+      "near cheek broadly lit",
+      "far cheek in shadow",
+      "face appears wider",
+      "open frontal gaze",
+      "soft shadow under jaw",
+      "even skin exposure"
+    ],
+    "refs": [
+      "Irving Penn - portrait sittings (1950s)",
+      "Yousuf Karsh - portrait sittings (1950s)"
+    ],
+    "prompt": "broad lighting, near side of face lit, open expression, studio portrait, far cheek in shadow",
+    "img_q": "broad lighting portrait",
+    "wiki": "",
+    "related": [
+      "short_lighting",
+      "loop_lighting",
+      "portrait_photography"
+    ],
+    "tags": [
+      "lighting",
+      "studio",
+      "portrait"
+    ]
+  },
+  {
+    "id": "a3_short_lighting",
+    "en": "Short Lighting",
+    "zh": "窄光",
+    "aliases": [
+      "short light"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Portrait lighting",
+    "sub": "Studio patterns",
+    "era": "20th century",
+    "origin": "Global",
+    "def_zh": "让人物背向光源，使远离相机的一侧脸受光；受光面变窄，能收窄脸型并加深颧骨与下颌的立体感。",
+    "def_en": "A pattern in which the sitter turns away from the light so the far side of the face is lit; the lit area narrows, slimming the face and deepening cheekbone and jaw definition.",
+    "cues": [
+      "far cheek lit",
+      "near cheek shadowed",
+      "face appears narrower",
+      "sculpted jawline",
+      "soft rim on dark side",
+      "moody three-quarter turn"
+    ],
+    "refs": [
+      "Yousuf Karsh - Ernest Hemingway (1958)",
+      "Irving Penn - portrait sittings (1950s)"
+    ],
+    "prompt": "short lighting, far side lit, narrow face, sculpted cheekbone, three quarter turn, studio, near cheek shadowed",
+    "img_q": "short lighting portrait",
+    "wiki": "",
+    "related": [
+      "broad_lighting",
+      "rembrandt_lighting",
+      "low_key_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "studio",
+      "portrait"
+    ]
+  },
+  {
+    "id": "a3_clamshell_lighting",
+    "en": "Clamshell Lighting",
+    "zh": "蚌壳光",
+    "aliases": [
+      "clamshell light",
+      "beauty lighting"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Portrait lighting",
+    "sub": "Studio patterns",
+    "era": "20th century",
+    "origin": "United States",
+    "def_zh": "上下夹光的柔光方案：大型柔光箱置于脸前上方，反光板或第二柔光箱在下方向上补光，几乎消除阴影，使皮肤通透、眼神有双catchlight。",
+    "def_en": "A soft two-light setup: a large softbox above and in front of the face with a reflector or second softbox below, eliminating most shadow for luminous skin and twin catchlights in the eyes.",
+    "cues": [
+      "shadowless frontal light",
+      "twin catchlights",
+      "glowing even skin",
+      "soft jawline",
+      "flat but dimensional",
+      "subtle under-chin fill"
+    ],
+    "refs": [
+      "Irving Penn - beauty photographs (1950s)",
+      "Richard Avedon - Audrey Hepburn (1957)"
+    ],
+    "prompt": "clamshell lighting, softbox above and below, shadowless skin, twin catchlights, beauty portrait, shadowless frontal light",
+    "img_q": "clamshell beauty lighting portrait",
+    "wiki": "",
+    "related": [
+      "butterfly_lighting",
+      "beauty_photography",
+      "high_key_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "beauty",
+      "studio"
+    ]
+  },
+  {
+    "id": "a3_high_key_lighting",
+    "en": "High-key Lighting",
+    "zh": "高调光",
+    "aliases": [
+      "high key",
+      "bright lighting"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Portrait lighting",
+    "sub": "Mood",
+    "era": "1930s-",
+    "origin": "United States",
+    "def_zh": "以大面积柔光和白色环境把画面整体推到高亮度、低对比，阴影极少；常用于喜剧、时尚与美妆，传达轻盈、洁净与乐观。",
+    "def_en": "A lighting approach that pushes the whole image to high brightness and low contrast with large soft sources and white surroundings, nearly eliminating shadow; common in comedy, fashion and beauty for lightness and optimism.",
+    "cues": [
+      "predominantly white frame",
+      "very low contrast",
+      "minimal shadow",
+      "white seamless background",
+      "bright even skin",
+      "soft grey detail only"
+    ],
+    "refs": [
+      "Richard Avedon - In the American West (1985)",
+      "Irving Penn - white-background portraits (1950s)"
+    ],
+    "prompt": "high key lighting, white background, low contrast, bright even skin, minimal shadow, clean, predominantly white frame",
+    "img_q": "high key white portrait",
+    "wiki": "High-key lighting",
+    "related": [
+      "low_key_lighting",
+      "clamshell_lighting",
+      "beauty_photography"
+    ],
+    "tags": [
+      "lighting",
+      "bright",
+      "commercial"
+    ]
+  },
+  {
+    "id": "a3_low_key_lighting",
+    "en": "Low-key Lighting",
+    "zh": "低调光",
+    "aliases": [
+      "low key",
+      "dark lighting"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Portrait lighting",
+    "sub": "Mood",
+    "era": "1930s-",
+    "origin": "United States",
+    "def_zh": "以少量硬光、黑色背景和深阴影构成画面，大部分区域压到暗部，只保留面部或轮廓的关键亮部；源自黑色电影与经典肖像。",
+    "def_en": "A approach built from a small hard source, dark background and deep shadow, with most of the frame driven down so only the face or contour carries the key light; rooted in film noir and classic portraiture.",
+    "cues": [
+      "mostly dark frame",
+      "single hard key light",
+      "deep black background",
+      "bright rim or contour",
+      "strong shadow falloff",
+      "isolated face"
+    ],
+    "refs": [
+      "Yousuf Karsh - Winston Churchill (1941)",
+      "George Hurrell - Hollywood portraits (1930s)"
+    ],
+    "prompt": "low key lighting, dark background, single hard light, deep shadow, dramatic, mostly dark frame, bright rim or contour",
+    "img_q": "low key dramatic portrait",
+    "wiki": "Low-key lighting",
+    "related": [
+      "high_key_lighting",
+      "split_lighting"
+    ],
+    "tags": [
+      "lighting",
+      "dark",
+      "dramatic"
+    ]
+  },
+  {
+    "id": "a3_natural_window_light",
+    "en": "Natural Window Light",
+    "zh": "自然窗光",
+    "aliases": [
+      "window light",
+      "north light"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Portrait lighting",
+    "sub": "Mood",
+    "era": "17th century / 1840s-",
+    "origin": "Global",
+    "def_zh": "只用一个朝向天空的窗户作为主光的布光方式，光质柔和、方向明确，人物常侧对窗户；从维米尔绘画到早期肖像摄影都依赖它。",
+    "def_en": "Lighting with a single sky-facing window as the key, giving soft but directional illumination, usually with the sitter turned toward the glass; used from Vermeer's paintings to early portrait photography.",
+    "cues": [
+      "single soft directional source",
+      "window-shaped highlight",
+      "gentle shadow side",
+      "cool north light",
+      "catchlight from one side",
+      "domestic interior context"
+    ],
+    "refs": [
+      "Julia Margaret Cameron - Iago (1867)",
+      "Irving Penn - natural-light portraits (1940s-50s)",
+      "Johannes Vermeer - Girl with a Pearl Earring (c.1665)"
+    ],
+    "prompt": "natural window light, soft directional light, single source, domestic interior, gentle shadow, window-shaped highlight, cool north light",
+    "img_q": "window light portrait",
+    "wiki": "",
+    "related": [
+      "rembrandt_lighting",
+      "portrait_photography",
+      "boudoir_photography"
+    ],
+    "tags": [
+      "lighting",
+      "natural",
+      "painterly"
+    ]
+  },
+  {
+    "id": "a3_long_exposure",
+    "en": "Long Exposure",
+    "zh": "长曝光",
+    "aliases": [
+      "slow shutter",
+      "long shutter speed"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Exposure & time",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "以数秒至数小时快门记录时间流动的技术：运动物体化为拖影或消失，水面与云层变得平滑，静态建筑保持锐利。",
+    "def_en": "A technique using exposures from seconds to hours to record the flow of time: moving subjects blur or vanish, water and cloud become smooth, while static architecture stays sharp.",
+    "cues": [
+      "silky water",
+      "cloud streaks",
+      "light trails",
+      "ghosted pedestrians",
+      "star trails",
+      "very smooth tonal gradients"
+    ],
+    "refs": [
+      "Michael Wesely - Potsdamer Platz long exposures (1997-99)",
+      "Hiroshi Sugimoto - Seascapes (1980-)"
+    ],
+    "prompt": "long exposure, silky water, cloud streaks, light trails, ghosted people, night city, very smooth tonal gradients",
+    "img_q": "long exposure city night photograph",
+    "wiki": "Long exposure",
+    "related": [
+      "light_painting",
+      "slow_sync"
+    ],
+    "tags": [
+      "time",
+      "technical",
+      "night"
+    ]
+  },
+  {
+    "id": "a3_double_exposure",
+    "en": "Double Exposure",
+    "zh": "双重曝光",
+    "aliases": [
+      "double-exposure",
+      "in-camera composite"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Exposure & time",
+    "era": "1860s-",
+    "origin": "Global",
+    "def_zh": "在同一张底片或传感器上曝光两次，把两个场景叠合为一张半透明影像；早期用于灵魂摄影，后成为超现实与时尚的常用修辞。",
+    "def_en": "Two exposures recorded on the same negative or sensor, fusing two scenes into one translucent image; first used in spirit photography and later a standard Surrealist and fashion device.",
+    "cues": [
+      "two translucent layers",
+      "ghosted face within landscape",
+      "lowered contrast",
+      "ambiguous overlapping edges",
+      "double silhouette",
+      "dreamy misregistration"
+    ],
+    "refs": [
+      "Man Ray - double-exposure portraits (1930s)",
+      "Jerry Uelsmann - untitled photomontages (1960s)",
+      "Claude Cahun - self-portrait experiments (1920s)"
+    ],
+    "prompt": "double exposure, two translucent layers, ghosted face, overlapping landscape, dreamy, low contrast, ambiguous overlapping edges",
+    "img_q": "double exposure portrait landscape",
+    "wiki": "Double exposure",
+    "related": [
+      "multiple_exposure",
+      "spirit_photography",
+      "surrealist_photography"
+    ],
+    "tags": [
+      "technical",
+      "surreal",
+      "in-camera"
+    ]
+  },
+  {
+    "id": "a3_multiple_exposure",
+    "en": "Multiple Exposure",
+    "zh": "多重曝光",
+    "aliases": [
+      "multi-exposure",
+      "stroboscopic exposure"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Exposure & time",
+    "era": "1880s-",
+    "origin": "Global",
+    "def_zh": "三次以上曝光叠合于同一画面，既可将同一人物记录为连续动作的多个位置，也可叠加纹理与场景；与仅两次的双重曝光在密度和读解上不同。",
+    "def_en": "Three or more exposures on one frame, used either to record one figure at successive positions or to stack textures and scenes; unlike a simple double exposure, it builds density and sequence.",
+    "cues": [
+      "repeated figure in one frame",
+      "motion sequence positions",
+      "accumulated density",
+      "overlapping textures",
+      "stroboscopic rhythm",
+      "ghosted limbs"
+    ],
+    "refs": [
+      "Eadweard Muybridge - Animal Locomotion (1887)",
+      "Étienne-Jules Marey - chronophotographs (1880s)",
+      "Harold Edgerton - stroboscopic golf swing (1930s)"
+    ],
+    "prompt": "multiple exposure, repeated figure, motion sequence, stroboscopic, overlapping frames, ghosting, accumulated density, ghosted limbs, fine detail, tonal range, direct observation",
+    "img_q": "multiple exposure motion sequence",
+    "wiki": "Multiple exposure",
+    "related": [
+      "double_exposure",
+      "long_exposure",
+      "stroboscopic_flash"
+    ],
+    "tags": [
+      "technical",
+      "motion",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a3_light_painting",
+    "en": "Light Painting",
+    "zh": "光绘",
+    "aliases": [
+      "light drawing",
+      "light graffiti"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Exposure & time",
+    "era": "1910s-",
+    "origin": "Global",
+    "def_zh": "在长曝光期间用移动光源在镜头前绘制线条，或用手电照亮场景局部；光源轨迹成为画面中的发光笔迹，人本身常隐去。",
+    "def_en": "Moving a light source in front of the lens during a long exposure, or painting a scene with a torch; the light's path becomes a luminous mark while the person holding it usually disappears.",
+    "cues": [
+      "luminous drawn lines",
+      "black background",
+      "light trails around a figure",
+      "selective torch illumination",
+      "coloured gel streaks",
+      "invisible light bearer"
+    ],
+    "refs": [
+      "Gjon Mili - Picasso Draws with Light (1949)",
+      "Eric Staller - Light Drawings (1970s)"
+    ],
+    "prompt": "light painting, luminous lines, long exposure, dark scene, black background, light trails around a figure",
+    "img_q": "light painting long exposure",
+    "wiki": "Light painting",
+    "related": [
+      "long_exposure",
+      "stroboscopic_flash"
+    ],
+    "tags": [
+      "technical",
+      "light",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a3_high_speed_photography",
+    "en": "High-speed Photography",
+    "zh": "高速摄影",
+    "aliases": [
+      "high speed photography",
+      "freeze motion"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Exposure & time",
+    "era": "1850s-",
+    "origin": "Global",
+    "def_zh": "用极短曝光或极短闪光凝固肉眼不可见的瞬间，如子弹穿苹果、奶滴皇冠；关键在于闪光持续时间而非快门速度。",
+    "def_en": "Freezing invisible instants, such as a bullet through an apple or a milk-drop coronet, with extremely short exposures or flashes; the flash duration, not the shutter speed, does the work.",
+    "cues": [
+      "frozen splash crown",
+      "bullet mid-flight",
+      "shattering glass suspended",
+      "no motion blur",
+      "crisp droplet edges",
+      "black studio background"
+    ],
+    "refs": [
+      "Harold Edgerton - Milk Drop Coronet (1957)",
+      "Eadweard Muybridge - The Horse in Motion (1878)"
+    ],
+    "prompt": "high-speed photography, frozen splash, bullet, milk drop, no motion blur, black background, bullet mid-flight, shattering glass suspended",
+    "img_q": "high speed photograph milk drop",
+    "wiki": "High-speed photography",
+    "related": [
+      "stroboscopic_flash",
+      "scientific_photography",
+      "flash_photography"
+    ],
+    "tags": [
+      "technical",
+      "motion",
+      "science"
+    ]
+  },
+  {
+    "id": "a3_tilt_shift",
+    "en": "Tilt-shift",
+    "zh": "移轴摄影",
+    "aliases": [
+      "tilt shift",
+      "miniature effect"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "1960s-",
+    "origin": "Global",
+    "def_zh": "用可倾斜与偏移的镜头改变焦平面或校正透视；当大光圈倾斜使清晰带变窄时，真实城市会像微缩模型，同时可保持建筑垂直线笔直。",
+    "def_en": "Using a lens that tilts and shifts to move the plane of focus or correct perspective; a tilted wide aperture narrows the sharp band so real cities look like models, while shifting keeps verticals straight.",
+    "cues": [
+      "narrow band of focus",
+      "miniature-looking city",
+      "selective blur top and bottom",
+      "toy-like scale",
+      "corrected building verticals",
+      "high saturation"
+    ],
+    "refs": [
+      "Vincent Laforet - tilt-shift aerials (2000s)",
+      "Ben Thomas - Tiny Tokyo (2013)"
+    ],
+    "prompt": "tilt shift, miniature effect, narrow focus band, aerial city, toy scale, selective blur, corrected building verticals",
+    "img_q": "tilt shift miniature city",
+    "wiki": "Tilt–shift photography",
+    "related": [
+      "aerial_photography",
+      "focus_stacking",
+      "architectural_photography"
+    ],
+    "tags": [
+      "optics",
+      "technical",
+      "scale"
+    ]
+  },
+  {
+    "id": "a3_infrared_photography",
+    "en": "Infrared Photography",
+    "zh": "红外摄影",
+    "aliases": [
+      "IR photography",
+      "infrared film"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "1910s-",
+    "origin": "Global",
+    "def_zh": "记录近红外波段而非可见光：健康植被因叶绿素强烈反射而发亮，天空与水面变暗，皮肤趋于瓷白，形成超现实的明暗关系。",
+    "def_en": "Recording near-infrared rather than visible light: chlorophyll-rich foliage glows, sky and water darken, skin turns porcelain, producing a surreal reversal of normal tonal relationships.",
+    "cues": [
+      "glowing white foliage",
+      "near-black sky",
+      "porcelain skin",
+      "dark water",
+      "halo around leaves",
+      "surreal tonal reversal"
+    ],
+    "refs": [
+      "Richard Mosse - Infra (2011)",
+      "Unidentified photographer - infrared landscape on Kodak HIE (1970s)"
+    ],
+    "prompt": "infrared photography, white foliage, black sky, porcelain skin, surreal landscape, IR, dark water, halo around leaves",
+    "img_q": "infrared landscape white trees",
+    "wiki": "Infrared photography",
+    "related": [
+      "ultraviolet_photography",
+      "thermal_imaging"
+    ],
+    "tags": [
+      "technical",
+      "surreal",
+      "nature"
+    ]
+  },
+  {
+    "id": "a3_ultraviolet_photography",
+    "en": "Ultraviolet Photography",
+    "zh": "紫外摄影",
+    "aliases": [
+      "UV photography",
+      "reflected ultraviolet"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "1900s-",
+    "origin": "Global",
+    "def_zh": "用紫外光源与仅透紫外的滤镜记录反射或荧光紫外；可显现皮肤色素沉着、矿物与花粉标记，画面常呈深紫、荧光蓝或病态暗调。",
+    "def_en": "Recording reflected or fluorescent ultraviolet with UV sources and filters; it reveals skin pigmentation, minerals and pollen marks, often in deep violet, fluorescent blue or a clinical dark tone.",
+    "cues": [
+      "deep violet palette",
+      "fluorescent blue glow",
+      "freckles and pigmentation revealed",
+      "dark background",
+      "nectar guides on flowers",
+      "clinical texture"
+    ],
+    "refs": [
+      "Cara Phillips - Ultraviolet Beauties (2010)",
+      "Unidentified photographer - ultraviolet fluorescence study (2000s)"
+    ],
+    "prompt": "ultraviolet photography, violet glow, fluorescence, revealed skin pigmentation, dark background, deep violet palette, fluorescent blue glow",
+    "img_q": "ultraviolet fluorescence photograph",
+    "wiki": "Ultraviolet photography",
+    "related": [
+      "infrared_photography",
+      "scientific_photography"
+    ],
+    "tags": [
+      "technical",
+      "science",
+      "surreal"
+    ]
+  },
+  {
+    "id": "a3_cross_processing",
+    "en": "Cross-processing",
+    "zh": "交叉冲洗",
+    "aliases": [
+      "X-pro",
+      "cross process"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Darkroom",
+    "era": "1980s-1990s",
+    "origin": "Global",
+    "def_zh": "故意用错误的化学工艺冲洗胶片，如以E-6冲C-41负片；导致色彩偏移、对比暴涨、青色阴影与黄色高光，是1990年代时尚与音乐的标志性外观。",
+    "def_en": "Deliberately developing film in the wrong chemistry, such as C-41 negative in E-6; the result is shifted colour, exploding contrast, cyan shadows and yellow highlights, a signature 1990s fashion and music look.",
+    "cues": [
+      "cyan shadows",
+      "yellow-green highlights",
+      "crushed contrast",
+      "clipped saturated colour",
+      "magenta skin shift",
+      "grungy grain"
+    ],
+    "refs": [
+      "Jean-Baptiste Mondino - cross-processed fashion (1990s)",
+      "Unidentified photographer - cross-processed snapshot (1990s)"
+    ],
+    "prompt": "cross processed film, cyan shadows, yellow highlights, crushed contrast, saturated, 1990s, clipped saturated colour, magenta skin shift",
+    "img_q": "cross processed colour photograph",
+    "wiki": "Cross-processing",
+    "related": [
+      "bleach_bypass",
+      "split_toning",
+      "lomography"
+    ],
+    "tags": [
+      "analogue",
+      "colour",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a3_bleach_bypass",
+    "en": "Bleach Bypass",
+    "zh": "漂白跳过",
+    "aliases": [
+      "skip bleach",
+      "silver retention"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Darkroom",
+    "era": "1960s-",
+    "origin": "United States / Europe",
+    "def_zh": "冲洗时跳过漂白步骤，保留银盐与染料并存，得到高对比、低饱和、金属灰的影像；电影《七宗罪》使其成为90年代粗粝美学的代名词。",
+    "def_en": "A processing step that omits the bleach so silver remains alongside dye, giving high contrast, low saturation and a metallic grey tonality; Seven made it the signature of 1990s grit.",
+    "cues": [
+      "desaturated metallic colour",
+      "crushed blacks",
+      "silvery highlights",
+      "cold grey-green cast",
+      "high contrast",
+      "harsh skin texture"
+    ],
+    "refs": [
+      "Darius Khondji - Seven (1995)",
+      "Janusz Kamiński - Saving Private Ryan (1998)"
+    ],
+    "prompt": "bleach bypass, desaturated metallic colour, crushed blacks, silver highlights, high contrast, gritty, cold grey-green cast",
+    "img_q": "bleach bypass cinematic still",
+    "wiki": "Bleach bypass",
+    "related": [
+      "cross_processing",
+      "split_toning",
+      "low_key_lighting"
+    ],
+    "tags": [
+      "analogue",
+      "cinematic",
+      "1990s"
+    ]
+  },
+  {
+    "id": "a3_push_pull_processing",
+    "en": "Push and Pull Processing",
+    "zh": "增感与减感冲洗",
+    "aliases": [
+      "push processing",
+      "pull processing"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Darkroom",
+    "era": "1930s-",
+    "origin": "Global",
+    "def_zh": "通过延长或缩短显影时间改变胶片有效感光度：增感（push）提高亮度但增大颗粒与对比，减感（pull）降低对比、保留高光。",
+    "def_en": "Changing development time to alter a film's effective speed: pushing increases brightness at the cost of grain and contrast, while pulling lowers contrast and protects highlights.",
+    "cues": [
+      "coarse pushed grain",
+      "blown or lifted highlights",
+      "increased contrast",
+      "milky pulled shadows",
+      "dense black areas",
+      "rough tonal transitions"
+    ],
+    "refs": [
+      "Daido Moriyama - pushed grainy prints (1970s)",
+      "Anders Petersen - Café Lehmitz (1978)"
+    ],
+    "prompt": "push processed film, coarse grain, high contrast, lifted blacks, gritty, black and white, blown or lifted highlights",
+    "img_q": "push processed grainy photograph",
+    "wiki": "Push processing",
+    "related": [
+      "film_grain",
+      "provoke",
+      "zone_system"
+    ],
+    "tags": [
+      "analogue",
+      "darkroom",
+      "technical"
+    ]
+  },
+  {
+    "id": "a3_zone_system",
+    "en": "Zone System",
+    "zh": "区域系统",
+    "aliases": [
+      "Zone System"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Darkroom",
+    "era": "1940s-",
+    "origin": "United States",
+    "def_zh": "安塞尔·亚当斯与弗雷德·阿彻提出的黑白曝光控制法：把从纯黑到纯白分为十一个区域，先测光决定阴影落点，再通过显影控制高光密度。",
+    "def_en": "The black-and-white exposure method codified by Ansel Adams and Fred Archer: eleven zones from pure black to pure white, with metering fixing shadow placement and development controlling highlight density.",
+    "cues": [
+      "full tonal range",
+      "detail in deepest shadow",
+      "textured highlights",
+      "precise black and white",
+      "large-format clarity",
+      "deliberate contrast control"
+    ],
+    "refs": [
+      "Ansel Adams - Moonrise, Hernandez, New Mexico (1941)",
+      "Minor White - tonal sequences (1960s)"
+    ],
+    "prompt": "zone system, full tonal range, black and white, shadow detail, highlight texture, large format, textured highlights",
+    "img_q": "zone system black and white landscape",
+    "wiki": "Zone System",
+    "related": [
+      "gelatin_silver_print",
+      "landscape_photography",
+      "hdr"
+    ],
+    "tags": [
+      "analogue",
+      "technical",
+      "black-and-white"
+    ]
+  },
+  {
+    "id": "a3_hdr",
+    "en": "HDR",
+    "zh": "高动态范围合成",
+    "aliases": [
+      "high dynamic range",
+      "HDR imaging"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Post-production",
+    "era": "1990s-",
+    "origin": "Global",
+    "def_zh": "合并同一场景多档不同曝光的照片，把传感器无法同时容纳的窗光与室内暗部压入可读范围；处理过度时出现灰平阴影与发光边缘。",
+    "def_en": "Blending multiple exposures of one scene so highlight and shadow detail the sensor cannot hold at once both remain readable; over-processed results show flat grey shadows and glowing edges.",
+    "cues": [
+      "window detail preserved",
+      "flat shadow mids",
+      "halo along high-contrast edges",
+      "unnaturally even exposure",
+      "saturated micro-contrast",
+      "interior and sky both visible"
+    ],
+    "refs": [
+      "Trey Ratcliff - HDR landscapes (2000s)",
+      "Unidentified photographer - HDR real estate interior (2010s)"
+    ],
+    "prompt": "HDR photograph, window detail, flat shadows, halo edges, even exposure, real estate interior, flat shadow mids",
+    "img_q": "HDR interior real estate photograph",
+    "wiki": "High-dynamic-range imaging",
+    "related": [
+      "real_estate_photography",
+      "focus_stacking"
+    ],
+    "tags": [
+      "digital",
+      "post-production",
+      "technical"
+    ]
+  },
+  {
+    "id": "a3_panorama",
+    "en": "Panorama",
+    "zh": "全景摄影",
+    "aliases": [
+      "panoramic photography",
+      "wide panorama"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Format",
+    "era": "1840s-",
+    "origin": "Global",
+    "def_zh": "以超宽画幅覆盖超出常规视角的场景，可用裁切、拼接或摇头相机实现；视觉上强调横向延展、地平线与连续空间。",
+    "def_en": "An ultra-wide image covering more than a normal field of view, made by cropping, stitching or a rotating camera; visually it stresses lateral extension, horizon and continuous space.",
+    "cues": [
+      "very wide aspect ratio",
+      "continuous horizon",
+      "lateral sweep",
+      "stitched seams",
+      "tiny figures in vast space",
+      "edge distortion"
+    ],
+    "refs": [
+      "Eadweard Muybridge - Panorama of San Francisco (1878)",
+      "George R. Lawrence - Alton Limited (1900)"
+    ],
+    "prompt": "panorama, ultra wide aspect ratio, continuous horizon, sweeping landscape, stitched, lateral sweep, tiny figures in vast space",
+    "img_q": "panoramic landscape photograph",
+    "wiki": "Panorama",
+    "related": [
+      "google_street_view",
+      "360_photography",
+      "landscape_photography"
+    ],
+    "tags": [
+      "format",
+      "wide",
+      "technical"
+    ]
+  },
+  {
+    "id": "a3_360_photography",
+    "en": "360 Photography",
+    "zh": "360度摄影",
+    "aliases": [
+      "spherical photography",
+      "equirectangular photo"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Format",
+    "era": "1990s-",
+    "origin": "Global",
+    "def_zh": "用多镜头或全景云台记录完整球面视野，输出等距柱状投影，供虚拟漫游与头显观看；画面两端有强烈透视拉伸。",
+    "def_en": "Capturing a full spherical field with multiple lenses or a panoramic head and outputting an equirectangular projection for virtual tours and headsets; perspective stretches strongly at the poles and edges.",
+    "cues": [
+      "equirectangular distortion",
+      "full spherical view",
+      "visible tripod nadir",
+      "seam between lenses",
+      "interactive viewpoint",
+      "wide room coverage"
+    ],
+    "refs": [
+      "Google Street View - 360 panoramas (2007-)",
+      "NASA - Curiosity rover panoramas (2012)"
+    ],
+    "prompt": "360 photography, equirectangular, spherical panorama, virtual tour, wide distortion, full spherical view, visible tripod nadir",
+    "img_q": "360 equirectangular panorama",
+    "wiki": "",
+    "related": [
+      "panorama",
+      "google_street_view",
+      "virtual_photography"
+    ],
+    "tags": [
+      "format",
+      "digital",
+      "immersive"
+    ]
+  },
+  {
+    "id": "a3_drone_photography",
+    "en": "Drone Photography",
+    "zh": "无人机摄影",
+    "aliases": [
+      "UAV photography",
+      "aerial drone"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "2010s-",
+    "origin": "Global",
+    "def_zh": "以多旋翼无人机搭载小型相机拍摄的空中影像，2010年代随消费级机型普及；提供低空俯视、垂直俯拍与可重复的航线视角。",
+    "def_en": "Aerial imaging from small cameras on multirotor drones, common from the 2010s with consumer models; it offers low-altitude top-down views, vertical look-down angles and repeatable flight-path perspectives.",
+    "cues": [
+      "low-altitude top-down view",
+      "vertical nadir shot",
+      "geometric shadows",
+      "tiny human figures",
+      "smooth orbital arc",
+      "wide dynamic landscape"
+    ],
+    "refs": [
+      "Edward Burtynsky - aerial industrial landscapes (2000s)",
+      "Dirk Dallas - From Where I Drone (2010s)"
+    ],
+    "prompt": "drone photography, aerial top-down, nadir view, geometric shadows, low altitude, landscape, vertical nadir shot, tiny human figures",
+    "img_q": "drone aerial top-down photograph",
+    "wiki": "Drone photography",
+    "related": [
+      "aerial_photography",
+      "satellite_imagery",
+      "360_photography"
+    ],
+    "tags": [
+      "technology",
+      "aerial",
+      "2010s"
+    ]
+  },
+  {
+    "id": "a3_pinhole_photography",
+    "en": "Pinhole Photography",
+    "zh": "针孔摄影",
+    "aliases": [
+      "pinhole camera",
+      "camera obscura photography"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "1850s-",
+    "origin": "Global",
+    "def_zh": "不用镜头，只让光通过小孔成像：视场极广、景深无限、边缘失光且长曝光导致运动模糊，画面带梦幻与时间感。",
+    "def_en": "Imaging through a tiny aperture instead of a lens: an extremely wide field, unlimited depth of field, edge falloff and long-exposure motion blur produce a dreamlike sense of time.",
+    "cues": [
+      "extreme wide angle",
+      "infinite depth of field",
+      "dark corner falloff",
+      "long-exposure blur",
+      "soft low-contrast edges",
+      "distorted perspective"
+    ],
+    "refs": [
+      "Ruth Thorne-Thomsen - pinhole photographs (1970s-80s)",
+      "Eric Renner - pinhole photographs (1980s)"
+    ],
+    "prompt": "pinhole photography, extreme wide angle, vignetting, long exposure blur, soft edges, dreamlike, infinite depth of field",
+    "img_q": "pinhole camera photograph",
+    "wiki": "Pinhole camera",
+    "related": [
+      "lensbaby",
+      "toy_camera"
+    ],
+    "tags": [
+      "optical",
+      "lo-fi",
+      "experimental"
+    ]
+  },
+  {
+    "id": "a3_toy_camera",
+    "en": "Toy Camera",
+    "zh": "玩具相机",
+    "aliases": [
+      "plastic camera",
+      "Holga Diana"
+    ],
+    "domain": "image",
+    "kind": "technique",
+    "category": "Camera & darkroom techniques",
+    "sub": "Optics",
+    "era": "1960s-",
+    "origin": "Hong Kong / Global",
+    "def_zh": "以廉价塑料相机拍摄的美学：塑料镜片造成低锐度、暗角、漏光与色差，简单快门带来不可控曝光，刻意保留瑕疵与偶然性。",
+    "def_en": "The aesthetic of cheap plastic cameras: soft plastic optics produce low sharpness, vignetting, light leaks and chromatic fringing, while simple shutters give unpredictable exposure and prized accidents.",
+    "cues": [
+      "soft plastic lens",
+      "heavy vignetting",
+      "light leaks",
+      "chromatic fringing",
+      "unpredictable exposure",
+      "square medium-format frame"
+    ],
+    "refs": [
+      "David Burnett - Holga political coverage (2000s)",
+      "Unidentified photographer - Holga snapshot (1990s)"
+    ],
+    "prompt": "toy camera, Holga, soft lens, vignetting, light leak, lo-fi, imperfect, chromatic fringing, unpredictable exposure, square medium-format frame",
+    "img_q": "Holga toy camera photograph",
+    "wiki": "Toy camera",
+    "related": [
+      "lomography",
+      "pinhole_photography",
+      "film_grain"
+    ],
+    "tags": [
+      "lo-fi",
+      "analogue",
+      "accidental"
+    ]
+  }
+]

@@ -1,0 +1,2135 @@
+[
+  {
+    "id": "game_platformer_genre",
+    "en": "Platformer",
+    "zh": "平台跳跃游戏",
+    "aliases": [
+      "jump-and-run",
+      "platform game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Jump-and-run level design",
+    "era": "1980s-present",
+    "origin": "United States / Japan",
+    "def_zh": "以在悬空平台间精确跳跃为核心的动作游戏类型；关卡用可读的地面边缘、危险间距与背景分层组织，角色跳跃弧线被夸张以便判读。",
+    "def_en": "An action genre built on precise jumping between suspended platforms; levels organise readable ledges, hazard gaps and layered backdrops, while jump arcs are exaggerated for judgement.",
+    "cues": [
+      "floating platform silhouettes",
+      "exaggerated parabolic jump",
+      "clear ledge edge contrast",
+      "bottomless-pit negative space",
+      "collectible trails",
+      "layered parallax sky"
+    ],
+    "refs": [
+      "Nintendo - Super Mario Bros. (1985)",
+      "Maddy Makes Games - Celeste (2018)"
+    ],
+    "prompt": "platformer game scene, floating platforms, exaggerated jump arc, clear ledge edges, bottomless pit, collectible trail, layered parallax",
+    "img_q": "platformer video game screenshot",
+    "wiki": "Platformer",
+    "related": [
+      "game_side_scrolling_view",
+      "game_metroidvania_genre"
+    ],
+    "tags": [
+      "action",
+      "2D",
+      "level design"
+    ]
+  },
+  {
+    "id": "game_metroidvania_genre",
+    "en": "Metroidvania",
+    "zh": "银河恶魔城",
+    "aliases": [
+      "search action",
+      "exploration platformer"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Interconnected ability-gated map",
+    "era": "1986-present",
+    "origin": "Japan",
+    "def_zh": "以一张连续互通、按能力解锁区域的地图为核心的探索动作类型；视觉上强调房间边界、锁住的门、可记忆的地标与回头路径。",
+    "def_en": "An exploration action genre built around one continuous, interconnected map gated by acquired abilities; visually it stresses room boundaries, locked doors, memorable landmarks and backtrackable routes.",
+    "cues": [
+      "interconnected room grid",
+      "ability-locked doors",
+      "colour-coded map regions",
+      "distinct landmark silhouettes",
+      "vertical shafts",
+      "secret breakable walls"
+    ],
+    "refs": [
+      "Nintendo - Super Metroid (1994)",
+      "Konami - Castlevania: Symphony of the Night (1997)"
+    ],
+    "prompt": "metroidvania game, interconnected rooms, ability-gated doors, colour coded map, landmark silhouettes, vertical shaft, secret walls",
+    "img_q": "metroidvania game map screenshot",
+    "wiki": "Metroidvania",
+    "related": [
+      "game_platformer_genre",
+      "game_side_scrolling_view"
+    ],
+    "tags": [
+      "exploration",
+      "2D",
+      "action"
+    ]
+  },
+  {
+    "id": "game_roguelike_genre",
+    "en": "Roguelike",
+    "zh": "类Rogue游戏",
+    "aliases": [
+      "traditional roguelike",
+      "procedural dungeon crawl"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Procedural turn-based dungeon",
+    "era": "1980-present",
+    "origin": "United States",
+    "def_zh": "以程序生成地牢、永久死亡与回合制网格移动为核心的传统类型；画面常用字符或小块瓦片、对称房间与逐步揭示的战争迷雾。",
+    "def_en": "The traditional genre of procedurally generated dungeons, permadeath and turn-based grid movement; its look uses glyphs or small tiles, symmetric rooms and stepwise revealed fog of war.",
+    "cues": [
+      "procedural room grid",
+      "tile or glyph actors",
+      "fog-of-war reveal",
+      "inventory-heavy side panel",
+      "corridor junctions",
+      "repeated wall modules"
+    ],
+    "refs": [
+      "Michael Toy and Glenn Wichman - Rogue (1980)",
+      "NetHack DevTeam - NetHack (1987)"
+    ],
+    "prompt": "traditional roguelike, procedural dungeon, tile grid, fog of war, corridor junctions, inventory panel, top-down map",
+    "img_q": "roguelike dungeon game screenshot",
+    "wiki": "Roguelike",
+    "related": [
+      "game_ascii_graphics",
+      "game_roguelite_genre"
+    ],
+    "tags": [
+      "procedural",
+      "turn-based",
+      "dungeon"
+    ]
+  },
+  {
+    "id": "game_roguelite_genre",
+    "en": "Roguelite",
+    "zh": "Roguelite游戏",
+    "aliases": [
+      "rogue-lite",
+      "meta-progression roguelike"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Run-based play with meta progression",
+    "era": "2009-present",
+    "origin": "United States / Europe",
+    "def_zh": "保留随机生成与单局失败重来、但用局外永久成长降低惩罚的混合类型；画面突出每局不同的道具组合、弹幕密度与可重复的竞技场结构。",
+    "def_en": "A hybrid genre keeping procedural runs and restart-on-death but softening failure with persistent meta upgrades; visuals foreground run-specific item combos, projectile density and repeatable arena structures.",
+    "cues": [
+      "repeatable arena rooms",
+      "stacked item effect auras",
+      "dense projectile chaos",
+      "run counter HUD",
+      "unlock pedestals",
+      "bright pickup contrast"
+    ],
+    "refs": [
+      "Edmund McMillen - The Binding of Isaac (2011)",
+      "Supergiant Games - Hades (2020)"
+    ],
+    "prompt": "roguelite game, repeatable arenas, stacked item auras, dense projectiles, run counter HUD, unlock pedestal, vivid pickups",
+    "img_q": "roguelite game screenshot",
+    "wiki": "Roguelike",
+    "related": [
+      "game_roguelike_genre",
+      "game_twin_stick_shooter"
+    ],
+    "tags": [
+      "procedural",
+      "action",
+      "progression"
+    ]
+  },
+  {
+    "id": "game_jrpg",
+    "en": "JRPG",
+    "zh": "日式角色扮演游戏",
+    "aliases": [
+      "Japanese role-playing game",
+      "command RPG"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Party-based command battle",
+    "era": "1980s-present",
+    "origin": "Japan",
+    "def_zh": "日本制作传统的队伍制角色扮演类型：菜单指令战斗、线性剧情与风格化角色设计，画面常用独立战斗场景、对话框头像与华丽技能特效。",
+    "def_en": "The Japanese party-based RPG tradition: menu-command combat, linear scenario and stylised character design, visualised through separate battle screens, portrait dialogue boxes and elaborate skill effects.",
+    "cues": [
+      "menu command battle UI",
+      "portrait dialogue boxes",
+      "separate battle arena",
+      "oversized spell effects",
+      "party line-up formation",
+      "anime character proportions"
+    ],
+    "refs": [
+      "Enix - Dragon Quest (1986)",
+      "Square - Final Fantasy VI (1994)"
+    ],
+    "prompt": "JRPG game, menu command battle, portrait dialogue box, separate battle arena, oversized spell effects, party formation, anime characters",
+    "img_q": "Japanese role playing game screenshot",
+    "wiki": "History of Eastern role-playing video games",
+    "related": [
+      "game_anime_game_art",
+      "game_wrpg"
+    ],
+    "tags": [
+      "RPG",
+      "Japan",
+      "menu"
+    ]
+  },
+  {
+    "id": "game_wrpg",
+    "en": "WRPG",
+    "zh": "西式角色扮演游戏",
+    "aliases": [
+      "Western RPG",
+      "computer role-playing game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Open character-built role-play",
+    "era": "1980s-present",
+    "origin": "United States / Europe",
+    "def_zh": "欧美电脑角色扮演传统：自由建角、对话分支与开放任务，画面强调可探索的连续世界、装备栏与道德选择界面。",
+    "def_en": "The Western computer-RPG tradition of free character building, branching dialogue and open quests, visualised through a continuous explorable world, dense inventory screens and moral-choice interfaces.",
+    "cues": [
+      "character sheet and skill trees",
+      "branching dialogue wheel",
+      "continuous explorable terrain",
+      "dense inventory grids",
+      "moral choice prompts",
+      "realistic armour materials"
+    ],
+    "refs": [
+      "Origin Systems - Ultima IV (1985)",
+      "BioWare - Baldur’s Gate II (2000)"
+    ],
+    "prompt": "Western RPG game, character sheet, branching dialogue, continuous terrain, dense inventory, moral choice prompt, detailed armour",
+    "img_q": "Western role playing game screenshot",
+    "wiki": "History of Western role-playing video games",
+    "related": [
+      "game_jrpg",
+      "game_open_world"
+    ],
+    "tags": [
+      "RPG",
+      "West",
+      "choice"
+    ]
+  },
+  {
+    "id": "game_mmo",
+    "en": "MMO",
+    "zh": "大型多人在线游戏",
+    "aliases": [
+      "massively multiplayer online game",
+      "MMORPG"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Persistent shared world",
+    "era": "1997-present",
+    "origin": "United States / South Korea / Europe",
+    "def_zh": "数千玩家共享一个持久世界的在线类型；画面要在大群落、姓名板、聊天频道与技能光效同时出现时仍保持可读，场景按区域等级分层。",
+    "def_en": "An online genre where thousands share one persistent world; its visuals must stay readable under crowds, nameplates, chat channels and skill effects, with zones stratified by level.",
+    "cues": [
+      "floating nameplates",
+      "crowded hub plaza",
+      "hotbar and raid frames",
+      "colour-coded rarity gear",
+      "zone-level palette shifts",
+      "area-of-effect rings"
+    ],
+    "refs": [
+      "Origin Systems - Ultima Online (1997)",
+      "Blizzard - World of Warcraft (2004)"
+    ],
+    "prompt": "MMO game, crowded hub, floating nameplates, hotbar UI, raid frames, rarity coloured gear, glowing area effects, persistent world",
+    "img_q": "MMORPG screenshot",
+    "wiki": "Massively multiplayer online game",
+    "related": [
+      "game_rts_genre",
+      "game_gacha"
+    ],
+    "tags": [
+      "online",
+      "RPG",
+      "social"
+    ]
+  },
+  {
+    "id": "game_moba",
+    "en": "MOBA",
+    "zh": "多人在线战术竞技",
+    "aliases": [
+      "multiplayer online battle arena",
+      "action RTS"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Lane-based team arena",
+    "era": "2003-present",
+    "origin": "United States / China",
+    "def_zh": "两队各控一名英雄、沿三条兵线推塔的竞技类型；画面为高角度俯视、小地图占据角落，技能特效与血条必须在大混战中瞬时可辨。",
+    "def_en": "A competitive genre where two teams each control one hero and push towers along lanes; the high-angle view, corner minimap and instantly legible skill effects and health bars carry team fights.",
+    "cues": [
+      "three-lane diagonal map",
+      "corner minimap",
+      "hero portrait strip",
+      "cooldown icons under health bar",
+      "telegraph circles on ground",
+      "team-colour outlines"
+    ],
+    "refs": [
+      "Eul - Defense of the Ancients (2003)",
+      "Riot Games - League of Legends (2009)"
+    ],
+    "prompt": "MOBA game, high angle lane map, corner minimap, hero portraits, cooldown icons, ground telegraph circles, team colour outlines",
+    "img_q": "MOBA game screenshot",
+    "wiki": "Multiplayer online battle arena",
+    "related": [
+      "game_rts_genre",
+      "game_hero_shooter"
+    ],
+    "tags": [
+      "competitive",
+      "arena",
+      "team"
+    ]
+  },
+  {
+    "id": "game_rts_genre",
+    "en": "RTS",
+    "zh": "即时战略游戏",
+    "aliases": [
+      "real-time strategy",
+      "real-time tactics"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Real-time base and army control",
+    "era": "1992-present",
+    "origin": "United States / Japan",
+    "def_zh": "实时采集资源、建造基地并指挥部队的战术类型；固定高角度镜头、框选单位、资源栏与小地图构成其标准视觉界面。",
+    "def_en": "A strategy genre of real-time resource gathering, base building and army command; a fixed high-angle camera, drag-selection, resource strip and minimap define its standard visual interface.",
+    "cues": [
+      "high-angle battlefield",
+      "selection rectangles",
+      "resource and supply strip",
+      "minimap with fog",
+      "unit health bars",
+      "base construction grid"
+    ],
+    "refs": [
+      "Westwood Studios - Dune II (1992)",
+      "Blizzard - StarCraft (1998)"
+    ],
+    "prompt": "RTS game, high angle battlefield, drag selection box, resource strip, fogged minimap, unit health bars, base grid",
+    "img_q": "real time strategy game screenshot",
+    "wiki": "Real-time strategy",
+    "related": [
+      "game_god_view",
+      "game_tower_defense"
+    ],
+    "tags": [
+      "strategy",
+      "real-time",
+      "command"
+    ]
+  },
+  {
+    "id": "game_tower_defense",
+    "en": "Tower defence",
+    "zh": "塔防游戏",
+    "aliases": [
+      "tower defense",
+      "TD"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Path-based wave defence",
+    "era": "1990s-present",
+    "origin": "United States / Finland",
+    "def_zh": "沿预设路径放怪、由玩家在路边建造防御塔拦截的类型；画面用清晰的行进路线、射程圆环与波次计数组织信息。",
+    "def_en": "A genre where enemies follow a set path while the player builds towers alongside it; clear route lines, range rings and wave counters organise the visual information.",
+    "cues": [
+      "visible enemy path",
+      "range circles",
+      "maze-like tower placement",
+      "wave counter",
+      "projectile trails",
+      "lane intersection choke points"
+    ],
+    "refs": [
+      "PopCap Games - Plants vs. Zombies (2009)",
+      "Ninja Kiwi - Bloons TD (2007)"
+    ],
+    "prompt": "tower defence game, visible enemy path, range circles, maze towers, wave counter, projectile trails, choke point",
+    "img_q": "tower defense game screenshot",
+    "wiki": "Tower defense",
+    "related": [
+      "game_rts_genre",
+      "game_god_view"
+    ],
+    "tags": [
+      "strategy",
+      "waves",
+      "defence"
+    ]
+  },
+  {
+    "id": "game_simulation_genre",
+    "en": "Simulation",
+    "zh": "模拟游戏",
+    "aliases": [
+      "sim",
+      "management sim"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "System modelling",
+    "era": "1980s-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "以建模真实系统（城市、交通、经济、载具）而非编排剧情为核心的类型；界面以数据面板、图表、俯视规划图与拟真仪表为主。",
+    "def_en": "A genre centred on modelling real systems such as cities, traffic, economies or vehicles rather than scripting drama; interfaces lean on data panels, graphs, plan views and realistic instruments.",
+    "cues": [
+      "dense data panels",
+      "graph overlays",
+      "top-down planning grid",
+      "realistic gauges",
+      "zoning colour map",
+      "time-speed controls"
+    ],
+    "refs": [
+      "Maxis - SimCity (1989)",
+      "Colossal Order - Cities: Skylines (2015)"
+    ],
+    "prompt": "simulation game interface, dense data panels, graphs, top-down planning grid, zoning colours, gauges, time controls",
+    "img_q": "simulation game screenshot",
+    "wiki": "Simulation video game",
+    "related": [
+      "game_god_view",
+      "game_farming_sim"
+    ],
+    "tags": [
+      "systems",
+      "management",
+      "UI"
+    ]
+  },
+  {
+    "id": "game_farming_sim",
+    "en": "Farming sim",
+    "zh": "农场模拟游戏",
+    "aliases": [
+      "farming simulation",
+      "agricultural sim"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Seasonal crop and town loop",
+    "era": "1996-present",
+    "origin": "Japan / United States",
+    "def_zh": "以耕种、养殖、季节循环与小镇社交为核心的类型；画面按季节换色，田垄呈规则网格，作物生长阶段是最重要的视觉读数。",
+    "def_en": "A genre built on crops, livestock, seasonal cycles and small-town social life; palettes shift by season, fields form regular grids and crop growth stages are the key visual read.",
+    "cues": [
+      "seasonal palette shifts",
+      "rectangular tilled plots",
+      "crop growth-stage sprites",
+      "weather overlays",
+      "farmhouse interior clutter",
+      "villager schedule portraits"
+    ],
+    "refs": [
+      "Victor Interactive Software - Harvest Moon (1996)",
+      "ConcernedApe - Stardew Valley (2016)"
+    ],
+    "prompt": "farming sim game, seasonal fields, rectangular crop plots, growth stages, farmhouse interior, weather, cozy village, top-down",
+    "img_q": "farming simulation game screenshot",
+    "wiki": "Farming simulation game",
+    "related": [
+      "game_life_sim",
+      "game_cozy_game_art"
+    ],
+    "tags": [
+      "simulation",
+      "seasonal",
+      "cozy"
+    ]
+  },
+  {
+    "id": "game_life_sim",
+    "en": "Life sim",
+    "zh": "生活模拟游戏",
+    "aliases": [
+      "life simulation",
+      "social sim"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Daily routine and relationships",
+    "era": "2000s-present",
+    "origin": "United States / Japan",
+    "def_zh": "模拟角色日常起居、人际关系与社区活动的类型；画面强调可布置的室内、实时日程、表情气泡与季节节日装饰。",
+    "def_en": "A genre simulating daily routines, relationships and community events; visuals emphasise customisable interiors, real-time schedules, emotion bubbles and seasonal festival decoration.",
+    "cues": [
+      "cutaway furnished rooms",
+      "emotion icon bubbles",
+      "clock and calendar HUD",
+      "seasonal decorations",
+      "character relationship meters",
+      "isometric neighbourhood"
+    ],
+    "refs": [
+      "Nintendo - Animal Crossing (2001)",
+      "Nintendo - Tomodachi Life (2013)"
+    ],
+    "prompt": "life sim game, cutaway furnished room, emotion bubbles, clock HUD, seasonal decorations, relationship meters, cozy neighbourhood",
+    "img_q": "life simulation game screenshot",
+    "wiki": "Life simulation game",
+    "related": [
+      "game_farming_sim",
+      "game_cozy_game_art"
+    ],
+    "tags": [
+      "simulation",
+      "social",
+      "domestic"
+    ]
+  },
+  {
+    "id": "game_visual_novel",
+    "en": "Visual novel",
+    "zh": "视觉小说",
+    "aliases": [
+      "VN",
+      "sound novel"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Illustrated branching narrative",
+    "era": "1980s-present",
+    "origin": "Japan",
+    "def_zh": "以静态人物立绘、背景图与文本框推进分支叙事的类型；构图接近舞台剧，角色立绘分层、表情切换与文本框位置决定节奏。",
+    "def_en": "A narrative genre advancing branching stories through static character sprites, backgrounds and text boxes; composition is theatrical, with layered sprites, expression swaps and text-box placement setting pace.",
+    "cues": [
+      "layered character sprites",
+      "static painted background",
+      "text box lower third",
+      "expression swap",
+      "branch choice buttons",
+      "CG event illustration"
+    ],
+    "refs": [
+      "Yuji Horii - The Portopia Serial Murder Case (1983)",
+      "Type-Moon - Fate/stay night (2004)"
+    ],
+    "prompt": "visual novel game, layered character sprites, static background, text box, expression change, choice buttons, anime illustration",
+    "img_q": "visual novel game screenshot",
+    "wiki": "Visual novel",
+    "related": [
+      "game_dating_sim",
+      "game_anime_game_art"
+    ],
+    "tags": [
+      "narrative",
+      "2D",
+      "Japan"
+    ]
+  },
+  {
+    "id": "game_dating_sim",
+    "en": "Dating sim",
+    "zh": "恋爱模拟游戏",
+    "aliases": [
+      "dating simulation",
+      "romance sim"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Romance route management",
+    "era": "1994-present",
+    "origin": "Japan",
+    "def_zh": "以培养角色好感、安排约会并解锁恋爱路线为核心的类型；画面用好感度数值、日历约会安排、立绘表情与限定事件CG传达进展。",
+    "def_en": "A genre centred on raising affection, scheduling dates and unlocking romance routes; affection meters, calendar planning, sprite expressions and limited event CGs signal progress.",
+    "cues": [
+      "affection meter",
+      "calendar date planner",
+      "blushing sprite expressions",
+      "seasonal event CG",
+      "dialogue choice hearts",
+      "school or town backdrop"
+    ],
+    "refs": [
+      "Konami - Tokimeki Memorial (1994)",
+      "Konami - Love Plus (2009)"
+    ],
+    "prompt": "dating sim game, affection meter, calendar planner, blushing anime sprite, event CG, dialogue choices, romance route",
+    "img_q": "dating simulation game screenshot",
+    "wiki": "Dating sim",
+    "related": [
+      "game_visual_novel",
+      "game_bishoujo_aesthetic"
+    ],
+    "tags": [
+      "romance",
+      "narrative",
+      "Japan"
+    ]
+  },
+  {
+    "id": "game_survival_horror_genre",
+    "en": "Survival horror",
+    "zh": "生存恐怖游戏",
+    "aliases": [
+      "survival horror",
+      "horror adventure"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Scarcity and pursuit",
+    "era": "1996-present",
+    "origin": "Japan / United States",
+    "def_zh": "以有限弹药、资源管理与无法正面抗衡的追逐者制造恐惧的类型；画面靠狭窄视野、黑暗中的手电锥光、固定镜头与脏旧材质施压。",
+    "def_en": "A genre that manufactures fear through scarce ammunition, resource management and pursuers that cannot be fought head-on; narrow sightlines, flashlight cones in darkness, fixed cameras and grime apply pressure.",
+    "cues": [
+      "flashlight cone in darkness",
+      "narrow corridor framing",
+      "limited ammo counter",
+      "blood and grime decals",
+      "locked-door backtracking",
+      "off-screen monster space"
+    ],
+    "refs": [
+      "Capcom - Resident Evil (1996)",
+      "Konami - Silent Hill (1999)"
+    ],
+    "prompt": "survival horror game, dark corridor, flashlight cone, limited ammo HUD, grime textures, locked doors, oppressive framing",
+    "img_q": "survival horror game screenshot",
+    "wiki": "Survival horror",
+    "related": [
+      "game_fixed_camera_angle",
+      "game_psx_horror"
+    ],
+    "tags": [
+      "horror",
+      "scarcity",
+      "3D"
+    ]
+  },
+  {
+    "id": "game_psx_horror",
+    "en": "PSX horror",
+    "zh": "PSX恐怖",
+    "aliases": [
+      "PlayStation horror",
+      "retro PS1 horror"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Low-fidelity analog dread",
+    "era": "2018-present",
+    "origin": "United States / Europe",
+    "def_zh": "当代独立游戏仿制初代PlayStation恐怖游戏的子类型：240p画面、顶点抖动、浓雾、坦克式操作与低保真音效共同制造模拟时代的窒息感。",
+    "def_en": "A contemporary indie subgenre imitating first-generation PlayStation horror: 240p output, vertex wobble, dense fog, tank controls and lo-fi audio produce analogue-era claustrophobia.",
+    "cues": [
+      "240p dithered darkness",
+      "vertex snapping",
+      "dense volumetric fog",
+      "fixed or tank camera",
+      "low-poly gore",
+      "VHS-grade audio hiss"
+    ],
+    "refs": [
+      "Puppet Combo - Nun Massacre (2018)",
+      "Kojima Productions - P.T. (2014)"
+    ],
+    "prompt": "PSX horror game, 240p, vertex wobble, dense fog, low-poly gore, tank controls, dark corridor, analogue video noise",
+    "img_q": "PSX horror game screenshot",
+    "wiki": "PlayStation (console)",
+    "related": [
+      "game_ps1_low_poly",
+      "game_survival_horror_genre"
+    ],
+    "tags": [
+      "horror",
+      "retro",
+      "indie"
+    ]
+  },
+  {
+    "id": "game_analog_horror",
+    "en": "Analog horror",
+    "zh": "模拟恐怖",
+    "aliases": [
+      "analogue horror",
+      "VHS horror"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Broadcast-media dread",
+    "era": "2010s-present",
+    "origin": "United States",
+    "def_zh": "借用录像带、公共电视、紧急广播与家用摄像机素材制造不安的恐怖分支；画面刻意低清、有跟踪条纹、时间码与突然插入的异常帧。",
+    "def_en": "A horror branch using VHS tapes, public television, emergency broadcasts and camcorder footage; the image is deliberately low-fidelity with tracking bands, timecodes and inserted anomalous frames.",
+    "cues": [
+      "VHS tracking bands",
+      "timecode overlay",
+      "broadcast test card",
+      "sudden distorted frame",
+      "camcorder grain",
+      "suburban night footage"
+    ],
+    "refs": [
+      "Scott Cawthon - Five Nights at Freddy’s (2014)",
+      "Remedy Entertainment - Alan Wake II live-action segments (2023)"
+    ],
+    "prompt": "analog horror game, VHS tracking bands, timecode overlay, camcorder grain, distorted broadcast frame, suburban night, low fidelity",
+    "img_q": "analog horror VHS screenshot",
+    "wiki": "Analog horror",
+    "related": [
+      "game_vhs_filter",
+      "game_psx_horror"
+    ],
+    "tags": [
+      "horror",
+      "VHS",
+      "media"
+    ]
+  },
+  {
+    "id": "game_soulslike",
+    "en": "Soulslike",
+    "zh": "魂类游戏",
+    "aliases": [
+      "souls-like",
+      "Soulsborne"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Punishing melee attrition",
+    "era": "2009-present",
+    "origin": "Japan",
+    "def_zh": "以高惩罚战斗、精力管理、篝火存档与碎片化环境叙事为核心的动作RPG分支；画面为阴郁废墟、巨大Boss比例与可读的敌人起手动作。",
+    "def_en": "An action-RPG branch built on punishing combat, stamina management, checkpoint bonfires and fragmented environmental storytelling; visuals pair gloomy ruins and oversized bosses with highly readable enemy wind-ups.",
+    "cues": [
+      "gloomy ruined architecture",
+      "oversized boss silhouette",
+      "telegraphed wind-up pose",
+      "stamina bar",
+      "bonfire checkpoint glow",
+      "fog gate threshold"
+    ],
+    "refs": [
+      "FromSoftware - Demon's Souls (2009)",
+      "FromSoftware - Dark Souls (2011)"
+    ],
+    "prompt": "soulslike game, gloomy ruins, giant boss, telegraphed attack wind-up, stamina bar, bonfire glow, fog gate, dark fantasy",
+    "img_q": "soulslike game screenshot",
+    "wiki": "Soulslike",
+    "related": [
+      "game_dark_fantasy_game_art",
+      "game_hack_and_slash"
+    ],
+    "tags": [
+      "action",
+      "difficulty",
+      "dark fantasy"
+    ]
+  },
+  {
+    "id": "game_boomer_shooter",
+    "en": "Boomer shooter",
+    "zh": "复古射击游戏",
+    "aliases": [
+      "boomer shooter",
+      "retro FPS"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Fast classic FPS",
+    "era": "1990s-present",
+    "origin": "United States",
+    "def_zh": "复兴1990年代第一人称射击节奏的子类型：高速移动、大量可见武器、无瞄准镜、夸张爆炸与密钥卡关卡，画面回归低模与鲜艳弹药拾取。",
+    "def_en": "A subgenre reviving 1990s first-person shooting: fast movement, many visible weapons, no aim-down-sights, exaggerated explosions and keycard levels, with low-poly art and bright ammo pickups.",
+    "cues": [
+      "weapon at lower centre",
+      "bright ammo pickups",
+      "low-poly demon or soldier sprites",
+      "explosive sprite flashes",
+      "keycard doors",
+      "fast strafe motion"
+    ],
+    "refs": [
+      "id Software - Doom (1993)",
+      "New Blood Interactive - DUSK (2018)"
+    ],
+    "prompt": "boomer shooter, retro FPS, weapon at lower centre, bright pickups, low-poly enemies, explosive flashes, fast strafe, keycard door",
+    "img_q": "retro first person shooter screenshot",
+    "wiki": "First-person shooter",
+    "related": [
+      "game_first_person_view",
+      "game_shmup"
+    ],
+    "tags": [
+      "FPS",
+      "retro",
+      "action"
+    ]
+  },
+  {
+    "id": "game_immersive_sim",
+    "en": "Immersive sim",
+    "zh": "沉浸式模拟",
+    "aliases": [
+      "immersive simulation",
+      "0451 game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Systemic player-agency sandbox",
+    "era": "1994-present",
+    "origin": "United States",
+    "def_zh": "以一致物理与AI规则支持多种解法（潜行、黑客、暴力、对话）的第一人称角色扮演分支；场景布满可交互道具、通风管与多重路径。",
+    "def_en": "A first-person role-play branch where consistent physics and AI rules support multiple solutions such as stealth, hacking, violence or dialogue; levels teem with interactive props, vents and routes.",
+    "cues": [
+      "vent crawl routes",
+      "interactive clutter",
+      "multiple entry points",
+      "readable security devices",
+      "diegetic documents",
+      "systemic fire and electricity"
+    ],
+    "refs": [
+      "Looking Glass Studios - System Shock (1994)",
+      "Ion Storm - Deus Ex (2000)"
+    ],
+    "prompt": "immersive sim game, interactive clutter, vent routes, multiple entries, security cameras, diegetic documents, systemic hazards",
+    "img_q": "immersive sim game screenshot",
+    "wiki": "Immersive sim",
+    "related": [
+      "game_first_person_view",
+      "game_stealth"
+    ],
+    "tags": [
+      "systems",
+      "first-person",
+      "agency"
+    ]
+  },
+  {
+    "id": "game_walking_sim",
+    "en": "Walking sim",
+    "zh": "步行模拟",
+    "aliases": [
+      "walking simulator",
+      "narrative exploration"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Environment-led narrative",
+    "era": "2011-present",
+    "origin": "United Kingdom / United States",
+    "def_zh": "去掉战斗与复杂操作、以步行探索环境并拼合叙事的类型；画面靠第一人称视点、可读的道具摆放、录音与信件承载故事。",
+    "def_en": "A genre without combat or complex controls that builds narrative through walking and reading environments; first-person framing, deliberate prop placement, audio logs and letters carry the story.",
+    "cues": [
+      "first-person slow walk",
+      "domestic interior detail",
+      "audio log triggers",
+      "handwritten notes",
+      "no HUD",
+      "architectural sightlines"
+    ],
+    "refs": [
+      "thechineseroom - Dear Esther (2012)",
+      "Fullbright - Gone Home (2013)"
+    ],
+    "prompt": "walking sim game, first person slow walk, detailed interior, audio log, handwritten note, no HUD, architectural sightline",
+    "img_q": "walking simulator game screenshot",
+    "wiki": "Walking simulator",
+    "related": [
+      "game_first_person_view",
+      "game_art_game"
+    ],
+    "tags": [
+      "narrative",
+      "exploration",
+      "indie"
+    ]
+  },
+  {
+    "id": "game_puzzle_genre",
+    "en": "Puzzle game",
+    "zh": "解谜游戏",
+    "aliases": [
+      "puzzle",
+      "logic game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Rule-discovery challenges",
+    "era": "1980s-present",
+    "origin": "Soviet Union / Japan / United States",
+    "def_zh": "以规则明确的空间、逻辑或物理解题为核心的类型；画面必须让可操作元素、状态变化与目标区域在单一视图中清晰可读。",
+    "def_en": "A genre centred on spatial, logical or physical problems with explicit rules; the frame must make operable elements, state changes and goal areas legible at a glance.",
+    "cues": [
+      "clean geometric blocks",
+      "high-contrast interactables",
+      "single-screen framing",
+      "state-change animation",
+      "minimal HUD",
+      "visible goal zone"
+    ],
+    "refs": [
+      "Alexey Pajitnov - Tetris (1984)",
+      "Valve - Portal (2007)"
+    ],
+    "prompt": "puzzle game, clean geometric blocks, high contrast interactables, single screen framing, state change animation, minimal HUD, goal zone",
+    "img_q": "puzzle video game screenshot",
+    "wiki": "Puzzle video game",
+    "related": [
+      "game_forced_perspective_game",
+      "game_art_game"
+    ],
+    "tags": [
+      "logic",
+      "minimal",
+      "interaction"
+    ]
+  },
+  {
+    "id": "game_kart_racer_genre",
+    "en": "Kart racer",
+    "zh": "卡丁车竞速",
+    "aliases": [
+      "kart racing",
+      "arcade racer"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Arcade racing with items",
+    "era": "1992-present",
+    "origin": "Japan",
+    "def_zh": "以卡通比例车辆、道具攻击与夸张漂移为核心的竞速类型；赛道色彩鲜明、弯道有漂移火花，角色与车辆被故意做成玩具感。",
+    "def_en": "A racing genre built on toy-proportioned vehicles, item attacks and exaggerated drifting; tracks are brightly coded, corners throw drift sparks and racers are deliberately toylike.",
+    "cues": [
+      "toy-proportioned karts",
+      "drift sparks",
+      "item box icons",
+      "rainbow track palette",
+      "rear chase camera",
+      "position and lap HUD"
+    ],
+    "refs": [
+      "Nintendo - Super Mario Kart (1992)",
+      "Naughty Dog - Crash Team Racing (1999)"
+    ],
+    "prompt": "kart racer game, toy karts, drift sparks, item boxes, rainbow track, chase camera, lap HUD, arcade racing",
+    "img_q": "kart racing game screenshot",
+    "wiki": "Kart racing game",
+    "related": [
+      "game_split_screen",
+      "game_arcade_ui"
+    ],
+    "tags": [
+      "racing",
+      "arcade",
+      "multiplayer"
+    ]
+  },
+  {
+    "id": "game_fighting_game",
+    "en": "Fighting game",
+    "zh": "格斗游戏",
+    "aliases": [
+      "versus fighting",
+      "FTG"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "One-on-one close combat",
+    "era": "1991-present",
+    "origin": "Japan / United States",
+    "def_zh": "两名角色在固定擂台上以招式、格挡与连段对决的类型；画面为固定侧视、对称站位、醒目的血条与击中定格特效。",
+    "def_en": "A genre of two fighters duelling on a fixed stage with moves, blocks and combos; the view is side-on and symmetric, with prominent health bars and hit-stop impact effects.",
+    "cues": [
+      "fixed side-on arena",
+      "symmetric fighter stance",
+      "large health bars",
+      "hit-stop freeze frame",
+      "combo counter",
+      "impact spark bursts"
+    ],
+    "refs": [
+      "Capcom - Street Fighter II (1991)",
+      "Midway - Mortal Kombat (1992)"
+    ],
+    "prompt": "fighting game, fixed side view, two fighters facing off, large health bars, hit stop impact, combo counter, arena background",
+    "img_q": "fighting game screenshot",
+    "wiki": "Fighting game",
+    "related": [
+      "game_beat_em_up",
+      "game_arcade_ui"
+    ],
+    "tags": [
+      "versus",
+      "arcade",
+      "combat"
+    ]
+  },
+  {
+    "id": "game_sports_game",
+    "en": "Sports game",
+    "zh": "体育游戏",
+    "aliases": [
+      "sports sim",
+      "sports video game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Rules-accurate athletic contest",
+    "era": "1970s-present",
+    "origin": "United States / Japan / Europe",
+    "def_zh": "模拟真实体育项目规则与场地的类型；画面依赖标准球场透视、电视转播机位、比分条与球员动作捕捉。",
+    "def_en": "A genre simulating the rules and venues of real sports; visuals rely on standard court perspective, broadcast camera positions, score bugs and motion-captured athletes.",
+    "cues": [
+      "broadcast camera angle",
+      "standard pitch markings",
+      "score bug overlay",
+      "motion-captured stride",
+      "crowd stadium backdrop",
+      "replay wipe"
+    ],
+    "refs": [
+      "EA Sports - FIFA International Soccer (1993)",
+      "Midway - NBA Jam (1993)"
+    ],
+    "prompt": "sports game, broadcast camera, marked pitch, score bug, motion captured players, stadium crowd, replay transition",
+    "img_q": "sports video game screenshot",
+    "wiki": "Sports video game",
+    "related": [
+      "game_simulation_genre",
+      "game_party_game_genre"
+    ],
+    "tags": [
+      "sports",
+      "broadcast",
+      "simulation"
+    ]
+  },
+  {
+    "id": "game_rhythm_game",
+    "en": "Rhythm game",
+    "zh": "音乐节奏游戏",
+    "aliases": [
+      "music game",
+      "rhythm action"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Beat-synchronised input",
+    "era": "1996-present",
+    "origin": "Japan / United States",
+    "def_zh": "要求玩家按音乐节拍输入指令的类型；画面以轨道、判定线、节拍音符与命中特效同步构成，视觉节奏必须与音频严格对齐。",
+    "def_en": "A genre requiring beat-synchronised input; lanes, judgement lines, notes and hit effects are locked to the music, so visual rhythm must align exactly with audio.",
+    "cues": [
+      "scrolling note lanes",
+      "judgement line",
+      "timing windows",
+      "combo glow",
+      "beat-synced background pulses",
+      "score accuracy readout"
+    ],
+    "refs": [
+      "NanaOn-Sha - PaRappa the Rapper (1996)",
+      "Beat Games - Beat Saber (2019)"
+    ],
+    "prompt": "rhythm game, scrolling note lanes, judgement line, timing windows, combo glow, beat synced pulses, score accuracy HUD",
+    "img_q": "rhythm game screenshot",
+    "wiki": "Rhythm game",
+    "related": [
+      "game_exergame",
+      "game_arcade_ui"
+    ],
+    "tags": [
+      "music",
+      "timing",
+      "arcade"
+    ]
+  },
+  {
+    "id": "game_sandbox_genre",
+    "en": "Sandbox game",
+    "zh": "沙盒游戏",
+    "aliases": [
+      "open sandbox",
+      "creative sandbox"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Player-authored systems",
+    "era": "2000s-present",
+    "origin": "United States / Sweden",
+    "def_zh": "不设单一主线、由玩家在系统规则内自由建造与实验的类型；画面强调可放置积木、工具轮盘与物理交互提示。",
+    "def_en": "A genre without a single main path where players build and experiment inside systemic rules; visuals foreground placeable blocks, tool wheels and physics interaction cues.",
+    "cues": [
+      "block placement grid",
+      "tool radial menu",
+      "physics contraptions",
+      "player-built structures",
+      "open horizon",
+      "resource counters"
+    ],
+    "refs": [
+      "Facepunch Studios - Garry’s Mod (2006)",
+      "Mojang - Minecraft (2011)"
+    ],
+    "prompt": "sandbox game, block placement, tool wheel, player built structures, physics contraptions, open horizon, resource counters",
+    "img_q": "sandbox building game screenshot",
+    "wiki": "Sandbox game",
+    "related": [
+      "game_voxel_art",
+      "game_survival_crafting"
+    ],
+    "tags": [
+      "creative",
+      "systems",
+      "open"
+    ]
+  },
+  {
+    "id": "game_battle_royale",
+    "en": "Battle royale",
+    "zh": "大逃杀游戏",
+    "aliases": [
+      "BR",
+      "last-man-standing shooter"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Shrinking-zone survival",
+    "era": "2017-present",
+    "origin": "United States / China / South Korea",
+    "def_zh": "数十至上百名玩家空降大地图、不断缩圈直至最后一人的竞技类型；画面由降落伞俯瞰、蓝色安全区边界、战利品光柱与存活人数构成。",
+    "def_en": "A competitive genre dropping dozens or hundreds of players onto one map and shrinking the play area to a last survivor; parachute descents, blue zone walls, loot beams and alive counters define the image.",
+    "cues": [
+      "parachute aerial descent",
+      "blue zone wall",
+      "loot rarity beams",
+      "alive-player counter",
+      "large open map",
+      "inventory grid"
+    ],
+    "refs": [
+      "PUBG Corporation - PlayerUnknown’s Battlegrounds (2017)",
+      "Epic Games - Fortnite Battle Royale (2017)"
+    ],
+    "prompt": "battle royale game, parachute descent, blue zone wall, loot beams, alive counter, huge map, inventory grid, competitive survival",
+    "img_q": "battle royale game screenshot",
+    "wiki": "Battle royale game",
+    "related": [
+      "game_hero_shooter",
+      "game_extraction_shooter"
+    ],
+    "tags": [
+      "competitive",
+      "survival",
+      "online"
+    ]
+  },
+  {
+    "id": "game_gacha",
+    "en": "Gacha game",
+    "zh": "抽卡游戏",
+    "aliases": [
+      "gacha",
+      "gacha mobile RPG"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Randomised character collection",
+    "era": "2012-present",
+    "origin": "Japan / China",
+    "def_zh": "以随机抽取角色或装备、再培养组队为核心的手游类型；界面堆叠稀有度光效、十连结果页、角色卡面与体力资源条。",
+    "def_en": "A mobile genre centred on randomly drawing characters or gear and then raising them; interfaces layer rarity glow, ten-pull result screens, character cards and stamina meters.",
+    "cues": [
+      "rarity star bursts",
+      "ten-pull result grid",
+      "character card art",
+      "stamina bar",
+      "currency icon cluster",
+      "glowing summon portal"
+    ],
+    "refs": [
+      "GungHo Online - Puzzle & Dragons (2012)",
+      "Delightworks - Fate/Grand Order (2015)"
+    ],
+    "prompt": "gacha game UI, ten pull result grid, rarity star burst, character cards, stamina bar, currency icons, glowing summon portal",
+    "img_q": "gacha game screenshot",
+    "wiki": "Gacha game",
+    "related": [
+      "game_mmo",
+      "game_gacha_ui"
+    ],
+    "tags": [
+      "mobile",
+      "collection",
+      "random"
+    ]
+  },
+  {
+    "id": "game_idle",
+    "en": "Idle game",
+    "zh": "放置游戏",
+    "aliases": [
+      "incremental game",
+      "clicker game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Automated exponential progress",
+    "era": "2002-present",
+    "origin": "United States / Canada",
+    "def_zh": "玩家少量操作后由系统自动累积资源、数值指数增长的类别；画面以巨大数字、进度条、升级树与离线收益弹窗为主。",
+    "def_en": "A category where resources accumulate automatically after minimal input and numbers grow exponentially; huge figures, progress bars, upgrade trees and offline-earnings popups dominate the screen.",
+    "cues": [
+      "huge numeric readout",
+      "stacked progress bars",
+      "upgrade tree icons",
+      "floating plus numbers",
+      "prestige reset glow",
+      "offline earnings popup"
+    ],
+    "refs": [
+      "Eric Fredricksen - Progress Quest (2002)",
+      "Orteil - Cookie Clicker (2013)"
+    ],
+    "prompt": "idle game UI, huge numbers, progress bars, upgrade tree, floating plus values, prestige reset, offline earnings popup",
+    "img_q": "idle clicker game screenshot",
+    "wiki": "Incremental game",
+    "related": [
+      "game_hyper_casual",
+      "game_auto_battler"
+    ],
+    "tags": [
+      "incremental",
+      "UI",
+      "numbers"
+    ]
+  },
+  {
+    "id": "game_hyper_casual",
+    "en": "Hyper-casual game",
+    "zh": "超休闲游戏",
+    "aliases": [
+      "hypercasual",
+      "hyper casual"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "One-touch mass-market play",
+    "era": "2013-present",
+    "origin": "Turkey / United States / China",
+    "def_zh": "为移动端广告获客设计的极简玩法类型：单一触点、三秒可懂、高饱和纯色背景与不断增生的障碍，界面几乎只有一根手指提示。",
+    "def_en": "A minimal mobile category designed for ad-driven acquisition: one-touch input, three-second comprehension, saturated flat backgrounds and endlessly spawning obstacles, with almost no interface beyond a finger hint.",
+    "cues": [
+      "flat saturated background",
+      "single touch control",
+      "endless obstacle spawn",
+      "minimal text",
+      "bold contrasting shapes",
+      "portrait orientation"
+    ],
+    "refs": [
+      "Dong Nguyen - Flappy Bird (2013)",
+      "Hipster Whale - Crossy Road (2014)"
+    ],
+    "prompt": "hyper casual mobile game, flat saturated background, one touch control, endless obstacles, bold shapes, portrait screen, minimal UI",
+    "img_q": "hyper casual game screenshot",
+    "wiki": "Hyper-casual game",
+    "related": [
+      "game_mobile_portrait_ui",
+      "game_idle"
+    ],
+    "tags": [
+      "mobile",
+      "minimal",
+      "arcade"
+    ]
+  },
+  {
+    "id": "game_art_game",
+    "en": "Art game",
+    "zh": "艺术游戏",
+    "aliases": [
+      "artgame",
+      "auteur game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Artist-led expressive play",
+    "era": "2000s-present",
+    "origin": "United States / Europe / Japan",
+    "def_zh": "以作者表达、形式实验或情感体验为首要目标、而非商业可玩性的游戏类别；视觉常借用当代艺术、现代主义或手工艺语言。",
+    "def_en": "A category prioritising authorial expression, formal experiment or emotional experience over commercial playability; visuals often borrow from contemporary art, modernism or craft.",
+    "cues": [
+      "unconventional palette",
+      "loose or abstract forms",
+      "personal iconography",
+      "slow contemplative pacing",
+      "gallery-like framing",
+      "handmade texture"
+    ],
+    "refs": [
+      "thatgamecompany - Journey (2012)",
+      "thatgamecompany - Flower (2009)"
+    ],
+    "prompt": "art game, unconventional palette, abstract forms, personal iconography, contemplative pacing, gallery framing, handmade texture, expressive auteur mood",
+    "img_q": "art game screenshot",
+    "wiki": "Art game",
+    "related": [
+      "game_walking_sim",
+      "game_painterly_game_art"
+    ],
+    "tags": [
+      "experimental",
+      "auteur",
+      "indie"
+    ]
+  },
+  {
+    "id": "game_serious_game",
+    "en": "Serious game",
+    "zh": "严肃游戏",
+    "aliases": [
+      "applied game",
+      "games for change"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Purpose-driven simulation",
+    "era": "2002-present",
+    "origin": "United States",
+    "def_zh": "以训练、宣传、科研或社会议题为目的、而非纯娱乐的游戏类别；画面常借用专业仪表、纪实影像与教学标注。",
+    "def_en": "A category made for training, advocacy, research or social issues rather than pure entertainment; visuals borrow professional instruments, documentary footage and instructional annotation.",
+    "cues": [
+      "professional instrument panels",
+      "documentary footage",
+      "instructional callouts",
+      "realistic task environment",
+      "progress checklist",
+      "neutral institutional palette"
+    ],
+    "refs": [
+      "US Army - America’s Army (2002)",
+      "University of Washington - Foldit (2008)"
+    ],
+    "prompt": "serious game interface, professional instrument panel, documentary footage, instructional callouts, task checklist, institutional palette, purpose driven simulation",
+    "img_q": "serious game screenshot",
+    "wiki": "Serious game",
+    "related": [
+      "game_educational_game",
+      "game_simulation_genre"
+    ],
+    "tags": [
+      "applied",
+      "training",
+      "purpose"
+    ]
+  },
+  {
+    "id": "game_educational_game",
+    "en": "Educational game",
+    "zh": "教育游戏",
+    "aliases": [
+      "edutainment",
+      "learning game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Curriculum embedded in play",
+    "era": "1970s-present",
+    "origin": "United States",
+    "def_zh": "把识字、算术、历史或科学知识嵌入玩法循环的类别；画面以友好吉祥物、奖励星星、进度地图与清晰大字提示为特征。",
+    "def_en": "A category embedding literacy, arithmetic, history or science into a play loop; visuals feature friendly mascots, reward stars, progress maps and large clear prompts.",
+    "cues": [
+      "mascot guide character",
+      "reward stars and badges",
+      "progress map",
+      "large friendly typography",
+      "bright primary colours",
+      "quiz overlays"
+    ],
+    "refs": [
+      "MECC - The Oregon Trail (1971)",
+      "Broderbund - Where in the World Is Carmen Sandiego? (1985)"
+    ],
+    "prompt": "educational game, mascot guide, reward stars, progress map, large friendly type, primary colours, quiz overlay",
+    "img_q": "educational game screenshot",
+    "wiki": "Educational video game",
+    "related": [
+      "game_serious_game",
+      "game_party_game_genre"
+    ],
+    "tags": [
+      "learning",
+      "family",
+      "UI"
+    ]
+  },
+  {
+    "id": "game_shmup",
+    "en": "Shmup",
+    "zh": "射击游戏（弹幕飞行）",
+    "aliases": [
+      "shoot em up",
+      "STG",
+      "shooting game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Scrolling projectile combat",
+    "era": "1978-present",
+    "origin": "Japan / United States",
+    "def_zh": "玩家操控飞船或战机在滚动关卡中射击并闪避敌弹的街机类型；画面以高对比自机、可读敌弹颜色与巨大Boss血条为骨架。",
+    "def_en": "An arcade genre of steering a ship or fighter through scrolling stages while shooting and dodging; a high-contrast player craft, colour-coded enemy bullets and large boss health bars form the visual skeleton.",
+    "cues": [
+      "small bright player ship",
+      "colour-coded enemy bullets",
+      "scrolling starfield",
+      "large boss sprite",
+      "hitbox glow",
+      "score and lives column"
+    ],
+    "refs": [
+      "Taito - Space Invaders (1978)",
+      "Irem - R-Type (1987)"
+    ],
+    "prompt": "shoot em up game, small bright ship, colour coded bullets, scrolling starfield, giant boss, hitbox glow, arcade score column",
+    "img_q": "shoot em up arcade game",
+    "wiki": "Shoot 'em up",
+    "related": [
+      "game_bullet_hell",
+      "game_tate_mode"
+    ],
+    "tags": [
+      "arcade",
+      "2D",
+      "shooting"
+    ]
+  },
+  {
+    "id": "game_bullet_hell",
+    "en": "Bullet hell",
+    "zh": "弹幕射击",
+    "aliases": [
+      "danmaku",
+      "manic shooter"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Pattern-dense projectile evasion",
+    "era": "1990s-present",
+    "origin": "Japan",
+    "def_zh": "以数百颗慢速但密集的敌弹、极小的自机判定点与华丽弹幕图案为核心的射击子类型；画面几乎被几何弹幕填满，靠颜色与对称图案读解空隙。",
+    "def_en": "A shooting subgenre of hundreds of slow but dense enemy bullets, a tiny player hitbox and ornate bullet patterns; geometry fills the screen and colour-coded symmetry reveals safe gaps.",
+    "cues": [
+      "hundreds of glowing bullets",
+      "radial flower patterns",
+      "tiny bright hitbox",
+      "slow dense curtain",
+      "boss pattern phases",
+      "score multiplier sidebar"
+    ],
+    "refs": [
+      "Cave - DoDonPachi (1997)",
+      "Team Shanghai Alice - Touhou 6: Embodiment of Scarlet Devil (2002)"
+    ],
+    "prompt": "bullet hell game, hundreds of glowing bullets, radial flower pattern, tiny hitbox, dense curtain, boss phase, score sidebar",
+    "img_q": "bullet hell danmaku game",
+    "wiki": "Bullet hell",
+    "related": [
+      "game_shmup",
+      "game_tate_mode"
+    ],
+    "tags": [
+      "arcade",
+      "patterns",
+      "difficulty"
+    ]
+  },
+  {
+    "id": "game_beat_em_up",
+    "en": "Beat em up",
+    "zh": "清版动作游戏",
+    "aliases": [
+      "brawler",
+      "belt scroller"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Side-scrolling crowd brawling",
+    "era": "1987-present",
+    "origin": "Japan / United States",
+    "def_zh": "角色沿横向卷轴前进、在有限纵深内与成群敌人近身格斗的街机类型；画面强调多层街道、可拾取武器与同时围攻的敌人。",
+    "def_en": "An arcade genre of advancing along a side-scrolling street and brawling crowds within a shallow depth plane; visuals stress layered streets, pickable weapons and simultaneous attackers.",
+    "cues": [
+      "shallow depth street plane",
+      "crowd of identical thugs",
+      "pickable barrels and bats",
+      "health bar top corner",
+      "urban neon storefronts",
+      "simultaneous flanking enemies"
+    ],
+    "refs": [
+      "Technos Japan - Double Dragon (1987)",
+      "Sega - Streets of Rage 2 (1992)"
+    ],
+    "prompt": "beat em up game, side scrolling street, shallow depth, crowd of thugs, pickable weapons, urban storefronts, arcade health bar",
+    "img_q": "beat em up arcade game",
+    "wiki": "Beat 'em up",
+    "related": [
+      "game_hack_and_slash",
+      "game_fighting_game"
+    ],
+    "tags": [
+      "arcade",
+      "brawler",
+      "2D"
+    ]
+  },
+  {
+    "id": "game_hack_and_slash",
+    "en": "Hack and slash",
+    "zh": "砍杀游戏",
+    "aliases": [
+      "character action",
+      "stylish action"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Combo-driven melee spectacle",
+    "era": "2001-present",
+    "origin": "Japan / United States",
+    "def_zh": "以华丽连段、浮空追击与风格评级为核心的3D近战动作类型；画面靠夸张武器轨迹、命中火花、镜头拉近与连击字母评级制造爽感。",
+    "def_en": "A 3D melee action genre built on flashy combos, juggles and style ranks; exaggerated weapon trails, hit sparks, camera push-ins and letter-grade combo ratings sell the impact.",
+    "cues": [
+      "exaggerated weapon trails",
+      "hit spark bursts",
+      "combo letter grade",
+      "camera push-in on finisher",
+      "floating juggled enemies",
+      "gothic or baroque architecture"
+    ],
+    "refs": [
+      "Capcom - Devil May Cry (2001)",
+      "PlatinumGames - Bayonetta (2009)"
+    ],
+    "prompt": "hack and slash game, weapon trails, hit sparks, combo letter grade, camera push in, juggled enemies, baroque arena",
+    "img_q": "hack and slash game screenshot",
+    "wiki": "Hack and slash",
+    "related": [
+      "game_soulslike",
+      "game_beat_em_up"
+    ],
+    "tags": [
+      "action",
+      "melee",
+      "spectacle"
+    ]
+  },
+  {
+    "id": "game_stealth",
+    "en": "Stealth game",
+    "zh": "潜行游戏",
+    "aliases": [
+      "stealth action",
+      "tactical espionage"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Avoidance and information control",
+    "era": "1987-present",
+    "origin": "Japan / United States",
+    "def_zh": "以避开敌人视线、声音与警报而非正面交战为核心的类型；画面用视野锥、警戒指示、阴影带与可藏身掩体组织信息。",
+    "def_en": "A genre centred on avoiding enemy sight, sound and alarms rather than fighting; vision cones, alert indicators, shadow bands and cover objects organise the image.",
+    "cues": [
+      "enemy vision cones",
+      "alert state icons",
+      "shadow patches",
+      "cover-height waist walls",
+      "security camera sweep",
+      "quiet muted palette"
+    ],
+    "refs": [
+      "Konami - Metal Gear (1987)",
+      "Looking Glass Studios - Thief: The Dark Project (1998)"
+    ],
+    "prompt": "stealth game, enemy vision cones, alert icons, shadow patches, waist-high cover, security camera, muted palette, tense infiltration",
+    "img_q": "stealth game screenshot",
+    "wiki": "Stealth game",
+    "related": [
+      "game_immersive_sim",
+      "game_survival_horror_genre"
+    ],
+    "tags": [
+      "infiltration",
+      "tension",
+      "systems"
+    ]
+  },
+  {
+    "id": "game_survival_crafting",
+    "en": "Survival crafting",
+    "zh": "生存建造游戏",
+    "aliases": [
+      "survival sandbox",
+      "crafting survival"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Resource gathering and base building",
+    "era": "2009-present",
+    "origin": "Sweden / United States / Canada",
+    "def_zh": "从荒野采集资源、制作工具并搭建庇护所以对抗饥饿、天气与怪物的类型；界面以耐久条、配方书与基地建造预览为核心。",
+    "def_en": "A genre of gathering wild resources, crafting tools and building shelter against hunger, weather and monsters; durability bars, recipe books and base-placement ghosts anchor the interface.",
+    "cues": [
+      "crafting recipe grid",
+      "durability meter",
+      "resource icon hotbar",
+      "base placement ghost",
+      "day-night cycle",
+      "campfire warm pool"
+    ],
+    "refs": [
+      "Bohemia Interactive - DayZ (2013)",
+      "Klei Entertainment - Don’t Starve (2013)"
+    ],
+    "prompt": "survival crafting game, recipe grid, durability bar, resource hotbar, base placement ghost, day night cycle, campfire glow",
+    "img_q": "survival crafting game screenshot",
+    "wiki": "Survival game",
+    "related": [
+      "game_sandbox_genre",
+      "game_open_world"
+    ],
+    "tags": [
+      "survival",
+      "crafting",
+      "open"
+    ]
+  },
+  {
+    "id": "game_deckbuilder",
+    "en": "Deckbuilder",
+    "zh": "牌组构筑游戏",
+    "aliases": [
+      "deck-building game",
+      "card roguelike"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Card synergy and run economy",
+    "era": "2014-present",
+    "origin": "United States / Canada",
+    "def_zh": "玩家在流程中不断获取、删改卡牌以构筑协同牌组的类型；画面由手牌扇形、能量费用、意图图标与路线分支地图组成。",
+    "def_en": "A genre where players acquire and prune cards during a run to build synergies; fanned hands, energy costs, enemy intent icons and branching route maps form the screen.",
+    "cues": [
+      "fanned hand of cards",
+      "energy cost orbs",
+      "enemy intent icons",
+      "branching node map",
+      "card rarity frames",
+      "relic sidebar"
+    ],
+    "refs": [
+      "Peter Whalen - Dream Quest (2014)",
+      "Mega Crit - Slay the Spire (2019)"
+    ],
+    "prompt": "deckbuilder game, fanned cards, energy orbs, enemy intent icons, branching map, rarity frames, relic sidebar, card synergy",
+    "img_q": "deckbuilding game screenshot",
+    "wiki": "Deck-building game",
+    "related": [
+      "game_roguelite_genre",
+      "game_auto_battler"
+    ],
+    "tags": [
+      "cards",
+      "strategy",
+      "roguelite"
+    ]
+  },
+  {
+    "id": "game_auto_battler",
+    "en": "Auto battler",
+    "zh": "自走棋",
+    "aliases": [
+      "autochess",
+      "auto chess"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Automated team composition",
+    "era": "2019-present",
+    "origin": "China / United States",
+    "def_zh": "玩家在准备阶段购买、合成与布阵棋子，战斗阶段由AI自动结算的类型；画面为棋盘格、羁绊图标、角色星级与自动战斗特效。",
+    "def_en": "A genre where players buy, merge and position pieces in a planning phase while AI resolves the battle; a chequered board, synergy icons, star levels and automatic combat effects carry the visuals.",
+    "cues": [
+      "chequered battle board",
+      "synergy trait icons",
+      "star-level markers",
+      "bench of units",
+      "automatic combat effects",
+      "round economy counter"
+    ],
+    "refs": [
+      "Drodo Studio - Dota Auto Chess (2019)",
+      "Riot Games - Teamfight Tactics (2019)"
+    ],
+    "prompt": "auto battler game, chequered board, synergy icons, star levels, unit bench, automatic combat, economy counter, planning phase",
+    "img_q": "auto battler game screenshot",
+    "wiki": "Auto battler",
+    "related": [
+      "game_deckbuilder",
+      "game_moba"
+    ],
+    "tags": [
+      "strategy",
+      "auto",
+      "competitive"
+    ]
+  },
+  {
+    "id": "game_party_game_genre",
+    "en": "Party game",
+    "zh": "派对游戏",
+    "aliases": [
+      "minigame collection",
+      "social party game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Social minigame variety",
+    "era": "1990s-present",
+    "origin": "Japan / United States",
+    "def_zh": "为多人同场、短回合与混乱乐趣设计的类型；画面高饱和、角色夸张、界面大按钮化，并频繁切换小游戏规则。",
+    "def_en": "A genre designed for same-room groups, short rounds and chaotic fun; visuals are saturated, characters exaggerated and interfaces button-large, with rules switching between minigames.",
+    "cues": [
+      "four-player colour coding",
+      "oversized scoreboard",
+      "minigame rule card",
+      "confetti and confetti fonts",
+      "chibi character proportions",
+      "quick countdown screen"
+    ],
+    "refs": [
+      "Hudson Soft - Mario Party (1998)",
+      "Jackbox Games - The Jackbox Party Pack (2014)"
+    ],
+    "prompt": "party game, four player colour coding, oversized scoreboard, minigame card, confetti, chibi characters, countdown screen",
+    "img_q": "party game screenshot",
+    "wiki": "Party game",
+    "related": [
+      "game_split_screen",
+      "game_educational_game"
+    ],
+    "tags": [
+      "multiplayer",
+      "social",
+      "minigames"
+    ]
+  },
+  {
+    "id": "game_exergame",
+    "en": "Exergame",
+    "zh": "体感健身游戏",
+    "aliases": [
+      "fitness game",
+      "active game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Body-controlled exercise play",
+    "era": "1998-present",
+    "origin": "Japan / United States",
+    "def_zh": "要求玩家以全身动作、舞蹈或器械训练完成目标的类型；画面用节奏提示、动作姿态图示、卡路里与心率数据反馈身体状态。",
+    "def_en": "A genre requiring full-body movement, dance or equipment training to meet goals; rhythm cues, posture diagrams and calorie or heart-rate data feed the player body back into the image.",
+    "cues": [
+      "silhouette posture guide",
+      "rhythm arrow track",
+      "calorie counter",
+      "heart-rate graph",
+      "bright workout stage",
+      "avatar mirroring motion"
+    ],
+    "refs": [
+      "Konami - Dance Dance Revolution (1998)",
+      "Nintendo - Wii Fit (2007)"
+    ],
+    "prompt": "exergame, posture silhouette guide, rhythm arrows, calorie counter, heart rate graph, workout stage, motion avatar",
+    "img_q": "fitness video game screenshot",
+    "wiki": "Exergaming",
+    "related": [
+      "game_rhythm_game",
+      "game_vr_first_person"
+    ],
+    "tags": [
+      "fitness",
+      "motion",
+      "family"
+    ]
+  },
+  {
+    "id": "game_twin_stick_shooter",
+    "en": "Twin-stick shooter",
+    "zh": "双摇杆射击",
+    "aliases": [
+      "twin-stick",
+      "dual-stick shooter"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Omnidirectional arena shooting",
+    "era": "1982-present",
+    "origin": "United States",
+    "def_zh": "以一个摇杆移动、另一个摇杆独立瞄准的俯视射击类型；画面强调 arena 边界、成群敌人从四面涌入与持续弹幕轨迹。",
+    "def_en": "A top-down shooting genre where one stick moves and another aims independently; visuals stress arena boundaries, enemies pouring in from all sides and continuous projectile trails.",
+    "cues": [
+      "top-down arena",
+      "omnidirectional enemy swarm",
+      "bright projectile trails",
+      "dash afterimage",
+      "score multiplier popup",
+      "neon grid floor"
+    ],
+    "refs": [
+      "Williams Electronics - Robotron: 2084 (1982)",
+      "Bizarre Creations - Geometry Wars (2003)"
+    ],
+    "prompt": "twin stick shooter, top down arena, enemy swarm, bright projectile trails, dash afterimage, neon grid, score popups",
+    "img_q": "twin stick shooter game screenshot",
+    "wiki": "Twin-stick shooter",
+    "related": [
+      "game_roguelite_genre",
+      "game_bullet_hell"
+    ],
+    "tags": [
+      "arcade",
+      "arena",
+      "shooting"
+    ]
+  },
+  {
+    "id": "game_hero_shooter",
+    "en": "Hero shooter",
+    "zh": "英雄射击游戏",
+    "aliases": [
+      "hero-based shooter",
+      "class shooter"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Distinct hero kits",
+    "era": "2007-present",
+    "origin": "United States",
+    "def_zh": "每名角色拥有独特武器、技能与轮廓的团队射击类型；画面靠强烈角色剪影、技能图标、团队阵容条与色彩编码区分职责。",
+    "def_en": "A team shooter where each character has a distinct weapon, abilities and silhouette; strong outlines, ability icons, team line-ups and colour coding separate roles.",
+    "cues": [
+      "distinct hero silhouettes",
+      "ability icon row",
+      "team composition strip",
+      "role colour coding",
+      "ultimate charge ring",
+      "spawn room lineup"
+    ],
+    "refs": [
+      "Valve - Team Fortress 2 (2007)",
+      "Blizzard - Overwatch (2016)"
+    ],
+    "prompt": "hero shooter, distinct character silhouettes, ability icons, team lineup, role colours, ultimate charge, stylised PBR arenas",
+    "img_q": "hero shooter game screenshot",
+    "wiki": "Hero shooter",
+    "related": [
+      "game_moba",
+      "game_battle_royale"
+    ],
+    "tags": [
+      "competitive",
+      "characters",
+      "FPS"
+    ]
+  },
+  {
+    "id": "game_extraction_shooter",
+    "en": "Extraction shooter",
+    "zh": "撤离射击游戏",
+    "aliases": [
+      "tarkov-like",
+      "extraction FPS"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Risk-reward raid extraction",
+    "era": "2016-present",
+    "origin": "Russia / United States",
+    "def_zh": "玩家进入战区搜集战利品并抵达撤离点、死亡则丢失装备的硬核射击类型；画面强调装备重量、库存网格、撤离倒计时与听觉线索。",
+    "def_en": "A hardcore shooter genre where players raid for loot and reach an extraction point, losing gear on death; visuals stress gear weight, inventory grids, extraction timers and audio cues.",
+    "cues": [
+      "dense inventory grid",
+      "extraction timer",
+      "weight and stamina HUD",
+      "grimy military kit",
+      "rain and fog atmosphere",
+      "compass bearing strip"
+    ],
+    "refs": [
+      "Battlestate Games - Escape from Tarkov (2017)",
+      "Crytek - Hunt: Showdown (2019)"
+    ],
+    "prompt": "extraction shooter, dense inventory grid, extraction timer, military gear, rain fog, compass strip, tense raid atmosphere",
+    "img_q": "extraction shooter game screenshot",
+    "wiki": "Extraction shooter",
+    "related": [
+      "game_battle_royale",
+      "game_stealth"
+    ],
+    "tags": [
+      "hardcore",
+      "loot",
+      "FPS"
+    ]
+  },
+  {
+    "id": "game_open_world",
+    "en": "Open world",
+    "zh": "开放世界",
+    "aliases": [
+      "free roam",
+      "sandbox world"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "Genre conventions",
+    "sub": "Continuous traversable terrain",
+    "era": "2001-present",
+    "origin": "United States / Japan / Europe",
+    "def_zh": "以无缝可漫游的大地图、地标引导与支线密度为特征的关卡格式；画面靠远景地标、地图迷雾、路径网络与昼夜天气变化维持方向感。",
+    "def_en": "A level format built on seamless traversable terrain, landmark navigation and dense side content; distant landmarks, map fog, road networks and day-night weather sustain orientation.",
+    "cues": [
+      "distant landmark skyline",
+      "fogged map reveal",
+      "winding road network",
+      "day-night weather shift",
+      "climbable vista points",
+      "quest marker trail"
+    ],
+    "refs": [
+      "Rockstar - Grand Theft Auto III (2001)",
+      "Nintendo - The Legend of Zelda: Breath of the Wild (2017)"
+    ],
+    "prompt": "open world game, distant landmark, fogged map, winding roads, day night weather, vista point, quest markers, seamless terrain",
+    "img_q": "open world game landscape",
+    "wiki": "Open world",
+    "related": [
+      "game_sandbox_genre",
+      "game_wrpg"
+    ],
+    "tags": [
+      "exploration",
+      "world",
+      "format"
+    ]
+  },
+  {
+    "id": "game_fmv_game",
+    "en": "FMV game",
+    "zh": "全动态影像游戏",
+    "aliases": [
+      "full motion video game",
+      "interactive movie"
+    ],
+    "domain": "game",
+    "kind": "format",
+    "category": "Genre conventions",
+    "sub": "Live-action video interaction",
+    "era": "1983-present",
+    "origin": "United States / Japan",
+    "def_zh": "以真人拍摄的全动态视频片段作为主要画面的游戏格式，玩家在节点选择分支或点击热点；视觉上混合电视演播质感与粗糙压缩视频。",
+    "def_en": "A game format whose main imagery is live-action full-motion video, with players choosing branches or clicking hotspots; visuals mix TV-studio production values with coarse compressed video.",
+    "cues": [
+      "live-action actors",
+      "video compression blocks",
+      "timed choice buttons",
+      "studio set lighting",
+      "VHS or CD-ROM softness",
+      "surveillance camera angle"
+    ],
+    "refs": [
+      "Digital Pictures - Night Trap (1992)",
+      "Sam Barlow - Her Story (2015)"
+    ],
+    "prompt": "FMV game, live action actors, compressed video, timed choice buttons, studio lighting, CD-ROM softness, interactive movie",
+    "img_q": "full motion video game screenshot",
+    "wiki": "Full motion video",
+    "related": [
+      "game_32_bit_graphics",
+      "game_visual_novel"
+    ],
+    "tags": [
+      "live-action",
+      "video",
+      "narrative"
+    ]
+  },
+  {
+    "id": "game_light_gun",
+    "en": "Light gun game",
+    "zh": "光枪游戏",
+    "aliases": [
+      "rail shooter",
+      "gun game"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Point-and-shoot rail combat",
+    "era": "1970s-present",
+    "origin": "Japan / United States",
+    "def_zh": "玩家用实体光枪对准屏幕射击、角色沿固定轨道前进的街机类型；画面以第一人称枪口、准星、命中反馈与突现敌人为特征。",
+    "def_en": "An arcade genre where players aim a physical light gun at the screen while the avatar moves on rails; a first-person muzzle, reticle, hit feedback and popping enemies define the frame.",
+    "cues": [
+      "first-person gun model",
+      "large reticle",
+      "enemy pop-up timing",
+      "hit flash feedback",
+      "fixed rail camera",
+      "arcade continue countdown"
+    ],
+    "refs": [
+      "Nintendo - Duck Hunt (1984)",
+      "Sega - The House of the Dead (1996)"
+    ],
+    "prompt": "light gun arcade game, first person gun, large reticle, popping enemies, hit flash, rail camera, arcade continue screen",
+    "img_q": "light gun arcade game",
+    "wiki": "Light gun shooter",
+    "related": [
+      "game_shmup",
+      "game_arcade_ui"
+    ],
+    "tags": [
+      "arcade",
+      "shooting",
+      "rail"
+    ]
+  },
+  {
+    "id": "game_flight_sim",
+    "en": "Flight sim",
+    "zh": "飞行模拟",
+    "aliases": [
+      "flight simulator",
+      "combat flight sim"
+    ],
+    "domain": "game",
+    "kind": "genre",
+    "category": "Genre conventions",
+    "sub": "Aviation systems simulation",
+    "era": "1980s-present",
+    "origin": "United States / Russia / Europe",
+    "def_zh": "模拟真实飞行器操纵、仪表与航电的类型；画面由座舱仪表、地平仪、航图与高度速度读数主导，追求比例与天气的真实。",
+    "def_en": "A genre simulating real aircraft handling, instruments and avionics; cockpit gauges, attitude indicators, navigation charts and altitude-speed readouts dominate, aiming at true scale and weather.",
+    "cues": [
+      "analog cockpit gauges",
+      "attitude horizon indicator",
+      "navigation chart overlay",
+      "runway approach lights",
+      "cloud layer volume",
+      "altitude and speed tapes"
+    ],
+    "refs": [
+      "subLOGIC - Microsoft Flight Simulator (1982)",
+      "Project Aces - Ace Combat 7: Skies Unknown (2019)"
+    ],
+    "prompt": "flight simulator, cockpit gauges, attitude indicator, navigation chart, runway lights, cloud layers, altitude speed tapes",
+    "img_q": "flight simulator cockpit screenshot",
+    "wiki": "Flight simulation video game",
+    "related": [
+      "game_cockpit_view",
+      "game_simulation_genre"
+    ],
+    "tags": [
+      "aviation",
+      "simulation",
+      "cockpit"
+    ]
+  }
+]
