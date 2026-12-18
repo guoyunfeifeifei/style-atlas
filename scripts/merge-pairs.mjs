@@ -1,5 +1,6 @@
 import fs from 'node:fs';
-const base = '.';
+import path from 'node:path';
+const base = path.resolve(process.argv[2] ?? '.');
 const file = base + '/data/styles.merged.json';
 const styles = JSON.parse(fs.readFileSync(file, 'utf8'));
 const PAIRS = [

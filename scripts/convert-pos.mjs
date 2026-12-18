@@ -1,5 +1,6 @@
 import fs from 'node:fs';
-const base = '.';
+import path from 'node:path';
+const base = path.resolve(process.argv[2] ?? '.');
 // Convert positional arrays in raw files to objects (in place), so future merges don't depend on merge.mjs's converter
 const dir = base + '/data/raw';
 const POS = ['id','en','zh','aliases','domain','kind','category','era','origin','def_zh','def_en','cues','refs','prompt','img_q','wiki','related','tags'];

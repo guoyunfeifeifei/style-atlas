@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-const base = '.';
+const base = path.resolve(process.argv[2] ?? '.');
 const finalPath = base + '/data/styles.final.json';
 const resultsPath = base + '/data/styles.images.json';
 const styles = JSON.parse(fs.readFileSync(finalPath, 'utf8'));

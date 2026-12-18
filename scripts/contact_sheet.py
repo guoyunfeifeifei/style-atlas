@@ -1,7 +1,7 @@
 import os, json, sys
 from PIL import Image, ImageDraw, ImageFont, ImageStat
 
-base = r"."
+base = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
 data_path = os.path.join(base, "data", "styles.final.json")
 if not os.path.exists(data_path):
     data_path = os.path.join(base, "data", "styles.merged.json")

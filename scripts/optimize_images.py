@@ -1,7 +1,7 @@
 import os, sys, json
 from PIL import Image
 
-base = sys.argv[1] if len(sys.argv) > 1 else r"."
+base = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
 imgdir = os.path.join(base, "images")
 before = after = 0
 changed = 0

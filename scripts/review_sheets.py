@@ -1,7 +1,7 @@
 import os, json, random, sys
 from PIL import Image, ImageDraw, ImageFont
 
-base = r"."
+base = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
 styles = json.load(open(os.path.join(base, "data", "styles.final.json"), encoding="utf-8"))
 out = os.path.join(base, "review")
 os.makedirs(out, exist_ok=True)

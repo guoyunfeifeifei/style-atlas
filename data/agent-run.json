@@ -2,12 +2,12 @@
   {
     "code": "A1",
     "ok": true,
-    "detail": "./data/raw/A1.part1.json — 53\n./data/raw/A1.part2.json — 52\n./data/raw/A1.part3.json — 52\nTotal: 157 entries, all validated as parseable UTF-8 JSON arrays; IDs unique, all keys schema-exact, all domains \"image\".\n\nCoverage: prehistoric/ancient 15, medieval 18, Renaissance/Mannerism 20, Baroque–Neoclassicism 22, 19th century 30, modern/contemporary 40 + 12 regional/adjacent schools. Gaps noticed: sculpture after Rodin, photography and print-specific movements, and non-Western entries are limited to Bengal, Bra"
+    "detail": "data/raw/A1.part1.json — 53\ndata/raw/A1.part2.json — 52\ndata/raw/A1.part3.json — 52\nTotal: 157 entries, all validated as parseable UTF-8 JSON arrays; IDs unique, all keys schema-exact, all domains \"image\".\n\nCoverage: prehistoric/ancient 15, medieval 18, Renaissance/Mannerism 20, Baroque–Neoclassicism 22, 19th century 30, modern/contemporary 40 + 12 regional/adjacent schools. Gaps noticed: sculpture after Rodin, photography and print-specific movements, and non-Western entries are limited to Bengal, Bra"
   },
   {
     "code": "A2",
     "ok": true,
-    "detail": "./data/raw/A2.part1.json — 48 entries\n./data/raw/A2.part2.json — 51 entries\n./data/raw/A2.part3.json — 48 entries\nTotal — 147 entries (all validated with node JSON.parse; IDs and English names unique; all `related` links resolve within the set)\n\nQuotas met: East Asia 30, South Asia 22, Islamic/Persian 20, Africa 25, Americas 22, Oceania 12, folk/naive 16.\n\nCoverage gaps noticed: Southeast Asia is thin (only Vietnamese lacquer and Dong Ho; no wayang kulit, Thai mural, Burmese lacquer, Indonesian batik); Centr"
+    "detail": "data/raw/A2.part1.json — 48 entries\ndata/raw/A2.part2.json — 51 entries\ndata/raw/A2.part3.json — 48 entries\nTotal — 147 entries (all validated with node JSON.parse; IDs and English names unique; all `related` links resolve within the set)\n\nQuotas met: East Asia 30, South Asia 22, Islamic/Persian 20, Africa 25, Americas 22, Oceania 12, folk/naive 16.\n\nCoverage gaps noticed: Southeast Asia is thin (only Vietnamese lacquer and Dong Ho; no wayang kulit, Thai mural, Burmese lacquer, Indonesian batik); Centr"
   },
   {
     "code": "A3",
@@ -17,51 +17,51 @@
   {
     "code": "A4",
     "ok": true,
-    "detail": "Files written and validated:\n\n- `./data/raw/A4.part1.json` — 57 entries\n- `./data/raw/A4.part2.json` — 50 entries\n- `./data/raw/A4.part3.json` — 60 entries\n- Total: 167 unique entries (all `domain: video`), JSON parse OK, 0 schema problems, 15–18-word prompts.\n\nCoverage: 48 film movements (German Expressionism through post-horror, plus New German Cinema, Cinema du Look, Fifth Generation, Taiwan/Thai/Australian/Greek waves, Direct Cinema, Cinema Vérité, Third Cinema, L.A. Rebellion, New Queer Cinema); 38 genr"
+    "detail": "Files written and validated:\n\n- `data/raw/A4.part1.json` — 57 entries\n- `data/raw/A4.part2.json` — 50 entries\n- `data/raw/A4.part3.json` — 60 entries\n- Total: 167 unique entries (all `domain: video`), JSON parse OK, 0 schema problems, 15–18-word prompts.\n\nCoverage: 48 film movements (German Expressionism through post-horror, plus New German Cinema, Cinema du Look, Fifth Generation, Taiwan/Thai/Australian/Greek waves, Direct Cinema, Cinema Vérité, Third Cinema, L.A. Rebellion, New Queer Cinema); 38 genr"
   },
   {
     "code": "A5",
     "ok": true,
-    "detail": "./data/raw/A5.part1.json — 55 entries\n./data/raw/A5.part2.json — 50 entries\n./data/raw/A5.part3.json — 45 entries\nTotal — 150 entries (all validated with node; schema checks pass)\n\nCoverage mix: printmaking 26, illustration genres 49, comics 30, posters/graphic 25, street/tattoo/other 20.\n\nGaps noticed: comics and poster traditions of Africa, South Asia, Latin America outside Mexico/Cuba, and the Middle East remain thin; Pacific and Indigenous tattoo traditions are represented mainly through Polynesian/Borne"
+    "detail": "data/raw/A5.part1.json — 55 entries\ndata/raw/A5.part2.json — 50 entries\ndata/raw/A5.part3.json — 45 entries\nTotal — 150 entries (all validated with node; schema checks pass)\n\nCoverage mix: printmaking 26, illustration genres 49, comics 30, posters/graphic 25, street/tattoo/other 20.\n\nGaps noticed: comics and poster traditions of Africa, South Asia, Latin America outside Mexico/Cuba, and the Middle East remain thin; Pacific and Indigenous tattoo traditions are represented mainly through Polynesian/Borne"
   },
   {
     "code": "A6",
     "ok": true,
-    "detail": "Files written and validated:\n\n- `./data/raw/A6.part1.json` — 34 entries\n- `./data/raw/A6.part2.json` — 50 entries\n- `./data/raw/A6.part3.json` — 50 entries\n\nTotal: 134 unique entries. All files parse as valid JSON; all IDs are unique, match `a6_` + snake_case English name, and every entry has the 19 required keys, 5–7 cues, 2–3 refs and a 15–30 word prompt.\n\nCoverage: 30 animation techniques, 34 national schools/studios (incl. Chinese, Korean, Japanese, Soviet, Czech, Yugoslav, Polish, Estonian, Canadian, Ir"
+    "detail": "Files written and validated:\n\n- `data/raw/A6.part1.json` — 34 entries\n- `data/raw/A6.part2.json` — 50 entries\n- `data/raw/A6.part3.json` — 50 entries\n\nTotal: 134 unique entries. All files parse as valid JSON; all IDs are unique, match `a6_` + snake_case English name, and every entry has the 19 required keys, 5–7 cues, 2–3 refs and a 15–30 word prompt.\n\nCoverage: 30 animation techniques, 34 national schools/studios (incl. Chinese, Korean, Japanese, Soviet, Czech, Yugoslav, Polish, Estonian, Canadian, Ir"
   },
   {
     "code": "A7",
     "ok": true,
-    "detail": "Files written and validated as UTF-8 JSON:\n\n- ./data/raw/A7.part1.json — 54 entries (rendering/art direction, camera/perspective)\n- ./data/raw/A7.part2.json — 52 entries (genre conventions and related formats)\n- ./data/raw/A7.part3.json — 55 entries (art-direction movements, UI/HUD)\n- Total: 161 entries; all unique IDs, 19-key schema, no dangling `related` references, no parse errors.\n\nCoverage gaps: Chinese/Korean/South Asian, Latin American and MENA game-art traditions are thin; “bullet-hell perspective” i"
+    "detail": "Files written and validated as UTF-8 JSON:\n\n- data/raw/A7.part1.json — 54 entries (rendering/art direction, camera/perspective)\n- data/raw/A7.part2.json — 52 entries (genre conventions and related formats)\n- data/raw/A7.part3.json — 55 entries (art-direction movements, UI/HUD)\n- Total: 161 entries; all unique IDs, 19-key schema, no dangling `related` references, no parse errors.\n\nCoverage gaps: Chinese/Korean/South Asian, Latin American and MENA game-art traditions are thin; “bullet-hell perspective” i"
   },
   {
     "code": "A8",
     "ok": true,
-    "detail": "Files:\n- ./data/raw/A8.part1.json — 44\n- ./data/raw/A8.part2.json — 44\n- ./data/raw/A8.part3.json — 42\n- Total: 130 (all JSON validated)\n\nCategory split: movements 30, typography 30, poster & print 25, branding/editorial/data 25, digital/UI 20.\n\nCoverage gaps noticed: non-Western entries concentrate on Japan, China, the Arab world, Devanagari South Asia, Cuba, Poland and the USSR; African, Korean, Thai, Indigenous American and Latin American (outside Cuba) design traditions are absent. Poster coverage lacks "
+    "detail": "Files:\n- data/raw/A8.part1.json — 44\n- data/raw/A8.part2.json — 44\n- data/raw/A8.part3.json — 42\n- Total: 130 (all JSON validated)\n\nCategory split: movements 30, typography 30, poster & print 25, branding/editorial/data 25, digital/UI 20.\n\nCoverage gaps noticed: non-Western entries concentrate on Japan, China, the Arab world, Devanagari South Asia, Cuba, Poland and the USSR; African, Korean, Thai, Indigenous American and Latin American (outside Cuba) design traditions are absent. Poster coverage lacks "
   },
   {
     "code": "A9",
     "ok": true,
-    "detail": "./data/raw/A9.part1.json — 44\n./data/raw/A9.part2.json — 44\n./data/raw/A9.part3.json — 50\n\nTotal: 138 entries. All files parse as valid UTF-8 JSON; IDs, keys, cues, refs and prompts validated.\n\nCoverage gaps noticed: non-Western digital practice is concentrated in Japan, Korea and China, with little from Africa, Latin America or South Asia; AI-era entries centre on US/EU/China models; digital craft (textiles, 3D-printed craft), NFT-native aesthetics and experimental digital documentary are not covered."
+    "detail": "data/raw/A9.part1.json — 44\ndata/raw/A9.part2.json — 44\ndata/raw/A9.part3.json — 50\n\nTotal: 138 entries. All files parse as valid UTF-8 JSON; IDs, keys, cues, refs and prompts validated.\n\nCoverage gaps noticed: non-Western digital practice is concentrated in Japan, Korea and China, with little from Africa, Latin America or South Asia; AI-era entries centre on US/EU/China models; digital craft (textiles, 3D-printed craft), NFT-native aesthetics and experimental digital documentary are not covered."
   },
   {
     "code": "A10",
     "ok": true,
-    "detail": "**Files**\n- `./data/raw/A10.part1.json` — 50 entries\n- `./data/raw/A10.part2.json` — 52 entries\n- `./data/raw/A10.part3.json` — 50 entries\n\n**Total:** 152 entries; all files parse as valid UTF-8 JSON, ids unique, schema/field rules validated with zero errors.\n\n**Coverage gaps noticed**\n- Chinese-language internet subcultures (非主流, 杀马特) and Latin American/Southeast Asian web aesthetics are absent.\n- Post-2023 micro-trends such as Y3K, corecore, office siren and siren/fox-eye makeup are not covered.\n- Menswear"
+    "detail": "**Files**\n- `data/raw/A10.part1.json` — 50 entries\n- `data/raw/A10.part2.json` — 52 entries\n- `data/raw/A10.part3.json` — 50 entries\n\n**Total:** 152 entries; all files parse as valid UTF-8 JSON, ids unique, schema/field rules validated with zero errors.\n\n**Coverage gaps noticed**\n- Chinese-language internet subcultures (非主流, 杀马特) and Latin American/Southeast Asian web aesthetics are absent.\n- Post-2023 micro-trends such as Y3K, corecore, office siren and siren/fox-eye makeup are not covered.\n- Menswear"
   },
   {
     "code": "A11",
     "ok": true,
-    "detail": "Wrote and validated all three files:\n\n- `./data/raw/A11.part1.json` — 46 entries (ancient → Art Nouveau)\n- `./data/raw/A11.part2.json` — 46 entries (Beaux-Arts → co-living)\n- `./data/raw/A11.part3.json` — 45 entries (contemporary techniques, interiors, gardens)\n- **Total: 137 entries**, all `domain: \"architecture\"`, 19 keys each, unique IDs/English/Chinese names, 5–7 cues, 2–3 dated refs, 15–30 word prompts, no dangling `related` links.\n\nCoverage notes: merged “Japanese Metabolism” into Metabolism (genuine d"
+    "detail": "Wrote and validated all three files:\n\n- `data/raw/A11.part1.json` — 46 entries (ancient → Art Nouveau)\n- `data/raw/A11.part2.json` — 46 entries (Beaux-Arts → co-living)\n- `data/raw/A11.part3.json` — 45 entries (contemporary techniques, interiors, gardens)\n- **Total: 137 entries**, all `domain: \"architecture\"`, 19 keys each, unique IDs/English/Chinese names, 5–7 cues, 2–3 dated refs, 15–30 word prompts, no dangling `related` links.\n\nCoverage notes: merged “Japanese Metabolism” into Metabolism (genuine d"
   },
   {
     "code": "A12",
     "ok": true,
-    "detail": "Files written and validated:\n\n- `./data/raw/A12.part1.json` — 45 entries\n- `./data/raw/A12.part2.json` — 44 entries\n- `./data/raw/A12.part3.json` — 44 entries\n- **Total: 133** (all parse via node; 19/19 keys per entry, unique ids/en/zh, ids strictly match ASCII-folded names, no dangling `related` refs)\n\nCoverage: textiles 39, ceramics/glass 21, metal/lacquer/jade 20, paper/calligraphy 30, folk/decorative 23.\n\nGaps noticed: Andean and South Asian weaving (only kantha/bandhani added), Korean onggi, Japanese Ar"
+    "detail": "Files written and validated:\n\n- `data/raw/A12.part1.json` — 45 entries\n- `data/raw/A12.part2.json` — 44 entries\n- `data/raw/A12.part3.json` — 44 entries\n- **Total: 133** (all parse via node; 19/19 keys per entry, unique ids/en/zh, ids strictly match ASCII-folded names, no dangling `related` refs)\n\nCoverage: textiles 39, ceramics/glass 21, metal/lacquer/jade 20, paper/calligraphy 30, folk/decorative 23.\n\nGaps noticed: Andean and South Asian weaving (only kantha/bandhani added), Korean onggi, Japanese Ar"
   },
   {
     "code": "A13",
     "ok": true,
-    "detail": "Files written and validated:\n- ./data/raw/A13.part1.json — 70 entries\n- ./data/raw/A13.part2.json — 66 entries\n- ./data/raw/A13.part3.json — 64 entries\n- Total: 200 entries\n\nCoverage gaps / notes: the 60-per-file cap conflicts with the ≥200 total, so 200 was prioritized. No standalone x-ray render (folded into X-ray imaging); Technicolor appears once under colour rather than duplicated under era; stereoscopic 3D was dropped in favour of telescope to match the lens checklist. The lexicon remains weighted towa"
+    "detail": "Files written and validated:\n- data/raw/A13.part1.json — 70 entries\n- data/raw/A13.part2.json — 66 entries\n- data/raw/A13.part3.json — 64 entries\n- Total: 200 entries\n\nCoverage gaps / notes: the 60-per-file cap conflicts with the ≥200 total, so 200 was prioritized. No standalone x-ray render (folded into X-ray imaging); Technicolor appears once under colour rather than duplicated under era; stereoscopic 3D was dropped in favour of telescope to match the lens checklist. The lexicon remains weighted towa"
   }
 ]

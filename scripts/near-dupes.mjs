@@ -1,5 +1,6 @@
 import fs from 'node:fs';
-const base = '.';
+import path from 'node:path';
+const base = path.resolve(process.argv[2] ?? '.');
 const a = JSON.parse(fs.readFileSync(base + '/data/styles.merged.json', 'utf8'));
 const norm = s => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const stop = new Set(['the','of','and','a','an','in']);

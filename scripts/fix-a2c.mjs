@@ -1,5 +1,6 @@
 import fs from 'node:fs';
-const p = './data/raw/A2c.part1.json';
+import path from 'node:path';
+const p = path.resolve(process.argv[2] ?? '.', 'data/raw/A2c.part1.json');
 const a = JSON.parse(fs.readFileSync(p, 'utf8'));
 const map = {
   a2c_indonesian_batik: ['craft','technique'],
